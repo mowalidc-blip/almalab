@@ -484,7 +484,8 @@ const pages = [];
     urlPath: '/',
     rel: '',
     nav: 'home',
-    content: dateStrip(date, '') + regionStrip('') + dayContent(date, '', { heading, intro })
+    // البطولات تحت قائمة المباريات: المباريات هي أول حاجة في الصفحة
+    content: dateStrip(date, '') + dayContent(date, '', { heading, intro }) + regionStrip('')
   });
   await writeFile(path.join(ROOT, 'index.html'), html);
   pages.push({ file: 'index.html', urlPath: '/', priority: '1.0' });
