@@ -768,9 +768,9 @@ a.m-in:hover, a.m-in:focus-visible { background: var(--surface-2); }
 .tl-i.away .tl-ev { border-inline-end: 3px solid var(--line-2); justify-content: flex-end; }
 .tl-ic { width: 18px; height: 18px; display: grid; place-items: center; color: var(--ink-2); flex: 0 0 auto; }
 .tl-ic svg { width: 16px; height: 16px; }
-.ev-card { width: 10px; height: 13px; border-radius: 2px; display: inline-block; }
-.ev-card.yellow { background: #e5b52f; }
-.ev-card.red { background: var(--live); }
+.card-disc { width: 10px; height: 13px; border-radius: 2px; display: inline-block; }
+.card-disc.yellow { background: #e5b52f; }
+.card-disc.red { background: var(--live); }
 .tl-tx { display: flex; flex-direction: column; min-width: 0; }
 .tl-tx b { font-size: 13px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .tl-sub { font-size: 11px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
