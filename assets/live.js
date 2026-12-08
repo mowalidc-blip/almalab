@@ -3,8 +3,12 @@
 // ----------------------------------------------------------------------------
 // بيلم كل الصفوف اللي حالتها live وقت البناء (data-mid + data-state="live")
 // وبيحدّث النتيجة والدقيقة في مكانها كل ٣٠ ثانية من /api/live.
-// الطلب واحد لكل الصفحة (لغاية ٢٠ معرّف في الطلب)، ولو الطلب فشل بنسيب
+// على صفحة المباراة بيحدّث كمان نتيجة الهيرو، وسطر الحالة في جدول التفاصيل،
+// والجملة اللي في "عن المباراة"، وعنوان التاب — عشان مفيش رقم قديم يفضل
+// مكتوب جنب رقم جديد على نفس الشاشة.
+// الطلب واحد لكل صفحة (لغاية ٢٠ معرّف في الطلب)، ولو الطلب فشل بنسيب
 // آخر نتيجة ظاهرة زي ما هي — مفيش رسالة خطأ ومفيش رفة.
+// أي رد أقدم من آخر رد اتاخد منه تحديث بيتجاهل، والدقيقة مبتنقصش.
 // لما المباراة تخلص: الصف بيثبت على النتيجة النهائية وبطاقة "انتهت" وبيتوقف عن السؤال.
 // ============================================================================
 (() => {
@@ -21,6 +25,10 @@
         note: document.querySelector('[data-live-note]')
       }
     : null;
+
+  // نفس الرقم مكتوب كمان في جدول التفاصيل وفي فقرة "عن المباراة" وفي عنوان التاب
+  const factsEl = document.querySelector('[data-live-facts]');
+  const proseEl = document.querySelector('[data-live-prose]');
 
   // أي صف مباراة جارية على الصفحة (الرئيسية، صفحات الأيام، النتائج، صفحة البطولة)
   const rowTargets = Array.from(document.querySelectorAll('[data-mid][data-state="live"]')).map((li) => ({
@@ -50,9 +58,32 @@
     return 'مباشر';
   };
 
+  // نتيجة على شكل عناصر منفصلة باتجاه rtl: البيت الأول فيقع على اليمين
+  const scoreHtml = (s) =>
+    `<span>${Number(s.home)}</span><span class="sd">-</span><span>${Number(s.away)}</span>`;
+
+  const factsHtml = (m) => {
+    if (m.state === 'finished') {
+      return `انتهت${m.score ? `: <span class="sc sc-inline">${scoreHtml(m.score)}</span>` : ''}`;
+    }
+    const bits = ['مباشر الآن'];
+    if (m.label === 'HT') bits.push('بين الشوطين');
+    else if (typeof m.minute === 'number') bits.push(`الدقيقة ${m.minute}`);
+    if (m.score) bits.push(`<span class="sc sc-inline">${scoreHtml(m.score)}</span>`);
+    return bits.join(' · ');
+  };
+
+  const proseText = (m) => {
+    if (!m.score) return '';
+    let out = `النتيجة الحالية ${m.score.home} مقابل ${m.score.away}`;
+    if (typeof m.minute === 'number') out += ` (الدقيقة ${m.minute})`;
+    else if (m.label === 'HT') out += ' (بين الشوطين)';
+    return `${out}.`;
+  };
+
   const applyScore = (target, m) => {
     if (!m.score) return;
-    const html = `<span>${Number(m.score.home)}</span><span class="sd">-</span><span>${Number(m.score.away)}</span>`;
+    const html = scoreHtml(m.score);
     if (target.scoreEl) {
       target.scoreEl.innerHTML = html;
       return;
@@ -84,6 +115,15 @@
     }
   };
 
+  const applyHero = (m) => {
+    if (factsEl) factsEl.innerHTML = factsHtml(m);
+    if (proseEl) proseEl.textContent = proseText(m);
+    if (hero && hero.dataset.brand && m.score) {
+      const tail = m.state === 'finished' ? 'انتهت المباراة' : 'النتيجة مباشرة';
+      document.title = `${hero.dataset.home} ${Number(m.score.home)} - ${Number(m.score.away)} ${hero.dataset.away}: ${tail} | ${hero.dataset.brand}`;
+    }
+  };
+
   const tick = async () => {
     if (document.hidden) return;
     const ids = [...live];
@@ -109,17 +149,15 @@
           if (!chunk.includes(target.id)) continue;
           const m = matches[target.id];
           if (!m) continue;
+          // الدقيقة مبتنقصش: لو الرد أقدم في الدقيقة منسيبش اللي ظاهر خالص
+          const numeric = typeof m.minute === 'number';
+          const backwards = numeric && typeof target.lastMin === 'number' && m.minute < target.lastMin;
+          if (backwards) continue;
           applyScore(target, m);
-          if (target.minEl) {
-            // الدقيقة مبتنقصش: لو الرد أقدم في الدقيقة منسيبش اللي ظاهر
-            const numeric = typeof m.minute === 'number';
-            const backwards = numeric && typeof target.lastMin === 'number' && m.minute < target.lastMin;
-            if (!backwards) {
-              target.minEl.textContent = minuteText(m);
-              if (numeric) target.lastMin = m.minute;
-            }
-          }
+          if (target.minEl) target.minEl.textContent = minuteText(m);
+          if (numeric) target.lastMin = m.minute;
           if (target.note) target.note.textContent = `آخر تحديث ${timeFmt.format(new Date(data.at))} بتوقيت القاهرة.`;
+          if (target === heroTarget) applyHero(m);
           if (m.state === 'finished') {
             applyFinished(target);
             live.delete(target.id);

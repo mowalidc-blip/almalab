@@ -294,6 +294,12 @@ function scoreHtml(h, a, attrs = '', cls = 'sc') {
   return `<span class="${cls}"${attrs}><span>${Number(h)}</span><span class="sd">-</span><span>${Number(a)}</span></span>`;
 }
 
+// سطر النتيجة اللي بيتحدث لحظيًا في فقرة "عن المباراة"
+function liveScoreLine(m) {
+  const sc = m.score ? `النتيجة الحالية ${m.score.home} مقابل ${m.score.away}` : 'النتيجة لسه مش متاحة';
+  return `${sc}${m.minute ? ` (الدقيقة ${m.minute})` : ''}.`;
+}
+
 function matchRow(m, rel, opts = {}) {
   const live = m.state === 'live';
   const done = m.state === 'finished';
@@ -591,9 +597,9 @@ function previewParagraph(m) {
   }
 
   if (m.state === 'live') {
-    const sc = m.score ? `، والنتيجة الحالية ${m.score.home} مقابل ${m.score.away}` : '';
-    const min = m.minute ? ` (الدقيقة ${m.minute})` : '';
-    return `المباراة جارية الآن بين ${m.home.name} و${m.away.name}${sc}${min}، ${roundPart}. ` +
+    // النتيجة والدقيقة مش هنا: ليهم سطر لوحده بيتحدث لحظيًا (data-live-prose)،
+    // عشان الفقرة ما تفضلش مكتوب فيها رقم قديم جنب رقم جديد.
+    return `المباراة جارية الآن بين ${m.home.name} و${m.away.name}، ${roundPart}. ` +
       (bc ? `القناة الناقلة للبطولة في مصر: ${bc}.` : `لم تُعلن القناة الناقلة لهذه البطولة في مصر.`);
   }
 
@@ -661,7 +667,7 @@ for (const m of matches.filter(hasPage)) {
   <div><dt>الموعد</dt><dd>${esc(fullDate(m.date))} · ${esc(m.time_cairo)} ${esc(TZ_LABEL)}</dd></div>
   <div><dt>البطولة</dt><dd><a href="../competition/${c.slug}.html">${esc(c.name_ar)}</a>${m.round ? ` · الجولة ${esc(m.round)}` : ''}</dd></div>
   <div><dt>القناة الناقلة</dt><dd>${esc(bcText(m))}</dd></div>
-  <div><dt>الحالة</dt><dd>${statusHtml}</dd></div>
+  <div><dt>الحالة</dt><dd${live ? ' data-live-facts' : ''}>${statusHtml}</dd></div>
   ${arOrBlank(info.venue) ? `<div><dt>الملعب</dt><dd><bdi>${esc(arOrBlank(info.venue))}</bdi>${arOrBlank(info.city) ? ` · ${esc(arOrBlank(info.city))}` : ''}</dd></div>` : ''}
   ${info.referee ? `<div><dt>الحكم</dt><dd><bdi>${esc(info.referee)}</bdi></dd></div>` : ''}
 </dl>`;
@@ -682,7 +688,7 @@ for (const m of matches.filter(hasPage)) {
     : '';
   const predict = PREDICT_ON ? `<section class="sec sec-pred" id="predict" aria-labelledby="predict-h"
   data-match="${esc(m.id)}" data-kickoff="${esc(m.kickoff_utc)}" data-result="${finalResult}"
-  data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-state="${esc(m.state)}">
+  data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-state="${esc(m.state)}" data-brand="${esc(BRAND)}">
   <div class="sec-h"><h2 id="predict-h">توقّع النتيجة</h2><span class="sec-n" data-pred-count></span></div>
   <p class="pred-lead">${done ? 'التوقع مقفول بعد انطلاق المباراة.' : 'اختر النتيجة قبل انطلاق المباراة. التوقع يُحفظ بمعرّف مجهول على هذا الجهاز فقط، بلا حساب ولا بريد.'}</p>
   <div class="pred-opts" role="group" aria-label="اختر نتيجة المباراة">
@@ -732,6 +738,7 @@ ${adIn}
 <div class="prose">
   <h2>عن المباراة</h2>
   <p>${esc(previewParagraph(m))}</p>
+  ${live ? `<p data-live-prose>${liveScoreLine(m)}</p>` : ''}
   <p>المواعيد معروضة ${esc(TZ_LABEL)}. القناة الناقلة معلومة عامة عن البطولة، وقد تتغير قبل انطلاق المباراة، فالأفضل مراجعة القناة نفسها في يوم المباراة.</p>
 </div>
 ${adBottom}
