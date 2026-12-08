@@ -164,9 +164,6 @@
             anyFinished = true;
           }
         }
-        if (anyFinished && heroTarget && !live.has(heroTarget.id) && heroTarget.note) {
-          heroTarget.note.textContent += ' التفاصيل الكاملة (الأحداث والتشكيل) تظهر بعد تحديث البيانات القادم.';
-        }
       } catch {
         /* الشبكة وقعت؟ نسيب آخر نتيجة ظاهرة زي ما هي */
       }
