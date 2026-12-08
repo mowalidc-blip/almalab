@@ -166,6 +166,23 @@ function header(rel, activeNav) {
 </header>`;
 }
 
+// ------------------------------- الإعلان -----------------------------------
+// وحدة Adsterra 300x250 الخاصة بهذا الموقع (PID 32745775). المفتاح مربوط بالنطاق،
+// فما ينفعش نستخدم مفتاح موقع تاني هنا. الحاوية ثابتة 300x250 فوق الفوتر عشان
+// الصفحة ما تتحركش لما الإعلان يوصل، والسكربت inline لأن اللودر بيكتب الإطار
+// وقت التحميل نفسه.
+const AD_UNIT = { key: 'aca809cb92167e6b9600ad8cc8a3cac4', width: 300, height: 250 };
+
+function adSlot() {
+  return `<aside class="ad-slot" aria-label="Advertisement">
+  <span class="ad-slot-label">Advertisement</span>
+  <div class="ad-slot-box">
+<script>atOptions={'key':'${AD_UNIT.key}','format':'iframe','height':${AD_UNIT.height},'width':${AD_UNIT.width},'params':{}};</script>
+<script data-cfasync="false" src="https://bauval.org/22/${AD_UNIT.key}"></script>
+  </div>
+</aside>`;
+}
+
 function footer(rel) {
   return `<footer class="ftr">
   <div class="wrap">
@@ -280,6 +297,7 @@ ${header(rel, nav)}
 <main id="main">
 ${content}
 </main>
+${adSlot()}
 ${footer(rel)}
 <script src="${rel}assets/app.js" defer></script>
 ${scripts.map((s) => `<script src="${rel}assets/${s}" defer></script>`).join('\n')}

@@ -952,3 +952,29 @@ table.split tr:first-child td, table.split tr:first-child th { border-top: 0; }
   .st .c-pts{width:30px}
   .st-team{padding-right:4px}
 }
+
+/* ------------------------------- الإعلان -------------------------------- */
+/* حاوية ثابتة 300x250 فوق الفوتر: الصفحة ما بتتحركش لما الإعلان يوصل. */
+.ad-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin: 28px auto 8px;
+  max-width: 100%;
+}
+
+.ad-slot-label {
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ad-slot-box {
+  width: 300px;
+  height: 250px;
+  max-width: 100%;
+  overflow: hidden;
+  position: relative;
+}
