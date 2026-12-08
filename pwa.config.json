@@ -1,9 +1,9 @@
 {
   "siteUrl": "https://almalab.vercel.app",
-  "workerUrl": "",
-  "vapidPublicKey": "",
-  "notifications": false,
+  "workerUrl": "https://almalab-goals.mowalidc.workers.dev",
+  "vapidPublicKey": "BMDorCuN_eZSK4MggwOHdVAUog0z5KuDtACKDxIJvCjlgTnU4bC7ivY93dJDAnPgB9655L-8fsLMOeN-lgjIuJk",
+  "notifications": true,
   "brand": "الملعب",
   "timezone": "Africa/Cairo",
-  "note": "notifications=false: الموقع بيتنشر كتطبيق قابل للتثبيت بس (مانيفست + service worker + أيقونات + زر تثبيت)، من غير جرس إشعارات ولا صفحة إشعارات. لما الـ Worker يتنشر: حط workerUrl و vapidPublicKey وحوّل notifications لـ true وشغّل node tools/pwa-build.mjs"
+  "note": "workerUrl و vapidPublicKey بتاع الـ Worker اللي بيقرأ data/pwa/fixtures كل دقيقة. لو غيّرتهم شغّل node tools/pwa-build.mjs وأعد النشر."
 }
