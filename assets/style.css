@@ -376,17 +376,19 @@ a.m-in:hover, a.m-in:focus-visible { background: var(--surface-2); }
 .crest img { position: absolute; inset: 0; margin: auto; width: 21px; height: 21px; object-fit: contain; }
 .crest::before {
   content: attr(data-i);
-  font-size: 8.5px;
-  font-weight: 700;
-  letter-spacing: .02em;
-  color: var(--muted);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0;
+  color: var(--ink-2);
   line-height: 1;
 }
+/* فرق بلا شعار: الحروف الأولى بديل مقصود، بإطار أوضح */
+.crest:not(:has(img)) { border-color: var(--muted); }
 .crest.has-img::before { content: none; }
 .crest:has(img)::before { content: none; }
 .crest.lg { width: 58px; height: 58px; border-width: 1px; }
 .crest.lg img { width: 48px; height: 48px; }
-.crest.lg::before { font-size: 15px; }
+.crest.lg::before { font-size: 16px; font-weight: 800; }
 
 /* ------------------------------- المساحات الإعلانية ------------------- */
 .ad-slot {
@@ -539,6 +541,7 @@ a.m-in:hover, a.m-in:focus-visible { background: var(--surface-2); }
   .sc, .ko { font-size: 19px; }
   .mid { min-width: 78px; }
   .crest { width: 30px; height: 30px; }
+  .crest::before { font-size: 10px; }
   .crest img { width: 24px; height: 24px; }
   .crest.lg { width: 76px; height: 76px; }
   .crest.lg img { width: 64px; height: 64px; }
