@@ -12,7 +12,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -23,7 +23,7 @@ jobs:
           node-version: '22'
 
       - name: Fetch fixtures
-        run: node tools/fetch-data.mjs
+        run: node tools/fetch-data.mjs --max-minutes 20
 
       - name: Commit fixtures
         run: |
