@@ -53,6 +53,10 @@ export default async function handler(req, res) {
     } catch {}
   }));
 
-  res.setHeader('Cache-Control', 'public, s-maxage=15, stale-while-revalidate=30');
+  // مفيش كاش خالص: لو الـ CDN رجّع نسخة أقدم من اللي المستخدم شايفها،
+  // النتيجة والدقيقة بيرجعوا لورا قدام عينه. الحداثة أهم من التوفير هنا.
+  res.setHeader('Cache-Control', 'no-store, max-age=0');
+  res.setHeader('CDN-Cache-Control', 'no-store');
+  res.setHeader('Vercel-CDN-Cache-Control', 'no-store');
   res.status(200).json({ matches: out, at: new Date().toISOString() });
 }

@@ -39,6 +39,8 @@
   });
 
   const live = new Set(targets.map((t) => t.id));
+  // آخر "at" اتاخد منه تحديث — أي رد أقدم منه بيتجاهل تمامًا
+  let lastAt = 0;
 
   const minuteText = (m) => {
     if (m.state === 'finished') return 'انتهت';
@@ -98,6 +100,9 @@
         });
         if (!res.ok) continue;
         const data = await res.json();
+        const at = Date.parse(data.at || '') || 0;
+        if (at && at <= lastAt) continue; // نسخة أقدم من اللي معروض: منسيبش القيمة ترجع لورا
+        if (at) lastAt = at;
         const matches = data.matches || {};
         let anyFinished = false;
         for (const target of targets) {
@@ -105,7 +110,15 @@
           const m = matches[target.id];
           if (!m) continue;
           applyScore(target, m);
-          if (target.minEl) target.minEl.textContent = minuteText(m);
+          if (target.minEl) {
+            // الدقيقة مبتنقصش: لو الرد أقدم في الدقيقة منسيبش اللي ظاهر
+            const numeric = typeof m.minute === 'number';
+            const backwards = numeric && typeof target.lastMin === 'number' && m.minute < target.lastMin;
+            if (!backwards) {
+              target.minEl.textContent = minuteText(m);
+              if (numeric) target.lastMin = m.minute;
+            }
+          }
           if (target.note) target.note.textContent = `آخر تحديث ${timeFmt.format(new Date(data.at))} بتوقيت القاهرة.`;
           if (m.state === 'finished') {
             applyFinished(target);

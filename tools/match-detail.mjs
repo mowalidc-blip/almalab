@@ -19,13 +19,14 @@ const AR_STAT = {
   Ycs: 'بطاقات صفراء',
   Rcs: 'بطاقات حمراء',
   YRcs: 'طرد بعد إنذارين',
-  Crs: 'عرضيات',
+  // Crs مش معروض: قيم المزود مش بتتصرف زي العرضيات (نص الفرق صفر،
+  // والمتوسط ٢٫٤ لمباراة كاملة) فمش هنعرض صف معناه مش متأكدين منه.
   Ths: 'رميات التماس',
   Gks: 'تصديات الحارس',
   Goa: 'ركلات مرمى'
 };
 
-const STAT_ORDER = ['Xg', 'Pss', 'Shon', 'Shof', 'Shbl', 'Shwd', 'Cos', 'Ofs', 'Fls', 'Ycs', 'Rcs', 'YRcs', 'Crs', 'Ths', 'Gks', 'Goa'];
+const STAT_ORDER = ['Xg', 'Pss', 'Shon', 'Shof', 'Shbl', 'Shwd', 'Cos', 'Ofs', 'Fls', 'Ycs', 'Rcs', 'YRcs', 'Ths', 'Gks', 'Goa'];
 
 const AR_EVENT = {
   goal: 'هدف',
@@ -178,7 +179,7 @@ export function renderEvents(detail, m, esc) {
 }
 
 // -------------------------------- الإحصائيات --------------------------------
-export function renderStats(detail, m, esc) {
+export function renderStats(detail, m, esc, crest) {
   const st = detail.statistics;
   if (!st || !st.teams || st.teams.length < 2) return '';
   const home = st.teams.find((t) => t.side === 'home');
@@ -222,7 +223,10 @@ export function renderStats(detail, m, esc) {
   return `<section class="sec" id="stats" aria-labelledby="stats-h">
   <div class="sec-h"><h2 id="stats-h">الإحصائيات</h2><span class="sec-n">${esc(m.home.name)} يمينًا</span></div>
   <div class="bars">
-    <div class="bars-head"><span>${esc(m.home.name)}</span><span>${esc(m.away.name)}</span></div>
+    <div class="bars-head">
+      <span class="bh is-home">${crest ? crest(m.home, 18) : ''}<span>${esc(m.home.name)}</span></span>
+      <span class="bh is-away"><span>${esc(m.away.name)}</span>${crest ? crest(m.away, 18) : ''}</span>
+    </div>
 ${rows}
   </div>
   ${halves}

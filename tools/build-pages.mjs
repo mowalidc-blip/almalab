@@ -663,7 +663,7 @@ for (const m of matches.filter(hasPage)) {
     ? renderSectionNav(detail, m, esc) +
       renderSummary(detail, m, esc, matches) +
       renderEvents(detail, m, esc) +
-      renderStats(detail, m, esc) +
+      renderStats(detail, m, esc, crest) +
       renderLineups(detail, m, esc, crest) +
       renderRatings(detail, m, esc, crest)
     : '';
