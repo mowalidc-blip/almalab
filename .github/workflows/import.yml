@@ -19,6 +19,7 @@ jobs:
             unzip -o "$z" -d .
             rm -f "$z"
           done
+          rm -rf .github/workflows/refresh.yml
       - name: Commit the source tree
         run: |
           git config user.name "mowalidc-blip"
