@@ -99,6 +99,34 @@ const updatedLabel = dateFmt.stamp.format(new Date(data.generated_at));
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const jsonldSafe = (obj) => JSON.stringify(obj).replace(/</g, '\\u003c');
 
+// ---------- بيانات منظّمة (JSON-LD) للصفحات اللي فيها قوائم مباريات ----------
+const LD_WEBSITE = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: BRAND,
+  url: `${BASE}/`,
+  inLanguage: 'ar'
+};
+
+const ldList = (name, list) => ({
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name,
+  numberOfItems: list.length,
+  itemListElement: list.slice(0, 60).map((m, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: `${m.home.name} × ${m.away.name}`,
+    url: `${BASE}/match/${m.id}.html`
+  }))
+});
+
+const ldCrumbs = (items) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: it.url }))
+});
+
 const hasPage = (m) => (compBySlug.get(m.comp)?.priority || 9) === 1;
 const compName = (m) => compBySlug.get(m.comp)?.name_ar || m.comp;
 const bcText = (m) => m.broadcaster_ar || 'غير معلن';
@@ -290,7 +318,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">
 <link rel="preload" href="${rel}assets/fonts/plex-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="${rel}assets/fonts/plex-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${rel}assets/style.css">
-${jsonld ? `<script type="application/ld+json">${jsonldSafe(jsonld)}</script>\n` : ''}</head>
+${jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]).map((o) => `<script type="application/ld+json">${jsonldSafe(o)}</script>`).join('\n') + '\n' : ''}</head>
 <body>
 <a class="skip" href="#main">تخطي إلى المحتوى</a>
 ${header(rel, nav)}
@@ -563,7 +591,8 @@ const pages = [];
     rel: '',
     nav: 'home',
     // البطولات تحت قائمة المباريات: المباريات هي أول حاجة في الصفحة
-    content: dateStrip(date, '') + dayContent(date, '', { heading, intro }) + regionStrip('')
+    content: dateStrip(date, '') + dayContent(date, '', { heading, intro }) + regionStrip(''),
+    jsonld: [LD_WEBSITE, ldList(heading, list)]
   });
   await writeFile(path.join(ROOT, 'index.html'), html);
   pages.push({ file: 'index.html', urlPath: '/', priority: '1.0' });
@@ -587,7 +616,8 @@ for (const date of [...byDate.keys()].sort()) {
     content: dateStrip(date, '../') + dayContent(date, '../', {
       heading: `مباريات ${fullDate(date)}`,
       intro: `${countMatches(list.length)} في ${countComps(compCount)} · كل المواعيد ${TZ_LABEL}.`
-    })
+    }),
+    jsonld: [ldList(`مباريات ${fullDate(date)}`, list), ldCrumbs([{ name: 'الرئيسية', url: `${BASE}/` }, { name: `مباريات ${fullDate(date)}`, url: `${BASE}/day/${date}.html` }])]
   });
   await writeFile(path.join(ROOT, 'day', `${date}.html`), html);
   pages.push({ file: `day/${date}.html`, urlPath: `/day/${date}.html`, priority: '0.8' });
@@ -657,7 +687,19 @@ ${newsBlock('../', [], [c.name_ar, c.short_ar, c.name_en])}
 ${adIn}
 ${adBottom}
 </div>`;
-  const html = layout({ title, desc, urlPath: `/competition/${c.slug}.html`, rel: '../', nav: 'competitions', content, scripts: ['news.js', 'tabs.js', 'live.js'] });
+  const html = layout({
+    title,
+    desc,
+    urlPath: `/competition/${c.slug}.html`,
+    rel: '../',
+    nav: 'competitions',
+    content,
+    jsonld: [
+      ldList(`مباريات ${c.name_ar}`, upcoming.concat(done)),
+      ldCrumbs([{ name: 'الرئيسية', url: `${BASE}/` }, { name: 'البطولات', url: `${BASE}/competitions.html` }, { name: c.name_ar, url: `${BASE}/competition/${c.slug}.html` }])
+    ],
+    scripts: ['news.js', 'tabs.js', 'live.js']
+  });
   await writeFile(path.join(ROOT, 'competition', `${c.slug}.html`), html);
   pages.push({ file: `competition/${c.slug}.html`, urlPath: `/competition/${c.slug}.html`, priority: '0.7' });
 }
@@ -840,7 +882,7 @@ ${adBottom}
     rel: '../',
     nav: 'competitions',
     content,
-    jsonld,
+    jsonld: [jsonld, ldCrumbs([{ name: 'الرئيسية', url: `${BASE}/` }, { name: c.name_ar, url: `${BASE}/competition/${c.slug}.html` }, { name: `${m.home.name} × ${m.away.name}`, url: `${BASE}/match/${m.id}.html` }])],
     og: { image: card, alt: hasScore ? `${m.home.name} ${scoreTxt} ${m.away.name} — ${c.name_ar}` : `${m.home.name} ضد ${m.away.name} — ${c.name_ar}` },
     scripts: ['predict.js', 'live.js', 'news.js']
   });

@@ -327,6 +327,7 @@ function followPage(indexHtml) {
   let out = indexHtml
     .replace(/data-page="[^"]*"/, 'data-page="follow"')
     .replace(/<title>[\s\S]*?<\/title>/, '<title>إشعارات الأهداف | الملعب</title>')
+    .replace(/<link rel="canonical"[^>]*>/, '<link rel="canonical" href="https://almalab.vercel.app/follow.html"><meta name="robots" content="noindex, follow">')
     .replace(/<main id="main">[\s\S]*?<\/main>/, main);
 
   out = out.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"إشعارات الأهداف","url":"https://almalab.vercel.app/follow.html","inLanguage":"ar"}</script>`);
@@ -346,6 +347,7 @@ function offlinePage(indexHtml) {
   return indexHtml
     .replace(/data-page="[^"]*"/, 'data-page="offline"')
     .replace(/<title>[\s\S]*?<\/title>/, '<title>مفيش نت | الملعب</title>')
+    .replace(/<link rel="canonical"[^>]*>/, '<link rel="canonical" href="https://almalab.vercel.app/offline.html"><meta name="robots" content="noindex, follow">')
     .replace(/<main id="main">[\s\S]*?<\/main>/, main)
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, '');
 }
