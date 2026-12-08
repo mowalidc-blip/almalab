@@ -382,6 +382,8 @@ a.m-in:hover, a.m-in:focus-visible { background: var(--surface-2); }
   color: var(--muted);
   line-height: 1;
 }
+.crest.has-img::before { content: none; }
+.crest:has(img)::before { content: none; }
 .crest.lg { width: 58px; height: 58px; border-width: 1px; }
 .crest.lg img { width: 48px; height: 48px; }
 .crest.lg::before { font-size: 15px; }
