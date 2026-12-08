@@ -29,7 +29,8 @@ const TYPES = {
 
 const handlers = {
   '/api/predict': (await import('../api/predict.js')).default,
-  '/api/live': (await import('../api/live.js')).default
+  '/api/live': (await import('../api/live.js')).default,
+  '/api/news': (await import('../api/news.js')).default
 };
 
 function shimRes(res) {

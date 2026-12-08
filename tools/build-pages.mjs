@@ -16,6 +16,7 @@ import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
 import { existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { computeStandings, renderStandings } from './standings.mjs';
 import { renderEvents, renderStats, renderLineups, renderRatings, renderSummary, renderSectionNav, arOrBlank } from './match-detail.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -178,7 +179,7 @@ function footer(rel) {
 </footer>`;
 }
 
-function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, scripts = [] }) {
+function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, scripts = ['live.js'] }) {
   const canonical = BASE + urlPath;
   const image = og && og.image ? og.image : null;
   return `<!doctype html>
@@ -292,12 +293,12 @@ function matchRow(m, rel, opts = {}) {
   const hasScore = m.score && (live || done);
 
   const mid = hasScore
-    ? `<span class="sc"><bdi>${Number(m.score.home)} - ${Number(m.score.away)}</bdi></span>`
-    : `<span class="ko"><bdi>${esc(m.time_cairo)}</bdi></span>`;
+    ? `<span class="sc" data-live-score><bdi>${Number(m.score.home)} - ${Number(m.score.away)}</bdi></span>`
+    : `<span class="ko" data-live-ko><bdi>${esc(m.time_cairo)}</bdi></span>`;
 
   const sub = live
-    ? `<span class="live-pill">${m.minute ? `الدقيقة ${esc(String(m.minute))}` : 'مباشر'}</span>`
-    : `<span class="st">${esc(stateLabel(m))}</span>`;
+    ? `<span class="live-pill" data-live-min>${m.minute ? `الدقيقة ${esc(String(m.minute))}` : 'مباشر'}</span>`
+    : `<span class="st" data-live-state>${esc(stateLabel(m))}</span>`;
 
   const meta = [];
   if (opts.showComp) meta.push(`<span class="cmpn">${esc(compName(m))}</span>`);
@@ -317,10 +318,12 @@ function matchRow(m, rel, opts = {}) {
     </span>${metaHtml}`;
 
   const cls = `m${live ? ' is-live' : ''}${done ? ' is-done' : ''}`;
+  // data-mid / data-state عشان التحديث اللحظي يلاقي الصفوف الجارية على أي صفحة
+  const attrs = `class="${cls}" data-mid="${esc(String(m.id))}" data-state="${esc(m.state)}"`;
   if (hasPage(m)) {
-    return `<li class="${cls}"><a class="m-in" href="${rel}match/${m.id}.html">${inner}</a></li>`;
+    return `<li ${attrs}><a class="m-in" href="${rel}match/${m.id}.html">${inner}</a></li>`;
   }
-  return `<li class="${cls}"><div class="m-in">${inner}</div></li>`;
+  return `<li ${attrs}><div class="m-in">${inner}</div></li>`;
 }
 
 function groupsFor(list, rel) {
@@ -376,6 +379,34 @@ const adBottom = ADS_ON ? `<!-- مساحة إعلانية (ad-bottom): 300×250 
 
 
 // شريط الدوريات حسب المنطقة (الرئيسية فقط) — عشان الزائر يلاقي دوريه بنظرة واحدة
+
+// شريط أخبار من /api/news — بيتحمّل من المتصفح، ولو مفيش نتيجة بيفضل مخفي
+function newsKeys(names) {
+  const stop = new Set(['الدوري', 'الممتاز', 'دوري', 'نجوم', 'كاس', 'كأس', 'السوبر', 'الرياضي', 'نادي', 'فريق', 'ابطال', 'أبطال']);
+  const out = new Set();
+  for (const n of (names || []).filter(Boolean)) {
+    out.add(n);
+    const noAl = n.replace(/^ال/, '');
+    if (noAl !== n && noAl.length >= 4) out.add(noAl);
+    for (const w of n.split(/\s+/)) if (w.length >= 5 && !stop.has(w)) out.add(w);
+  }
+  return [...out].slice(0, 14);
+}
+
+function newsBlock(rel, teams, comps) {
+  const k = newsKeys(teams).join('|');
+  // أسماء البطولات تُستخدم كاملة فقط — تفكيكها لكلمات يجيب أخبار فرق تانية
+  const c = [...new Set((comps || []).filter(Boolean))].slice(0, 6).join('|');
+  if (!k && !c) return '';
+  return `<div class="wrap">
+<section class="news-wrap" data-news data-api="${rel}api/news" data-k="${esc(k)}" data-c="${esc(c)}" aria-labelledby="news-h" hidden>
+  <h2 class="news-h" id="news-h">أخبار</h2>
+  <ul class="news-list" data-news-list></ul>
+  <p class="news-note">العناوين ملك أصحابها، والضغط على أي عنوان يفتح المقال الأصلي عند الناشر.</p>
+</section>
+</div>`;
+}
+
 function regionStrip(rel) {
   const GROUPS = [
     ['مصر وشمال أفريقيا', ['egyptian-premier-league', 'botola-pro', 'tunisia-ligue-1', 'algeria-ligue-1', 'caf-champions-league', 'caf-confederation-cup']],
@@ -464,6 +495,19 @@ for (const date of [...byDate.keys()].sort()) {
 // 3) صفحات المسابقات
 await rm(path.join(ROOT, 'competition'), { recursive: true, force: true });
 await mkdir(path.join(ROOT, 'competition'), { recursive: true });
+
+// جداول البطولات: تُحسب من كل المباريات المنتهية في الموسم (data/history.json)
+// مش من صفحات الموقع. لو التغطية ناقصة الجدول مايتعرضش خالص.
+const historyMatches = JSON.parse(await readFile(path.join(ROOT, 'data/history.json'), 'utf8')).matches || [];
+const standingsCache = new Map();
+// بطولات بدور مجموعات: جدول واحد مجمّع لكل الفرق هيكون مضلل، فمنعرضش جدولها
+const TABLE_SKIP = new Set(['caf-champions-league', 'caf-confederation-cup']);
+const standingsFor = (slug) => {
+  if (TABLE_SKIP.has(slug)) return { ok: false, reason: 'group-stage', rows: [], maxPlayed: 0, minPlayed: 0 };
+  if (!standingsCache.has(slug)) standingsCache.set(slug, computeStandings(historyMatches, slug));
+  return standingsCache.get(slug);
+};
+
 for (const c of comps) {
   const list = matches.filter((m) => m.comp === c.slug);
   const upcoming = list.filter((m) => m.state === 'upcoming' || m.state === 'live' || m.state === 'postponed');
@@ -472,6 +516,17 @@ for (const c of comps) {
   const title = `مواعيد مباريات ${c.name_ar} والقناة الناقلة | ${BRAND}`;
   const desc = `المباريات القادمة في ${c.name_ar} بتوقيت القاهرة مع القناة الناقلة في مصر، وآخر النتائج.`;
   const known = Boolean(c.broadcaster_ar);
+  const stRaw = standingsFor(c.slug);
+  // أسماء الفرق بالعربية جوه الجدول (البيانات بترجع الأسماء اللاتينية)
+  const st = stRaw.ok
+    ? { ...stRaw, rows: stRaw.rows.map((r) => ({ ...r, name: (TEAMS_AR[r.id] && TEAMS_AR[r.id].ar) || r.name })) }
+    : stRaw;
+  const tabs = st.ok
+    ? `<div class="tabs" role="tablist" aria-label="أقسام البطولة">
+  <button type="button" class="tab is-on" role="tab" id="t-matches" aria-controls="p-matches" aria-selected="true" data-tab="matches">المباريات</button>
+  <button type="button" class="tab" role="tab" id="t-table" aria-controls="p-table" aria-selected="false" data-tab="table">جدول</button>
+</div>`
+    : '';
   const content = `<div class="wrap">
 <p class="crumbs"><a href="../index.html">الرئيسية</a> / ${esc(c.name_ar)}</p>
 <div class="panel comp-hero">
@@ -484,16 +539,24 @@ for (const c of comps) {
 </div>
 ${adTop}
 ${c.note_ar ? `<div class="prose"><p>${esc(c.note_ar)}</p></div>` : ''}
+${tabs}
+<div class="tab-panel" id="p-matches" role="tabpanel" aria-labelledby="t-matches" data-panel="matches">
 <h2>المباريات القادمة</h2>
 ${groups.length ? groups.join('\n') : `<p class="empty">لا توجد مباريات قادمة لهذه البطولة في الفترة المعروضة حاليًا.</p>`}
 ${done.length ? `<h2>آخر النتائج</h2>
 <ul class="matches comp">
 ${done.map((m) => matchRow(m, '../', { showDate: true, showBc: false })).join('\n')}
 </ul>` : ''}
+</div>
+${st.ok ? `<div class="tab-panel" id="p-table" role="tabpanel" aria-labelledby="t-table" data-panel="table" hidden>
+<h2>جدول ${esc(c.short_ar || c.name_ar)}</h2>
+${renderStandings(st, esc)}
+</div>` : ''}
+${newsBlock('../', [], [c.name_ar, c.short_ar, c.name_en])}
 ${adIn}
 ${adBottom}
 </div>`;
-  const html = layout({ title, desc, urlPath: `/competition/${c.slug}.html`, rel: '../', nav: 'competitions', content });
+  const html = layout({ title, desc, urlPath: `/competition/${c.slug}.html`, rel: '../', nav: 'competitions', content, scripts: ['news.js', 'tabs.js', 'live.js'] });
   await writeFile(path.join(ROOT, 'competition', `${c.slug}.html`), html);
   pages.push({ file: `competition/${c.slug}.html`, urlPath: `/competition/${c.slug}.html`, priority: '0.7' });
 }
@@ -653,6 +716,7 @@ ${adTop}
 ${facts}
 ${predict}
 ${sections}
+${newsBlock('../', [m.home.name, m.away.name, m.home.name_en, m.away.name_en], [c.name_ar, c.short_ar])}
 ${sameDay.length ? `<h2>مباريات أخرى في نفس اليوم</h2>
 <ul class="matches comp">
 ${sameDay.map((x) => matchRow(x, '../', { showComp: true })).join('\n')}
@@ -676,7 +740,7 @@ ${adBottom}
     content,
     jsonld,
     og: { image: card, alt: hasScore ? `${m.home.name} ${scoreTxt} ${m.away.name} — ${c.name_ar}` : `${m.home.name} ضد ${m.away.name} — ${c.name_ar}` },
-    scripts: ['predict.js', 'live.js']
+    scripts: ['predict.js', 'live.js', 'news.js']
   });
   await writeFile(path.join(ROOT, 'match', `${m.id}.html`), arTeamText(html));
   pages.push({ file: `match/${m.id}.html`, urlPath: `/match/${m.id}.html`, priority: '0.6' });

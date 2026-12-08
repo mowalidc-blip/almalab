@@ -877,3 +877,57 @@ table.split tr:first-child td, table.split tr:first-child th { border-top: 0; }
 .region-chips{display:flex;flex-wrap:wrap;gap:6px}
 .rchip{display:inline-block;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:13px;text-decoration:none;line-height:1.4}
 .rchip:hover{border-color:var(--accent);color:var(--accent)}
+
+/* شريط الأخبار */
+.news-wrap{margin:24px 0 10px}
+.news-wrap[hidden]{display:none}
+.news-h{margin:0 0 10px;font-size:17px}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+@media(min-width:760px){.news-list{grid-template-columns:1fr 1fr}}
+.news-i{border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.news-a{display:flex;gap:10px;padding:10px;text-decoration:none;color:var(--ink);align-items:flex-start}
+.news-img{width:64px;height:64px;object-fit:cover;border-radius:10px;flex:0 0 64px;background:var(--surface-2)}
+.news-txt{display:flex;flex-direction:column;gap:6px;min-width:0}
+.news-t{font-size:14.5px;line-height:1.55;font-weight:600}
+.news-a:hover .news-t,.news-a:focus-visible .news-t{color:var(--accent)}
+.news-m{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
+.news-s{font-weight:600}
+.news-note{margin:8px 0 0;font-size:12px;color:var(--muted)}
+
+/* تبويبات صفحة البطولة */
+.tabs{display:flex;gap:4px;margin:16px 0 0;border-bottom:1px solid var(--line)}
+.tab{appearance:none;border:0;background:none;padding:9px 14px;font:inherit;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab.is-on{color:var(--ink);border-bottom-color:var(--accent)}
+.tab:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:8px}
+.tab-panel[hidden]{display:none}
+
+/* جدول البطولة */
+.tab-panel{min-width:0}
+.st-wrap{margin:12px 0 6px;border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow-x:auto;overscroll-behavior-x:contain;min-width:0;max-width:100%;-webkit-overflow-scrolling:touch}
+.st{width:100%;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums;table-layout:fixed}
+.st-note{margin:12px 0 0;color:var(--muted);font-size:12px;line-height:1.6}
+.st th,.st td{padding:8px 2px;text-align:center;border-bottom:1px solid var(--line);white-space:nowrap}
+.st thead th{background:var(--surface-2);color:var(--muted);font-weight:600;font-size:11.5px;white-space:normal;line-height:1.25}
+.st tbody tr:last-child td,.st tbody tr:last-child th{border-bottom:0}
+.st-pos{color:var(--muted);font-weight:600}
+.st-team{text-align:right;white-space:normal;font-weight:600;line-height:1.35;padding-right:6px;overflow-wrap:anywhere}
+.st-nm{display:block}
+.st-pts{font-weight:700}
+.st-gd{color:var(--muted)}
+.st .c-pos{width:26px}
+.st .c-n{width:28px}
+.st .c-goals{width:32px}
+.st .c-gd{width:36px}
+.st .c-pts{width:40px}
+/* موبايل: كل الأعمدة العشرة ظاهرة بخط مقروء، والاسم ياخد الباقي ويلف لو طويل */
+@media(max-width:420px){
+  .st{font-size:12px}
+  .st th,.st td{padding:7px 1px}
+  .st thead th{font-size:10.5px}
+  .st .c-pos{width:18px}
+  .st .c-n{width:22px}
+  .st .c-goals{width:24px}
+  .st .c-gd{width:28px}
+  .st .c-pts{width:30px}
+  .st-team{padding-right:4px}
+}

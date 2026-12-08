@@ -388,7 +388,7 @@ export function renderSummary(detail, m, esc, fixtures) {
   const items = [];
 
   const vn = arOrBlank(info.venue); if (vn) items.push(`<div class="sm-i"><dt>الملعب</dt><dd><bdi>${esc(vn)}</bdi>${arOrBlank(info.city) ? ` · ${esc(arOrBlank(info.city))}` : ''}${info.spectators ? ` · الحضور ${esc(String(info.spectators))}` : ''}</dd></div>`);
-  if (info.referee) items.push(`<div class="sm-i"><dt>الحكم</dt><dd><bdi>${esc(info.referee)}</bdi>${info.referee_country ? ` · ${esc(info.referee_country)}` : ''}</dd></div>`);
+  if (info.referee) items.push(`<div class="sm-i"><dt>الحكم</dt><dd><bdi>${esc(info.referee)}</bdi>${arOrBlank(info.referee_country) ? ` · ${esc(arOrBlank(info.referee_country))}` : ''}</dd></div>`);
 
   const formHome = formOf(m.home.id, fixtures);
   const formAway = formOf(m.away.id, fixtures);
@@ -406,7 +406,7 @@ export function renderSummary(detail, m, esc, fixtures) {
   const injList = (team, list) => {
     if (!list.length) return '';
     const names = list.slice(0, 3).map((p) => `<bdi>${esc(p.name)}</bdi>`).join('، ');
-    return `<span class="fm-team"><bdi>${esc(team.name)}</bdi><span class="muted">${names}${list.length > 3 ? ` و${list.length - 3} غيرهم` : ''}</span></span>`;
+    return `<span class="fm-team"><bdi>${esc(team.name)}</bdi><span class="muted">${names}${list.length > 3 ? ` و<bdi>${list.length - 3}</bdi> غيرهم` : ''}</span></span>`;
   };
   if (injHome.length || injAway.length) {
     items.push(`<div class="sm-i"><dt>غيابات</dt><dd class="fm-row">${injList(m.home, injHome)}${injList(m.away, injAway)}</dd></div>`);

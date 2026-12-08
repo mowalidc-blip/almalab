@@ -1,50 +1,127 @@
 // ============================================================================
-// تحديث نتيجة المباراة الجارية بدون ريفريش
+// التحديث اللحظي للنتائج — يشتغل على أي صفحة فيها مباريات جارية
 // ----------------------------------------------------------------------------
-// بيشتغل فقط على صفحة مباراة حالتها live وقت البناء. بيسأل /api/live كل ٣٠ ثانية
-// وبيحدّث النتيجة والدقيقة، وبيوقف لوحده لما المباراة تخلص.
+// بيلم كل الصفوف اللي حالتها live وقت البناء (data-mid + data-state="live")
+// وبيحدّث النتيجة والدقيقة في مكانها كل ٣٠ ثانية من /api/live.
+// الطلب واحد لكل الصفحة (لغاية ٢٠ معرّف في الطلب)، ولو الطلب فشل بنسيب
+// آخر نتيجة ظاهرة زي ما هي — مفيش رسالة خطأ ومفيش رفة.
+// لما المباراة تخلص: الصف بيثبت على النتيجة النهائية وبطاقة "انتهت" وبيتوقف عن السؤال.
 // ============================================================================
 (() => {
-  const box = document.querySelector('.sec-pred[data-match]');
-  if (!box) return;
-  const id = box.dataset.match;
-  if (box.dataset.state !== 'live') return;
+  const POLL_MS = 30000;
+  const MAX_IDS = 20;
 
-  const scoreEl = document.querySelector('[data-live="score"]');
-  const minEl = document.querySelector('[data-live="minute"]');
-  const note = document.querySelector('[data-live-note]');
+  // صفحة المباراة: نتيجة ودقيقة في الهيرو + ملاحظة آخر تحديث
+  const hero = document.querySelector('.sec-pred[data-match]');
+  const heroTarget = hero && hero.dataset.state === 'live'
+    ? {
+        id: hero.dataset.match,
+        scoreEl: document.querySelector('[data-live="score"]'),
+        minEl: document.querySelector('[data-live="minute"]'),
+        note: document.querySelector('[data-live-note]')
+      }
+    : null;
+
+  // أي صف مباراة جارية على الصفحة (الرئيسية، صفحات الأيام، النتائج، صفحة البطولة)
+  const rowTargets = Array.from(document.querySelectorAll('[data-mid][data-state="live"]')).map((li) => ({
+    id: li.getAttribute('data-mid'),
+    li,
+    scoreEl: li.querySelector('[data-live-score]'),
+    minEl: li.querySelector('[data-live-min]'),
+    koEl: li.querySelector('[data-live-ko]')
+  }));
+
+  const targets = [...(heroTarget ? [heroTarget] : []), ...rowTargets].filter((t) => t && t.id);
+  if (!targets.length) return;
+
   const timeFmt = new Intl.DateTimeFormat('ar-EG', {
     hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Africa/Cairo'
   });
 
-  let timer = null;
-  let stopped = false;
+  const live = new Set(targets.map((t) => t.id));
 
-  const tick = async () => {
-    if (document.hidden || stopped) return;
-    try {
-      const res = await fetch(`/api/live?ids=${encodeURIComponent(id)}`, { headers: { Accept: 'application/json' } });
-      if (!res.ok) return;
-      const data = await res.json();
-      const m = (data.matches || {})[id];
-      if (!m) return;
-
-      if (m.score && scoreEl) scoreEl.innerHTML = `<bdi>${m.score.home} - ${m.score.away}</bdi>`;
-      if (minEl) {
-        if (m.state === 'finished') minEl.textContent = 'انتهت';
-        else if (m.minute) minEl.textContent = `الدقيقة ${m.minute}`;
-        else if (m.label) minEl.textContent = m.label;
-      }
-      if (note) note.textContent = `آخر تحديث ${timeFmt.format(new Date(data.at))} بتوقيت القاهرة.`;
-
-      if (m.state === 'finished') {
-        stopped = true;
-        if (timer) clearInterval(timer);
-        if (note) note.textContent += ' التفاصيل الكاملة (الأحداث والتشكيل) تظهر بعد تحديث البيانات القادم.';
-      }
-    } catch {}
+  const minuteText = (m) => {
+    if (m.state === 'finished') return 'انتهت';
+    if (m.label === 'HT') return 'بين الشوطين';
+    if (m.minute !== null && m.minute !== undefined) return `الدقيقة ${m.minute}`;
+    if (m.label) return String(m.label);
+    return 'مباشر';
   };
 
-  timer = setInterval(tick, 30000);
+  const applyScore = (target, m) => {
+    if (!m.score) return;
+    const html = `<bdi>${Number(m.score.home)} - ${Number(m.score.away)}</bdi>`;
+    if (target.scoreEl) {
+      target.scoreEl.innerHTML = html;
+      return;
+    }
+    if (target.koEl) {
+      // المباراة كانت لسه مبدوءة وقت البناء: نحوّل خانة التوقيت لخانة نتيجة
+      const span = document.createElement('span');
+      span.className = 'sc';
+      span.setAttribute('data-live-score', '');
+      span.innerHTML = html;
+      target.koEl.replaceWith(span);
+      target.scoreEl = span;
+      target.koEl = null;
+    }
+  };
+
+  const applyFinished = (target) => {
+    if (target.li) {
+      target.li.classList.remove('is-live');
+      target.li.classList.add('is-done');
+      target.li.setAttribute('data-state', 'finished');
+      const pill = target.minEl;
+      if (pill) {
+        pill.classList.remove('live-pill');
+        pill.classList.add('st');
+        pill.removeAttribute('data-live-min');
+        pill.textContent = 'انتهت';
+      }
+    }
+  };
+
+  const tick = async () => {
+    if (document.hidden) return;
+    const ids = [...live];
+    if (!ids.length) {
+      clearInterval(timer);
+      return;
+    }
+    for (let i = 0; i < ids.length; i += MAX_IDS) {
+      const chunk = ids.slice(i, i + MAX_IDS);
+      try {
+        const res = await fetch(`/api/live?ids=${chunk.join(',')}`, {
+          headers: { Accept: 'application/json' },
+          credentials: 'omit'
+        });
+        if (!res.ok) continue;
+        const data = await res.json();
+        const matches = data.matches || {};
+        let anyFinished = false;
+        for (const target of targets) {
+          if (!chunk.includes(target.id)) continue;
+          const m = matches[target.id];
+          if (!m) continue;
+          applyScore(target, m);
+          if (target.minEl) target.minEl.textContent = minuteText(m);
+          if (target.note) target.note.textContent = `آخر تحديث ${timeFmt.format(new Date(data.at))} بتوقيت القاهرة.`;
+          if (m.state === 'finished') {
+            applyFinished(target);
+            live.delete(target.id);
+            anyFinished = true;
+          }
+        }
+        if (anyFinished && heroTarget && !live.has(heroTarget.id) && heroTarget.note) {
+          heroTarget.note.textContent += ' التفاصيل الكاملة (الأحداث والتشكيل) تظهر بعد تحديث البيانات القادم.';
+        }
+      } catch {
+        /* الشبكة وقعت؟ نسيب آخر نتيجة ظاهرة زي ما هي */
+      }
+    }
+  };
+
+  const timer = setInterval(tick, POLL_MS);
   setTimeout(tick, 4000);
 })();
