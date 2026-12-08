@@ -1,8 +1,74 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-built-date="2026-12-09" data-page="competitions">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!--pwa:head-->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b6b45">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="الملعب">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon-180.png">
+<!--/pwa:head-->
+<script>
+(function(){
+  var built = document.documentElement.getAttribute('data-built-date');
+  var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
+  if (!built || built === today) return;
+  document.addEventListener('DOMContentLoaded', function(){
+    var chips = document.querySelectorAll('.dchip[data-date]');
+    var target = null, prev = null;
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].getAttribute('data-date') === today) target = chips[i];
+      if (chips[i].className.indexOf('is-today') >= 0) prev = chips[i];
+    }
+    if (prev && prev !== target) {
+      prev.className = prev.className.replace(/s*is-today/, '');
+      prev.removeAttribute('aria-current');
+      var pw = prev.querySelector('.w');
+      if (pw && prev.getAttribute('data-wd')) pw.textContent = prev.getAttribute('data-wd');
+    }
+    if (target && target.className.indexOf('is-today') < 0) {
+      target.className += ' is-today';
+      target.setAttribute('aria-current', 'date');
+      var tw = target.querySelector('.w');
+      if (tw) tw.textContent = 'اليوم';
+    }
+    var h1 = document.querySelector('h1');
+    if (h1 && h1.textContent.indexOf('مباريات اليوم') === 0) {
+      h1.textContent = h1.textContent.replace('مباريات اليوم', 'مباريات');
+    }
+    if (document.title.indexOf('مباريات اليوم') === 0) {
+      document.title = document.title.replace('مباريات اليوم', 'مباريات');
+    }
+    var live = document.querySelector('[data-state="live"]');
+    if (target) {
+      var nav = document.getElementById('dates');
+      var strip = nav ? nav.parentNode.parentNode : null;
+      if (strip && strip.className.indexOf('dates') >= 0 && !document.getElementById('today-banner')) {
+        var dt = new Date(today + 'T12:00:00Z');
+        var wd = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { weekday: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var md = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { day: 'numeric', month: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var a = document.createElement('a');
+        a.id = 'today-banner';
+        a.className = 'today-banner';
+        a.href = target.getAttribute('href');
+        a.textContent = 'النهاردة ' + wd + '، ' + md + ' — شوف مباريات النهاردة';
+        strip.parentNode.insertBefore(a, strip);
+      }
+    }
+    if (live) return;
+    if (document.documentElement.getAttribute('data-page') === 'home' && target) {
+      try {
+        if (sessionStorage.getItem('today-redirect') === today) return;
+        sessionStorage.setItem('today-redirect', today);
+      } catch (e) {}
+      location.replace(target.getAttribute('href'));
+    }
+  });
+})();
+</script>
 <title>فياريال 4 - 2 صباح: النتيجة والأهداف | الملعب</title>
 <meta name="description" content="فياريال ضد صباح في دوري أبطال أوروبا: انتهت 4 - 2. الثلاثاء، 8 ديسمبر 2026، beIN Sports.">
 <link rel="canonical" href="https://almalab.vercel.app/match/1882831.html">
@@ -23,6 +89,11 @@
 <link rel="preload" href="../assets/fonts/plex-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsEvent","name":"فياريال × صباح","description":"فياريال ضد صباح في دوري أبطال أوروبا: انتهت 4 - 2. الثلاثاء، 8 ديسمبر 2026، beIN Sports.","startDate":"2026-12-08T19:45:00+02:00","endDate":"2026-12-08T19:45:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://almalab.vercel.app/match/1882831.html","inLanguage":"ar","competitor":[{"@type":"SportsTeam","name":"فياريال"},{"@type":"SportsTeam","name":"صباح"}],"organizer":{"@type":"SportsOrganization","name":"دوري أبطال أوروبا"},"location":{"@type":"Place","name":"Estadio de la Ceramica"}}</script>
+<!--pwa:scripts-->
+<link rel="stylesheet" href="/assets/pwa.css">
+<script src="/assets/pwa-config.js" defer></script>
+<script src="/assets/pwa.js" defer></script>
+<!--/pwa:scripts-->
 </head>
 <body>
 <a class="skip" href="#main">تخطي إلى المحتوى</a>
@@ -37,21 +108,24 @@
       <a href="../results.html">النتائج</a>
       <a href="../competitions.html" aria-current="page">البطولات</a>
     </nav>
+<!--pwa:bell-->
+<button type="button" class="pwa-bell" data-pwa-install hidden aria-label="ثبّت التطبيق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M8 10l4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>ثبّت</span></button>
+<!--/pwa:bell-->
   </div>
 </header>
 <main id="main">
 <div class="wrap">
 <p class="crumbs"><a href="../index.html">الرئيسية</a> / <a href="../competition/champions-league.html">دوري أبطال أوروبا</a></p>
-<div class="hero">
+<div class="hero" data-mid="1882831" data-state="finished" data-home="فياريال" data-away="صباح" data-brand="الملعب">
   <div class="hero-top">
     <a class="comp-id" href="../competition/champions-league.html"><span class="mark-chip"><img src="https://storage.lsmedia1.com/images/competition/medium/2023-champions-league.png" alt="" width="20" height="20" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span>دوري أبطال أوروبا · الجولة 6</span></a>
     <span class="bc-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>beIN Sports</span>
     <a class="share-btn" href="https://wa.me/?text=%D9%81%D9%8A%D8%A7%D8%B1%D9%8A%D8%A7%D9%84%204%20-%202%20%D8%B5%D8%A8%D8%A7%D8%AD%20%E2%80%94%20%D8%AF%D9%88%D8%B1%D9%8A%20%D8%A3%D8%A8%D8%B7%D8%A7%D9%84%20%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7%0Ahttps%3A%2F%2Falmalab.vercel.app%2Fmatch%2F1882831.html" target="_blank" rel="noopener nofollow" aria-label="مشاركة المباراة على واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.6 7.2L4 20l1.4-4.3A8 8 0 1 1 20 11.5z"/><path d="M9 11.5h6M12 8.5v6"/></svg><span>مشاركة</span></a>
   </div>
   <h1 class="faceoff">
-    <span class="fteam"><span class="crest lg" data-i="VIL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10205.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">فياريال</span></span>
+    <span class="fteam"><span class="crest lg has-img" data-i="VIL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10205.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">فياريال</span></span>
     <span class="fmid"><span class="fs" data-live="score"><span class="ph">–</span><span class="sd">-</span><span class="ph">–</span></span><span class="st">انتهت</span></span>
-    <span class="fteam"><span class="crest lg" data-i="SAB"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/sabah-fk-2024-updated.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">صباح</span></span>
+    <span class="fteam"><span class="crest lg has-img" data-i="SAB"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/sabah-fk-2024-updated.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">صباح</span></span>
   </h1>
   <p class="hero-when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg> <b>الثلاثاء، 8 ديسمبر 2026</b> · 19:45 بتوقيت القاهرة</p>
   
@@ -65,24 +139,10 @@
   
   <div><dt>الحكم</dt><dd><bdi>Irfan Peljto</bdi></dd></div>
 </dl>
-<section class="sec sec-pred" id="predict" aria-labelledby="predict-h"
-  data-match="1882831" data-kickoff="2026-12-08T17:45:00.000Z" data-result="H"
-  data-home="فياريال" data-away="صباح" data-state="finished" data-brand="الملعب">
-  <div class="sec-h"><h2 id="predict-h">توقّع النتيجة</h2><span class="sec-n" data-pred-count></span></div>
-  <p class="pred-lead">التوقع مقفول بعد انطلاق المباراة.</p>
-  <div class="pred-opts" role="group" aria-label="اختر نتيجة المباراة">
-    <button type="button" class="pred-btn" data-pick="H" disabled>فوز <bdi>فياريال</bdi></button>
-    <button type="button" class="pred-btn" data-pick="D" disabled>تعادل</button>
-    <button type="button" class="pred-btn" data-pick="A" disabled>فوز <bdi>صباح</bdi></button>
-  </div>
-  <p class="pred-msg" data-pred-msg></p>
-  <div class="pred-split" data-pred-split hidden></div>
-  <noscript><p class="sec-note">التوقعات تحتاج تشغيل JavaScript في المتصفح.</p></noscript>
-</section>
+
 <nav class="sec-nav" aria-label="أقسام المباراة"><a href="#events">الأحداث</a><a href="#stats">الإحصائيات</a><a href="#lineups">التشكيل</a></nav><section class="sec sec-sum" id="summary" aria-labelledby="summary-h">
   <div class="sec-h"><h2 id="summary-h">ملخص المباراة بالأرقام</h2></div>
   <dl class="sm"><div class="sm-i"><dt>الحكم</dt><dd><bdi>Irfan Peljto</bdi></dd></div><div class="sm-i"><dt>آخر النتائج</dt><dd class="fm-row"><span class="fm-team"><bdi>فياريال</bdi><span class="fm"><i class="fm-W" title="ف">ف</i><i class="fm-W" title="ف">ف</i></span></span><span class="fm-team"><bdi>صباح</bdi><span class="fm"><i class="fm-L" title="خ">خ</i></span></span></dd></div><div class="sm-i"><dt>غيابات</dt><dd class="fm-row"><span class="fm-team"><bdi>فياريال</bdi><span class="muted"><bdi>Nathan-Dylan Saliba</bdi>، <bdi>Yakiv Kinareykin</bdi>، <bdi>Alassane Diatta</bdi> و<bdi>1</bdi> غيرهم</span></span><span class="fm-team"><bdi>صباح</bdi><span class="muted"><bdi>Aden McCarthy</bdi></span></span></dd></div><div class="sm-i"><dt>الخطة</dt><dd>فياريال <bdi dir="ltr">4-4-2</bdi> · صباح <bdi dir="ltr">4-2-3-1</bdi></dd></div><div class="sm-i"><dt>الأهداف</dt><dd class="fm-row"><span class="fm-team"><bdi>فياريال</bdi><span class="muted">Ayoze Pérez 10&#39;، Ayoze Pérez 12&#39;، P. Gueye 71&#39;، G. Mikautadze 90+5&#39;</span></span><span class="fm-team"><bdi>صباح</bdi><span class="muted">V. Simić 27&#39;، S. Solvet 65&#39;</span></span></dd></div></dl>
-  <p class="sec-note">ملخص آلي مبني على بيانات المباراة فقط: الملعب والحكم والنتائج السابقة والغيابات. ليس خبرًا صحفيًا ولا نصًا منقولًا.</p>
 </section><section class="sec" id="events" aria-labelledby="events-h">
   <div class="sec-h"><h2 id="events-h">الأهداف والبطاقات</h2><span class="sec-n">11 حدثًا</span></div>
   <ol class="tl"><li class="tl-i home">
@@ -93,7 +153,7 @@
 </li>
 <li class="tl-i home">
   <span class="tl-min">11&#39;</span>
-  <span class="tl-ev"><span class="tl-ic"><span class="card yellow" aria-hidden="true"></span></span>
+  <span class="tl-ev"><span class="tl-ic"><span class="card-disc yellow" aria-hidden="true"></span></span>
     <span class="tl-tx"><b><bdi>Sergi Cardona</bdi></b><span class="tl-sub">إنذار</span></span>
     <span class="tl-tag">VIL</span></span>
 </li>
@@ -111,7 +171,7 @@
 </li>
 <li class="tl-i home">
   <span class="tl-min">60&#39;</span>
-  <span class="tl-ev"><span class="tl-ic"><span class="card yellow" aria-hidden="true"></span></span>
+  <span class="tl-ev"><span class="tl-ic"><span class="card-disc yellow" aria-hidden="true"></span></span>
     <span class="tl-tx"><b><bdi>Carlos Romero</bdi></b><span class="tl-sub">إنذار</span></span>
     <span class="tl-tag">VIL</span></span>
 </li>
@@ -123,7 +183,7 @@
 </li>
 <li class="tl-i home">
   <span class="tl-min">69&#39;</span>
-  <span class="tl-ev"><span class="tl-ic"><span class="card yellow" aria-hidden="true"></span></span>
+  <span class="tl-ev"><span class="tl-ic"><span class="card-disc yellow" aria-hidden="true"></span></span>
     <span class="tl-tx"><b><bdi>T. Oluwaseyi</bdi></b><span class="tl-sub">إنذار</span></span>
     <span class="tl-tag">VIL</span></span>
 </li>
@@ -135,13 +195,13 @@
 </li>
 <li class="tl-i home">
   <span class="tl-min">87&#39;</span>
-  <span class="tl-ev"><span class="tl-ic"><span class="card yellow" aria-hidden="true"></span></span>
+  <span class="tl-ev"><span class="tl-ic"><span class="card-disc yellow" aria-hidden="true"></span></span>
     <span class="tl-tx"><b><bdi>Carlos Romero</bdi></b><span class="tl-sub">إنذار ثانٍ</span></span>
     <span class="tl-tag">VIL</span></span>
 </li>
 <li class="tl-i away">
   <span class="tl-min">90+5&#39;</span>
-  <span class="tl-ev"><span class="tl-ic"><span class="card red" aria-hidden="true"></span></span>
+  <span class="tl-ev"><span class="tl-ic"><span class="card-disc red" aria-hidden="true"></span></span>
     <span class="tl-tx"><b><bdi>Erivaldo Almeida</bdi></b><span class="tl-sub">طرد · VAR</span></span>
     <span class="tl-tag">SAB</span></span>
 </li>
@@ -263,8 +323,8 @@
   <div class="sec-h"><h2 id="stats-h">الإحصائيات</h2><span class="sec-n">فياريال يمينًا</span></div>
   <div class="bars">
     <div class="bars-head">
-      <span class="bh is-home"><span class="crest" data-i="VIL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10205.png" alt="" width="18" height="18" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span>فياريال</span></span>
-      <span class="bh is-away"><span>صباح</span><span class="crest" data-i="SAB"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/sabah-fk-2024-updated.png" alt="" width="18" height="18" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="bh is-home"><span class="crest has-img" data-i="VIL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10205.png" alt="" width="18" height="18" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span>فياريال</span></span>
+      <span class="bh is-away"><span>صباح</span><span class="crest has-img" data-i="SAB"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/sabah-fk-2024-updated.png" alt="" width="18" height="18" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </div>
 <div class="bar">
     <span class="bar-v is-home">4.89</span>
@@ -354,13 +414,13 @@
   <div class="sec-h"><h2 id="lineups-h">التشكيل الرسمي</h2><span class="sec-n">التشكيل الرسمي</span></div>
   <div class="xi-grid">
       <div class="xi-team">
-    <div class="xi-top"><span class="crest" data-i="VIL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10205.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="xi-tn">فياريال</span><span class="chip"><bdi dir="ltr">4-4-2</bdi></span></div>
+    <div class="xi-top"><span class="crest has-img" data-i="VIL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10205.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="xi-tn">فياريال</span><span class="chip"><bdi dir="ltr">4-4-2</bdi></span></div>
     <ol class="xi-list"><li class="xi-r"><span class="xi-n">1</span><span class="xi-nm"><bdi>Luiz Júnior</bdi></span><span class="xi-p">حارس</span></li><li class="xi-r"><span class="xi-n">3</span><span class="xi-nm"><bdi>Alex Freeman</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">6</span><span class="xi-nm"><bdi>Pau Navarro</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">2</span><span class="xi-nm"><bdi>Logan Costa</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">23</span><span class="xi-nm"><bdi>Sergi Cardona</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">19</span><span class="xi-nm"><bdi>Nicolas Pepe</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">14</span><span class="xi-nm"><bdi>Santi Comesaña</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">18</span><span class="xi-nm"><bdi>Pape Gueye</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">17</span><span class="xi-nm"><bdi>Tajon Buchanan</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">7</span><span class="xi-nm"><bdi>Gerard Moreno</bdi></span><span class="xi-p">هجوم</span></li><li class="xi-r"><span class="xi-n">22</span><span class="xi-nm"><bdi>Ayoze Pérez</bdi></span><span class="xi-p">هجوم</span></li></ol>
     <details class="xi-more"><summary>البدلاء (12)</summary><ol class="xi-list is-bench"><li class="xi-r"><span class="xi-n">25</span><span class="xi-nm"><bdi>Péter Gulácsi</bdi></span></li><li class="xi-r"><span class="xi-n">8</span><span class="xi-nm"><bdi>Juan Foyth</bdi></span></li><li class="xi-r"><span class="xi-n">15</span><span class="xi-nm"><bdi>Santiago Mouriño</bdi></span></li><li class="xi-r"><span class="xi-n">20</span><span class="xi-nm"><bdi>Carlos Romero</bdi></span></li><li class="xi-r"><span class="xi-n">10</span><span class="xi-nm"><bdi>Alberto Moleiro</bdi></span></li><li class="xi-r"><span class="xi-n">16</span><span class="xi-nm"><bdi>Carlos Macia</bdi></span></li><li class="xi-r"><span class="xi-n">30</span><span class="xi-nm"><bdi>Cheikh Thiam</bdi></span></li><li class="xi-r"><span class="xi-n">9</span><span class="xi-nm"><bdi>Georges Mikautadze</bdi></span></li><li class="xi-r"><span class="xi-n">11</span><span class="xi-nm"><bdi>Ilias Akhomach</bdi></span></li><li class="xi-r"><span class="xi-n">21</span><span class="xi-nm"><bdi>Tani Oluwaseyi</bdi></span></li><li class="xi-r"><span class="xi-n">27</span><span class="xi-nm"><bdi>Nizar El Jmili Ben Hamou</bdi></span></li><li class="xi-r"><span class="xi-n">28</span><span class="xi-nm"><bdi>José Ángel Gaitán Diaz</bdi></span></li></ol></details>
     <p class="xi-coach">المدرب: <bdi>Iñigo Pérez</bdi></p>
   </div>
       <div class="xi-team">
-    <div class="xi-top"><span class="crest" data-i="SAB"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/sabah-fk-2024-updated.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="xi-tn">صباح</span><span class="chip"><bdi dir="ltr">4-2-3-1</bdi></span></div>
+    <div class="xi-top"><span class="crest has-img" data-i="SAB"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/sabah-fk-2024-updated.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="xi-tn">صباح</span><span class="chip"><bdi dir="ltr">4-2-3-1</bdi></span></div>
     <ol class="xi-list"><li class="xi-r"><span class="xi-n">92</span><span class="xi-nm"><bdi>Stas Pokatilov</bdi></span><span class="xi-p">حارس</span></li><li class="xi-r"><span class="xi-n">80</span><span class="xi-nm"><bdi>Akim Zedadka</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">3</span><span class="xi-nm"><bdi>Steve Solvet</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">33</span><span class="xi-nm"><bdi>Erivaldo Almeida Santos Júnior</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">27</span><span class="xi-nm"><bdi>Tymoteusz Puchacz</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">7</span><span class="xi-nm"><bdi>Umarli Rahmonaliev</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">13</span><span class="xi-nm"><bdi>Ivan Lepinjica</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">34</span><span class="xi-nm"><bdi>Xander Severina</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">21</span><span class="xi-nm"><bdi>Veljko Simic</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">8</span><span class="xi-nm"><bdi>Christian Nwachukwu</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">20</span><span class="xi-nm"><bdi>Joy-Lance Mickels</bdi></span><span class="xi-p">هجوم</span></li></ol>
     <details class="xi-more"><summary>البدلاء (12)</summary><ol class="xi-list is-bench"><li class="xi-r"><span class="xi-n">1</span><span class="xi-nm"><bdi>Amin Ramazanov</bdi></span></li><li class="xi-r"><span class="xi-n">94</span><span class="xi-nm"><bdi>Ravan Mirzammadov</bdi></span></li><li class="xi-r"><span class="xi-n">5</span><span class="xi-nm"><bdi>Rahman Dasdamirov</bdi></span></li><li class="xi-r"><span class="xi-n">17</span><span class="xi-nm"><bdi>Tellur Mutallimov</bdi></span></li><li class="xi-r"><span class="xi-n">6</span><span class="xi-nm"><bdi>Abdulakh Khaybulayev</bdi></span></li><li class="xi-r"><span class="xi-n">9</span><span class="xi-nm"><bdi>Khayal Aliyev</bdi></span></li><li class="xi-r"><span class="xi-n">10</span><span class="xi-nm"><bdi>Aleksey Isayev</bdi></span></li><li class="xi-r"><span class="xi-n">11</span><span class="xi-nm"><bdi>Kaheem Parris</bdi></span></li><li class="xi-r"><span class="xi-n">16</span><span class="xi-nm"><bdi>Rauf Rustamli</bdi></span></li><li class="xi-r"><span class="xi-n">37</span><span class="xi-nm"><bdi>Eduardo Santos Queiroz</bdi></span></li><li class="xi-r"><span class="xi-n">88</span><span class="xi-nm"><bdi>Rodrigo Francisco Pinto Vieira Fernandes</bdi></span></li><li class="xi-r"><span class="xi-n">99</span><span class="xi-nm"><bdi>Orphe Mbina</bdi></span></li></ol></details>
     <p class="xi-coach">المدرب: <bdi>Valdas Dambrauskas</bdi></p>
@@ -381,34 +441,34 @@
 <h2>مباريات أخرى في نفس اليوم</h2>
 <ul class="matches comp">
 <li class="m is-done" data-mid="1857576" data-state="finished"><a class="m-in" href="../match/1857576.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ELG"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101747.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">طلائع الجيش</span></span>
+      <span class="side"><span class="crest has-img" data-i="ELG"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101747.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">طلائع الجيش</span></span>
       <span class="mid"><span class="sc" data-live-score><span>1</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">وادي دجلة</span><span class="crest" data-i="WAD"><img src="https://storage.lsmedia1.com/images/team/medium/enet/205190.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">وادي دجلة</span><span class="crest has-img" data-i="WAD"><img src="https://storage.lsmedia1.com/images/team/medium/enet/205190.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">الدوري المصري الممتاز</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>أون سبورت</span></span></a></li>
 <li class="m is-done" data-mid="1857577" data-state="finished"><a class="m-in" href="../match/1857577.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="NAT"><img src="https://storage.lsmedia1.com/images/team/medium/enet/687954.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">البنك الأهلي</span></span>
+      <span class="side"><span class="crest has-img" data-i="NAT"><img src="https://storage.lsmedia1.com/images/team/medium/enet/687954.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">البنك الأهلي</span></span>
       <span class="mid"><span class="sc" data-live-score><span>3</span><span class="sd">-</span><span>0</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">الجونة</span><span class="crest" data-i="ELG"><img src="https://storage.lsmedia1.com/images/team/medium/enet/178268.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الجونة</span><span class="crest has-img" data-i="ELG"><img src="https://storage.lsmedia1.com/images/team/medium/enet/178268.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">الدوري المصري الممتاز</span><span class="dot"></span><span>الجولة 10</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>أون سبورت</span></span></a></li>
 <li class="m is-done" data-mid="1873595" data-state="finished"><a class="m-in" href="../match/1873595.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ALG"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101897.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الغرافة</span></span>
+      <span class="side"><span class="crest has-img" data-i="ALG"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101897.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الغرافة</span></span>
       <span class="mid"><span class="sc" data-live-score><span>1</span><span class="sd">-</span><span>3</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">النصر</span><span class="crest" data-i="NAS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101918.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">النصر</span><span class="crest has-img" data-i="NAS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101918.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري أبطال آسيا للنخبة</span><span class="dot"></span><span>الجولة 6</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>beIN Sports</span></span></a></li>
 <li class="m is-done" data-mid="1882867" data-state="finished"><a class="m-in" href="../match/1882867.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="VIK"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8478.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">فيكينغ</span></span>
+      <span class="side"><span class="crest has-img" data-i="VIK"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8478.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">فيكينغ</span></span>
       <span class="mid"><span class="sc" data-live-score><span>3</span><span class="sd">-</span><span>2</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">فينورد</span><span class="crest" data-i="FEY"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/feyenoord-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">فينورد</span><span class="crest has-img" data-i="FEY"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/feyenoord-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري أبطال أوروبا</span><span class="dot"></span><span>الجولة 6</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>beIN Sports</span></span></a></li>
 <li class="m is-done" data-mid="1857580" data-state="finished"><a class="m-in" href="../match/1857580.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ALI"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101766.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الاتحاد السكندري</span></span>
+      <span class="side"><span class="crest has-img" data-i="ALI"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101766.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الاتحاد السكندري</span></span>
       <span class="mid"><span class="sc" data-live-score><span>2</span><span class="sd">-</span><span>2</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">إنبي</span><span class="crest" data-i="ENP"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101754.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">إنبي</span><span class="crest has-img" data-i="ENP"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101754.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">الدوري المصري الممتاز</span><span class="dot"></span><span>الجولة 10</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>أون سبورت</span></span></a></li>
 <li class="m is-done" data-mid="1857581" data-state="finished"><a class="m-in" href="../match/1857581.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="CER"><img src="https://storage.lsmedia1.com/images/team/medium/enet/608449.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">سيراميكا كليوباترا</span></span>
+      <span class="side"><span class="crest has-img" data-i="CER"><img src="https://storage.lsmedia1.com/images/team/medium/enet/608449.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">سيراميكا كليوباترا</span></span>
       <span class="mid"><span class="sc" data-live-score><span>0</span><span class="sd">-</span><span>0</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">المقاولون العرب</span><span class="crest" data-i="ALM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101757.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">المقاولون العرب</span><span class="crest has-img" data-i="ALM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101757.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">الدوري المصري الممتاز</span><span class="dot"></span><span>الجولة 10</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>أون سبورت</span></span></a></li>
 </ul>
 

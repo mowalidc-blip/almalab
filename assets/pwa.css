@@ -1,0 +1,220 @@
+/* ============================================================================
+   الملعب — ستايل طبقة التطبيق والإشعارات
+   بيستخدم نفس متغيرات assets/style.css (--accent, --surface, --line …)
+   ========================================================================== */
+
+/* زر المتابعة في الهيدر ---------------------------------------------------- */
+.pwa-bell {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-inline-start: auto;
+  padding: 7px 12px;
+  border: 1px solid var(--accent-line, #bfdccc);
+  border-radius: var(--r-pill, 999px);
+  background: var(--accent-soft, #e4f1ea);
+  color: var(--accent, #0b6b45);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+}
+.pwa-bell:hover { filter: brightness(0.97); }
+.pwa-bell:active { transform: translateY(1px); }
+.pwa-bell svg { width: 15px; height: 15px; flex: none; }
+.pwa-bell[hidden] { display: none; }
+.pwa-bell[data-on="1"] { background: var(--accent, #0b6b45); color: var(--accent-ink, #fff); border-color: var(--accent, #0b6b45); }
+
+/* لوحة الإشعارات ---------------------------------------------------------- */
+.pwa-dlg {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: 560px;
+  width: 100%;
+  margin: auto;
+  color: var(--ink, #0c1512);
+}
+.pwa-dlg::backdrop { background: rgba(9, 18, 14, 0.52); }
+
+.pwa-dlg-in {
+  display: flex;
+  flex-direction: column;
+  max-height: min(86vh, 720px);
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #dfe5e1);
+  border-radius: var(--r-3, 16px);
+  box-shadow: var(--sh-2, 0 8px 24px rgba(12, 21, 18, .08));
+  overflow: hidden;
+}
+
+.pwa-dlg-h {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line, #dfe5e1);
+}
+.pwa-dlg-h h2 { margin: 0; font-size: 17px; }
+.pwa-x {
+  border: 1px solid var(--line, #dfe5e1);
+  background: var(--surface-2, #eef1ef);
+  color: var(--ink-2, #23332d);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.pwa-body { padding: 14px 16px 4px; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.pwa-lead { margin: 0 0 12px; color: var(--muted, #586862); font-size: 13.5px; line-height: 1.65; }
+
+.pwa-install {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid var(--accent-line, #bfdccc);
+  background: var(--accent-soft, #e4f1ea);
+  border-radius: var(--r-2, 12px);
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-2, #23332d);
+}
+.pwa-install-t { flex: 1; }
+.pwa-install-b { flex: 0 0 auto; width: auto; padding: 8px 14px; font-size: 13px; }
+
+.pwa-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid var(--line-2, #c8d2cc);
+  border-radius: var(--r-2, 12px);
+  background: var(--surface, #fff);
+  color: var(--ink, #0c1512);
+  font: inherit;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.pwa-search:focus { outline: 2px solid var(--accent-line, #bfdccc); outline-offset: 1px; }
+
+.pwa-list { display: flex; flex-direction: column; gap: 4px; padding-bottom: 8px; }
+.pwa-comp { border-bottom: 1px solid var(--line, #dfe5e1); padding: 2px 0 6px; }
+.pwa-comp:last-child { border-bottom: 0; }
+.pwa-comp-h { display: flex; align-items: center; gap: 8px; padding: 6px 0; }
+.pwa-check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: 1;
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 34px;
+}
+.pwa-check input,
+.pwa-chip input { width: 18px; height: 18px; accent-color: var(--accent, #0b6b45); flex: none; margin: 0; cursor: pointer; }
+
+.pwa-more {
+  border: 1px solid var(--line, #dfe5e1);
+  background: var(--surface-2, #eef1ef);
+  color: var(--ink-2, #23332d);
+  border-radius: var(--r-pill, 999px);
+  padding: 6px 11px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  flex: none;
+}
+
+.pwa-teams { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 6px; }
+.pwa-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 10px;
+  border: 1px solid var(--line, #dfe5e1);
+  border-radius: var(--r-pill, 999px);
+  background: var(--surface-2, #eef1ef);
+  font-size: 13px;
+  cursor: pointer;
+  min-height: 34px;
+}
+.pwa-chip:has(input:checked) { border-color: var(--accent, #0b6b45); background: var(--accent-soft, #e4f1ea); color: var(--accent, #0b6b45); font-weight: 700; }
+
+.pwa-empty { color: var(--muted, #586862); font-size: 13.5px; padding: 10px 0; margin: 0; }
+
+.pwa-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--line, #dfe5e1);
+  background: var(--surface, #fff);
+}
+.pwa-count { flex: 1 1 auto; font-size: 13px; color: var(--muted, #586862); }
+.pwa-go { flex: 0 0 auto; width: auto; padding: 11px 18px; font-size: 14px; }
+.pwa-go[disabled] { opacity: 0.5; cursor: not-allowed; }
+
+.pwa-status {
+  margin: 0;
+  padding: 10px 16px 14px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted, #586862);
+  background: var(--surface, #fff);
+}
+.pwa-status[hidden] { display: none; }
+.pwa-status.is-ok { color: var(--accent, #0b6b45); }
+.pwa-status.is-warn { color: var(--live, #c2201a); }
+
+/* صفحة /follow.html ------------------------------------------------------- */
+.pwa-page { display: flex; flex-direction: column; gap: 14px; }
+.pwa-page .pwa-card {
+  background: var(--surface, #fff);
+  border: 1px solid var(--line, #dfe5e1);
+  border-radius: var(--r-3, 16px);
+  padding: 16px;
+  box-shadow: var(--sh-1, 0 1px 2px rgba(12, 21, 18, .06));
+}
+.pwa-page h1 { margin: 0 0 6px; font-size: 22px; }
+.pwa-page .pwa-note { margin: 0; color: var(--muted, #586862); font-size: 13.5px; line-height: 1.7; }
+.pwa-page .pwa-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.pwa-page .pwa-actions .btn { width: auto; flex: 0 0 auto; padding: 10px 16px; font-size: 14px; }
+.pwa-page .pwa-sum { font-size: 14px; font-weight: 700; margin: 0 0 4px; }
+.pwa-page .pwa-list-inline { font-size: 13px; color: var(--muted, #586862); line-height: 1.7; margin: 0; }
+
+@media (max-width: 560px) {
+  .pwa-dlg {
+    max-width: none;
+    width: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+    margin: 0;
+    inset: 0;
+  }
+  .pwa-dlg-in {
+    max-height: none;
+    height: 100%;
+    border-radius: 0;
+    border: 0;
+  }
+  .pwa-body { padding-bottom: 8px; }
+  .pwa-foot { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+  .pwa-bell span { display: none; }
+  .pwa-bell { padding: 8px 10px; }
+  .pwa-bell svg { width: 17px; height: 17px; }
+}
+
+@media (prefers-color-scheme: dark) {
+  .pwa-dlg::backdrop { background: rgba(0, 0, 0, 0.62); }
+  .pwa-install { border-color: var(--accent-line, #1f4735); background: var(--accent-soft, #102a1e); }
+}

@@ -1,8 +1,74 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-built-date="2026-12-09" data-page="competitions">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!--pwa:head-->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b6b45">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="الملعب">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon-180.png">
+<!--/pwa:head-->
+<script>
+(function(){
+  var built = document.documentElement.getAttribute('data-built-date');
+  var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
+  if (!built || built === today) return;
+  document.addEventListener('DOMContentLoaded', function(){
+    var chips = document.querySelectorAll('.dchip[data-date]');
+    var target = null, prev = null;
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].getAttribute('data-date') === today) target = chips[i];
+      if (chips[i].className.indexOf('is-today') >= 0) prev = chips[i];
+    }
+    if (prev && prev !== target) {
+      prev.className = prev.className.replace(/s*is-today/, '');
+      prev.removeAttribute('aria-current');
+      var pw = prev.querySelector('.w');
+      if (pw && prev.getAttribute('data-wd')) pw.textContent = prev.getAttribute('data-wd');
+    }
+    if (target && target.className.indexOf('is-today') < 0) {
+      target.className += ' is-today';
+      target.setAttribute('aria-current', 'date');
+      var tw = target.querySelector('.w');
+      if (tw) tw.textContent = 'اليوم';
+    }
+    var h1 = document.querySelector('h1');
+    if (h1 && h1.textContent.indexOf('مباريات اليوم') === 0) {
+      h1.textContent = h1.textContent.replace('مباريات اليوم', 'مباريات');
+    }
+    if (document.title.indexOf('مباريات اليوم') === 0) {
+      document.title = document.title.replace('مباريات اليوم', 'مباريات');
+    }
+    var live = document.querySelector('[data-state="live"]');
+    if (target) {
+      var nav = document.getElementById('dates');
+      var strip = nav ? nav.parentNode.parentNode : null;
+      if (strip && strip.className.indexOf('dates') >= 0 && !document.getElementById('today-banner')) {
+        var dt = new Date(today + 'T12:00:00Z');
+        var wd = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { weekday: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var md = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { day: 'numeric', month: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var a = document.createElement('a');
+        a.id = 'today-banner';
+        a.className = 'today-banner';
+        a.href = target.getAttribute('href');
+        a.textContent = 'النهاردة ' + wd + '، ' + md + ' — شوف مباريات النهاردة';
+        strip.parentNode.insertBefore(a, strip);
+      }
+    }
+    if (live) return;
+    if (document.documentElement.getAttribute('data-page') === 'home' && target) {
+      try {
+        if (sessionStorage.getItem('today-redirect') === today) return;
+        sessionStorage.setItem('today-redirect', today);
+      } catch (e) {}
+      location.replace(target.getAttribute('href'));
+    }
+  });
+})();
+</script>
 <title>مواعيد مباريات الرابطة التونسية الأولى والقناة الناقلة | الملعب</title>
 <meta name="description" content="المباريات القادمة في الرابطة التونسية الأولى بتوقيت القاهرة مع القناة الناقلة في مصر، وآخر النتائج.">
 <link rel="canonical" href="https://almalab.vercel.app/competition/tunisia-ligue-1.html">
@@ -22,6 +88,11 @@
 <link rel="preload" href="../assets/fonts/plex-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/plex-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
+<!--pwa:scripts-->
+<link rel="stylesheet" href="/assets/pwa.css">
+<script src="/assets/pwa-config.js" defer></script>
+<script src="/assets/pwa.js" defer></script>
+<!--/pwa:scripts-->
 </head>
 <body>
 <a class="skip" href="#main">تخطي إلى المحتوى</a>
@@ -36,6 +107,9 @@
       <a href="../results.html">النتائج</a>
       <a href="../competitions.html" aria-current="page">البطولات</a>
     </nav>
+<!--pwa:bell-->
+<button type="button" class="pwa-bell" data-pwa-install hidden aria-label="ثبّت التطبيق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M8 10l4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>ثبّت</span></button>
+<!--/pwa:bell-->
   </div>
 </header>
 <main id="main">
@@ -57,143 +131,143 @@
 </div>
 <div class="tab-panel" id="p-matches" role="tabpanel" aria-labelledby="t-matches" data-panel="matches">
 <h2>المباريات القادمة</h2>
-<h3 class="dayh"><a href="../day/2026-12-09.html">الأربعاء، 9 ديسمبر 2026</a></h3>
+<h3 class="dayh"><a href="../index.html">الأربعاء، 9 ديسمبر 2026</a></h3>
 <ul class="matches comp">
 <li class="m" data-mid="1873751" data-state="upcoming"><a class="m-in" href="../match/1873751.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/6366.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">النجم الساحلي</span></span>
+      <span class="side"><span class="crest has-img" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/6366.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">النجم الساحلي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>15:00</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">النادي الإفريقي</span><span class="crest" data-i="CLU"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102102.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">النادي الإفريقي</span><span class="crest has-img" data-i="CLU"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102102.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 9</span></span></a></li>
 <li class="m" data-mid="1873766" data-state="upcoming"><a class="m-in" href="../match/1873766.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ESP"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8153.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الترجي</span></span>
+      <span class="side"><span class="crest has-img" data-i="ESP"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8153.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الترجي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>15:00</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الملعب الرياضي بحمام سوسة</span><span class="crest" data-i="ESH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/147865.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الملعب الرياضي بحمام سوسة</span><span class="crest has-img" data-i="ESH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/147865.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 9</span></span></a></li>
 </ul>
 <h3 class="dayh"><a href="../day/2026-12-10.html">الخميس، 10 ديسمبر 2026</a></h3>
 <ul class="matches comp">
 <li class="m" data-mid="1873749" data-state="upcoming"><a class="m-in" href="../match/1873749.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="AVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102105.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">مستقبل المرسى</span></span>
+      <span class="side"><span class="crest has-img" data-i="AVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102105.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">مستقبل المرسى</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>15:00</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الصفاقسي</span><span class="crest" data-i="CSS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102106.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الصفاقسي</span><span class="crest has-img" data-i="CSS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102106.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 9</span></span></a></li>
 </ul>
 <h3 class="dayh"><a href="../day/2026-12-12.html">السبت، 12 ديسمبر 2026</a></h3>
 <ul class="matches comp">
 <li class="m" data-mid="1873761" data-state="upcoming"><a class="m-in" href="../match/1873761.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="CLU"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102102.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">النادي الإفريقي</span></span>
+      <span class="side"><span class="crest has-img" data-i="CLU"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102102.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">النادي الإفريقي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>15:00</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">شبيبة عمران</span><span class="crest" data-i="JSO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/omrane-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">شبيبة عمران</span><span class="crest has-img" data-i="JSO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/omrane-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 10</span></span></a></li>
 </ul>
 <h3 class="dayh"><a href="../day/2026-12-13.html">الأحد، 13 ديسمبر 2026</a></h3>
 <ul class="matches comp">
 <li class="m" data-mid="1873763" data-state="upcoming"><a class="m-in" href="../match/1873763.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="CSS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102106.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الصفاقسي</span></span>
+      <span class="side"><span class="crest has-img" data-i="CSS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102106.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الصفاقسي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>15:00</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">حمام الأنف</span><span class="crest" data-i="CSH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102108.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">حمام الأنف</span><span class="crest has-img" data-i="CSH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102108.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 10</span></span></a></li>
 <li class="m" data-mid="1873768" data-state="upcoming"><a class="m-in" href="../match/1873768.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="STA"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102116.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الملعب التونسي</span></span>
+      <span class="side"><span class="crest has-img" data-i="STA"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102116.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الملعب التونسي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>15:00</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الترجي</span><span class="crest" data-i="ESP"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8153.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الترجي</span><span class="crest has-img" data-i="ESP"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8153.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 10</span></span></a></li>
 </ul>
 <h3 class="dayh"><a href="../day/2026-12-16.html">الأربعاء، 16 ديسمبر 2026</a></h3>
 <ul class="matches comp">
 <li class="m" data-mid="1873738" data-state="upcoming"><a class="m-in" href="../match/1873738.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ESP"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8153.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الترجي</span></span>
+      <span class="side"><span class="crest has-img" data-i="ESP"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8153.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الترجي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">زرزيس</span><span class="crest" data-i="ZAR"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102112.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">زرزيس</span><span class="crest has-img" data-i="ZAR"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102112.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 11</span></span></a></li>
 <li class="m" data-mid="1873739" data-state="upcoming"><a class="m-in" href="../match/1873739.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="JSO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/omrane-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">شبيبة عمران</span></span>
+      <span class="side"><span class="crest has-img" data-i="JSO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/omrane-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">شبيبة عمران</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الملعب الرياضي بحمام سوسة</span><span class="crest" data-i="ESH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/147865.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الملعب الرياضي بحمام سوسة</span><span class="crest has-img" data-i="ESH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/147865.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 11</span></span></a></li>
 <li class="m" data-mid="1873740" data-state="upcoming"><a class="m-in" href="../match/1873740.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="CSH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102108.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">حمام الأنف</span></span>
+      <span class="side"><span class="crest has-img" data-i="CSH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102108.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">حمام الأنف</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الاتحاد المنستيري</span><span class="crest" data-i="USM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102109.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الاتحاد المنستيري</span><span class="crest has-img" data-i="USM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102109.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 11</span></span></a></li>
 <li class="m" data-mid="1873741" data-state="upcoming"><a class="m-in" href="../match/1873741.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/405958.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">نجم المتلوي</span></span>
+      <span class="side"><span class="crest has-img" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/405958.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">نجم المتلوي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">النادي البنزرتي</span><span class="crest" data-i="CAB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102107.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">النادي البنزرتي</span><span class="crest has-img" data-i="CAB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102107.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 11</span></span></a></li>
 <li class="m" data-mid="1873742" data-state="upcoming"><a class="m-in" href="../match/1873742.html"><span class="m-top">
       <span class="side"><span class="crest" data-i="PSS"></span><span class="tn">ساقية الدائر</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">اتحاد بن قردان</span><span class="crest" data-i="BEN"><img src="https://storage.lsmedia1.com/images/team/medium/enet/316413.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">اتحاد بن قردان</span><span class="crest has-img" data-i="BEN"><img src="https://storage.lsmedia1.com/images/team/medium/enet/316413.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 11</span></span></a></li>
 <li class="m" data-mid="1873743" data-state="upcoming"><a class="m-in" href="../match/1873743.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="OLY"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102104.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">أولمبيك باجة</span></span>
+      <span class="side"><span class="crest has-img" data-i="OLY"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102104.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">أولمبيك باجة</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الصفاقسي</span><span class="crest" data-i="CSS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102106.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الصفاقسي</span><span class="crest has-img" data-i="CSS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102106.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 11</span></span></a></li>
 <li class="m" data-mid="1873748" data-state="upcoming"><a class="m-in" href="../match/1873748.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="AVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102105.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">مستقبل المرسى</span></span>
+      <span class="side"><span class="crest has-img" data-i="AVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102105.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">مستقبل المرسى</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">النادي الإفريقي</span><span class="crest" data-i="CLU"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102102.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">النادي الإفريقي</span><span class="crest has-img" data-i="CLU"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102102.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 11</span></span></a></li>
 <li class="m" data-mid="1873750" data-state="upcoming"><a class="m-in" href="../match/1873750.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/6366.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">النجم الساحلي</span></span>
+      <span class="side"><span class="crest has-img" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/6366.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">النجم الساحلي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الملعب التونسي</span><span class="crest" data-i="STA"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102116.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الملعب التونسي</span><span class="crest has-img" data-i="STA"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102116.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 11</span></span></a></li>
 </ul>
 <h3 class="dayh"><a href="../day/2026-12-19.html">السبت، 19 ديسمبر 2026</a></h3>
 <ul class="matches comp">
 <li class="m" data-mid="1873794" data-state="upcoming"><a class="m-in" href="../match/1873794.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="CAB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102107.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">النادي البنزرتي</span></span>
+      <span class="side"><span class="crest has-img" data-i="CAB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102107.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">النادي البنزرتي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
       <span class="side away"><span class="tn">ساقية الدائر</span><span class="crest" data-i="PSS"></span></span>
     </span><span class="m-meta"><span>الجولة 12</span></span></a></li>
 <li class="m" data-mid="1873795" data-state="upcoming"><a class="m-in" href="../match/1873795.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="STA"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102116.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الملعب التونسي</span></span>
+      <span class="side"><span class="crest has-img" data-i="STA"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102116.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الملعب التونسي</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">شبيبة عمران</span><span class="crest" data-i="JSO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/omrane-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">شبيبة عمران</span><span class="crest has-img" data-i="JSO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/omrane-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 12</span></span></a></li>
 <li class="m" data-mid="1873797" data-state="upcoming"><a class="m-in" href="../match/1873797.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ZAR"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102112.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">زرزيس</span></span>
+      <span class="side"><span class="crest has-img" data-i="ZAR"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102112.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">زرزيس</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">النجم الساحلي</span><span class="crest" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/6366.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">النجم الساحلي</span><span class="crest has-img" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/6366.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 12</span></span></a></li>
 <li class="m" data-mid="1873799" data-state="upcoming"><a class="m-in" href="../match/1873799.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ESH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/147865.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الملعب الرياضي بحمام سوسة</span></span>
+      <span class="side"><span class="crest has-img" data-i="ESH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/147865.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الملعب الرياضي بحمام سوسة</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">مستقبل المرسى</span><span class="crest" data-i="AVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102105.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">مستقبل المرسى</span><span class="crest has-img" data-i="AVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102105.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 12</span></span></a></li>
 <li class="m" data-mid="1873800" data-state="upcoming"><a class="m-in" href="../match/1873800.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="USM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102109.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الاتحاد المنستيري</span></span>
+      <span class="side"><span class="crest has-img" data-i="USM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102109.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الاتحاد المنستيري</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">أولمبيك باجة</span><span class="crest" data-i="OLY"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102104.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">أولمبيك باجة</span><span class="crest has-img" data-i="OLY"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102104.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 12</span></span></a></li>
 </ul>
 <h2>آخر النتائج</h2>
 <ul class="matches comp">
 <li class="m is-done" data-mid="1873769" data-state="finished"><a class="m-in" href="../match/1873769.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="OLY"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102104.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">أولمبيك باجة</span></span>
+      <span class="side"><span class="crest has-img" data-i="OLY"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102104.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">أولمبيك باجة</span></span>
       <span class="mid"><span class="sc" data-live-score><span>1</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">نجم المتلوي</span><span class="crest" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/405958.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">نجم المتلوي</span><span class="crest has-img" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/405958.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>6 ديسمبر 2026</span><span class="dot"></span><span>الجولة 10</span></span></a></li>
 <li class="m is-done" data-mid="1873765" data-state="finished"><a class="m-in" href="../match/1873765.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="BEN"><img src="https://storage.lsmedia1.com/images/team/medium/enet/316413.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">اتحاد بن قردان</span></span>
+      <span class="side"><span class="crest has-img" data-i="BEN"><img src="https://storage.lsmedia1.com/images/team/medium/enet/316413.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">اتحاد بن قردان</span></span>
       <span class="mid"><span class="sc" data-live-score><span>1</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">النادي البنزرتي</span><span class="crest" data-i="CAB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102107.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">النادي البنزرتي</span><span class="crest has-img" data-i="CAB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102107.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>6 ديسمبر 2026</span><span class="dot"></span><span>الجولة 10</span></span></a></li>
 <li class="m is-done" data-mid="1873764" data-state="finished"><a class="m-in" href="../match/1873764.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="USM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102109.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الاتحاد المنستيري</span></span>
+      <span class="side"><span class="crest has-img" data-i="USM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102109.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الاتحاد المنستيري</span></span>
       <span class="mid"><span class="sc" data-live-score><span>2</span><span class="sd">-</span><span>2</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">مستقبل المرسى</span><span class="crest" data-i="AVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102105.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">مستقبل المرسى</span><span class="crest has-img" data-i="AVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102105.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>6 ديسمبر 2026</span><span class="dot"></span><span>الجولة 10</span></span></a></li>
 <li class="m is-done" data-mid="1873767" data-state="finished"><a class="m-in" href="../match/1873767.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ESH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/147865.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الملعب الرياضي بحمام سوسة</span></span>
+      <span class="side"><span class="crest has-img" data-i="ESH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/147865.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الملعب الرياضي بحمام سوسة</span></span>
       <span class="mid"><span class="sc" data-live-score><span>0</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">النجم الساحلي</span><span class="crest" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/6366.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">النجم الساحلي</span><span class="crest has-img" data-i="ETO"><img src="https://storage.lsmedia1.com/images/team/medium/enet/6366.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>5 ديسمبر 2026</span></span></a></li>
 <li class="m is-done" data-mid="1873762" data-state="finished"><a class="m-in" href="../match/1873762.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ZAR"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102112.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">زرزيس</span></span>
+      <span class="side"><span class="crest has-img" data-i="ZAR"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102112.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">زرزيس</span></span>
       <span class="mid"><span class="sc" data-live-score><span>1</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
       <span class="side away"><span class="tn">ساقية الدائر</span><span class="crest" data-i="PSS"></span></span>
     </span><span class="m-meta"><span>5 ديسمبر 2026</span></span></a></li>

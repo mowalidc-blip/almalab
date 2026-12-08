@@ -1,0 +1,56 @@
+{
+  "id": "/",
+  "name": "الملعب: مواعيد المباريات والنتائج",
+  "short_name": "الملعب",
+  "description": "مواعيد مباريات كرة القدم والقنوات الناقلة والنتائج، وإشعار مع كل هدف للفريق أو البطولة اللي بتتابعها.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/?src=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#f3f5f3",
+  "theme_color": "#0b6b45",
+  "categories": ["sports", "news"],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "مباريات اليوم",
+      "short_name": "المباريات",
+      "url": "/index.html",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "البطولات",
+      "short_name": "البطولات",
+      "url": "/competitions.html",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "إشعارات الأهداف",
+      "short_name": "الإشعارات",
+      "url": "/follow.html",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

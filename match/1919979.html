@@ -1,8 +1,74 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-built-date="2026-12-09" data-page="competitions">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!--pwa:head-->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b6b45">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="الملعب">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon-180.png">
+<!--/pwa:head-->
+<script>
+(function(){
+  var built = document.documentElement.getAttribute('data-built-date');
+  var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
+  if (!built || built === today) return;
+  document.addEventListener('DOMContentLoaded', function(){
+    var chips = document.querySelectorAll('.dchip[data-date]');
+    var target = null, prev = null;
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].getAttribute('data-date') === today) target = chips[i];
+      if (chips[i].className.indexOf('is-today') >= 0) prev = chips[i];
+    }
+    if (prev && prev !== target) {
+      prev.className = prev.className.replace(/s*is-today/, '');
+      prev.removeAttribute('aria-current');
+      var pw = prev.querySelector('.w');
+      if (pw && prev.getAttribute('data-wd')) pw.textContent = prev.getAttribute('data-wd');
+    }
+    if (target && target.className.indexOf('is-today') < 0) {
+      target.className += ' is-today';
+      target.setAttribute('aria-current', 'date');
+      var tw = target.querySelector('.w');
+      if (tw) tw.textContent = 'اليوم';
+    }
+    var h1 = document.querySelector('h1');
+    if (h1 && h1.textContent.indexOf('مباريات اليوم') === 0) {
+      h1.textContent = h1.textContent.replace('مباريات اليوم', 'مباريات');
+    }
+    if (document.title.indexOf('مباريات اليوم') === 0) {
+      document.title = document.title.replace('مباريات اليوم', 'مباريات');
+    }
+    var live = document.querySelector('[data-state="live"]');
+    if (target) {
+      var nav = document.getElementById('dates');
+      var strip = nav ? nav.parentNode.parentNode : null;
+      if (strip && strip.className.indexOf('dates') >= 0 && !document.getElementById('today-banner')) {
+        var dt = new Date(today + 'T12:00:00Z');
+        var wd = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { weekday: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var md = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { day: 'numeric', month: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var a = document.createElement('a');
+        a.id = 'today-banner';
+        a.className = 'today-banner';
+        a.href = target.getAttribute('href');
+        a.textContent = 'النهاردة ' + wd + '، ' + md + ' — شوف مباريات النهاردة';
+        strip.parentNode.insertBefore(a, strip);
+      }
+    }
+    if (live) return;
+    if (document.documentElement.getAttribute('data-page') === 'home' && target) {
+      try {
+        if (sessionStorage.getItem('today-redirect') === today) return;
+        sessionStorage.setItem('today-redirect', today);
+      } catch (e) {}
+      location.replace(target.getAttribute('href'));
+    }
+  });
+})();
+</script>
 <title>البقعة × الحسين إربد: الموعد والقناة الناقلة | الملعب</title>
 <meta name="description" content="البقعة ضد الحسين إربد في الدوري الأردني: الموعد الجمعة، 11 ديسمبر 2026 الساعة 15:00 بتوقيت القاهرة، القناة الناقلة، والنتيجة إن انتهت.">
 <link rel="canonical" href="https://almalab.vercel.app/match/1919979.html">
@@ -23,6 +89,11 @@
 <link rel="preload" href="../assets/fonts/plex-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsEvent","name":"البقعة × الحسين إربد","description":"البقعة ضد الحسين إربد في الدوري الأردني: الموعد الجمعة، 11 ديسمبر 2026 الساعة 15:00 بتوقيت القاهرة، القناة الناقلة، والنتيجة إن انتهت.","startDate":"2026-12-11T15:00:00+02:00","endDate":"2026-12-11T15:00:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://almalab.vercel.app/match/1919979.html","inLanguage":"ar","competitor":[{"@type":"SportsTeam","name":"البقعة"},{"@type":"SportsTeam","name":"الحسين إربد"}],"organizer":{"@type":"SportsOrganization","name":"الدوري الأردني"}}</script>
+<!--pwa:scripts-->
+<link rel="stylesheet" href="/assets/pwa.css">
+<script src="/assets/pwa-config.js" defer></script>
+<script src="/assets/pwa.js" defer></script>
+<!--/pwa:scripts-->
 </head>
 <body>
 <a class="skip" href="#main">تخطي إلى المحتوى</a>
@@ -37,21 +108,24 @@
       <a href="../results.html">النتائج</a>
       <a href="../competitions.html" aria-current="page">البطولات</a>
     </nav>
+<!--pwa:bell-->
+<button type="button" class="pwa-bell" data-pwa-install hidden aria-label="ثبّت التطبيق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M8 10l4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>ثبّت</span></button>
+<!--/pwa:bell-->
   </div>
 </header>
 <main id="main">
 <div class="wrap">
 <p class="crumbs"><a href="../index.html">الرئيسية</a> / <a href="../competition/jordan-pro-league.html">الدوري الأردني</a></p>
-<div class="hero">
+<div class="hero" data-mid="1919979" data-state="upcoming" data-home="البقعة" data-away="الحسين إربد" data-brand="الملعب">
   <div class="hero-top">
     <a class="comp-id" href="../competition/jordan-pro-league.html"><span class="mark-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.5h8v5.5a4 4 0 0 1-8 0z"/><path d="M8 5.5H5v1.5a3 3 0 0 0 3 3"/><path d="M16 5.5h3v1.5a3 3 0 0 1-3 3"/><path d="M12 13v3.5"/><path d="M8.5 20h7l-.8-3.5h-5.4z"/></svg></span><span>الدوري الأردني · الجولة 11</span></a>
     <span class="bc-chip is-unknown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>غير معلن</span>
     <a class="share-btn" href="https://wa.me/?text=%D8%A7%D9%84%D8%A8%D9%82%D8%B9%D8%A9%20%D8%B6%D8%AF%20%D8%A7%D9%84%D8%AD%D8%B3%D9%8A%D9%86%20%D8%A5%D8%B1%D8%A8%D8%AF%20%E2%80%94%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A%20%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A%0A%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9%D8%8C%2011%20%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1%202026%20%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9%2015%3A00%20%D8%A8%D8%AA%D9%88%D9%82%D9%8A%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%0Ahttps%3A%2F%2Falmalab.vercel.app%2Fmatch%2F1919979.html" target="_blank" rel="noopener nofollow" aria-label="مشاركة المباراة على واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.6 7.2L4 20l1.4-4.3A8 8 0 1 1 20 11.5z"/><path d="M9 11.5h6M12 8.5v6"/></svg><span>مشاركة</span></a>
   </div>
   <h1 class="faceoff">
-    <span class="fteam"><span class="crest lg" data-i="ALB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101692.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">البقعة</span></span>
+    <span class="fteam"><span class="crest lg has-img" data-i="ALB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101692.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">البقعة</span></span>
     <span class="fmid"><span class="fs is-ko"><bdi>15:00</bdi></span><span class="st">لم تبدأ</span></span>
-    <span class="fteam"><span class="crest lg" data-i="ALH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101688.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">الحسين إربد</span></span>
+    <span class="fteam"><span class="crest lg has-img" data-i="ALH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101688.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">الحسين إربد</span></span>
   </h1>
   <p class="hero-when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg> <b>الجمعة، 11 ديسمبر 2026</b> · 15:00 بتوقيت القاهرة</p>
   
@@ -90,34 +164,34 @@
 <h2>مباريات أخرى في نفس اليوم</h2>
 <ul class="matches comp">
 <li class="m" data-mid="1845711" data-state="upcoming"><a class="m-in" href="../match/1845711.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="QAD"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/al-qadsiah-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">القادسية</span></span>
+      <span class="side"><span class="crest has-img" data-i="QAD"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/al-qadsiah-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">القادسية</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>13:40</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الفتح</span><span class="crest" data-i="FAT"><img src="https://storage.lsmedia1.com/images/team/medium/enet/177356.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الفتح</span><span class="crest has-img" data-i="FAT"><img src="https://storage.lsmedia1.com/images/team/medium/enet/177356.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري روشن السعودي</span><span class="dot"></span><span>الجولة 15</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>ثمانية</span></span></a></li>
 <li class="m" data-mid="1871307" data-state="upcoming"><a class="m-in" href="../match/1871307.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ALK"><img src="https://storage.lsmedia1.com/images/team/medium/enet/191818.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الكرخ</span></span>
+      <span class="side"><span class="crest has-img" data-i="ALK"><img src="https://storage.lsmedia1.com/images/team/medium/enet/191818.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الكرخ</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>14:00</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الميناء</span><span class="crest" data-i="ALM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101644.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الميناء</span><span class="crest has-img" data-i="ALM"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101644.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري نجوم العراق</span><span class="dot"></span><span>الجولة 17</span><span class="dot"></span><span class="bci is-unknown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>غير معلن</span></span></a></li>
 <li class="m" data-mid="1871312" data-state="upcoming"><a class="m-in" href="../match/1871312.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="DUH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101650.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">دهوك</span></span>
+      <span class="side"><span class="crest has-img" data-i="DUH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101650.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">دهوك</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>16:15</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">نفط ميسان</span><span class="crest" data-i="NAF"><img src="https://storage.lsmedia1.com/images/team/medium/enet/191820.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">نفط ميسان</span><span class="crest has-img" data-i="NAF"><img src="https://storage.lsmedia1.com/images/team/medium/enet/191820.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري نجوم العراق</span><span class="dot"></span><span>الجولة 17</span><span class="dot"></span><span class="bci is-unknown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>غير معلن</span></span></a></li>
 <li class="m" data-mid="1845714" data-state="upcoming"><a class="m-in" href="../match/1845714.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="KHO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/al-kholood-2025.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الخلود</span></span>
+      <span class="side"><span class="crest has-img" data-i="KHO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/al-kholood-2025.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الخلود</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>16:50</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الهلال</span><span class="crest" data-i="HIL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/2529.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الهلال</span><span class="crest has-img" data-i="HIL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/2529.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري روشن السعودي</span><span class="dot"></span><span>الجولة 15</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>ثمانية</span></span></a></li>
 <li class="m" data-mid="1919980" data-state="upcoming"><a class="m-in" href="../match/1919980.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ALW"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101690.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الوحدات</span></span>
+      <span class="side"><span class="crest has-img" data-i="ALW"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101690.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الوحدات</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:00</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">السلط</span><span class="crest" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/134185.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">السلط</span><span class="crest has-img" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/134185.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">الدوري الأردني</span><span class="dot"></span><span>الجولة 11</span><span class="dot"></span><span class="bci is-unknown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>غير معلن</span></span></a></li>
 <li class="m" data-mid="1871302" data-state="upcoming"><a class="m-in" href="../match/1871302.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="AL-"><img src="https://storage.lsmedia1.com/images/team/medium/enet/1680577.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الكرمة</span></span>
+      <span class="side"><span class="crest has-img" data-i="AL-"><img src="https://storage.lsmedia1.com/images/team/medium/enet/1680577.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الكرمة</span></span>
       <span class="mid"><span class="ko" data-live-ko><bdi>18:30</bdi></span><span class="st" data-live-state>لم تبدأ</span></span>
-      <span class="side away"><span class="tn">الطلبة</span><span class="crest" data-i="ALT"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101660.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الطلبة</span><span class="crest has-img" data-i="ALT"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101660.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري نجوم العراق</span><span class="dot"></span><span>الجولة 17</span><span class="dot"></span><span class="bci is-unknown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>غير معلن</span></span></a></li>
 </ul>
 

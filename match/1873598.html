@@ -1,8 +1,74 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-built-date="2026-12-09" data-page="competitions">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!--pwa:head-->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b6b45">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="الملعب">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon-180.png">
+<!--/pwa:head-->
+<script>
+(function(){
+  var built = document.documentElement.getAttribute('data-built-date');
+  var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
+  if (!built || built === today) return;
+  document.addEventListener('DOMContentLoaded', function(){
+    var chips = document.querySelectorAll('.dchip[data-date]');
+    var target = null, prev = null;
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].getAttribute('data-date') === today) target = chips[i];
+      if (chips[i].className.indexOf('is-today') >= 0) prev = chips[i];
+    }
+    if (prev && prev !== target) {
+      prev.className = prev.className.replace(/s*is-today/, '');
+      prev.removeAttribute('aria-current');
+      var pw = prev.querySelector('.w');
+      if (pw && prev.getAttribute('data-wd')) pw.textContent = prev.getAttribute('data-wd');
+    }
+    if (target && target.className.indexOf('is-today') < 0) {
+      target.className += ' is-today';
+      target.setAttribute('aria-current', 'date');
+      var tw = target.querySelector('.w');
+      if (tw) tw.textContent = 'اليوم';
+    }
+    var h1 = document.querySelector('h1');
+    if (h1 && h1.textContent.indexOf('مباريات اليوم') === 0) {
+      h1.textContent = h1.textContent.replace('مباريات اليوم', 'مباريات');
+    }
+    if (document.title.indexOf('مباريات اليوم') === 0) {
+      document.title = document.title.replace('مباريات اليوم', 'مباريات');
+    }
+    var live = document.querySelector('[data-state="live"]');
+    if (target) {
+      var nav = document.getElementById('dates');
+      var strip = nav ? nav.parentNode.parentNode : null;
+      if (strip && strip.className.indexOf('dates') >= 0 && !document.getElementById('today-banner')) {
+        var dt = new Date(today + 'T12:00:00Z');
+        var wd = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { weekday: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var md = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { day: 'numeric', month: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var a = document.createElement('a');
+        a.id = 'today-banner';
+        a.className = 'today-banner';
+        a.href = target.getAttribute('href');
+        a.textContent = 'النهاردة ' + wd + '، ' + md + ' — شوف مباريات النهاردة';
+        strip.parentNode.insertBefore(a, strip);
+      }
+    }
+    if (live) return;
+    if (document.documentElement.getAttribute('data-page') === 'home' && target) {
+      try {
+        if (sessionStorage.getItem('today-redirect') === today) return;
+        sessionStorage.setItem('today-redirect', today);
+      } catch (e) {}
+      location.replace(target.getAttribute('href'));
+    }
+  });
+})();
+</script>
 <title>السد 6 - 1 القوة الجوية: النتيجة والأهداف | الملعب</title>
 <meta name="description" content="السد ضد القوة الجوية في دوري أبطال آسيا للنخبة: انتهت 6 - 1. الاثنين، 7 ديسمبر 2026، beIN Sports.">
 <link rel="canonical" href="https://almalab.vercel.app/match/1873598.html">
@@ -23,6 +89,11 @@
 <link rel="preload" href="../assets/fonts/plex-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsEvent","name":"السد × القوة الجوية","description":"السد ضد القوة الجوية في دوري أبطال آسيا للنخبة: انتهت 6 - 1. الاثنين، 7 ديسمبر 2026، beIN Sports.","startDate":"2026-12-07T20:15:00+02:00","endDate":"2026-12-07T20:15:00+02:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://almalab.vercel.app/match/1873598.html","inLanguage":"ar","competitor":[{"@type":"SportsTeam","name":"السد"},{"@type":"SportsTeam","name":"القوة الجوية"}],"organizer":{"@type":"SportsOrganization","name":"دوري أبطال آسيا للنخبة"}}</script>
+<!--pwa:scripts-->
+<link rel="stylesheet" href="/assets/pwa.css">
+<script src="/assets/pwa-config.js" defer></script>
+<script src="/assets/pwa.js" defer></script>
+<!--/pwa:scripts-->
 </head>
 <body>
 <a class="skip" href="#main">تخطي إلى المحتوى</a>
@@ -37,21 +108,24 @@
       <a href="../results.html">النتائج</a>
       <a href="../competitions.html" aria-current="page">البطولات</a>
     </nav>
+<!--pwa:bell-->
+<button type="button" class="pwa-bell" data-pwa-install hidden aria-label="ثبّت التطبيق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M8 10l4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>ثبّت</span></button>
+<!--/pwa:bell-->
   </div>
 </header>
 <main id="main">
 <div class="wrap">
 <p class="crumbs"><a href="../index.html">الرئيسية</a> / <a href="../competition/afc-champions-league-elite.html">دوري أبطال آسيا للنخبة</a></p>
-<div class="hero">
+<div class="hero" data-mid="1873598" data-state="finished" data-home="السد" data-away="القوة الجوية" data-brand="الملعب">
   <div class="hero-top">
     <a class="comp-id" href="../competition/afc-champions-league-elite.html"><span class="mark-chip"><img src="https://storage.lsmedia1.com/images/competition/medium/afc-champions-league-elite.png" alt="" width="20" height="20" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span>دوري أبطال آسيا للنخبة · الجولة 6</span></a>
     <span class="bc-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>beIN Sports</span>
     <a class="share-btn" href="https://wa.me/?text=%D8%A7%D9%84%D8%B3%D8%AF%206%20-%201%20%D8%A7%D9%84%D9%82%D9%88%D8%A9%20%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D8%A9%20%E2%80%94%20%D8%AF%D9%88%D8%B1%D9%8A%20%D8%A3%D8%A8%D8%B7%D8%A7%D9%84%20%D8%A2%D8%B3%D9%8A%D8%A7%20%D9%84%D9%84%D9%86%D8%AE%D8%A8%D8%A9%0Ahttps%3A%2F%2Falmalab.vercel.app%2Fmatch%2F1873598.html" target="_blank" rel="noopener nofollow" aria-label="مشاركة المباراة على واتساب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.6 7.2L4 20l1.4-4.3A8 8 0 1 1 20 11.5z"/><path d="M9 11.5h6M12 8.5v6"/></svg><span>مشاركة</span></a>
   </div>
   <h1 class="faceoff">
-    <span class="fteam"><span class="crest lg" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101895.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">السد</span></span>
+    <span class="fteam"><span class="crest lg has-img" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101895.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">السد</span></span>
     <span class="fmid"><span class="fs" data-live="score"><span class="ph">–</span><span class="sd">-</span><span class="ph">–</span></span><span class="st">انتهت</span></span>
-    <span class="fteam"><span class="crest lg" data-i="ALQ"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101656.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">القوة الجوية</span></span>
+    <span class="fteam"><span class="crest lg has-img" data-i="ALQ"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101656.png" alt="" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="fn">القوة الجوية</span></span>
   </h1>
   <p class="hero-when"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg> <b>الاثنين، 7 ديسمبر 2026</b> · 20:15 بتوقيت القاهرة</p>
   
@@ -65,24 +139,10 @@
   
   <div><dt>الحكم</dt><dd><bdi>Abdullah Jamali</bdi></dd></div>
 </dl>
-<section class="sec sec-pred" id="predict" aria-labelledby="predict-h"
-  data-match="1873598" data-kickoff="2026-12-07T18:15:00.000Z" data-result="H"
-  data-home="السد" data-away="القوة الجوية" data-state="finished" data-brand="الملعب">
-  <div class="sec-h"><h2 id="predict-h">توقّع النتيجة</h2><span class="sec-n" data-pred-count></span></div>
-  <p class="pred-lead">التوقع مقفول بعد انطلاق المباراة.</p>
-  <div class="pred-opts" role="group" aria-label="اختر نتيجة المباراة">
-    <button type="button" class="pred-btn" data-pick="H" disabled>فوز <bdi>السد</bdi></button>
-    <button type="button" class="pred-btn" data-pick="D" disabled>تعادل</button>
-    <button type="button" class="pred-btn" data-pick="A" disabled>فوز <bdi>القوة الجوية</bdi></button>
-  </div>
-  <p class="pred-msg" data-pred-msg></p>
-  <div class="pred-split" data-pred-split hidden></div>
-  <noscript><p class="sec-note">التوقعات تحتاج تشغيل JavaScript في المتصفح.</p></noscript>
-</section>
+
 <nav class="sec-nav" aria-label="أقسام المباراة"><a href="#events">الأحداث</a><a href="#stats">الإحصائيات</a><a href="#lineups">التشكيل</a></nav><section class="sec sec-sum" id="summary" aria-labelledby="summary-h">
   <div class="sec-h"><h2 id="summary-h">ملخص المباراة بالأرقام</h2></div>
   <dl class="sm"><div class="sm-i"><dt>الحكم</dt><dd><bdi>Abdullah Jamali</bdi></dd></div><div class="sm-i"><dt>آخر النتائج</dt><dd class="fm-row"><span class="fm-team"><bdi>السد</bdi><span class="fm"><i class="fm-W" title="ف">ف</i><i class="fm-D" title="ت">ت</i></span></span><span class="fm-team"><bdi>القوة الجوية</bdi><span class="fm"><i class="fm-L" title="خ">خ</i><i class="fm-D" title="ت">ت</i></span></span></dd></div><div class="sm-i"><dt>الخطة</dt><dd>السد <bdi dir="ltr">4-4-2</bdi> · القوة الجوية <bdi dir="ltr">4-4-1-1</bdi></dd></div><div class="sm-i"><dt>الأهداف</dt><dd class="fm-row"><span class="fm-team"><bdi>السد</bdi><span class="muted">Yusuf Abdurisag 7&#39;، M. Camara 9&#39;، Akram Afif 37&#39;، Roberto Firmino 41&#39;، Yusuf Abdurisag 43&#39;، Claudinho 80&#39; (ج)</span></span><span class="fm-team"><bdi>القوة الجوية</bdi><span class="muted">Abbas Fawzi 25&#39;</span></span></dd></div></dl>
-  <p class="sec-note">ملخص آلي مبني على بيانات المباراة فقط: الملعب والحكم والنتائج السابقة والغيابات. ليس خبرًا صحفيًا ولا نصًا منقولًا.</p>
 </section><section class="sec" id="events" aria-labelledby="events-h">
   <div class="sec-h"><h2 id="events-h">الأهداف والبطاقات</h2><span class="sec-n">9 حدثًا</span></div>
   <ol class="tl"><li class="tl-i home">
@@ -105,7 +165,7 @@
 </li>
 <li class="tl-i away">
   <span class="tl-min">29&#39;</span>
-  <span class="tl-ev"><span class="tl-ic"><span class="card yellow" aria-hidden="true"></span></span>
+  <span class="tl-ev"><span class="tl-ic"><span class="card-disc yellow" aria-hidden="true"></span></span>
     <span class="tl-tx"><b><bdi>M. Orkuma</bdi></b><span class="tl-sub">إنذار</span></span>
     <span class="tl-tag">ALQ</span></span>
 </li>
@@ -135,7 +195,7 @@
 </li>
 <li class="tl-i home">
   <span class="tl-min">88&#39;</span>
-  <span class="tl-ev"><span class="tl-ic"><span class="card yellow" aria-hidden="true"></span></span>
+  <span class="tl-ev"><span class="tl-ic"><span class="card-disc yellow" aria-hidden="true"></span></span>
     <span class="tl-tx"><b><bdi>Boualem Khoukhi</bdi></b><span class="tl-sub">إنذار</span></span>
     <span class="tl-tag">ALS</span></span>
 </li></ol>
@@ -263,8 +323,8 @@
   <div class="sec-h"><h2 id="stats-h">الإحصائيات</h2><span class="sec-n">السد يمينًا</span></div>
   <div class="bars">
     <div class="bars-head">
-      <span class="bh is-home"><span class="crest" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101895.png" alt="" width="18" height="18" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span>السد</span></span>
-      <span class="bh is-away"><span>القوة الجوية</span><span class="crest" data-i="ALQ"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101656.png" alt="" width="18" height="18" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="bh is-home"><span class="crest has-img" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101895.png" alt="" width="18" height="18" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span>السد</span></span>
+      <span class="bh is-away"><span>القوة الجوية</span><span class="crest has-img" data-i="ALQ"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101656.png" alt="" width="18" height="18" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </div>
 <div class="bar">
     <span class="bar-v is-home">59</span>
@@ -342,13 +402,13 @@
   <div class="sec-h"><h2 id="lineups-h">التشكيل الرسمي</h2><span class="sec-n">التشكيل الرسمي</span></div>
   <div class="xi-grid">
       <div class="xi-team">
-    <div class="xi-top"><span class="crest" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101895.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="xi-tn">السد</span><span class="chip"><bdi dir="ltr">4-4-2</bdi></span></div>
+    <div class="xi-top"><span class="crest has-img" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101895.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="xi-tn">السد</span><span class="chip"><bdi dir="ltr">4-4-2</bdi></span></div>
     <ol class="xi-list"><li class="xi-r"><span class="xi-n">22</span><span class="xi-nm"><bdi>Meshaal Barsham</bdi></span><span class="xi-p">حارس</span></li><li class="xi-r"><span class="xi-n">6</span><span class="xi-nm"><bdi>Paulo Otavio</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">16</span><span class="xi-nm"><bdi>Boualem Khoukhi</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">21</span><span class="xi-nm"><bdi>Abdessamed Bounacer</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">5</span><span class="xi-nm"><bdi>Tarek Salman</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">30</span><span class="xi-nm"><bdi>Akram Afif</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">14</span><span class="xi-nm"><bdi>Mustafa Mashaal</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">4</span><span class="xi-nm"><bdi>Mohamed Camara</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">23</span><span class="xi-nm"><bdi>Hashim Ali Abdullatif</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">12</span><span class="xi-nm"><bdi>Yusuf Abdurisag</bdi></span><span class="xi-p">هجوم</span></li><li class="xi-r"><span class="xi-n">9</span><span class="xi-nm"><bdi>Roberto Firmino</bdi></span><span class="xi-p">هجوم</span></li></ol>
     <details class="xi-more"><summary>البدلاء (10)</summary><ol class="xi-list is-bench"><li class="xi-r"><span class="xi-n">1</span><span class="xi-nm"><bdi>Saad Al Sheeb</bdi></span></li><li class="xi-r"><span class="xi-n">31</span><span class="xi-nm"><bdi>Yousef Abdullah</bdi></span></li><li class="xi-r"><span class="xi-n">77</span><span class="xi-nm"><bdi>Marcelo Brozović</bdi></span></li><li class="xi-r"><span class="xi-n">3</span><span class="xi-nm"><bdi>Younes El Hannach</bdi></span></li><li class="xi-r"><span class="xi-n">17</span><span class="xi-nm"><bdi>Mohamed Al-Mannai</bdi></span></li><li class="xi-r"><span class="xi-n">25</span><span class="xi-nm"><bdi>Mohammed Muntari</bdi></span></li><li class="xi-r"><span class="xi-n">33</span><span class="xi-nm"><bdi>Cláudio Luiz Rodrigues Parise Leonel</bdi></span></li><li class="xi-r"><span class="xi-n">26</span><span class="xi-nm"><bdi>Alessio Romagnoli</bdi></span></li><li class="xi-r"><span class="xi-n">80</span><span class="xi-nm"><bdi>Agustin Soria</bdi></span></li><li class="xi-r"><span class="xi-n">8</span><span class="xi-nm"><bdi>Guilherme Dos Santos Torres</bdi></span></li></ol></details>
     <p class="xi-coach">المدرب: <bdi>Razvan Lucescu</bdi></p>
   </div>
       <div class="xi-team">
-    <div class="xi-top"><span class="crest" data-i="ALQ"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101656.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="xi-tn">القوة الجوية</span><span class="chip"><bdi dir="ltr">4-4-1-1</bdi></span></div>
+    <div class="xi-top"><span class="crest has-img" data-i="ALQ"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101656.png" alt="" width="22" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="xi-tn">القوة الجوية</span><span class="chip"><bdi dir="ltr">4-4-1-1</bdi></span></div>
     <ol class="xi-list"><li class="xi-r"><span class="xi-n">95</span><span class="xi-nm"><bdi>Mohammed Saleh Mejbel</bdi></span><span class="xi-p">حارس</span></li><li class="xi-r"><span class="xi-n">3</span><span class="xi-nm"><bdi>Muslim Mousa Fayyadh Al Hamadani</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">19</span><span class="xi-nm"><bdi>Achraf Boudrama</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">2</span><span class="xi-nm"><bdi>Ruslan Hanoon Muhaisen Al Daraji</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">13</span><span class="xi-nm"><bdi>Mujtaba Muhsin Ayyal Swayedi</bdi></span><span class="xi-p">دفاع</span></li><li class="xi-r"><span class="xi-n">11</span><span class="xi-nm"><bdi>Murad Mohammed Subeh Al Latif</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">24</span><span class="xi-nm"><bdi>Abbas Fawzi Hasan</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">16</span><span class="xi-nm"><bdi>Moses Orkuma</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">8</span><span class="xi-nm"><bdi>Al Hareth Hatem Abdulwahid Al Saegh</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">10</span><span class="xi-nm"><bdi>Mohammed Jawad</bdi></span><span class="xi-p">وسط</span></li><li class="xi-r"><span class="xi-n">9</span><span class="xi-nm"><bdi>Haithem Jouini</bdi></span><span class="xi-p">هجوم</span></li></ol>
     <details class="xi-more"><summary>البدلاء (12)</summary><ol class="xi-list is-bench"><li class="xi-r"><span class="xi-n">17</span><span class="xi-nm"><bdi>Abbas Adil Neamah Al Chnani</bdi></span></li><li class="xi-r"><span class="xi-n">18</span><span class="xi-nm"><bdi>Ali Akbar Taher</bdi></span></li><li class="xi-r"><span class="xi-n">6</span><span class="xi-nm"><bdi>Mohanad Jeahze</bdi></span></li><li class="xi-r"><span class="xi-n">73</span><span class="xi-nm"><bdi>Ali Saad Jabbar Al Kanaani</bdi></span></li><li class="xi-r"><span class="xi-n">90</span><span class="xi-nm"><bdi>Karrar Ali Hassan</bdi></span></li><li class="xi-r"><span class="xi-n">23</span><span class="xi-nm"><bdi>Tomás Andrade</bdi></span></li><li class="xi-r"><span class="xi-n">22</span><span class="xi-nm"><bdi>Zainulabdeen Nsaif Jasim</bdi></span></li><li class="xi-r"><span class="xi-n">7</span><span class="xi-nm"><bdi>Anthony Okpotu</bdi></span></li><li class="xi-r"><span class="xi-n">29</span><span class="xi-nm"><bdi>Tuisila Kisinda</bdi></span></li><li class="xi-r"><span class="xi-n">77</span><span class="xi-nm"><bdi>Mohammad Sami Saleh</bdi></span></li><li class="xi-r"><span class="xi-n">21</span><span class="xi-nm"><bdi>Ramadan Sadeeq Shaheen</bdi></span></li><li class="xi-r"><span class="xi-n">31</span><span class="xi-nm"><bdi>Mohammad Raheem Ziad Dalfi</bdi></span></li></ol></details>
     <p class="xi-coach">المدرب: <bdi>Rashid Jaber</bdi></p>
@@ -366,34 +426,34 @@
 <h2>مباريات أخرى في نفس اليوم</h2>
 <ul class="matches comp">
 <li class="m is-done" data-mid="1845653" data-state="finished"><a class="m-in" href="../match/1845653.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ABH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/150414.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">أبها</span></span>
+      <span class="side"><span class="crest has-img" data-i="ABH"><img src="https://storage.lsmedia1.com/images/team/medium/enet/150414.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">أبها</span></span>
       <span class="mid"><span class="sc" data-live-score><span>1</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">الخلود</span><span class="crest" data-i="KHO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/al-kholood-2025.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الخلود</span><span class="crest has-img" data-i="KHO"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/al-kholood-2025.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري روشن السعودي</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>ثمانية</span></span></a></li>
 <li class="m is-done" data-mid="1873599" data-state="finished"><a class="m-in" href="../match/1873599.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="PAK"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102141.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">باختاكور</span></span>
+      <span class="side"><span class="crest has-img" data-i="PAK"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102141.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">باختاكور</span></span>
       <span class="mid"><span class="sc" data-live-score><span>3</span><span class="sd">-</span><span>2</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">تراكتور</span><span class="crest" data-i="TRA"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/tractor-fc-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">تراكتور</span><span class="crest has-img" data-i="TRA"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/tractor-fc-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري أبطال آسيا للنخبة</span><span class="dot"></span><span>الجولة 6</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>beIN Sports</span></span></a></li>
 <li class="m is-done" data-mid="1873596" data-state="finished"><a class="m-in" href="../match/1873596.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="ALW"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102111.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الوصل</span></span>
+      <span class="side"><span class="crest has-img" data-i="ALW"><img src="https://storage.lsmedia1.com/images/team/medium/enet/102111.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">الوصل</span></span>
       <span class="mid"><span class="sc" data-live-score><span>4</span><span class="sd">-</span><span>2</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">الاتحاد</span><span class="crest" data-i="ITT"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8577.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الاتحاد</span><span class="crest has-img" data-i="ITT"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8577.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري أبطال آسيا للنخبة</span><span class="dot"></span><span>الجولة 6</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>beIN Sports</span></span></a></li>
 <li class="m is-done" data-mid="1873597" data-state="finished"><a class="m-in" href="../match/1873597.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="QAD"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/al-qadsiah-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">القادسية</span></span>
+      <span class="side"><span class="crest has-img" data-i="QAD"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/al-qadsiah-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">القادسية</span></span>
       <span class="mid"><span class="sc" data-live-score><span>3</span><span class="sd">-</span><span>2</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">الشمال</span><span class="crest" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101904.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">الشمال</span><span class="crest has-img" data-i="ALS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101904.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">دوري أبطال آسيا للنخبة</span><span class="dot"></span><span>الجولة 6</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>beIN Sports</span></span></a></li>
 <li class="m is-done" data-mid="1821070" data-state="finished"><a class="m-in" href="../match/1821070.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="KSK"><img src="https://storage.lsmedia1.com/images/team/medium/enet/4685.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">قاسم باشا</span></span>
+      <span class="side"><span class="crest has-img" data-i="KSK"><img src="https://storage.lsmedia1.com/images/team/medium/enet/4685.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">قاسم باشا</span></span>
       <span class="mid"><span class="sc" data-live-score><span>1</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">غوزتيبي</span><span class="crest" data-i="GOZ"><img src="https://storage.lsmedia1.com/images/team/medium/enet/1925.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">غوزتيبي</span><span class="crest has-img" data-i="GOZ"><img src="https://storage.lsmedia1.com/images/team/medium/enet/1925.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">الدوري التركي</span><span class="dot"></span><span class="bci is-unknown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>غير معلن</span></span></a></li>
 <li class="m is-done" data-mid="1785465" data-state="finished"><a class="m-in" href="../match/1785465.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="VEN"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/venezia.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">فينيسيا</span></span>
+      <span class="side"><span class="crest has-img" data-i="VEN"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/venezia.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">فينيسيا</span></span>
       <span class="mid"><span class="sc" data-live-score><span>2</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">ساسولو</span><span class="crest" data-i="SAS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/7943.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">ساسولو</span><span class="crest has-img" data-i="SAS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/7943.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span class="cmpn">الدوري الإيطالي</span><span class="dot"></span><span>الجولة 14</span><span class="dot"></span><span class="bci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>STARZPLAY</span></span></a></li>
 </ul>
 

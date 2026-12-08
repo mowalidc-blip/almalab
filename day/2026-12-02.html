@@ -1,8 +1,74 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-built-date="2026-12-09" data-page="home">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!--pwa:head-->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b6b45">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="الملعب">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon-180.png">
+<!--/pwa:head-->
+<script>
+(function(){
+  var built = document.documentElement.getAttribute('data-built-date');
+  var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
+  if (!built || built === today) return;
+  document.addEventListener('DOMContentLoaded', function(){
+    var chips = document.querySelectorAll('.dchip[data-date]');
+    var target = null, prev = null;
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].getAttribute('data-date') === today) target = chips[i];
+      if (chips[i].className.indexOf('is-today') >= 0) prev = chips[i];
+    }
+    if (prev && prev !== target) {
+      prev.className = prev.className.replace(/s*is-today/, '');
+      prev.removeAttribute('aria-current');
+      var pw = prev.querySelector('.w');
+      if (pw && prev.getAttribute('data-wd')) pw.textContent = prev.getAttribute('data-wd');
+    }
+    if (target && target.className.indexOf('is-today') < 0) {
+      target.className += ' is-today';
+      target.setAttribute('aria-current', 'date');
+      var tw = target.querySelector('.w');
+      if (tw) tw.textContent = 'اليوم';
+    }
+    var h1 = document.querySelector('h1');
+    if (h1 && h1.textContent.indexOf('مباريات اليوم') === 0) {
+      h1.textContent = h1.textContent.replace('مباريات اليوم', 'مباريات');
+    }
+    if (document.title.indexOf('مباريات اليوم') === 0) {
+      document.title = document.title.replace('مباريات اليوم', 'مباريات');
+    }
+    var live = document.querySelector('[data-state="live"]');
+    if (target) {
+      var nav = document.getElementById('dates');
+      var strip = nav ? nav.parentNode.parentNode : null;
+      if (strip && strip.className.indexOf('dates') >= 0 && !document.getElementById('today-banner')) {
+        var dt = new Date(today + 'T12:00:00Z');
+        var wd = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { weekday: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var md = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { day: 'numeric', month: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var a = document.createElement('a');
+        a.id = 'today-banner';
+        a.className = 'today-banner';
+        a.href = target.getAttribute('href');
+        a.textContent = 'النهاردة ' + wd + '، ' + md + ' — شوف مباريات النهاردة';
+        strip.parentNode.insertBefore(a, strip);
+      }
+    }
+    if (live) return;
+    if (document.documentElement.getAttribute('data-page') === 'home' && target) {
+      try {
+        if (sessionStorage.getItem('today-redirect') === today) return;
+        sessionStorage.setItem('today-redirect', today);
+      } catch (e) {}
+      location.replace(target.getAttribute('href'));
+    }
+  });
+})();
+</script>
 <title>مباريات 2 ديسمبر 2026 والقنوات الناقلة | الملعب</title>
 <meta name="description" content="مواعيد ونتائج مباريات 2 ديسمبر 2026 بتوقيت القاهرة، حسب البطولة، مع القناة الناقلة لكل مباراة.">
 <link rel="canonical" href="https://almalab.vercel.app/day/2026-12-02.html">
@@ -22,6 +88,11 @@
 <link rel="preload" href="../assets/fonts/plex-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/plex-latin-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
+<!--pwa:scripts-->
+<link rel="stylesheet" href="/assets/pwa.css">
+<script src="/assets/pwa-config.js" defer></script>
+<script src="/assets/pwa.js" defer></script>
+<!--/pwa:scripts-->
 </head>
 <body>
 <a class="skip" href="#main">تخطي إلى المحتوى</a>
@@ -36,12 +107,15 @@
       <a href="../results.html">النتائج</a>
       <a href="../competitions.html">البطولات</a>
     </nav>
+<!--pwa:bell-->
+<button type="button" class="pwa-bell" data-pwa-install hidden aria-label="ثبّت التطبيق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M8 10l4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><span>ثبّت</span></button>
+<!--/pwa:bell-->
   </div>
 </header>
 <main id="main">
 <div class="dates">
   <div class="wrap">
-    <nav class="dates-in" id="dates" aria-label="اختيار اليوم"><a class="dchip" href="../day/2026-12-01.html" aria-label="الثلاثاء، 1 ديسمبر 2026"><span class="w">الثلاثاء</span><span class="n">1</span></a><a class="dchip" href="../day/2026-12-02.html" aria-current="date" aria-label="الأربعاء، 2 ديسمبر 2026"><span class="w">الأربعاء</span><span class="n">2</span></a><a class="dchip" href="../day/2026-12-03.html" aria-label="الخميس، 3 ديسمبر 2026"><span class="w">الخميس</span><span class="n">3</span></a><a class="dchip" href="../day/2026-12-04.html" aria-label="الجمعة، 4 ديسمبر 2026"><span class="w">الجمعة</span><span class="n">4</span></a><a class="dchip" href="../day/2026-12-05.html" aria-label="السبت، 5 ديسمبر 2026"><span class="w">السبت</span><span class="n">5</span></a><a class="dchip" href="../day/2026-12-06.html" aria-label="الأحد، 6 ديسمبر 2026"><span class="w">الأحد</span><span class="n">6</span></a><a class="dchip" href="../day/2026-12-07.html" aria-label="الاثنين، 7 ديسمبر 2026"><span class="w">الاثنين</span><span class="n">7</span></a><a class="dchip is-today" href="../index.html" aria-label="الثلاثاء، 8 ديسمبر 2026"><span class="w">اليوم</span><span class="n">8</span></a><a class="dchip" href="../day/2026-12-09.html" aria-label="الأربعاء، 9 ديسمبر 2026"><span class="w">الأربعاء</span><span class="n">9</span></a><a class="dchip" href="../day/2026-12-10.html" aria-label="الخميس، 10 ديسمبر 2026"><span class="w">الخميس</span><span class="n">10</span></a><a class="dchip" href="../day/2026-12-11.html" aria-label="الجمعة، 11 ديسمبر 2026"><span class="w">الجمعة</span><span class="n">11</span></a><a class="dchip" href="../day/2026-12-12.html" aria-label="السبت، 12 ديسمبر 2026"><span class="w">السبت</span><span class="n">12</span></a><a class="dchip" href="../day/2026-12-13.html" aria-label="الأحد، 13 ديسمبر 2026"><span class="w">الأحد</span><span class="n">13</span></a><a class="dchip" href="../day/2026-12-14.html" aria-label="الاثنين، 14 ديسمبر 2026"><span class="w">الاثنين</span><span class="n">14</span></a><a class="dchip" href="../day/2026-12-15.html" aria-label="الثلاثاء، 15 ديسمبر 2026"><span class="w">الثلاثاء</span><span class="n">15</span></a><a class="dchip" href="../day/2026-12-16.html" aria-label="الأربعاء، 16 ديسمبر 2026"><span class="w">الأربعاء</span><span class="n">16</span></a><a class="dchip" href="../day/2026-12-17.html" aria-label="الخميس، 17 ديسمبر 2026"><span class="w">الخميس</span><span class="n">17</span></a><a class="dchip" href="../day/2026-12-18.html" aria-label="الجمعة، 18 ديسمبر 2026"><span class="w">الجمعة</span><span class="n">18</span></a><a class="dchip" href="../day/2026-12-19.html" aria-label="السبت، 19 ديسمبر 2026"><span class="w">السبت</span><span class="n">19</span></a><a class="dchip" href="../day/2026-12-20.html" aria-label="الأحد، 20 ديسمبر 2026"><span class="w">الأحد</span><span class="n">20</span></a><a class="dchip" href="../day/2026-12-21.html" aria-label="الاثنين، 21 ديسمبر 2026"><span class="w">الاثنين</span><span class="n">21</span></a><a class="dchip" href="../day/2026-12-22.html" aria-label="الثلاثاء، 22 ديسمبر 2026"><span class="w">الثلاثاء</span><span class="n">22</span></a></nav>
+    <nav class="dates-in" id="dates" aria-label="اختيار اليوم"><a class="dchip" href="../day/2026-12-01.html" aria-label="الثلاثاء، 1 ديسمبر 2026" data-date="2026-12-01" data-wd="الثلاثاء"><span class="w">الثلاثاء</span><span class="n">1</span></a><a class="dchip" href="../day/2026-12-02.html" aria-current="date" aria-label="الأربعاء، 2 ديسمبر 2026" data-date="2026-12-02" data-wd="الأربعاء"><span class="w">الأربعاء</span><span class="n">2</span></a><a class="dchip" href="../day/2026-12-03.html" aria-label="الخميس، 3 ديسمبر 2026" data-date="2026-12-03" data-wd="الخميس"><span class="w">الخميس</span><span class="n">3</span></a><a class="dchip" href="../day/2026-12-04.html" aria-label="الجمعة، 4 ديسمبر 2026" data-date="2026-12-04" data-wd="الجمعة"><span class="w">الجمعة</span><span class="n">4</span></a><a class="dchip" href="../day/2026-12-05.html" aria-label="السبت، 5 ديسمبر 2026" data-date="2026-12-05" data-wd="السبت"><span class="w">السبت</span><span class="n">5</span></a><a class="dchip" href="../day/2026-12-06.html" aria-label="الأحد، 6 ديسمبر 2026" data-date="2026-12-06" data-wd="الأحد"><span class="w">الأحد</span><span class="n">6</span></a><a class="dchip" href="../day/2026-12-07.html" aria-label="الاثنين، 7 ديسمبر 2026" data-date="2026-12-07" data-wd="الاثنين"><span class="w">الاثنين</span><span class="n">7</span></a><a class="dchip" href="../day/2026-12-08.html" aria-label="الثلاثاء، 8 ديسمبر 2026" data-date="2026-12-08" data-wd="الثلاثاء"><span class="w">الثلاثاء</span><span class="n">8</span></a><a class="dchip is-today" href="../index.html" aria-label="الأربعاء، 9 ديسمبر 2026" data-date="2026-12-09" data-wd="الأربعاء"><span class="w">اليوم</span><span class="n">9</span></a><a class="dchip" href="../day/2026-12-10.html" aria-label="الخميس، 10 ديسمبر 2026" data-date="2026-12-10" data-wd="الخميس"><span class="w">الخميس</span><span class="n">10</span></a><a class="dchip" href="../day/2026-12-11.html" aria-label="الجمعة، 11 ديسمبر 2026" data-date="2026-12-11" data-wd="الجمعة"><span class="w">الجمعة</span><span class="n">11</span></a><a class="dchip" href="../day/2026-12-12.html" aria-label="السبت، 12 ديسمبر 2026" data-date="2026-12-12" data-wd="السبت"><span class="w">السبت</span><span class="n">12</span></a><a class="dchip" href="../day/2026-12-13.html" aria-label="الأحد، 13 ديسمبر 2026" data-date="2026-12-13" data-wd="الأحد"><span class="w">الأحد</span><span class="n">13</span></a><a class="dchip" href="../day/2026-12-14.html" aria-label="الاثنين، 14 ديسمبر 2026" data-date="2026-12-14" data-wd="الاثنين"><span class="w">الاثنين</span><span class="n">14</span></a><a class="dchip" href="../day/2026-12-15.html" aria-label="الثلاثاء، 15 ديسمبر 2026" data-date="2026-12-15" data-wd="الثلاثاء"><span class="w">الثلاثاء</span><span class="n">15</span></a><a class="dchip" href="../day/2026-12-16.html" aria-label="الأربعاء، 16 ديسمبر 2026" data-date="2026-12-16" data-wd="الأربعاء"><span class="w">الأربعاء</span><span class="n">16</span></a><a class="dchip" href="../day/2026-12-17.html" aria-label="الخميس، 17 ديسمبر 2026" data-date="2026-12-17" data-wd="الخميس"><span class="w">الخميس</span><span class="n">17</span></a><a class="dchip" href="../day/2026-12-18.html" aria-label="الجمعة، 18 ديسمبر 2026" data-date="2026-12-18" data-wd="الجمعة"><span class="w">الجمعة</span><span class="n">18</span></a><a class="dchip" href="../day/2026-12-19.html" aria-label="السبت، 19 ديسمبر 2026" data-date="2026-12-19" data-wd="السبت"><span class="w">السبت</span><span class="n">19</span></a><a class="dchip" href="../day/2026-12-20.html" aria-label="الأحد، 20 ديسمبر 2026" data-date="2026-12-20" data-wd="الأحد"><span class="w">الأحد</span><span class="n">20</span></a><a class="dchip" href="../day/2026-12-21.html" aria-label="الاثنين، 21 ديسمبر 2026" data-date="2026-12-21" data-wd="الاثنين"><span class="w">الاثنين</span><span class="n">21</span></a><a class="dchip" href="../day/2026-12-22.html" aria-label="الثلاثاء، 22 ديسمبر 2026" data-date="2026-12-22" data-wd="الثلاثاء"><span class="w">الثلاثاء</span><span class="n">22</span></a></nav>
   </div>
 </div><div class="wrap">
 <h1>مباريات الأربعاء، 2 ديسمبر 2026</h1>
@@ -50,51 +124,51 @@
 <section class="comp">
   <div class="comp-h">
     <a class="comp-id" href="../competition/premier-league.html">
-      <span class="mark-chip"><img src="https://storage.lsmedia1.com/images/competition/medium/premier-league-2024.png" alt="" width="20" height="20" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>
+      <span class="mark-chip"><img src="https://almalab.vercel.app/assets/badges/premier-league.png" alt="" width="20" height="20" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>
       <span class="comp-t"><span class="comp-n">الدوري الإنجليزي الممتاز</span><span class="comp-c">إنجلترا · 8 مباريات</span></span>
     </a>
     <span class="bc-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7.5" width="19" height="13" rx="2.5"/><path d="M8 3.5l4 4 4-4"/></svg>beIN Sports</span>
   </div>
   <ul class="matches">
 <li class="m is-done" data-mid="1793663" data-state="finished"><a class="m-in" href="../match/1793663.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="MCI"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8456.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">مانشستر سيتي</span></span>
+      <span class="side"><span class="crest has-img" data-i="MCI"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8456.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">مانشستر سيتي</span></span>
       <span class="mid"><span class="sc" data-live-score><span>2</span><span class="sd">-</span><span>0</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">ليدز يونايتد</span><span class="crest" data-i="LEE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8463.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">ليدز يونايتد</span><span class="crest has-img" data-i="LEE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8463.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span></a></li>
 <li class="m is-done" data-mid="1793664" data-state="finished"><a class="m-in" href="../match/1793664.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="CHE"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/chelsea.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">تشيلسي</span></span>
+      <span class="side"><span class="crest has-img" data-i="CHE"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/chelsea.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">تشيلسي</span></span>
       <span class="mid"><span class="sc" data-live-score><span>2</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">كريستال بالاس</span><span class="crest" data-i="CRY"><img src="https://storage.lsmedia1.com/images/team/medium/enet/9826.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">كريستال بالاس</span><span class="crest has-img" data-i="CRY"><img src="https://storage.lsmedia1.com/images/team/medium/enet/9826.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 13</span></span></a></li>
 <li class="m is-done" data-mid="1793665" data-state="finished"><a class="m-in" href="../match/1793665.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="HUL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8667.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">هال سيتي</span></span>
+      <span class="side"><span class="crest has-img" data-i="HUL"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8667.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">هال سيتي</span></span>
       <span class="mid"><span class="sc" data-live-score><span>1</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">نوتنغهام فورست</span><span class="crest" data-i="FOR"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10203.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">نوتنغهام فورست</span><span class="crest has-img" data-i="FOR"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10203.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 13</span></span></a></li>
 <li class="m is-done" data-mid="1793666" data-state="finished"><a class="m-in" href="../match/1793666.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="LIV"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/liverpool-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">ليفربول</span></span>
+      <span class="side"><span class="crest has-img" data-i="LIV"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/liverpool-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">ليفربول</span></span>
       <span class="mid"><span class="sc" data-live-score><span>2</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">سندرلاند</span><span class="crest" data-i="SUN"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8472.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">سندرلاند</span><span class="crest has-img" data-i="SUN"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8472.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 13</span></span></a></li>
 <li class="m is-done" data-mid="1793659" data-state="finished"><a class="m-in" href="../match/1793659.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="BOU"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8678.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">بورنموث</span></span>
+      <span class="side"><span class="crest has-img" data-i="BOU"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8678.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">بورنموث</span></span>
       <span class="mid"><span class="sc" data-live-score><span>0</span><span class="sd">-</span><span>0</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">برايتون</span><span class="crest" data-i="BHA"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10204.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">برايتون</span><span class="crest has-img" data-i="BHA"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10204.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 13</span></span></a></li>
 <li class="m is-done" data-mid="1793660" data-state="finished"><a class="m-in" href="../match/1793660.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="BRE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/9937.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">برينتفورد</span></span>
+      <span class="side"><span class="crest has-img" data-i="BRE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/9937.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">برينتفورد</span></span>
       <span class="mid"><span class="sc" data-live-score><span>1</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">أرسنال</span><span class="crest" data-i="ARS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/9825.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">أرسنال</span><span class="crest has-img" data-i="ARS"><img src="https://storage.lsmedia1.com/images/team/medium/enet/9825.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 13</span></span></a></li>
 <li class="m is-done" data-mid="1793662" data-state="finished"><a class="m-in" href="../match/1793662.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="AVL"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/aston-villa-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">أستون فيلا</span></span>
+      <span class="side"><span class="crest has-img" data-i="AVL"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/aston-villa-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">أستون فيلا</span></span>
       <span class="mid"><span class="sc" data-live-score><span>2</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">إيفرتون</span><span class="crest" data-i="EVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8668.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">إيفرتون</span><span class="crest has-img" data-i="EVE"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8668.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 13</span></span></a></li>
 <li class="m is-done" data-mid="1793667" data-state="finished"><a class="m-in" href="../match/1793667.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="NEW"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/newcastle-united-2026.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">نيوكاسل يونايتد</span></span>
+      <span class="side"><span class="crest has-img" data-i="NEW"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/newcastle-united-2026.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">نيوكاسل يونايتد</span></span>
       <span class="mid"><span class="sc" data-live-score><span>2</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">مانشستر يونايتد</span><span class="crest" data-i="MUN"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10260.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">مانشستر يونايتد</span><span class="crest has-img" data-i="MUN"><img src="https://storage.lsmedia1.com/images/team/medium/enet/10260.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 13</span></span></a></li>
   </ul>
 </section>
@@ -109,14 +183,14 @@
   </div>
   <ul class="matches">
 <li class="m is-done" data-mid="1810867" data-state="finished"><a class="m-in" href="../match/1810867.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="SOC"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8560.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">ريال سوسييداد</span></span>
+      <span class="side"><span class="crest has-img" data-i="SOC"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8560.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">ريال سوسييداد</span></span>
       <span class="mid"><span class="sc" data-live-score><span>0</span><span class="sd">-</span><span>4</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">ريال مدريد</span><span class="crest" data-i="MAD"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8633.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">ريال مدريد</span><span class="crest has-img" data-i="MAD"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8633.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span></a></li>
 <li class="m is-done" data-mid="1810862" data-state="finished"><a class="m-in" href="../match/1810862.html"><span class="m-top">
-      <span class="side"><span class="crest" data-i="FCB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8634.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">برشلونة</span></span>
+      <span class="side"><span class="crest has-img" data-i="FCB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/8634.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span><span class="tn">برشلونة</span></span>
       <span class="mid"><span class="sc" data-live-score><span>2</span><span class="sd">-</span><span>1</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">أتلتيكو مدريد</span><span class="crest" data-i="ATM"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/atletico-madrid-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">أتلتيكو مدريد</span><span class="crest has-img" data-i="ATM"><img src="https://storage.lsmedia1.com/images/team/medium/teambadge/atletico-madrid-2024.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 23</span></span></a></li>
   </ul>
 </section>
@@ -132,7 +206,7 @@
 <li class="m is-done" data-mid="1919972" data-state="finished"><a class="m-in" href="../match/1919972.html"><span class="m-top">
       <span class="side"><span class="crest" data-i="DOQ"></span><span class="tn">دوقرة</span></span>
       <span class="mid"><span class="sc" data-live-score><span>3</span><span class="sd">-</span><span>0</span></span><span class="st" data-live-state>انتهت</span></span>
-      <span class="side away"><span class="tn">البقعة</span><span class="crest" data-i="ALB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101692.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
+      <span class="side away"><span class="tn">البقعة</span><span class="crest has-img" data-i="ALB"><img src="https://storage.lsmedia1.com/images/team/medium/enet/101692.png" alt="" width="24" height="24" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span></span>
     </span><span class="m-meta"><span>الجولة 10</span></span></a></li>
   </ul>
 </section>

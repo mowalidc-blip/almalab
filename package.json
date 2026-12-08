@@ -6,6 +6,8 @@
   "scripts": {
     "data": "node tools/fetch-data.mjs",
     "pages": "node tools/build-pages.mjs",
+    "pwa": "node tools/pwa-build.mjs",
+    "build": "node tools/build-pages.mjs && node tools/pwa-build.mjs",
     "dev": "node tools/dev-server.mjs"
   }
 }

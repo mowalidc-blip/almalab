@@ -1,0 +1,9 @@
+{
+  "siteUrl": "https://almalab.vercel.app",
+  "workerUrl": "",
+  "vapidPublicKey": "",
+  "notifications": false,
+  "brand": "الملعب",
+  "timezone": "Africa/Cairo",
+  "note": "notifications=false: الموقع بيتنشر كتطبيق قابل للتثبيت بس (مانيفست + service worker + أيقونات + زر تثبيت)، من غير جرس إشعارات ولا صفحة إشعارات. لما الـ Worker يتنشر: حط workerUrl و vapidPublicKey وحوّل notifications لـ true وشغّل node tools/pwa-build.mjs"
+}
