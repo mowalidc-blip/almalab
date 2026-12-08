@@ -130,7 +130,7 @@ async function getDetail(path) {
     try {
       const res = await fetch(url, {
         headers: { 'User-Agent': UA, Accept: 'application/json' },
-        signal: AbortSignal.timeout(20000)
+        signal: AbortSignal.timeout(15000)
       });
       if (res.status === 404) return null;
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -324,11 +324,11 @@ export async function fetchDay(dateUtc) {
   const ymd = dateUtc.replace(/-/g, '');
   const url = meta.url_template.replace('{yyyymmdd}', ymd);
   let lastErr;
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < 2; attempt++) {
     try {
       const res = await fetch(url, {
         headers: { 'User-Agent': UA, Accept: 'application/json' },
-        signal: AbortSignal.timeout(25000)
+        signal: AbortSignal.timeout(18000)
       });
       if (!res.ok) throw new Error(`HTTP ${res.status} for ${dateUtc}`);
       const json = await res.json();

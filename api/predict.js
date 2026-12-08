@@ -27,7 +27,8 @@ function upstash(url, token) {
     const res = await fetch(url, {
       method: 'POST',
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify(cmd)
+      body: JSON.stringify(cmd),
+      signal: AbortSignal.timeout(5000)
     });
     if (!res.ok) throw new Error(`upstash ${res.status}`);
     const json = await res.json();

@@ -79,6 +79,14 @@ const to = addDays(todayCairo, daysAhead);
 const utcDays = [];
 for (let d = addDays(from, -1); d <= addDays(to, 1); d = addDays(d, 1)) utcDays.push(d);
 
+// حارس وقت: لو المزود علّق، منقعدش نستنى ساعات. بعد ١٢ دقيقة بنطلع بفشل واضح.
+let stageLabel = 'البداية';
+const MAX_MINUTES = Number(arg('max-minutes', 12));
+const watchdog = setTimeout(() => {
+  console.error(`✗ توقف: التحديث عدّى ${MAX_MINUTES} دقيقة وهو واقف عند: ${stageLabel}`);
+  process.exit(1);
+}, MAX_MINUTES * 60 * 1000);
+
 const seen = new Set();
 const matches = [];
 const compMarks = {};
@@ -87,15 +95,26 @@ let requests = 0;
 let failures = [];
 const untranslated = new Set();
 
+let dayFailsInRow = 0;
 for (const day of utcDays) {
   let stages;
+  stageLabel = `جلب يوم ${day}`;
   try {
     stages = await provider.fetchDay(day);
     requests++;
   } catch (err) {
     failures.push(`${day}: ${err.message}`);
+    dayFailsInRow++;
+    console.error(`  ! ${day}: ${err.message}`);
+    // المزود مش بيرد خالص؟ بنطلع بسرعة بفشل واضح بدل ما نلف على ٢٠ يوم
+    if (dayFailsInRow >= 3) {
+      console.error(`✗ توقف: ٣ أيام ورا بعض فشلت — آخر خطأ: ${err.message}`);
+      process.exit(1);
+    }
     continue;
   }
+  dayFailsInRow = 0;
+  console.log(`  ${day}: ${stages.length} مرحلة`);
   for (const stage of stages) {
     const comp = stageToComp.get(String(stage.Sid));
     if (!comp) continue;
@@ -182,8 +201,10 @@ if (!detailsOff) {
 
 let detailOk = 0;
 let detailFail = 0;
+let detailFailsInRow = 0;
 for (const m of detailWanted) {
   let detail = null;
+  stageLabel = `تفاصيل المباراة ${m.id}`;
   try {
     detail = await provider.fetchMatchDetail(m.id, { gapMs: detailGap });
   } catch (err) {
@@ -192,8 +213,16 @@ for (const m of detailWanted) {
   const useful = detail && (detail.lineups || detail.incidents || detail.statistics || detail.info || detail.previous_lineups);
   if (!useful) {
     detailFail++;
+    detailFailsInRow++;
+    // ٨ نداءات ورا بعض من غير نتيجة = المزود واقع. منكملش لآخر الليل.
+    if (detailFailsInRow >= 8) {
+      failures.push('تفاصيل المباريات: ٨ نداءات ورا بعض من غير نتيجة — وقفنا');
+      console.error('✗ وقفنا جلب التفاصيل: ٨ نداءات ورا بعض من غير نتيجة');
+      break;
+    }
     continue;
   }
+  detailFailsInRow = 0;
   // لو الملف موجود ومباراة لم تنته، ندمج: لا نمحي تفاصيل قديمة بنداء ناقص
   if (detailExists(m.id) && m.state !== 'finished') {
     try {
@@ -254,4 +283,13 @@ console.log(`details:  ${detailOk} fetched (${detailFail} failed), ${out.stats.d
 console.log('per competition:');
 for (const c of comps) console.log(`  ${String(perComp[c.slug] || 0).padStart(3)}  ${c.name_ar}`);
 if (untranslated.size) console.log(`teams without Arabic name: ${untranslated.size} → ${[...untranslated].slice(0, 12).join(', ')}${untranslated.size > 12 ? ' …' : ''}`);
+clearTimeout(watchdog);
 console.log(`wrote ${path.relative(ROOT, outPath)}`);
+if (!matches.length) {
+  console.error('✗ فشل: مفيش ولا مباراة في النافذة — البيانات مش صالحة');
+  process.exit(1);
+}
+if (failures.length) {
+  console.error(`✗ خلص بمشاكل: ${failures.length} — الملف اتكتب، بس راجع اللوج`);
+  process.exit(1);
+}
