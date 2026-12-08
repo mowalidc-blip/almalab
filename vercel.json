@@ -1,0 +1,4 @@
+{
+  "buildCommand": "sh -c 'unzip -oq *.zip -d .' && node tools/build-pages.mjs",
+  "outputDirectory": "."
+}
