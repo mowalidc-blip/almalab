@@ -179,14 +179,72 @@ function footer(rel) {
 </footer>`;
 }
 
-function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, scripts = ['live.js'] }) {
+function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, builtDate = homeDate, scripts = ['live.js'] }) {
   const canonical = BASE + urlPath;
   const image = og && og.image ? og.image : null;
   return `<!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-built-date="${builtDate}" data-page="${nav}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){
+  var built = document.documentElement.getAttribute('data-built-date');
+  var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date());
+  if (!built || built === today) return;
+  document.addEventListener('DOMContentLoaded', function(){
+    var chips = document.querySelectorAll('.dchip[data-date]');
+    var target = null, prev = null;
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].getAttribute('data-date') === today) target = chips[i];
+      if (chips[i].className.indexOf('is-today') >= 0) prev = chips[i];
+    }
+    if (prev && prev !== target) {
+      prev.className = prev.className.replace(/\s*is-today/, '');
+      prev.removeAttribute('aria-current');
+      var pw = prev.querySelector('.w');
+      if (pw && prev.getAttribute('data-wd')) pw.textContent = prev.getAttribute('data-wd');
+    }
+    if (target && target.className.indexOf('is-today') < 0) {
+      target.className += ' is-today';
+      target.setAttribute('aria-current', 'date');
+      var tw = target.querySelector('.w');
+      if (tw) tw.textContent = '\u0627\u0644\u064a\u0648\u0645';
+    }
+    var h1 = document.querySelector('h1');
+    if (h1 && h1.textContent.indexOf('\u0645\u0628\u0627\u0631\u064a\u0627\u062a \u0627\u0644\u064a\u0648\u0645') === 0) {
+      h1.textContent = h1.textContent.replace('\u0645\u0628\u0627\u0631\u064a\u0627\u062a \u0627\u0644\u064a\u0648\u0645', '\u0645\u0628\u0627\u0631\u064a\u0627\u062a');
+    }
+    if (document.title.indexOf('\u0645\u0628\u0627\u0631\u064a\u0627\u062a \u0627\u0644\u064a\u0648\u0645') === 0) {
+      document.title = document.title.replace('\u0645\u0628\u0627\u0631\u064a\u0627\u062a \u0627\u0644\u064a\u0648\u0645', '\u0645\u0628\u0627\u0631\u064a\u0627\u062a');
+    }
+    var live = document.querySelector('[data-state="live"]');
+    if (target) {
+      var nav = document.getElementById('dates');
+      var strip = nav ? nav.parentNode.parentNode : null;
+      if (strip && strip.className.indexOf('dates') >= 0 && !document.getElementById('today-banner')) {
+        var dt = new Date(today + 'T12:00:00Z');
+        var wd = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { weekday: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var md = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { day: 'numeric', month: 'long', timeZone: 'Africa/Cairo' }).format(dt);
+        var a = document.createElement('a');
+        a.id = 'today-banner';
+        a.className = 'today-banner';
+        a.href = target.getAttribute('href');
+        a.textContent = '\u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0629 ' + wd + '\u060c ' + md + ' \u2014 \u0634\u0648\u0641 \u0645\u0628\u0627\u0631\u064a\u0627\u062a \u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0629';
+        strip.parentNode.insertBefore(a, strip);
+      }
+    }
+    if (live) return;
+    if (document.documentElement.getAttribute('data-page') === 'home' && target) {
+      try {
+        if (sessionStorage.getItem('today-redirect') === today) return;
+        sessionStorage.setItem('today-redirect', today);
+      } catch (e) {}
+      location.replace(target.getAttribute('href'));
+    }
+  });
+})();
+</script>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${canonical}">
@@ -270,7 +328,7 @@ function dateStrip(current, rel) {
     const isToday = d === todayCairo;
     const href = d === homeDate ? `${rel}index.html` : `${rel}day/${d}.html`;
     chips.push(
-      `<a class="dchip${isToday ? ' is-today' : ''}" href="${href}"${isCurrent ? ' aria-current="date"' : ''} aria-label="${esc(fullDate(d))}">` +
+      `<a class="dchip${isToday ? ' is-today' : ''}" href="${href}"${isCurrent ? ' aria-current="date"' : ''} aria-label="${esc(fullDate(d))}" data-date="${d}" data-wd="${esc(weekdayOf(d))}">` +
       `<span class="w">${isToday ? 'اليوم' : esc(weekdayOf(d))}</span><span class="n">${esc(dayNumOf(d))}</span></a>`
     );
   }
@@ -696,7 +754,7 @@ for (const m of matches.filter(hasPage)) {
   const finalResult = done && m.score
     ? (m.score.home > m.score.away ? 'H' : m.score.home < m.score.away ? 'A' : 'D')
     : '';
-  const predict = PREDICT_ON ? `<section class="sec sec-pred" id="predict" aria-labelledby="predict-h"
+  const predict = PREDICT_ON && !live && !done ? `<section class="sec sec-pred" id="predict" aria-labelledby="predict-h"
   data-match="${esc(m.id)}" data-kickoff="${esc(m.kickoff_utc)}" data-result="${finalResult}"
   data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-state="${esc(m.state)}" data-brand="${esc(BRAND)}">
   <div class="sec-h"><h2 id="predict-h">توقّع النتيجة</h2><span class="sec-n" data-pred-count></span></div>
@@ -848,8 +906,7 @@ const statics = [
     h1: 'عن الموقع',
     body: `<p>${esc(BRAND)} موقع عربي لمتابعة مواعيد مباريات كرة القدم والقنوات الناقلة والنتائج، مع تركيز على ما يتابعه الجمهور في مصر: الدوري المصري الممتاز، البطولات الأوروبية الكبرى، والدوري السعودي، والبطولات الأفريقية والآسيوية.</p>
 <h2>من أين تأتي البيانات</h2>
-<p>المواعيد والنتائج بتتحدّث تلقائيًا في ملف بيانات جوّه الموقع، والصفحات بتتبني من الملف ده. الصفحات مش بتتصل بأي خدمة خارجية وقت الفتح، وده اللي بيخلّيها سريعة.</p>
-<p>كل المواعيد معروضة ${esc(TZ_LABEL)}، والنتائج تُحدَّث مع كل تحديث للبيانات. شعارات الأندية تُحمَّل من نفس مزود البيانات، وإن لم يتوفر شعار فريق يظهر بديل بالحروف الأولى لاسمه.</p>
+<p>كل المواعيد معروضة ${esc(TZ_LABEL)}.</p>
 <h2>القنوات الناقلة</h2>
 <p>القناة الناقلة تُحدَّد يدويًا لكل بطولة بناءً على حقوق البث المعلنة في مصر والشرق الأوسط، لا لكل مباراة على حدة. عندما لا نتأكد من القناة نكتب «غير معلن» بدلًا من التخمين.</p>
 <h2>ما لا نفعله</h2>
@@ -955,7 +1012,7 @@ ${form}
 </div>
 <div class="prose">
   <h2>تصحيح موعد أو قناة</h2>
-  <p>إذا لاحظت موعدًا أو قناة ناقلة غير صحيحة، أرسل لنا اسم المباراة واليوم، وسنراجعها. المواعيد تُحدَّث تلقائيًا من مزود البيانات، والقنوات تُراجع يدويًا مع بداية كل موسم أو عند تغيّر حقوق البث.</p>
+  <p>إذا لاحظت موعدًا أو قناة ناقلة غير صحيحة، أرسل لنا اسم المباراة واليوم، وسنراجعها. القنوات تُراجع يدويًا مع بداية كل موسم أو عند تغيّر حقوق البث.</p>
   <h2>عن الإعلانات</h2>
   <p>لا نستقبل طلبات إعلانية مباشرة في هذه المرحلة.</p>
 </div>
