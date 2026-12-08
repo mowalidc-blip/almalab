@@ -960,6 +960,8 @@ table.split tr:first-child td, table.split tr:first-child th { border-top: 0; }
   flex-direction: column;
   align-items: center;
   gap: 6px;
+  width: fit-content;
+  padding: 10px;
   margin: 28px auto 8px;
   max-width: 100%;
 }
