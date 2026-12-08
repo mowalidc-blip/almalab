@@ -708,7 +708,7 @@ for (const m of matches.filter(hasPage)) {
     : `${m.home.name} ضد ${m.away.name} — ${c.name_ar}\n${fullDate(m.date)} الساعة ${m.time_cairo} ${TZ_LABEL}\n${BASE}/match/${m.id}.html`;
   const shareHref = `https://wa.me/?text=${encodeURIComponent(shareMsg)}`;
 
-  const hero = `<div class="hero">
+  const hero = `<div class="hero" data-mid="${esc(String(m.id))}" data-state="${esc(m.state)}" data-home="${esc(m.home.name)}" data-away="${esc(m.away.name)}" data-brand="${esc(BRAND)}">
   <div class="hero-top">
     <a class="comp-id" href="../competition/${c.slug}.html">${markChip(c.slug)}<span>${esc(c.name_ar)}${m.round ? ` · الجولة ${esc(m.round)}` : ''}</span></a>
     <span class="bc-chip${m.broadcaster_ar ? '' : ' is-unknown'}">${ICON.tv}${esc(bcText(m))}</span>
