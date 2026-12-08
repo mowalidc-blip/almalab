@@ -16,10 +16,10 @@
   const MAX_IDS = 20;
 
   // صفحة المباراة: نتيجة ودقيقة في الهيرو + ملاحظة آخر تحديث
-  const hero = document.querySelector('.sec-pred[data-match]');
+  const hero = document.querySelector('.hero[data-mid]');
   const heroTarget = hero && hero.dataset.state === 'live'
     ? {
-        id: hero.dataset.match,
+        id: hero.dataset.mid,
         scoreEl: document.querySelector('[data-live="score"]'),
         minEl: document.querySelector('[data-live="minute"]'),
         note: document.querySelector('[data-live-note]')
@@ -118,6 +118,18 @@
   const applyHero = (m) => {
     if (factsEl) factsEl.innerHTML = factsHtml(m);
     if (proseEl) proseEl.textContent = proseText(m);
+    if (m.state === 'finished') {
+      // المباراة خلصت: نشيل وعد التحديث اللحظي ونقلب الشارة لـ"انتهت"
+      const note = document.querySelector('[data-live-note]');
+      if (note) note.remove();
+      const pill = document.querySelector('.hero .live-pill');
+      if (pill) {
+        pill.classList.remove('live-pill');
+        pill.classList.add('st');
+        pill.removeAttribute('data-live');
+        pill.textContent = 'انتهت';
+      }
+    }
     if (hero && hero.dataset.brand && m.score) {
       const tail = m.state === 'finished' ? 'انتهت المباراة' : 'النتيجة مباشرة';
       document.title = `${hero.dataset.home} ${Number(m.score.home)} - ${Number(m.score.away)} ${hero.dataset.away}: ${tail} | ${hero.dataset.brand}`;
