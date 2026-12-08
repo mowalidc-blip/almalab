@@ -135,6 +135,12 @@
 }
 
 .pwa-teams { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 6px; }
+
+/* display على العنصر بيتغلب على [hidden] بتاع المتصفح، فبنثبته هنا عشان الإخفاء يشتغل */
+.pwa-teams[hidden],
+.pwa-chip[hidden],
+.pwa-more[hidden],
+.pwa-install[hidden] { display: none !important; }
 .pwa-chip {
   display: inline-flex;
   align-items: center;
