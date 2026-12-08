@@ -49,6 +49,8 @@ const ADS_ON = Boolean(site.ads && site.ads.enabled);
 const comps = data.competitions;
 const compBySlug = new Map(comps.map((c) => [c.slug, c]));
 const compMarks = data.comp_marks || {};
+// شعار البريميرليج من المزوّد مش الشعار الحقيقي (درع PL فوق صليب) — نستخدم النسخة الصح من أصول الموقع
+compMarks['premier-league'] = Object.assign({}, compMarks['premier-league'], { badge: `${BASE}/assets/badges/premier-league.png` });
 const matches = data.matches;
 
 // تفاصيل المباريات (تشكيل/أحداث/إحصائيات) مكتوبة في data/match-details/{id}.json
@@ -312,7 +314,7 @@ function crest(team, size = 24) {
   const img = team && team.crest
     ? `<img src="${esc(team.crest)}" alt="" width="${size}" height="${size}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
     : '';
-  return `<span class="crest${lg}" data-i="${initials}">${img}</span>`;
+  return `<span class="crest${lg}${img ? ' has-img' : ''}" data-i="${initials}">${img}</span>`;
 }
 
 // ------------------------------- شريط الأيام -------------------------------
