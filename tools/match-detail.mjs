@@ -58,7 +58,7 @@ function eventIcon(type) {
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8.4l3.2 2.3-1.2 3.7h-4l-1.2-3.7z"/><path d="M12 4.4v4M5 9.6l4.2 1.4M19 9.6l-4.2 1.4M8.2 19.2l1.8-4.8M15.8 19.2L14 14.4"/></svg>';
   }
   if (type === 'yellow' || type === 'second_yellow' || type === 'red') {
-    const cls = type === 'red' ? 'card red' : 'card yellow';
+    const cls = type === 'red' ? 'card-disc red' : 'card-disc yellow';
     return `<span class="${cls}" aria-hidden="true"></span>`;
   }
   if (type === 'substitution') {
