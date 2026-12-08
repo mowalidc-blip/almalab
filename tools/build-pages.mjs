@@ -287,13 +287,20 @@ function broadcasterInline(m) {
   return `<span class="bci${known ? '' : ' is-unknown'}">${ICON.tv}${esc(bcText(m))}</span>`;
 }
 
+// نتيجة بالشكل الصح في RTL: رقم البيت الأول فيقع على اليمين جانب اسمه،
+// والضيف بعده على الشمال. مينفعش نحط "2 - 3" جوه bdi واحدة، لأن الأرقام
+// والشرطة بينهم بتتحول لكتلة واحدة LTR والنتيجة تبان مقلوبة.
+function scoreHtml(h, a, attrs = '', cls = 'sc') {
+  return `<span class="${cls}"${attrs}><span>${Number(h)}</span><span class="sd">-</span><span>${Number(a)}</span></span>`;
+}
+
 function matchRow(m, rel, opts = {}) {
   const live = m.state === 'live';
   const done = m.state === 'finished';
   const hasScore = m.score && (live || done);
 
   const mid = hasScore
-    ? `<span class="sc" data-live-score><bdi>${Number(m.score.home)} - ${Number(m.score.away)}</bdi></span>`
+    ? scoreHtml(m.score.home, m.score.away, ' data-live-score')
     : `<span class="ko" data-live-ko><bdi>${esc(m.time_cairo)}</bdi></span>`;
 
   const sub = live
@@ -304,7 +311,7 @@ function matchRow(m, rel, opts = {}) {
   if (opts.showComp) meta.push(`<span class="cmpn">${esc(compName(m))}</span>`);
   if (opts.showDate) meta.push(`<span>${esc(shortDate(m.date))}</span>`);
   if (m.round) meta.push(`<span>الجولة ${esc(m.round)}</span>`);
-  if (m.pen) meta.push(`<span>ترجيح <bdi>${Number(m.pen.home)}-${Number(m.pen.away)}</bdi></span>`);
+  if (m.pen) meta.push(`<span>ترجيح ${scoreHtml(m.pen.home, m.pen.away)}</span>`);
   if (opts.showBc !== false) meta.push(broadcasterInline(m));
 
   const metaHtml = meta.length
@@ -617,8 +624,8 @@ for (const m of matches.filter(hasPage)) {
   const sameDay = (byDate.get(m.date) || []).filter((x) => x.id !== m.id && hasPage(x)).slice(0, 6);
 
   const faceMid = hasScore
-    ? `<span class="fs${live ? ' is-live' : ''}" data-live="score"><bdi>${Number(m.score.home)} - ${Number(m.score.away)}</bdi></span>` +
-      (m.pen ? `<span class="st">ترجيح <bdi>${Number(m.pen.home)}-${Number(m.pen.away)}</bdi></span>` : '') +
+    ? scoreHtml(m.score.home, m.score.away, ' data-live="score"', `fs${live ? ' is-live' : ''}`) +
+      (m.pen ? `<span class="st">ترجيح ${scoreHtml(m.pen.home, m.pen.away)}</span>` : '') +
       (live ? `<span class="live-pill" data-live="minute">${m.minute ? `الدقيقة ${esc(String(m.minute))}` : 'مباشر'}</span>` : `<span class="st">انتهت</span>`)
     : `<span class="fs is-ko"><bdi>${esc(m.time_cairo)}</bdi></span><span class="st">${esc(stateLabel(m))}</span>`;
 
@@ -642,11 +649,11 @@ for (const m of matches.filter(hasPage)) {
   ${live ? `<p class="live-note" data-live-note>يتم تحديث النتيجة تلقائيًا.</p>` : ''}
 </div>`;
 
-  const scoreBdi = hasScore ? `<bdi>${Number(m.score.home)} - ${Number(m.score.away)}</bdi>` : '';
+  const scoreBdi = hasScore ? scoreHtml(m.score.home, m.score.away, '', 'sc sc-inline') : '';
   const statusHtml = live
     ? `مباشر الآن${m.minute ? ` · الدقيقة ${esc(String(m.minute))}` : ''}${hasScore ? ` · ${scoreBdi}` : ''}`
     : done
-      ? `انتهت: ${scoreBdi}${m.pen ? ` (ترجيح <bdi>${Number(m.pen.home)}-${Number(m.pen.away)}</bdi>)` : ''}`
+      ? `انتهت: ${scoreBdi}${m.pen ? ` (ترجيح ${scoreHtml(m.pen.home, m.pen.away)})` : ''}`
       : esc(stateLabel(m));
 
   const info = (detail && detail.info) || {};

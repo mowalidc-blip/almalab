@@ -52,7 +52,7 @@
 
   const applyScore = (target, m) => {
     if (!m.score) return;
-    const html = `<bdi>${Number(m.score.home)} - ${Number(m.score.away)}</bdi>`;
+    const html = `<span>${Number(m.score.home)}</span><span class="sd">-</span><span>${Number(m.score.away)}</span>`;
     if (target.scoreEl) {
       target.scoreEl.innerHTML = html;
       return;
@@ -136,5 +136,13 @@
   };
 
   const timer = setInterval(tick, POLL_MS);
-  setTimeout(tick, 4000);
+  setTimeout(tick, 2000);
+  // رجوع التاب للمقدمة أو رجوع الصفحة من الـ bfcache: تحديث فوري
+  // بدل ما المستخدم يفضل شايف نتيجة قديمة لحد الدورة الجاية.
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) tick();
+  });
+  window.addEventListener('pageshow', (e) => {
+    if (e.persisted) tick();
+  });
 })();
