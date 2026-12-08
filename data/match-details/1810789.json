@@ -1,0 +1,1031 @@
+{
+ "id": "1810789",
+ "fetched_at": "2026-12-08T20:07:53.831Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "18668",
+      "name": "Unai Simón",
+      "full_name": "Unai Simón",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 7.1
+     },
+     {
+      "id": "78786",
+      "name": "Hugo Rincon",
+      "full_name": "Hugo Rincon",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 5.1
+     },
+     {
+      "id": "9417",
+      "name": "Aitor Paredes",
+      "full_name": "Aitor Paredes",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.8
+     },
+     {
+      "id": "3244",
+      "name": "Aymeric Laporte",
+      "full_name": "Aymeric Laporte",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 8.2
+     },
+     {
+      "id": "18656",
+      "name": "Yuri Berchiche",
+      "full_name": "Yuri Berchiche",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.1
+     },
+     {
+      "id": "95328",
+      "name": "Peio Urtasan",
+      "full_name": "Peio Urtasan",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.7
+     },
+     {
+      "id": "101602",
+      "name": "Benat Gerenabarrena",
+      "full_name": "Benat Gerenabarrena",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.5
+     },
+     {
+      "id": "18664",
+      "name": "Álex Berenguer",
+      "full_name": "Álex Berenguer",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.4
+     },
+     {
+      "id": "18673",
+      "name": "Oihan Sancet",
+      "full_name": "Oihan Sancet",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.5
+     },
+     {
+      "id": "18677",
+      "name": "Nico Williams",
+      "full_name": "Nico Williams",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.2
+     },
+     {
+      "id": "18666",
+      "name": "Iñaki Williams",
+      "full_name": "Iñaki Williams",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.8
+     }
+    ],
+    "bench": [
+     {
+      "id": "54227",
+      "name": "Álex Padilla",
+      "full_name": "Álex Padilla",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "18670",
+      "name": "Yeray Álvarez",
+      "full_name": "Yeray Álvarez",
+      "shirt": 5,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "18554",
+      "name": "Jesús Areso",
+      "full_name": "Jesús Areso",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": 6.8
+     },
+     {
+      "id": "2188",
+      "name": "Johaneko Louis-Jean",
+      "full_name": "Johaneko Louis-Jean",
+      "shirt": 31,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "1219045151",
+      "name": "Beñat Larrea",
+      "full_name": "Beñat Larrea",
+      "shirt": 36,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "52421",
+      "name": "Beñat Prados",
+      "full_name": "Beñat Prados",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": 6.5
+     },
+     {
+      "id": "79949",
+      "name": "Mikel Jauregizar",
+      "full_name": "Mikel Jauregizar",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "101603",
+      "name": "Alejandro Rego Mora",
+      "full_name": "Alejandro Rego Mora",
+      "shirt": 20,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "12282",
+      "name": "Robert Navarro",
+      "full_name": "Robert Navarro",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": 7.2
+     },
+     {
+      "id": "18680",
+      "name": "Nicolás Serrano",
+      "full_name": "Nicolás Serrano",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "21117",
+      "name": "Álvaro Djaló",
+      "full_name": "Álvaro Djaló",
+      "shirt": 25,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "1219556796",
+      "name": "Jesús Vizcay Hurtado",
+      "full_name": "Jesús Vizcay Hurtado",
+      "shirt": 34,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "7ypm3aojojuoscoreian4zufp",
+     "name": "Edin Terzic",
+     "full_name": "Edin Terzic",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "74228",
+      "name": "Unai Egiluz",
+      "full_name": "Unai Egiluz",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "90916",
+      "name": "Maroan Sannadi",
+      "full_name": "Maroan Sannadi",
+      "shirt": 21,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "36892",
+      "name": "Gorka Guruzeta",
+      "full_name": "Gorka Guruzeta",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season"
+     },
+     {
+      "id": "18671",
+      "name": "Dani Vivian",
+      "full_name": "Dani Vivian",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "18761",
+      "name": "Thibaut Courtois",
+      "full_name": "Thibaut Courtois",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 7.4
+     },
+     {
+      "id": "18774",
+      "name": "Federico Valverde",
+      "full_name": "Federico Valverde",
+      "shirt": 8,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.3
+     },
+     {
+      "id": "29925",
+      "name": "Antonio Rüdiger",
+      "full_name": "Antonio Rüdiger",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.8
+     },
+     {
+      "id": "9130",
+      "name": "Dean Huijsen",
+      "full_name": "Dean Huijsen",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.7
+     },
+     {
+      "id": "21178",
+      "name": "Marc Cucurella",
+      "full_name": "Marc Cucurella",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.3
+     },
+     {
+      "id": "18780",
+      "name": "Eduardo Camavinga",
+      "full_name": "Eduardo Camavinga",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8
+     },
+     {
+      "id": "2414",
+      "name": "Aurélien Tchouaméni",
+      "full_name": "Aurélien Tchouaméni",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 4.3
+     },
+     {
+      "id": "22056",
+      "name": "Arda Güler",
+      "full_name": "Arda Güler",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.6
+     },
+     {
+      "id": "15423",
+      "name": "Jude Bellingham",
+      "full_name": "Jude Bellingham",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.3
+     },
+     {
+      "id": "102183",
+      "name": "Yan Diomande",
+      "full_name": "Yan Diomande",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6
+     },
+     {
+      "id": "18776",
+      "name": "Vinicius Junior",
+      "full_name": "Vinicius Junior",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 6.5
+     }
+    ],
+    "bench": [
+     {
+      "id": "18773",
+      "name": "Andriy Lunin",
+      "full_name": "Andriy Lunin",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "18772",
+      "name": "Éder Militão",
+      "full_name": "Éder Militão",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "31495",
+      "name": "Trent Alexander-Arnold",
+      "full_name": "Trent Alexander-Arnold",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "27786",
+      "name": "Álvaro Fernández Carreras",
+      "full_name": "Álvaro Fernández Carreras",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "18771",
+      "name": "Ferland Mendy",
+      "full_name": "Ferland Mendy",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "16023",
+      "name": "Denzel Dumfries",
+      "full_name": "Denzel Dumfries",
+      "shirt": 24,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": 6.6
+     },
+     {
+      "id": "3251",
+      "name": "Bernardo Silva",
+      "full_name": "Bernardo Silva",
+      "shirt": 20,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "108883",
+      "name": "Thiago Pitarch Pinar",
+      "full_name": "Thiago Pitarch Pinar",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "56307",
+      "name": "Endrick",
+      "full_name": "Endrick",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "2140",
+      "name": "Kylian Mbappé",
+      "full_name": "Kylian Mbappé",
+      "shirt": 10,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": 5.7
+     },
+     {
+      "id": "82891",
+      "name": "Carlos Espi",
+      "full_name": "Carlos Espi",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": 7.2
+     },
+     {
+      "id": "15882",
+      "name": "Brahim Díaz",
+      "full_name": "Brahim Díaz",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "16190",
+     "name": "José Mourinho",
+     "full_name": "José Mourinho",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "31496",
+      "name": "Ibrahima Konaté",
+      "full_name": "Ibrahima Konaté",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Leg injury",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "92377",
+      "name": "Raul Asencio",
+      "full_name": "Raul Asencio",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Leg injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "18778",
+      "name": "Rodrygo",
+      "full_name": "Rodrygo",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January"
+     }
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "Beñat Prados",
+    "player_out": "Benat Gerenabarrena"
+   },
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "Beñat Gerenabarrena",
+    "player_out": "Beñat Prados"
+   },
+   {
+    "minute": 70,
+    "side": "home",
+    "player_in": "Robert Navarro",
+    "player_out": "Oihan Sancet"
+   },
+   {
+    "minute": 70,
+    "side": "home",
+    "player_in": "Oihan Sancet",
+    "player_out": "Robert Navarro"
+   },
+   {
+    "minute": 71,
+    "side": "away",
+    "player_in": "K. Mbappé",
+    "player_out": "Vinicius Junior"
+   },
+   {
+    "minute": 71,
+    "side": "away",
+    "player_in": "Vinícius Júnior",
+    "player_out": "Kylian Mbappé"
+   },
+   {
+    "minute": 71,
+    "side": "away",
+    "player_in": "D. Dumfries",
+    "player_out": "Arda Güler"
+   },
+   {
+    "minute": 71,
+    "side": "away",
+    "player_in": "A. Güler",
+    "player_out": "Denzel Dumfries"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "Jesús Areso",
+    "player_out": "Hugo Rincon"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "Hugo Rincón",
+    "player_out": "Jesús Areso"
+   },
+   {
+    "minute": 86,
+    "side": "home",
+    "player_in": "Txus Vizcay",
+    "player_out": "Álex Berenguer"
+   },
+   {
+    "minute": 86,
+    "side": "home",
+    "player_in": "Alex Berenguer",
+    "player_out": null
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "Carlos Espí",
+    "player_out": "Yan Diomande"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "Y. Diomande",
+    "player_out": "Carlos Espi"
+   }
+  ]
+ },
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 20,
+   "extra": null,
+   "side": "away",
+   "sort": 3006330207,
+   "type": "yellow",
+   "player": {
+    "id": "18780",
+    "name": "E. Camavinga",
+    "full_name": "Eduardo Camavinga",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 27,
+   "extra": null,
+   "side": "home",
+   "sort": 3006338845,
+   "type": "yellow",
+   "player": {
+    "id": "18677",
+    "name": "Nico Williams",
+    "full_name": "Nico Williams",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 33,
+   "extra": null,
+   "side": "away",
+   "sort": 3006345385,
+   "type": "red",
+   "player": {
+    "id": "2414",
+    "name": "A. Tchouaméni",
+    "full_name": "Aurélien Tchouaméni",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "VAR:changed_to_red",
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 39,
+   "extra": null,
+   "side": "home",
+   "sort": 3006352129,
+   "type": "yellow",
+   "player": {
+    "id": "18673",
+    "name": "Oihan Sancet",
+    "full_name": "Oihan Sancet",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 42,
+   "extra": null,
+   "side": "away",
+   "sort": 3006353927,
+   "type": "yellow",
+   "player": {
+    "id": "16190",
+    "name": "José Mário dos Santos Mourinho Félix",
+    "full_name": "José Mourinho",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 1,
+   "side": "home",
+   "sort": 3006357955,
+   "type": "yellow",
+   "player": {
+    "id": "101602",
+    "name": "Beñat Gerenabarrena",
+    "full_name": "Benat Gerenabarrena",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 51,
+   "extra": null,
+   "side": "home",
+   "sort": 3006387243,
+   "type": "goal",
+   "player": {
+    "id": "3244",
+    "name": "Aymeric Laporte",
+    "full_name": "Aymeric Laporte",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "18664",
+    "name": "Alex Berenguer",
+    "full_name": "Álex Berenguer",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 56,
+   "extra": null,
+   "side": "away",
+   "sort": 3006393951,
+   "type": "goal",
+   "player": {
+    "id": "9130",
+    "name": "Dean Huijsen",
+    "full_name": "Dean Huijsen",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 57,
+   "extra": null,
+   "side": "home",
+   "sort": 3006396033,
+   "type": "yellow",
+   "player": {
+    "id": "52421",
+    "name": "Beñat Prados",
+    "full_name": "Beñat Prados",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 74,
+   "extra": null,
+   "side": "home",
+   "sort": 3006420015,
+   "type": "yellow",
+   "player": {
+    "id": "78786",
+    "name": "Hugo Rincón",
+    "full_name": "Hugo Rincon",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 3,
+   "side": "away",
+   "sort": 3006442759,
+   "type": "yellow",
+   "player": {
+    "id": "16023",
+    "name": "D. Dumfries",
+    "full_name": "Denzel Dumfries",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 4,
+   "side": "home",
+   "sort": 3006443983,
+   "type": "yellow",
+   "player": {
+    "id": "9417",
+    "name": "Aitor Paredes",
+    "full_name": "Aitor Paredes",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 27,
+     "Ths": 10,
+     "Ofs": 1,
+     "Crs": 7,
+     "Ycs": 6,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 8,
+     "Shwd": 0,
+     "Shbl": 5,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 8,
+     "Pss": 60,
+     "Cos": 8,
+     "Shon": 5,
+     "Xg": 1.1
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 8,
+     "Ths": 12,
+     "Ofs": 3,
+     "Crs": 4,
+     "Ycs": 2,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 4,
+     "Goa": 10,
+     "Pss": 40,
+     "Cos": 4,
+     "Shon": 3,
+     "Xg": 0.73
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 18,
+     "Ths": 7,
+     "Ofs": 0,
+     "Crs": 1,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 2,
+     "Pss": 52,
+     "Cos": 2,
+     "Shon": 1,
+     "Xg": 0.17
+    },
+    "second": {
+     "Fls": 9,
+     "Ths": 3,
+     "Ofs": 1,
+     "Crs": 6,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 6,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 6,
+     "Pss": 68,
+     "Cos": 6,
+     "Shon": 4,
+     "Xg": 0.92
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 4,
+     "Ths": 5,
+     "Ofs": 1,
+     "Crs": 1,
+     "Ycs": 1,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 48,
+     "Cos": 1,
+     "Shon": 1,
+     "Xg": 0.12
+    },
+    "second": {
+     "Fls": 4,
+     "Ths": 7,
+     "Ofs": 2,
+     "Crs": 3,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 7,
+     "Pss": 32,
+     "Cos": 3,
+     "Shon": 2,
+     "Xg": 0.61
+    }
+   }
+  ]
+ },
+ "info": {
+  "venue": "San Mames",
+  "city": "Bilbao",
+  "spectators": 51575,
+  "neutral": false,
+  "referee": "G. Verdura",
+  "referee_country": "Spain"
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "site": {
+  "brand_ar": "الملعب",
+  "tagline_ar": "مواعيد المباريات والقنوات الناقلة والنتائج",
+  "base_url": "https://almalab.vercel.app",
+  "timezone": "Africa/Cairo",
+  "timezone_label_ar": "بتوقيت القاهرة",
+  "locale": "ar",
+  "contact": {
+   "form": "formsubmit",
+   "form_endpoint": "https://formsubmit.co/ajax/4510ee5527a11a336da081f002898ced",
+   "form_subject": "رسالة من موقع الملعب",
+   "email": "",
+   "phone_display": "+20 112 928 0517",
+   "phone_tel": "+201129280517",
+   "whatsapp": "201129280517"
+  },
+  "credit_ar": "إنتاج The Reads",
+  "ads": {
+   "enabled": false
+  },
+  "predictions": {
+   "enabled": true
+  }
+ },
+ "competitions": [
+  {
+   "slug": "egyptian-premier-league",
+   "name_ar": "الدوري المصري الممتاز",
+   "short_ar": "الدوري المصري",
+   "country_ar": "مصر",
+   "stages": [
+    "26043"
+   ],
+   "broadcaster_ar": "أون سبورت",
+   "broadcaster_en": "ON Time Sports",
+   "priority": 1,
+   "note_ar": "شبكة أون سبورت هي الناقل الحصري لمباريات الدوري المصري الممتاز في مصر.",
+   "rank": 1,
+   "region": "egypt"
+  },
+  {
+   "slug": "champions-league",
+   "name_ar": "دوري أبطال أوروبا",
+   "short_ar": "أبطال أوروبا",
+   "country_ar": "أوروبا",
+   "stages": [
+    "26261"
+   ],
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports",
+   "priority": 1,
+   "note_ar": "تمتلك beIN Sports حقوق بث مسابقات الأندية الأوروبية في الشرق الأوسط وشمال أفريقيا حتى نهاية موسم 2027.",
+   "rank": 2,
+   "region": "europe"
+  },
+  {
+   "slug": "premier-league",
+   "name_ar": "الدوري الإنجليزي الممتاز",
+   "short_ar": "الدوري الإنجليزي",
+   "country_ar": "إنجلترا",
+   "stages": [
+    "25545"
+   ],
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports",
+   "priority": 1,
+   "note_ar": "beIN Sports تنقل كل مباريات الدوري الإنجليزي في منطقة الشرق الأوسط وشمال أفريقيا حتى موسم 2027/2028.",
+   "rank": 3,
+   "region": "europe"
+  },
+  {
+   "slug": "laliga",
+   "name_ar": "الدوري الإسباني",
+   "short_ar": "الدوري الإسباني",
+   "country_ar": "إسبانيا",
+   "stages": [
+    "25695"
+   ],
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports",
+   "priority": 1,
+   "note_ar": "beIN Sports هي الناقل الحصري للدوري الإسباني في الشرق الأوسط وشمال أفريقيا.",
+   "rank": 4,
+   "region": "europe"
+  },
+  {
+   "slug": "serie-a",
+   "name_ar": "الدوري الإيطالي",
+   "short_ar": "الدوري الإيطالي",
+   "country_ar": "إيطاليا",
+   "stages": [
+    "25458"
+   ],
+   "broadcaster_ar": "STARZPLAY",
+   "broadcaster_en": "STARZPLAY",
+   "priority": 1,
+   "note_ar": "حقوق الدوري الإيطالي في الشرق الأوسط وشمال أفريقيا لدى STARZPLAY من موسم 2025/2026 حتى 2027/2028.",
+   "rank": 5,
+   "region": "europe"
+  },
+  {
+   "slug": "saudi-pro-league",
+   "name_ar": "دوري روشن السعودي",
+   "short_ar": "الدوري السعودي",
+   "country_ar": "السعودية",
+   "stages": [
+    "25918"
+   ],
+   "broadcaster_ar": "ثمانية",
+   "broadcaster_en": "Thmanyah",
+   "priority": 1,
+   "note_ar": "شركة ثمانية هي الناقل الحصري للدوري السعودي في الشرق الأوسط وشمال أفريقيا بدءًا من موسم 2025/2026.",
+   "rank": 6,
+   "region": "gulf"
+  },
+  {
+   "slug": "caf-champions-league",
+   "name_ar": "دوري أبطال أفريقيا",
+   "short_ar": "أبطال أفريقيا",
+   "country_ar": "أفريقيا",
+   "stages": [
+    "26699",
+    "26700",
+    "26701",
+    "26702"
+   ],
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports",
+   "priority": 1,
+   "note_ar": "beIN Sports تبث مباريات دوري أبطال أفريقيا في منطقة الشرق الأوسط وشمال أفريقيا.",
+   "rank": 7,
+   "region": "africa"
+  },
+  {
+   "slug": "afc-champions-league-elite",
+   "name_ar": "دوري أبطال آسيا للنخبة",
+   "short_ar": "أبطال آسيا",
+   "country_ar": "آسيا",
+   "stages": [
+    "26182"
+   ],
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports",
+   "priority": 1,
+   "note_ar": "beIN Sports تنقل دوري أبطال آسيا للنخبة في المنطقة.",
+   "rank": 8,
+   "region": "asia"
+  },
+  {
+   "slug": "europa-league",
+   "name_ar": "الدوري الأوروبي",
+   "short_ar": "الدوري الأوروبي",
+   "country_ar": "أوروبا",
+   "stages": [
+    "26268"
+   ],
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports",
+   "priority": 1,
+   "note_ar": "ضمن اتفاقية beIN Sports مع مسابقات الأندية الأوروبية حتى 2027.",
+   "rank": 9,
+   "region": "europe"
+  },
+  {
+   "slug": "conference-league",
+   "name_ar": "دوري المؤتمر الأوروبي",
+   "short_ar": "المؤتمر الأوروبي",
+   "country_ar": "أوروبا",
+   "stages": [
+    "26269"
+   ],
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports",
+   "priority": 1,
+   "note_ar": "ضمن اتفاقية beIN Sports مع مسابقات الأندية الأوروبية حتى 2027.",
+   "rank": 10,
+   "region": "europe"
+  },
+  {
+   "slug": "caf-confederation-cup",
+   "name_ar": "كأس الكونفدرالية الأفريقية",
+   "short_ar": "الكونفدرالية",
+   "country_ar": "أفريقيا",
+   "stages": [
+    "26703",
+    "26704",
+    "26705",
+    "26706"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "note_ar": "لم نتأكد من القناة الناقلة لهذه البطولة في مصر، لذلك تظهر المباريات بدون قناة بدلًا من التخمين.",
+   "rank": 11,
+   "region": "africa"
+  },
+  {
+   "slug": "bundesliga",
+   "name_ar": "الدوري الألماني",
+   "short_ar": "الدوري الألماني",
+   "country_ar": "ألمانيا",
+   "stages": [
+    "25705"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "europe",
+   "rank": 6,
+   "note_ar": null
+  },
+  {
+   "slug": "ligue-1",
+   "name_ar": "الدوري الفرنسي",
+   "short_ar": "الدوري الفرنسي",
+   "country_ar": "فرنسا",
+   "stages": [
+    "25561"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "europe",
+   "rank": 7,
+   "note_ar": null
+  },
+  {
+   "slug": "eredivisie",
+   "name_ar": "الدوري الهولندي",
+   "short_ar": "الدوري الهولندي",
+   "country_ar": "هولندا",
+   "stages": [
+    "25526"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "europe",
+   "rank": 12,
+   "note_ar": null
+  },
+  {
+   "slug": "primeira-liga",
+   "name_ar": "الدوري البرتغالي",
+   "short_ar": "الدوري البرتغالي",
+   "country_ar": "البرتغال",
+   "stages": [
+    "25720"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "europe",
+   "rank": 11,
+   "note_ar": null
+  },
+  {
+   "slug": "super-lig",
+   "name_ar": "الدوري التركي",
+   "short_ar": "الدوري التركي",
+   "country_ar": "تركيا",
+   "stages": [
+    "25764"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "europe",
+   "rank": 10,
+   "note_ar": null
+  },
+  {
+   "slug": "uae-pro-league",
+   "name_ar": "دوري أدنوك الإماراتي",
+   "short_ar": "الدوري الإماراتي",
+   "country_ar": "الإمارات",
+   "stages": [
+    "25751"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "gulf",
+   "rank": 5,
+   "note_ar": null
+  },
+  {
+   "slug": "qatar-stars-league",
+   "name_ar": "دوري نجوم قطر",
+   "short_ar": "دوري قطر",
+   "country_ar": "قطر",
+   "stages": [
+    "25878"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "gulf",
+   "rank": 5,
+   "note_ar": null
+  },
+  {
+   "slug": "kuwait-premier-league",
+   "name_ar": "الدوري الكويتي الممتاز",
+   "short_ar": "الدوري الكويتي",
+   "country_ar": "الكويت",
+   "stages": [
+    "26118"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "gulf",
+   "rank": 8,
+   "note_ar": null
+  },
+  {
+   "slug": "botola-pro",
+   "name_ar": "البطولة المغربية",
+   "short_ar": "البطولة المغربية",
+   "country_ar": "المغرب",
+   "stages": [
+    "26335"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "arab",
+   "rank": 4,
+   "note_ar": null
+  },
+  {
+   "slug": "tunisia-ligue-1",
+   "name_ar": "الرابطة التونسية الأولى",
+   "short_ar": "الدوري التونسي",
+   "country_ar": "تونس",
+   "stages": [
+    "26184"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "arab",
+   "rank": 7,
+   "note_ar": null
+  },
+  {
+   "slug": "algeria-ligue-1",
+   "name_ar": "الدوري الجزائري",
+   "short_ar": "الدوري الجزائري",
+   "country_ar": "الجزائر",
+   "stages": [
+    "26013"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "arab",
+   "rank": 9,
+   "note_ar": null
+  },
+  {
+   "slug": "jordan-pro-league",
+   "name_ar": "الدوري الأردني",
+   "short_ar": "الدوري الأردني",
+   "country_ar": "الأردن",
+   "stages": [
+    "22354"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "arab",
+   "rank": 12,
+   "note_ar": null
+  },
+  {
+   "slug": "iraq-stars-league",
+   "name_ar": "دوري نجوم العراق",
+   "short_ar": "الدوري العراقي",
+   "country_ar": "العراق",
+   "stages": [
+    "26126"
+   ],
+   "broadcaster_ar": null,
+   "broadcaster_en": null,
+   "priority": 1,
+   "region": "arab",
+   "rank": 10,
+   "note_ar": null
+  }
+ ]
+}

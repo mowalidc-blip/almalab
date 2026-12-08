@@ -1,0 +1,11 @@
+{
+  "name": "almalab",
+  "private": true,
+  "type": "module",
+  "description": "الملعب — موقع مواعيد المباريات والنتائج. صفحة المباراة تشمل التشكيل والأحداث والإحصائيات والتوقعات.",
+  "scripts": {
+    "data": "node tools/fetch-data.mjs",
+    "pages": "node tools/build-pages.mjs",
+    "dev": "node tools/dev-server.mjs"
+  }
+}
