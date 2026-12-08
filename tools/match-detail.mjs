@@ -443,7 +443,6 @@ export function renderSummary(detail, m, esc, fixtures) {
   return `<section class="sec sec-sum" id="summary" aria-labelledby="summary-h">
   <div class="sec-h"><h2 id="summary-h">ملخص المباراة بالأرقام</h2></div>
   <dl class="sm">${items.join('')}</dl>
-  <p class="sec-note">ملخص آلي مبني على بيانات المباراة فقط: الملعب والحكم والنتائج السابقة والغيابات. ليس خبرًا صحفيًا ولا نصًا منقولًا.</p>
 </section>`;
 }
 
