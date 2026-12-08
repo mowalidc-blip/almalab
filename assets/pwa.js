@@ -144,6 +144,28 @@
     if (!on && i >= 0) list.splice(i, 1);
   }
 
+  /* تطبيع عربي للبحث — نفس القواعد بالحرف في tools/pwa-build.mjs (normAr).
+     أ إ آ ٱ → ا، ى ئ → ي، ؤ → و، ة → ه، وبعدين نشيل التشكيل والتطويل. */
+  function normAr(value) {
+    return String(value || '')
+      .replace(/[\u064B-\u0652\u0670\u0640\u06D6-\u06ED\u200C\u200D]/g, '')
+      .replace(/[\u0623\u0625\u0622\u0671]/g, '\u0627')
+      .replace(/\u0649/g, '\u064A')
+      .replace(/\u0626/g, '\u064A')
+      .replace(/\u0624/g, '\u0648')
+      .replace(/\u0629/g, '\u0647')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+  }
+
+  // "ال" في أول الكلمة بتتجاهل في الاتجاهين: "الأهلي" = "اهلي"
+  function arHit(name, q) {
+    if (!q) return true;
+    if (name.indexOf(q) >= 0) return true;
+    return name.replace(/^ال/, '').indexOf(q.replace(/^ال/, '')) >= 0;
+  }
+
   /* ------------------------------------------------------- تسجيل الـ SW */
 
   var swReady = null;
@@ -271,21 +293,48 @@
   }
 
   function filter(query) {
-    var q = String(query || '').trim();
+    var q = normAr(query);
     var items = ui.list ? ui.list.querySelectorAll('[data-comp]') : [];
+    var order = [];
     Array.prototype.forEach.call(items, function (comp) {
-      var name = comp.getAttribute('data-name') || '';
+      var cname = comp.getAttribute('data-nname') || normAr(comp.getAttribute('data-name') || '');
+      var compHit = arHit(cname, q);
       var teams = comp.querySelectorAll('[data-team]');
-      var compMatch = !q || name.indexOf(q) >= 0;
-      var anyTeam = false;
+      var teamHit = false;
+      var matched = [];
       Array.prototype.forEach.call(teams, function (team) {
-        var tn = team.getAttribute('data-name') || '';
-        var hit = compMatch || !q || tn.indexOf(q) >= 0;
+        var tname = team.getAttribute('data-nname') || normAr(team.getAttribute('data-name') || '');
+        var hit = compHit || arHit(tname, q);
         team.hidden = !hit;
-        if (hit) anyTeam = true;
+        if (hit) {
+          matched.push(team);
+          if (!compHit) teamHit = true;
+        }
       });
-      comp.hidden = !anyTeam;
+      comp.hidden = !(compHit || teamHit);
+      if (comp.classList) comp.classList.toggle('is-team-hit', !!teamHit);
+
+      var wrap = comp.querySelector('.pwa-teams');
+      var more = comp.querySelector('.pwa-more');
+      if (teamHit && wrap) {
+        // البحث عن فريق: الفرق تفتح لوحدها، والفريق اللي اتلقى يظهر الأول
+        wrap.hidden = false;
+        if (more) {
+          more.hidden = true;
+          more.setAttribute('aria-expanded', 'true');
+        }
+        for (var i = matched.length - 1; i >= 0; i -= 1) {
+          wrap.insertBefore(matched[i], wrap.firstChild);
+        }
+      } else if (more) {
+        more.hidden = false;
+      }
+      if (!comp.hidden) order.push({ el: comp, team: teamHit ? 1 : 0 });
     });
+
+    // نتايج الفرق الأول، وبعدين البطولات اللي اسمها اتلقى
+    order.sort(function (a, b) { return b.team - a.team; });
+    order.forEach(function (row) { ui.list.appendChild(row.el); });
   }
 
   function renderList() {
@@ -340,7 +389,7 @@
         });
         box.checked = hasTeam(slug, team.a);
         teamWrap.appendChild(
-          make('label', { class: 'pwa-chip', 'data-team': '', 'data-name': team.n }, [box, make('span', { text: team.n })])
+          make('label', { class: 'pwa-chip', 'data-team': '', 'data-name': team.n, 'data-nname': team.nt || normAr(team.n) }, [box, make('span', { text: team.n })])
         );
       });
 
@@ -361,7 +410,7 @@
         more
       ]);
 
-      compEl = make('div', { class: 'pwa-comp', 'data-comp': slug, 'data-name': comp.n }, [row, teamWrap]);
+      compEl = make('div', { class: 'pwa-comp', 'data-comp': slug, 'data-name': comp.n, 'data-nname': comp.nc || normAr(comp.n) }, [row, teamWrap]);
       ui.list.appendChild(compEl);
     });
   }
