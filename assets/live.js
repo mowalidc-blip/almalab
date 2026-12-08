@@ -174,7 +174,9 @@
   };
 
   const timer = setInterval(tick, POLL_MS);
-  setTimeout(tick, 2000);
+  // أول طلب فورًا عند التحميل: الصفحة بتطلع بشرطة مش برقم قديم،
+  // وأول رد بيملاها في نفس اللحظة.
+  tick();
   // رجوع التاب للمقدمة أو رجوع الصفحة من الـ bfcache: تحديث فوري
   // بدل ما المستخدم يفضل شايف نتيجة قديمة لحد الدورة الجاية.
   document.addEventListener('visibilitychange', () => {

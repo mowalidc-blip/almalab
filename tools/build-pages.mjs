@@ -296,8 +296,14 @@ function scoreHtml(h, a, attrs = '', cls = 'sc') {
 
 // سطر النتيجة اللي بيتحدث لحظيًا في فقرة "عن المباراة"
 function liveScoreLine(m) {
-  const sc = m.score ? `النتيجة الحالية ${m.score.home} مقابل ${m.score.away}` : 'النتيجة لسه مش متاحة';
-  return `${sc}${m.minute ? ` (الدقيقة ${m.minute})` : ''}.`;
+  if (!m.score) return 'النتيجة تُحدَّث الآن.';
+  return `النتيجة الحالية ${m.score.home} مقابل ${m.score.away}${m.minute ? ` (الدقيقة ${m.minute})` : ''}.`;
+}
+
+// مباراة جارية وقت البناء: مبنكتبش رقم قديم خالص، بنحط شرطة مكان الرقم
+// لحد أول رد من الـ API. عرض الخانة ثابت فالصف مش بيتحرك لما الرقم ينزل.
+function scorePlaceholder(attrs = '', cls = 'sc') {
+  return `<span class="${cls}"${attrs}><span class="ph">–</span><span class="sd">-</span><span class="ph">–</span></span>`;
 }
 
 function matchRow(m, rel, opts = {}) {
@@ -305,12 +311,15 @@ function matchRow(m, rel, opts = {}) {
   const done = m.state === 'finished';
   const hasScore = m.score && (live || done);
 
-  const mid = hasScore
-    ? scoreHtml(m.score.home, m.score.away, ' data-live-score')
-    : `<span class="ko" data-live-ko><bdi>${esc(m.time_cairo)}</bdi></span>`;
+  // الجارية وقت البناء مبتعرضش رقم قديم: شرطة لحد أول تحديث حقيقي
+  const mid = live
+    ? (hasScore ? scorePlaceholder(' data-live-score') : `<span class="ko" data-live-ko><bdi>${esc(m.time_cairo)}</bdi></span>`)
+    : hasScore
+      ? scoreHtml(m.score.home, m.score.away, ' data-live-score')
+      : `<span class="ko" data-live-ko><bdi>${esc(m.time_cairo)}</bdi></span>`;
 
   const sub = live
-    ? `<span class="live-pill" data-live-min>${m.minute ? `الدقيقة ${esc(String(m.minute))}` : 'مباشر'}</span>`
+    ? `<span class="live-pill" data-live-min>مباشر</span>`
     : `<span class="st" data-live-state>${esc(stateLabel(m))}</span>`;
 
   const meta = [];
@@ -630,9 +639,9 @@ for (const m of matches.filter(hasPage)) {
   const sameDay = (byDate.get(m.date) || []).filter((x) => x.id !== m.id && hasPage(x)).slice(0, 6);
 
   const faceMid = hasScore
-    ? scoreHtml(m.score.home, m.score.away, ' data-live="score"', `fs${live ? ' is-live' : ''}`) +
+    ? scorePlaceholder(' data-live="score"', `fs${live ? ' is-live' : ''}`) +
       (m.pen ? `<span class="st">ترجيح ${scoreHtml(m.pen.home, m.pen.away)}</span>` : '') +
-      (live ? `<span class="live-pill" data-live="minute">${m.minute ? `الدقيقة ${esc(String(m.minute))}` : 'مباشر'}</span>` : `<span class="st">انتهت</span>`)
+      (live ? `<span class="live-pill" data-live="minute">مباشر</span>` : `<span class="st">انتهت</span>`)
     : `<span class="fs is-ko"><bdi>${esc(m.time_cairo)}</bdi></span><span class="st">${esc(stateLabel(m))}</span>`;
 
   const shareMsg = hasScore
@@ -657,7 +666,7 @@ for (const m of matches.filter(hasPage)) {
 
   const scoreBdi = hasScore ? scoreHtml(m.score.home, m.score.away, '', 'sc sc-inline') : '';
   const statusHtml = live
-    ? `مباشر الآن${m.minute ? ` · الدقيقة ${esc(String(m.minute))}` : ''}${hasScore ? ` · ${scoreBdi}` : ''}`
+    ? `مباشر الآن · ${hasScore ? scorePlaceholder('', 'sc sc-inline') : ''}`
     : done
       ? `انتهت: ${scoreBdi}${m.pen ? ` (ترجيح ${scoreHtml(m.pen.home, m.pen.away)})` : ''}`
       : esc(stateLabel(m));

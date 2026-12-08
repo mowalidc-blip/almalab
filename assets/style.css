@@ -310,7 +310,9 @@ a.m-in:hover, a.m-in:focus-visible { background: var(--surface-2); }
    bdi واحدة فيها "2 - 3" بتتحول لكتلة LTR والأرقام بتتقلب،
    فبنرسمها تلات عناصر جوه flex اتجاهه rtl. */
 .sc { display: inline-flex; direction: rtl; align-items: baseline; gap: .18em; justify-content: center; }
-.sc .sd { opacity: .45; font-weight: 600; }
+.sc .sd { opacity: .35; font-weight: 600; }
+/* مكان الرقم قبل أول تحديث: نفس عرض الرقم عشان الصف ما يتحركش */
+.sc .ph { display: inline-block; min-width: .58em; text-align: center; opacity: .55; font-weight: 600; }
 .sc-inline { font-size: inherit; }
 .m-meta .sc, .st .sc { font-size: 11px; }
 .sc { color: var(--ink); }
