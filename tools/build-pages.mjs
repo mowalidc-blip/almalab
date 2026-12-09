@@ -184,7 +184,7 @@ const ICON = {
   share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.6 7.2L4 20l1.4-4.3A8 8 0 1 1 20 11.5z"/><path d="M9 11.5h6M12 8.5v6"/></svg>'
 };
 
-const MARK_SVG = `<svg class="mk" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="var(--accent)"/><g fill="none" stroke="var(--accent-ink)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="19" width="38" height="26" rx="4"/><path d="M32 19v26"/><circle cx="32" cy="32" r="6.5"/></g></svg>`;
+const MARK_SVG = `<svg class="mk" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="var(--accent)"/><g fill="none" stroke="var(--accent-ink)" stroke-width="4"><rect x="12" y="16" width="40" height="32" rx="3"/><path d="M32 16v32"/></g><circle cx="32" cy="32" r="9" fill="var(--accent-ink)"/><circle cx="32" cy="32" r="4.5" fill="var(--live)"/></svg>`;
 
 // ------------------------------- الهيكل العام -------------------------------
 function header(rel, activeNav) {
