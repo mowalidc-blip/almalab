@@ -1,54 +1,68 @@
 // ============================================================================
-// التحديث اللحظي للنتائج — يشتغل على أي صفحة فيها مباريات جارية
+// التحديث اللحظي للنتائج — يشتغل على أي صفحة فيها مباريات لسه ما خلصتش
 // ----------------------------------------------------------------------------
-// بيلم كل الصفوف اللي حالتها live وقت البناء (data-mid + data-state="live")
-// وبيحدّث النتيجة والدقيقة في مكانها كل ٣٠ ثانية من /api/live.
-// على صفحة المباراة بيحدّث كمان نتيجة الهيرو، وسطر الحالة في جدول التفاصيل،
-// والجملة اللي في "عن المباراة"، وعنوان التاب — عشان مفيش رقم قديم يفضل
-// مكتوب جنب رقم جديد على نفس الشاشة.
-// الطلب واحد لكل صفحة (لغاية ٢٠ معرّف في الطلب)، ولو الطلب فشل بنسيب
-// آخر نتيجة ظاهرة زي ما هي — مفيش رسالة خطأ ومفيش رفة.
-// أي رد أقدم من آخر رد اتاخد منه تحديث بيتجاهل، والدقيقة مبتنقصش.
-// لما المباراة تخلص: الصف بيثبت على النتيجة النهائية وبطاقة "انتهت" وبيتوقف عن السؤال.
+// الصفحة بتتبني مرة في اليوم، فكل مباراة بتتولد بالحالة اللي كانت عليها وقت
+// البناء: "لم تبدأ". النسخة القديمة كانت بتسأل بس عن الصفوف اللي كانت جارية
+// وقت البناء، يعني صفحة اتبنت الصبح كانت بتفضل طول اليوم من غير نتيجة ومن غير
+// تحديث. دلوقتي بنسأل عن كل صف لسه ما خلصش: أول ما الرد يقول إن الماتش بدأ
+// بنحوّل خانة التوقيت لنتيجة ونغيّر الحالة لدقيقة الماتش، ولما يخلص بنثبت
+// النتيجة النهائية وبطاقة "انتهت" وبنبطّل نسأل عنه.
+//
+// نفس الكلام على صفحة المباراة: الهيرو وسطر "الحالة" في التفاصيل وعنوان التاب.
+//
+// الطلب واحد لكل صفحة (لغاية ٢٠ معرّف في الطلب)، كل ٣٠ ثانية، والباج بيوقف
+// وهو مخفي. لو الطلب فشل بنسيب آخر نتيجة ظاهرة زي ما هي. أي رد أقدم من آخر
+// رد اتاخد منه تحديث بيتجاهل، والدقيقة مبتنقصش.
 // ============================================================================
 (() => {
   const POLL_MS = 30000;
   const MAX_IDS = 20;
 
-  // صفحة المباراة: نتيجة ودقيقة في الهيرو + ملاحظة آخر تحديث
-  const hero = document.querySelector('.hero[data-mid]');
-  const heroTarget = hero && hero.dataset.state === 'live'
+  const pick = (el, sels) => {
+    for (let i = 0; i < sels.length; i++) {
+      const x = el.querySelector(sels[i]);
+      if (x) return x;
+    }
+    return null;
+  };
+
+  // صفحة المباراة: الهيرو
+  const heroEl = document.querySelector('.hero[data-mid]');
+  const hero = heroEl && heroEl.getAttribute('data-state') !== 'finished'
     ? {
-        id: hero.dataset.mid,
-        scoreEl: document.querySelector('[data-live="score"]'),
-        minEl: document.querySelector('[data-live="minute"]'),
-        note: document.querySelector('[data-live-note]')
+        id: heroEl.getAttribute('data-mid'),
+        el: heroEl,
+        scoreEl: pick(heroEl, ['[data-live="score"]', '.fmid .sc']),
+        koEl: pick(heroEl, ['[data-live-ko]', '.fmid .fs.is-ko']),
+        pillEl: pick(heroEl, ['[data-live="minute"]', '.fmid .live-pill', '.fmid .st']),
+        note: document.querySelector('[data-live-note]'),
+        factsEl: document.querySelector('[data-live-facts]'),
+        proseEl: document.querySelector('[data-live-prose]')
       }
     : null;
 
-  // نفس الرقم مكتوب كمان في جدول التفاصيل وفي فقرة "عن المباراة" وفي عنوان التاب
-  const factsEl = document.querySelector('[data-live-facts]');
-  const proseEl = document.querySelector('[data-live-prose]');
+  // أي صف مباراة لسه ما خلصش (الرئيسية، صفحات الأيام، النتائج، صفحة البطولة)
+  const rows = Array.from(document.querySelectorAll('li[data-mid][data-state]'))
+    .filter((li) => li.getAttribute('data-state') !== 'finished')
+    .map((li) => ({
+      id: li.getAttribute('data-mid'),
+      li,
+      scoreEl: pick(li, ['[data-live-score]']),
+      koEl: pick(li, ['[data-live-ko]', '.kot']),
+      pillEl: pick(li, ['[data-live-min]', '[data-live-state]', '.st'])
+    }));
 
-  // أي صف مباراة جارية على الصفحة (الرئيسية، صفحات الأيام، النتائج، صفحة البطولة)
-  const rowTargets = Array.from(document.querySelectorAll('[data-mid][data-state="live"]')).map((li) => ({
-    id: li.getAttribute('data-mid'),
-    li,
-    scoreEl: li.querySelector('[data-live-score]'),
-    minEl: li.querySelector('[data-live-min]'),
-    koEl: li.querySelector('[data-live-ko]')
-  }));
-
-  const targets = [...(heroTarget ? [heroTarget] : []), ...rowTargets].filter((t) => t && t.id);
+  const targets = rows.slice();
+  if (hero) targets.push(hero);
   if (!targets.length) return;
+
+  const ids = new Set(targets.map((t) => t.id));
+  // آخر "at" اتاخد منه تحديث — أي رد أقدم منه بيتجاهل تمامًا
+  let lastAt = 0;
 
   const timeFmt = new Intl.DateTimeFormat('ar-EG', {
     hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Africa/Cairo'
   });
-
-  const live = new Set(targets.map((t) => t.id));
-  // آخر "at" اتاخد منه تحديث — أي رد أقدم منه بيتجاهل تمامًا
-  let lastAt = 0;
 
   const minuteText = (m) => {
     if (m.state === 'finished') return 'انتهت';
@@ -61,6 +75,51 @@
   // نتيجة على شكل عناصر منفصلة باتجاه rtl: البيت الأول فيقع على اليمين
   const scoreHtml = (s) =>
     `<span>${Number(s.home)}</span><span class="sd">-</span><span>${Number(s.away)}</span>`;
+
+  // المباراة كانت مبدوءة أو لسه: نحوّل خانة التوقيت لخانة نتيجة
+  const paintScore = (t, s) => {
+    if (!s) return;
+    if (t.scoreEl) {
+      t.scoreEl.innerHTML = scoreHtml(s);
+      return;
+    }
+    if (!t.koEl) return;
+    const span = document.createElement('span');
+    span.className = 'sc';
+    span.setAttribute('data-live-score', '');
+    span.innerHTML = scoreHtml(s);
+    t.koEl.replaceWith(span);
+    t.scoreEl = span;
+    t.koEl = null;
+  };
+
+  const paintPill = (t, text, kind) => {
+    const el = t.pillEl;
+    if (!el) return;
+    if (kind === 'live') {
+      el.className = 'live-pill';
+      el.setAttribute('data-live-min', '');
+      el.removeAttribute('data-live-state');
+    } else {
+      el.className = 'st';
+      el.removeAttribute('data-live-min');
+      el.setAttribute('data-live-state', '');
+    }
+    el.textContent = text;
+  };
+
+  // سطر "الحالة" في جدول التفاصيل على صفحة المباراة
+  const setFactStatus = (text) => {
+    const dl = document.querySelector('dl.facts');
+    if (!dl) return;
+    const dts = dl.querySelectorAll('dt');
+    for (let i = 0; i < dts.length; i++) {
+      if (dts[i].textContent.trim() === 'الحالة') {
+        const dd = dts[i].parentNode.querySelector('dd');
+        if (dd) dd.textContent = text;
+      }
+    }
+  };
 
   const factsHtml = (m) => {
     if (m.state === 'finished') {
@@ -81,70 +140,78 @@
     return `${out}.`;
   };
 
-  const applyScore = (target, m) => {
-    if (!m.score) return;
-    const html = scoreHtml(m.score);
-    if (target.scoreEl) {
-      target.scoreEl.innerHTML = html;
-      return;
-    }
-    if (target.koEl) {
-      // المباراة كانت لسه مبدوءة وقت البناء: نحوّل خانة التوقيت لخانة نتيجة
-      const span = document.createElement('span');
-      span.className = 'sc';
-      span.setAttribute('data-live-score', '');
-      span.innerHTML = html;
-      target.koEl.replaceWith(span);
-      target.scoreEl = span;
-      target.koEl = null;
-    }
+  const paintTitle = (m) => {
+    if (!hero || !m.score) return;
+    const h = hero.el.getAttribute('data-home') || '';
+    const a = hero.el.getAttribute('data-away') || '';
+    const b = hero.el.getAttribute('data-brand') || '';
+    const tail = m.state === 'finished' ? 'انتهت المباراة' : 'النتيجة مباشرة';
+    document.title = `${h} ${Number(m.score.home)} - ${Number(m.score.away)} ${a}: ${tail}${b ? ` | ${b}` : ''}`;
   };
 
-  const applyFinished = (target) => {
-    if (target.li) {
-      target.li.classList.remove('is-live');
-      target.li.classList.add('is-done');
-      target.li.setAttribute('data-state', 'finished');
-      const pill = target.minEl;
-      if (pill) {
-        pill.classList.remove('live-pill');
-        pill.classList.add('st');
-        pill.removeAttribute('data-live-min');
-        pill.textContent = 'انتهت';
-      }
-    }
-  };
-
-  const applyHero = (m) => {
-    if (factsEl) factsEl.innerHTML = factsHtml(m);
-    if (proseEl) proseEl.textContent = proseText(m);
+  const applyHero = (m, at) => {
+    if (hero.factsEl) hero.factsEl.innerHTML = factsHtml(m);
+    if (hero.proseEl) hero.proseEl.textContent = proseText(m);
+    if (hero.note && at) hero.note.textContent = `آخر تحديث ${timeFmt.format(new Date(at))} بتوقيت القاهرة.`;
     if (m.state === 'finished') {
-      // المباراة خلصت: نشيل وعد التحديث اللحظي ونقلب الشارة لـ"انتهت"
+      setFactStatus(m.score ? `انتهت · ${m.score.home} مقابل ${m.score.away}` : 'انتهت');
       const note = document.querySelector('[data-live-note]');
       if (note) note.remove();
-      const pill = document.querySelector('.hero .live-pill');
+      const pill = hero.el.querySelector('.live-pill');
       if (pill) {
         pill.classList.remove('live-pill');
         pill.classList.add('st');
         pill.removeAttribute('data-live');
         pill.textContent = 'انتهت';
       }
+    } else if (m.label === 'HT') {
+      setFactStatus('بين الشوطين');
+    } else if (typeof m.minute === 'number') {
+      setFactStatus(`مباشر · الدقيقة ${m.minute}`);
+    } else {
+      setFactStatus('مباشر الآن');
     }
-    if (hero && hero.dataset.brand && m.score) {
-      const tail = m.state === 'finished' ? 'انتهت المباراة' : 'النتيجة مباشرة';
-      document.title = `${hero.dataset.home} ${Number(m.score.home)} - ${Number(m.score.away)} ${hero.dataset.away}: ${tail} | ${hero.dataset.brand}`;
+    paintTitle(m);
+  };
+
+  const apply = (t, m) => {
+    if (m.state === 'upcoming' || m.state === 'unknown') return;
+    const live = m.state === 'live';
+    const done = m.state === 'finished';
+    paintScore(t, m.score);
+    if (live) {
+      paintPill(t, minuteText(m), 'live');
+      if (t.li) {
+        t.li.classList.add('is-live');
+        t.li.classList.remove('is-done');
+        t.li.setAttribute('data-state', 'live');
+      }
+      if (typeof m.minute === 'number') t.lastMin = m.minute;
+      return;
     }
+    if (done) {
+      paintPill(t, 'انتهت', 'done');
+      if (t.li) {
+        t.li.classList.remove('is-live');
+        t.li.classList.add('is-done');
+        t.li.setAttribute('data-state', 'finished');
+      }
+    } else {
+      paintPill(t, m.state === 'postponed' ? 'أُجّلت' : m.state === 'cancelled' ? 'أُلغيت' : 'توقفت', 'done');
+      if (t.li) t.li.setAttribute('data-state', m.state);
+    }
+    ids.delete(t.id);
   };
 
   const tick = async () => {
     if (document.hidden) return;
-    const ids = [...live];
-    if (!ids.length) {
+    const list = [...ids];
+    if (!list.length) {
       clearInterval(timer);
       return;
     }
-    for (let i = 0; i < ids.length; i += MAX_IDS) {
-      const chunk = ids.slice(i, i + MAX_IDS);
+    for (let i = 0; i < list.length; i += MAX_IDS) {
+      const chunk = list.slice(i, i + MAX_IDS);
       try {
         const res = await fetch(`/api/live?ids=${chunk.join(',')}`, {
           headers: { Accept: 'application/json' },
@@ -153,28 +220,18 @@
         if (!res.ok) continue;
         const data = await res.json();
         const at = Date.parse(data.at || '') || 0;
-        if (at && at <= lastAt) continue; // نسخة أقدم من اللي معروض: منسيبش القيمة ترجع لورا
+        if (at && at <= lastAt) continue; // نسخة أقدم من اللي معروض
         if (at) lastAt = at;
         const matches = data.matches || {};
-        let anyFinished = false;
-        for (const target of targets) {
-          if (!chunk.includes(target.id)) continue;
-          const m = matches[target.id];
+        for (const t of targets) {
+          if (!chunk.includes(t.id)) continue;
+          const m = matches[t.id];
           if (!m) continue;
-          // الدقيقة مبتنقصش: لو الرد أقدم في الدقيقة منسيبش اللي ظاهر خالص
+          // الدقيقة مبتنقصش
           const numeric = typeof m.minute === 'number';
-          const backwards = numeric && typeof target.lastMin === 'number' && m.minute < target.lastMin;
-          if (backwards) continue;
-          applyScore(target, m);
-          if (target.minEl) target.minEl.textContent = minuteText(m);
-          if (numeric) target.lastMin = m.minute;
-          if (target.note) target.note.textContent = `آخر تحديث ${timeFmt.format(new Date(data.at))} بتوقيت القاهرة.`;
-          if (target === heroTarget) applyHero(m);
-          if (m.state === 'finished') {
-            applyFinished(target);
-            live.delete(target.id);
-            anyFinished = true;
-          }
+          if (numeric && typeof t.lastMin === 'number' && m.minute < t.lastMin) continue;
+          apply(t, m);
+          if (t === hero) applyHero(m, at);
         }
       } catch {
         /* الشبكة وقعت؟ نسيب آخر نتيجة ظاهرة زي ما هي */
@@ -183,11 +240,7 @@
   };
 
   const timer = setInterval(tick, POLL_MS);
-  // أول طلب فورًا عند التحميل: الصفحة بتطلع بشرطة مش برقم قديم،
-  // وأول رد بيملاها في نفس اللحظة.
   tick();
-  // رجوع التاب للمقدمة أو رجوع الصفحة من الـ bfcache: تحديث فوري
-  // بدل ما المستخدم يفضل شايف نتيجة قديمة لحد الدورة الجاية.
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) tick();
   });

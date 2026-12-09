@@ -316,10 +316,8 @@ function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, 
     }
     if (live) return;
     if (document.documentElement.getAttribute('data-page') === 'home' && target) {
-      try {
-        if (sessionStorage.getItem('today-redirect') === today) return;
-        sessionStorage.setItem('today-redirect', today);
-      } catch (e) {}
+      // الرئيسية ليها يوم واحد: النهاردة. لو النقل حصل مرة واحدة في الجلسة،
+      // أي زيارة بعد كده بتعرض مباريات إمبارح تحت تاريخ النهاردة.
       location.replace(target.getAttribute('href'));
     }
   });
@@ -1172,3 +1170,4 @@ console.log(`built ${pages.length} pages`);
 console.log(`home date: ${homeDate} | window ${windowFrom} → ${windowTo}`);
 console.log(`match pages: ${matches.filter(hasPage).length} | day pages: ${byDate.size - 1}`);
 console.log(`competition marks: ${Object.keys(compMarks).length}/${comps.length} | contact form: ${CONTACT.form || 'off'}`);
+
