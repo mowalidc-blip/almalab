@@ -298,7 +298,7 @@ function injectPage(html, opts) {
   return out;
 }
 
-function followPage(indexHtml) {
+function followPage(indexHtml, siteUrl) {
   const main = `<main id="main">
 <div class="wrap pwa-page">
   <p class="crumbs"><a href="/index.html">الرئيسية</a> / إشعارات الأهداف</p>
@@ -327,14 +327,14 @@ function followPage(indexHtml) {
   let out = indexHtml
     .replace(/data-page="[^"]*"/, 'data-page="follow"')
     .replace(/<title>[\s\S]*?<\/title>/, '<title>إشعارات الأهداف | الملعب</title>')
-    .replace(/<link rel="canonical"[^>]*>/, '<link rel="canonical" href="https://almalab.vercel.app/follow.html"><meta name="robots" content="noindex, follow">')
+    .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${siteUrl}/follow.html"><meta name="robots" content="noindex, follow">`)
     .replace(/<main id="main">[\s\S]*?<\/main>/, main);
 
-  out = out.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"إشعارات الأهداف","url":"https://almalab.vercel.app/follow.html","inLanguage":"ar"}</script>`);
+  out = out.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"إشعارات الأهداف","url":"${siteUrl}/follow.html","inLanguage":"ar"}</script>`);
   return out;
 }
 
-function offlinePage(indexHtml) {
+function offlinePage(indexHtml, siteUrl) {
   const main = `<main id="main">
 <div class="wrap pwa-page">
   <section class="pwa-card">
@@ -347,7 +347,7 @@ function offlinePage(indexHtml) {
   return indexHtml
     .replace(/data-page="[^"]*"/, 'data-page="offline"')
     .replace(/<title>[\s\S]*?<\/title>/, '<title>مفيش نت | الملعب</title>')
-    .replace(/<link rel="canonical"[^>]*>/, '<link rel="canonical" href="https://almalab.vercel.app/offline.html"><meta name="robots" content="noindex, follow">')
+    .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${siteUrl}/offline.html"><meta name="robots" content="noindex, follow">`)
     .replace(/<main id="main">[\s\S]*?<\/main>/, main)
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, '');
 }
@@ -366,8 +366,9 @@ function main() {
   const configPath = join(ROOT, 'pwa.config.json');
   const config = existsSync(configPath)
     ? JSON.parse(read(configPath))
-    : { siteUrl: 'https://almalab.vercel.app', workerUrl: '', vapidPublicKey: '' };
+    : { siteUrl: 'https://almalab.pages.dev', workerUrl: '', vapidPublicKey: '' };
 
+  const siteUrl = String(config.siteUrl || 'https://almalab.pages.dev').replace(/\/+$/, '');
   const notifications = config.notifications !== false;
   const { fixtures, comps, dates } = buildData();
 
@@ -387,7 +388,7 @@ function main() {
   const cfgJs = `/* مولّد من pwa.config.json — متعدّلوش بإيدك */
 self.ALMALAB_PWA = ${JSON.stringify(
     {
-      siteUrl: config.siteUrl || 'https://almalab.vercel.app',
+      siteUrl: siteUrl,
       workerUrl: config.workerUrl || '',
       vapidPublicKey: config.vapidPublicKey || '',
       brand: config.brand || 'الملعب',
@@ -416,8 +417,8 @@ self.ALMALAB_PWA = ${JSON.stringify(
 
   // 4) صفحات المولّدة
   const indexHtml = read(join(ROOT, 'index.html'));
-  if (notifications) write('follow.html', followPage(indexHtml));
-  write('offline.html', offlinePage(indexHtml));
+  if (notifications) write('follow.html', followPage(indexHtml, siteUrl));
+  write('offline.html', offlinePage(indexHtml, siteUrl));
 
   // 5) سياسة الخصوصية (قسم الإشعارات بس لو الإشعارات شغالة)
   if (!notifications) {
