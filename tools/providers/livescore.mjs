@@ -180,7 +180,9 @@ function normalizeLineups(raw) {
         minute: e.Min ?? null,
         side: sideOf(e.Nm),
         player_in: e.Pn || null,
-        player_out: nameById.get(String(e.IDo || e.AIDo || '')) || null
+        player_in_id: String(e.Aid || e.AID || '') || null,
+        player_out: nameById.get(String(e.IDo || e.AIDo || '')) || null,
+        player_out_id: String(e.IDo || e.AIDo || '') || null
       });
     }
   }
