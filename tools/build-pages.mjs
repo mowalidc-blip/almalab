@@ -68,7 +68,11 @@ if (existsSync(detailsDir)) {
 }
 const shareDir = path.join(ROOT, 'assets/share');
 const shareCard = (id) => (existsSync(path.join(shareDir, `${id}.png`)) ? `${BASE}/assets/share/${id}.png` : null);
-const PREDICT_ON = !(site.predictions && site.predictions.enabled === false);
+// كارت مشاركة واحد للSite كله، لأي صفحة ملهاش كارت خاص.
+const DEFAULT_OG = `${BASE}/assets/share/default.png`;
+// التوقعات مقفولة على النسخة الحالية: كارت توقّع النتيجة بيتخفي بالكامل
+// لحد ما خدمة التوقع تشتغل، لأن كارت مكتوب فيه "التوقع غير متاح" يبان مكسور.
+const PREDICT_ON = false;
 const byDate = new Map();
 for (const m of matches) {
   if (!byDate.has(m.date)) byDate.set(m.date, []);
@@ -211,6 +215,27 @@ function adSlot() {
 </aside>`;
 }
 
+// Native Banner (PID 32746176) - جوه المحتوى بعد أول سكشن.
+const NATIVE_UNIT = { id: '41235819fa2e6f9d0ea3b0a425f6b2f6' };
+function nativeAdSlot() {
+  return `<aside class="ad-native" aria-label="Advertisement">
+  <span class="ad-slot-label">Advertisement</span>
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/${NATIVE_UNIT.id}"></script>
+<div id="container-${NATIVE_UNIT.id}"></div>
+</aside>`;
+}
+
+// 320x50 (PID 32746186) - شريط رفيع فوق الفوتر، أقل من 480px بس.
+const SLIM_UNIT = { key: 'b7baafcc5527ee996da7263073ff50e9', width: 320, height: 50 };
+function slimAdSlot() {
+  return `<aside class="ad-slim" aria-label="Advertisement">
+  <div class="ad-slim-box">
+<script>atOptions={'key':'${SLIM_UNIT.key}','format':'iframe','height':${SLIM_UNIT.height},'width':${SLIM_UNIT.width},'params':{}};</script>
+<script data-cfasync="false" src="https://bauval.org/22/${SLIM_UNIT.key}"></script>
+  </div>
+</aside>`;
+}
+
 function footer(rel) {
   return `<footer class="ftr">
   <div class="wrap">
@@ -228,7 +253,8 @@ function footer(rel) {
 
 function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, builtDate = homeDate, scripts = ['live.js'] }) {
   const canonical = BASE + urlPath;
-  const image = og && og.image ? og.image : null;
+  const withNativeAd = content.includes('</section>') ? content.replace('</section>', `</section>\n${nativeAdSlot()}`, ) : content + nativeAdSlot();
+  const image = (og && og.image) || DEFAULT_OG;
   return `<!doctype html>
 <html lang="ar" dir="rtl" data-built-date="${builtDate}" data-page="${nav}">
 <head>
@@ -323,9 +349,10 @@ ${jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]).map((o) => `<script type=
 <a class="skip" href="#main">تخطي إلى المحتوى</a>
 ${header(rel, nav)}
 <main id="main">
-${content}
+${withNativeAd}
 </main>
 ${adSlot()}
+${slimAdSlot()}
 ${footer(rel)}
 <script src="${rel}assets/app.js" defer></script>
 ${scripts.map((s) => `<script src="${rel}assets/${s}" defer></script>`).join('\n')}
