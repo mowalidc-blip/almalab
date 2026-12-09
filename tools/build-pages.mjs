@@ -791,8 +791,12 @@ for (const m of matches.filter(hasPage)) {
     : `${m.home.name} ضد ${m.away.name} في ${c.name_ar}: الموعد ${fullDate(m.date)} الساعة ${m.time_cairo} ${TZ_LABEL}، القناة الناقلة، والنتيجة إن انتهت.`;
   const sameDay = (byDate.get(m.date) || []).filter((x) => x.id !== m.id && hasPage(x)).slice(0, 6);
 
+  // مباراة خلصت: النتيجة النهائية بتتكتب في الهيرو وقت البناء. الشرطة المؤقتة
+  // للمباريات الجارية بس، وإلا صفحة المباراة المنتهية بتفضل شايلة "– - –".
   const faceMid = hasScore
-    ? scorePlaceholder(' data-live="score"', `fs${live ? ' is-live' : ''}`) +
+    ? (live
+        ? scorePlaceholder(' data-live="score"', 'fs is-live')
+        : scoreHtml(m.score.home, m.score.away, ' data-live="score"', 'fs')) +
       (m.pen ? `<span class="st">ترجيح ${scoreHtml(m.pen.home, m.pen.away)}</span>` : '') +
       (live ? `<span class="live-pill" data-live="minute">مباشر</span>` : `<span class="st">انتهت</span>`)
     : `<span class="fs is-ko"><bdi>${esc(m.time_cairo)}</bdi></span><span class="st">${esc(stateLabel(m))}</span>`;
@@ -1170,4 +1174,3 @@ console.log(`built ${pages.length} pages`);
 console.log(`home date: ${homeDate} | window ${windowFrom} → ${windowTo}`);
 console.log(`match pages: ${matches.filter(hasPage).length} | day pages: ${byDate.size - 1}`);
 console.log(`competition marks: ${Object.keys(compMarks).length}/${comps.length} | contact form: ${CONTACT.form || 'off'}`);
-
