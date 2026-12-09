@@ -2,8 +2,7 @@ name: Refresh fixtures
 
 on:
   schedule:
-    - cron: '0 7 * * *'
-      timezone: Africa/Cairo
+    - cron: '0 5 * * *'
   workflow_dispatch:
 
 permissions:
