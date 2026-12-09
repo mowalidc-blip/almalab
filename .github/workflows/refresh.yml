@@ -11,7 +11,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -31,3 +31,30 @@ jobs:
           git add data/fixtures.json
           git commit -m "refresh fixtures" || echo "nothing to commit"
           git push
+
+      # Build runs after the commit above, so the deploy can never ship data
+      # older than what was just committed.
+      - name: Build pages
+        run: |
+          node tools/build-pages.mjs
+          node tools/pwa-build.mjs
+
+      # The build writes into the repo root. Publish only the site files, not
+      # the source tree: tools/, .github/ and the config files stay out.
+      - name: Assemble deploy folder
+        run: |
+          rm -rf dist && mkdir -p dist
+          rsync -a \
+            --exclude='.git' --exclude='.github' --exclude='tools' \
+            --exclude='node_modules' --exclude='dist' --exclude='*.zip' \
+            --exclude='package.json' --exclude='package-lock.json' \
+            --exclude='pwa.config.json' --exclude='README.md' \
+            ./ dist/
+
+      # wrangler picks up ./functions from the repo root, so /api/live and
+      # /api/news deploy alongside the static files.
+      - name: Deploy to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: a3a09b1ab25f0bac9ce864afb8d1c6ab
+        run: npx --yes wrangler@4 pages deploy dist --project-name almalab --branch main --commit-dirty=true
