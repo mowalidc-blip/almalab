@@ -28,7 +28,11 @@
 
   // صفحة المباراة: الهيرو
   const heroEl = document.querySelector('.hero[data-mid]');
-  const hero = heroEl && heroEl.getAttribute('data-state') !== 'finished'
+  // الهيرو بيدخل القائمة لو الماتش لسه ما خلصش، أو لو الصفحة اتبنت بنتيجة مؤقتة
+  // (شرطات) — في الحالة دي بنعبّيها مرة واحدة من الـ API.
+  const heroPlaceholder = heroEl ? !!heroEl.querySelector('.fmid .ph') : false;
+  const heroState = heroEl ? heroEl.getAttribute('data-state') : null;
+  const hero = heroEl && (heroState !== 'finished' || heroPlaceholder)
     ? {
         id: heroEl.getAttribute('data-mid'),
         el: heroEl,
@@ -37,7 +41,8 @@
         pillEl: pick(heroEl, ['[data-live="minute"]', '.fmid .live-pill', '.fmid .st']),
         note: document.querySelector('[data-live-note]'),
         factsEl: document.querySelector('[data-live-facts]'),
-        proseEl: document.querySelector('[data-live-prose]')
+        proseEl: document.querySelector('[data-live-prose]'),
+        builtState: heroState
       }
     : null;
 
@@ -231,7 +236,7 @@
           const numeric = typeof m.minute === 'number';
           if (numeric && typeof t.lastMin === 'number' && m.minute < t.lastMin) continue;
           apply(t, m);
-          if (t === hero) applyHero(m, at);
+          if (t === hero && hero.builtState !== 'finished') applyHero(m, at);
         }
       } catch {
         /* الشبكة وقعت؟ نسيب آخر نتيجة ظاهرة زي ما هي */
