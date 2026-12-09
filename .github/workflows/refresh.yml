@@ -30,7 +30,20 @@ jobs:
           git config user.email mowalidc-blip@users.noreply.github.com
           git add data/fixtures.json
           git commit -m "refresh fixtures" || echo "nothing to commit"
-          git push
+          # main can move while this job is fetching data. Rebase onto whatever
+          # is there and retry the push instead of failing the whole run.
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin main && git push origin HEAD:main; then
+              echo "fixtures pushed on attempt $attempt"
+              exit 0
+            fi
+            echo "push attempt $attempt failed, retrying in 10s"
+            sleep 10
+          done
+          # Still cannot push: keep the data this run fetched and deploy it.
+          # The next run that can push will get the fixtures into the repo.
+          git rebase --abort || true
+          echo "::warning::could not push fixtures after 3 attempts; building and deploying the data this run fetched"
 
       # Build runs after the commit above, so the deploy can never ship data
       # older than what was just committed.
@@ -48,7 +61,7 @@ jobs:
             --exclude='.git' --exclude='.github' --exclude='tools' \
             --exclude='node_modules' --exclude='dist' --exclude='*.zip' \
             --exclude='package.json' --exclude='package-lock.json' \
-            --exclude='pwa.config.json' --exclude='README.md' \
+            --exclude='pwa.config.json' --exclude='*.md' \
             --exclude='vercel.json' \
             ./ dist/
 
