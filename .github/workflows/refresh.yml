@@ -49,6 +49,7 @@ jobs:
             --exclude='node_modules' --exclude='dist' --exclude='*.zip' \
             --exclude='package.json' --exclude='package-lock.json' \
             --exclude='pwa.config.json' --exclude='README.md' \
+            --exclude='vercel.json' \
             ./ dist/
 
       # Cloudflare Web Analytics: put the beacon on every built page so the
