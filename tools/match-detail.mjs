@@ -117,6 +117,101 @@ export function arOrBlank(v) {
   return /[\u0600-\u06FF]/.test(t) ? t : '';
 }
 
+// --------------------------- التبديلات: إزالة التكرار ---------------------------
+// المزود يرسل التبديل الواحد مرتين متجاورتين: مرة (داخل: أ، خارج: ب) ومرة
+// (داخل: ب، خارج: أ)، وبأشكال أسماء مختلفة (اسم مختصر مقابل اسم رباعي).
+// نطوي كل زوج إلى تبديل واحد، ونحدد الاتجاه من التشكيل: من كان أساسيًا خرج،
+// ومن كان على مقاعد البدلاء دخل. والاسم الأطول هو الذي يُعرض.
+function nameTokens(s) {
+  return String(s || '')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9\s]/g, ' ').trim().split(/\s+/).filter(Boolean);
+}
+
+function nameKey(s) {
+  const t = nameTokens(s);
+  if (!t.length) return '';
+  return `${t[t.length - 1]}:${t.length > 1 ? t[0][0] : ''}`;
+}
+
+// نفس اللاعب بأشكال اسم مختلفة: اللقب نفسه، أو لقب أحدهما داخل اسم الآخر،
+// أو الاسم الأول نفسه في الأسماء المختصرة.
+function sameName(a, b) {
+  const ta = nameTokens(a);
+  const tb = nameTokens(b);
+  if (!ta.length || !tb.length) return false;
+  const sa = ta[ta.length - 1];
+  const sb = tb[tb.length - 1];
+  if (sa === sb) return true;
+  if (ta.length === 1 || tb.length === 1) return ta[0] === tb[0] || ta.includes(sb) || tb.includes(sa);
+  if (tb.includes(sa) && ta[0][0] === tb[0][0]) return true;
+  if (ta.includes(sb) && ta[0][0] === tb[0][0]) return true;
+  if (ta[0] === tb[0]) return true;
+  return false;
+}
+
+const fuller = (a, b) => (String(b || '').length > String(a || '').length ? String(b) : String(a));
+
+function playerState(lu, side, name) {
+  const team = ((lu && lu.teams) || []).find((t) => t.side === side);
+  if (!team) return null;
+  const hit = (list) => (list || []).some((p) => sameName(p.full_name || p.name, name) || sameName(p.name, name));
+  if (hit(team.starters)) return 'xi';
+  if (hit(team.bench)) return 'bench';
+  return null;
+}
+
+export function dedupeSubs(detail) {
+  const lu = detail && detail.lineups;
+  const groups = new Map();
+  for (const s of (lu && lu.subs) || []) {
+    if (!s || !s.player_in) continue;
+    const k = `${s.side}|${s.minute}`;
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(s);
+  }
+  const rows = [];
+  for (const list of groups.values()) {
+    const used = new Array(list.length).fill(false);
+    for (let i = 0; i < list.length; i++) {
+      if (used[i]) continue;
+      const a = list[i];
+      let mate = -1;
+      if (a.player_in_id && a.player_out_id) {
+        for (let j = i + 1; j < list.length; j++) {
+          if (used[j]) continue;
+          const b = list[j];
+          if (b.player_in_id === a.player_out_id && b.player_out_id === a.player_in_id) { mate = j; break; }
+        }
+      }
+      if (mate < 0) {
+        for (let j = i + 1; j < list.length; j++) {
+          if (used[j]) continue;
+          const b = list[j];
+          if (sameName(b.player_in, a.player_out) && sameName(b.player_out, a.player_in)) { mate = j; break; }
+        }
+      }
+      used[i] = true;
+      let inName = String(a.player_in || '');
+      let outName = String(a.player_out || '');
+      if (mate >= 0) {
+        used[mate] = true;
+        const b = list[mate];
+        inName = fuller(inName, b.player_out);
+        outName = fuller(outName, b.player_in);
+      }
+      rows.push({ minute: a.minute, side: a.side, inName, outName });
+    }
+  }
+  rows.sort((a, b) => (a.minute ?? 0) - (b.minute ?? 0));
+  return rows.map((r) => {
+    const inState = playerState(lu, r.side, r.inName);
+    const outState = playerState(lu, r.side, r.outName);
+    const flip = inState === 'xi' && outState === 'bench';
+    return { minute: r.minute, side: r.side, player: flip ? r.outName : r.inName, out: flip ? r.inName : r.outName };
+  });
+}
+
 export function renderEvents(detail, m, esc) {
   const main = [];
   const subs = [];
@@ -133,15 +228,15 @@ export function renderEvents(detail, m, esc) {
       score: e.score
     });
   }
-  for (const s of (detail.lineups && detail.lineups.subs) || []) {
+  for (const s of dedupeSubs(detail)) {
     subs.push({
       minute: s.minute,
       extra: null,
       side: s.side,
       type: 'substitution',
-      player: s.player_in || '',
+      player: s.player,
       assist: '',
-      out: s.player_out || '',
+      out: s.out,
       score: null
     });
   }
@@ -244,21 +339,112 @@ function playerRow(p, esc, extra = '') {
   return `<li class="xi-r">${num}<span class="xi-nm"><bdi>${esc(p.name)}</bdi></span>${pos}${extra}</li>`;
 }
 
+// ------------------------------ لوحة التشكيل ------------------------------
+function initialsOf(p) {
+  const n = String((p && (p.full_name || p.name)) || '').trim();
+  const parts = n.split(/\s+/).filter(Boolean);
+  if (!parts.length) return '؟';
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
+
+// لا يوجد لون للنادي في بيانات المزود؛ لون ثابت لكل فريق من معرّفه من لوحة
+// ألوان واضحة ومتباعدة، حتى تتوفر ألوان الأندية الحقيقية.
+const TINTS = ['#1b1b1f', '#0b3d91', '#8c1c13', '#c8102e', '#5b2d8e', '#0f7b8a', '#2d6a4f', '#a8763e', '#d94f04', '#1d4ed8', '#7a1f5c', '#3a3a44'];
+function teamTint(id, name) {
+  const s = String(id || name || '');
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619) >>> 0;
+  }
+  return TINTS[h % TINTS.length];
+}
+
+function pitchLayout(lu) {
+  const starters = (lu && lu.starters) || [];
+  if (starters.length !== 11) return null;
+  const digits = String((lu && lu.formation) || '').split('-').map(Number).filter((n) => Number.isFinite(n) && n > 0);
+  if (digits.length >= 2 && digits.reduce((a, b) => a + b, 0) === 10) {
+    const rest = starters.slice(1);
+    return { gk: starters[0], rows: digits.map((n) => rest.splice(0, n)) };
+  }
+  const g = { GK: [], DF: [], MF: [], FW: [] };
+  for (const p of starters) (g[p.pos] || g.MF).push(p);
+  const rows = [g.DF, g.MF, g.FW].filter((r) => r.length);
+  if (!rows.length) return null;
+  return { gk: g.GK[0] || starters[0], rows };
+}
+
+const PITCH_CSS = `<style>
+.pch-wrap{margin:12px 0 6px}
+.xi-grid.is-pitch{grid-template-columns:1fr}
+.pch-field{position:relative;width:100%;max-width:520px;margin:0 auto;aspect-ratio:3/4.05;border-radius:14px;overflow:hidden;border:1px solid var(--line);
+  background:repeating-linear-gradient(180deg,#1f6b46 0 8.33%,#1b603f 8.33% 16.66%);
+  box-shadow:inset 0 0 0 6px rgba(255,255,255,.09)}
+.pch-line{position:absolute;inset:6px;border:1.5px solid rgba(255,255,255,.32);border-radius:8px;pointer-events:none}
+.pch-half{position:absolute;left:6px;right:6px;top:50%;border-top:1.5px solid rgba(255,255,255,.32)}
+.pch-circle{position:absolute;left:50%;top:50%;width:24%;aspect-ratio:1;transform:translate(-50%,-50%);border:1.5px solid rgba(255,255,255,.32);border-radius:50%}
+.pch-box{position:absolute;left:24%;right:24%;height:10%;border:1.5px solid rgba(255,255,255,.26)}
+.pch-box.is-top{top:6px;border-top:0}
+.pch-box.is-bot{bottom:6px;border-bottom:0}
+.pch-p{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:19%;text-align:center;display:grid;justify-items:center;gap:3px}
+.pch-av{position:relative;width:clamp(30px,8.6vw,42px);aspect-ratio:1;border-radius:50%;background:var(--tc,#0b6b45);display:grid;place-items:center;
+  color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.02em;box-shadow:0 1px 3px rgba(0,0,0,.35);border:1.5px solid rgba(255,255,255,.75)}
+.pch-av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;background:var(--tc,#0b6b45)}
+.pch-num{position:absolute;bottom:-2px;inset-inline-end:-3px;font-size:9px;font-weight:700;color:#0c1512;background:#fff;border-radius:6px;padding:0 3px;line-height:1.4;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.pch-n{font-size:10px;font-weight:600;color:#fff;line-height:1.2;max-width:100%;overflow:hidden;text-shadow:0 1px 2px rgba(0,0,0,.6);white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;word-break:break-word}
+</style>`;
+
+function renderPitchBoard(team, lu, esc) {
+  const lay = pitchLayout(lu);
+  if (!lay) return '';
+  const tint = teamTint(team.id, team.name);
+  const chip = (p, x, y) => {
+    const num = p.shirt !== null && p.shirt !== undefined ? `<span class="pch-num">${esc(String(p.shirt))}</span>` : '';
+    const img = p.image ? `<img src="${esc(p.image)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+    return `<div class="pch-p" style="--x:${x}%;--y:${y}%;--tc:${tint}">
+      <span class="pch-av"><span>${esc(initialsOf(p))}</span>${img}${num}</span>
+      <span class="pch-n"><bdi>${esc(p.name)}</bdi></span>
+    </div>`;
+  };
+  const rows = lay.rows;
+  const n = rows.length;
+  const yFor = (i) => (n === 1 ? 62 : 30 + (i * 58) / (n - 1));
+  const chips = [chip(lay.gk, 50, 8)];
+  rows.forEach((row, i) => {
+    row.forEach((p, j) => {
+      const raw = ((j + 0.5) / row.length) * 100;
+      chips.push(chip(p, Math.min(88, Math.max(12, raw)), yFor(i)));
+    });
+  });
+  return `<div class="pch-wrap">
+    <div class="pch-field" role="img" aria-label="تشكيل ${esc(team.name)} ${esc(lu.formation || '')}">
+      <div class="pch-line"></div><div class="pch-half"></div><div class="pch-circle"></div>
+      <div class="pch-box is-top"></div><div class="pch-box is-bot"></div>
+      ${chips.join('\n')}
+    </div>
+  </div>`;
+}
+
 function teamLineupBlock(side, team, lu, esc) {
   const isHome = side === 'home';
   const teamObj = isHome ? null : null;
   const starters = (lu && lu.starters) || [];
   const coach = lu && lu.coach;
   const formation = lu && lu.formation;
-  const list = starters.length
-    ? `<ol class="xi-list">${starters.map((p) => playerRow(p, esc)).join('')}</ol>`
-    : '<p class="xi-none">لم يُعلن التشكيل بعد.</p>';
+  const board = starters.length === 11 ? renderPitchBoard(team, lu, esc) : '';
+  const list = board
+    ? ''
+    : (starters.length
+      ? `<ol class="xi-list">${starters.map((p) => playerRow(p, esc)).join('')}</ol>`
+      : '<p class="xi-none">لم يُعلن التشكيل بعد.</p>');
   const bench = lu && lu.bench && lu.bench.length
     ? `<details class="xi-more"><summary>البدلاء (${lu.bench.length})</summary><ol class="xi-list is-bench">${lu.bench.map((p) => playerRow(p, esc)).join('')}</ol></details>`
     : '';
   return `<div class="xi-team">
     <div class="xi-top">${team.crestHtml}<span class="xi-tn">${esc(team.name)}</span>${formationChip(formation, esc)}</div>
-    ${list}
+    ${board || list}
     ${bench}
     ${coach ? `<p class="xi-coach">المدرب: <bdi>${esc(coach.name)}</bdi></p>` : ''}
   </div>`;
@@ -276,6 +462,7 @@ export function renderLineups(detail, m, esc, crest) {
   if (!confirmed && !hasPrev && !(injuriesHome || injuriesAway)) return '';
 
   const teamOf = (side) => ({
+    id: side === 'home' ? (m.home.id || m.home.name_en || m.home.name) : (m.away.id || m.away.name_en || m.away.name),
     name: side === 'home' ? m.home.name : m.away.name,
     crestHtml: crest(side === 'home' ? m.home : m.away, 22)
   });
@@ -284,7 +471,7 @@ export function renderLineups(detail, m, esc, crest) {
   let body;
   if (confirmed) {
     head = '<h2 id="lineups-h">التشكيل الرسمي</h2><span class="sec-n">التشكيل الرسمي</span>';
-    body = `<div class="xi-grid">
+    body = `${PITCH_CSS}<div class="xi-grid is-pitch">
       ${teamLineupBlock('home', teamOf('home'), lu.teams.find((t) => t.side === 'home'), esc)}
       ${teamLineupBlock('away', teamOf('away'), lu.teams.find((t) => t.side === 'away'), esc)}
     </div>`;
