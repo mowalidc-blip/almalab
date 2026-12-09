@@ -980,3 +980,23 @@ table.split tr:first-child td, table.split tr:first-child th { border-top: 0; }
   overflow: hidden;
   position: relative;
 }
+
+
+/* --------------------- أهداف اللمس: 44 بكسل على الأقل -------------------- */
+.nav a,
+.rchip,
+.comp-id,
+.dchip,
+.pwa-bell,
+.ftr a {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.ftr nav { gap: 0 14px; margin-bottom: 4px; }
+
+/* ---------------------- شاشة كبيرة: نستغل العرض ------------------------- */
+@media (min-width: 1200px) {
+  .wrap { max-width: 1100px; }
+}

@@ -358,7 +358,7 @@ function crest(team, size = 24) {
   const lg = size > 30 ? ' lg' : '';
   const initials = esc(initialsOf(team));
   const img = team && team.crest
-    ? `<img src="${esc(team.crest)}" alt="" width="${size}" height="${size}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
+    ? `<img src="${esc(team.crest)}" alt="${esc((team && team.name) || '')}" width="${size}" height="${size}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`
     : '';
   return `<span class="crest${lg}${img ? ' has-img' : ''}" data-i="${initials}">${img}</span>`;
 }
