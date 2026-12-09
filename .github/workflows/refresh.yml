@@ -51,6 +51,16 @@ jobs:
             --exclude='pwa.config.json' --exclude='README.md' \
             ./ dist/
 
+      # Nothing in the published site should point at vercel.app any more.
+      # If it does, stop before deploying rather than ship the regression.
+      - name: Check for stale vercel references
+        run: |
+          if grep -rIl 'vercel\.app' dist; then
+            echo "::error::vercel.app found in the deploy output - not deploying"
+            exit 1
+          fi
+          echo "no vercel.app references in dist"
+
       # wrangler picks up ./functions from the repo root, so /api/live and
       # /api/news deploy alongside the static files.
       - name: Deploy to Cloudflare Pages
