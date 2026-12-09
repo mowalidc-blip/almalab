@@ -22,7 +22,14 @@ import { renderEvents, renderStats, renderLineups, renderRatings, renderSummary,
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const data = JSON.parse(await readFile(path.join(ROOT, 'data/fixtures.json'), 'utf8'));
 
-const site = data.site;
+// إعدادات الموقع تُقرأ من data/competitions.json (الملف اليدوي) وتعلو على النسخة
+// المولّدة داخل data/fixtures.json، عشان تغيير النطاق أو بيانات التواصل ما يستناش
+// تحديث البيانات اليومي.
+let siteFile = {};
+try {
+  siteFile = JSON.parse(await readFile(path.join(ROOT, 'data/competitions.json'), 'utf8')).site || {};
+} catch {}
+const site = Object.assign({}, data.site || {}, siteFile);
 
 // أسماء الفرق بالإنجليزية قد تظهر داخل تفاصيل المباراة (مثل اسم الخصم في التشكيل السابق) — نستبدلها بالعربية
 const TEAMS_AR = JSON.parse(await readFile(path.join(ROOT, 'data/teams-ar.json'), 'utf8')).teams || {};
@@ -203,7 +210,7 @@ function header(rel, activeNav) {
 // فما ينفعش نستخدم مفتاح موقع تاني هنا. الحاوية ثابتة 300x250 فوق الفوتر عشان
 // الصفحة ما تتحركش لما الإعلان يوصل، والسكربت inline لأن اللودر بيكتب الإطار
 // وقت التحميل نفسه.
-const AD_UNIT = { key: 'aca809cb92167e6b9600ad8cc8a3cac4', width: 300, height: 250 };
+const AD_UNIT = { key: '99c6720825113d381a8da75f1d263248', width: 300, height: 250 };
 
 function adSlot() {
   return `<aside class="ad-slot" aria-label="Advertisement">
@@ -216,7 +223,7 @@ function adSlot() {
 }
 
 // Native Banner (PID 32746176) - جوه المحتوى بعد أول سكشن.
-const NATIVE_UNIT = { id: '41235819fa2e6f9d0ea3b0a425f6b2f6' };
+const NATIVE_UNIT = { id: '6dfc44421bd015306d8cd5a1c5152040' };
 function nativeAdSlot() {
   return `<aside class="ad-native" aria-label="Advertisement">
   <span class="ad-slot-label">Advertisement</span>
@@ -226,7 +233,7 @@ function nativeAdSlot() {
 }
 
 // 320x50 (PID 32746186) - شريط رفيع فوق الفوتر، أقل من 480px بس.
-const SLIM_UNIT = { key: 'b7baafcc5527ee996da7263073ff50e9', width: 320, height: 50 };
+const SLIM_UNIT = { key: 'f8ef6ea8bf7d4bf20330049d7c60a417', width: 320, height: 50 };
 function slimAdSlot() {
   return `<aside class="ad-slim" aria-label="Advertisement">
   <div class="ad-slim-box">
