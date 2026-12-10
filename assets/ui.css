@@ -389,3 +389,16 @@ a.stb-nm:hover, a.stb-nm:focus-visible { color: var(--accent); text-decoration: 
   .team-hero { flex-wrap: wrap; }
   .team-hero-side { width: 100%; margin-inline-start: 0; }
 }
+
+
+/* ---------------- جدول الهدافين على الموبايل ----------------
+   القاعدة اللي فوق بتخفي العمود الرابع في جدول الترتيب (ف/ت/خ) عشان
+   الجدول يوصّع، لكن جدول الهدافين عموده الرابع هو الأهداف نفسها،
+   فكان الرقم بيختفي على الموبايل. الاستثناء ده مربوط بكلاس الخانة
+   .stb-pts فمش بيلمس جدول الترتيب. */
+@media (max-width: 480px) {
+  .stb-wrap .stb th.stb-pts,
+  .stb-wrap .stb td.stb-pts { display: table-cell; width: 46px; }
+  .stb-wrap .stb th.stb-team,
+  .stb-wrap .stb td.stb-team { white-space: normal; overflow-wrap: anywhere; }
+}
