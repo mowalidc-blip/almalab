@@ -83,6 +83,11 @@ jobs:
             --exclude='vercel.json' \
             ./ dist/
 
+      # Cookie notice + Social Bar, injected into the built output so every
+      # rebuild carries both without the generator having to know about them.
+      - name: Inject cookie notice and Social Bar
+        run: python3 .cookie/almalab_notice.py --root dist
+
       # Cloudflare Web Analytics: put the beacon on every built page so the
       # view counts survive each rebuild. The snippet has no vercel.app
       # reference, so the guard below still passes.
