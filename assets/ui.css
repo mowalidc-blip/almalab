@@ -1,0 +1,307 @@
+/* ============================================================================
+   almalab — طبقة التصميم (تُحمَّل بعد style.css)
+   ----------------------------------------------------------------------------
+   الهدف: مقياس خط واحد بخطوات ثابتة، وكارت مباراة واحد في كل الصفحات.
+   ما لا يظهر هنا يبقى كما هو في style.css، فالتراجع سهل: احذف الرابط فقط.
+   ========================================================================== */
+
+:root {
+  --fs-meta: 12px;
+  --fs-body: 14px;
+  --fs-name: 16px;
+  --fs-sec: 20px;
+  --fs-h1: 26px;
+  --fs-hero: 32px;
+  --r-card: 12px;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f3f5f3;
+    --surface: #ffffff;
+    --ink: #0c1512;
+    --muted: #586862;
+    --line: #dfe5e1;
+  }
+}
+
+/* ------------------------------- المقياس --------------------------------- */
+body { font-size: var(--fs-body); line-height: 1.7; }
+
+h1 { font-size: var(--fs-h1); line-height: 1.35; font-weight: 700; }
+h2, .sec-h h2 { font-size: var(--fs-sec); line-height: 1.35; font-weight: 700; }
+h3, .dayh { font-size: var(--fs-name); line-height: 1.35; font-weight: 700; }
+p, li, td, th, label, input, textarea, select { font-size: var(--fs-body); }
+.sub, .m-meta, .comp-c, .st, .live-pill, .dchip .w, .ad-slot-label, .crumbs, .ftr { font-size: var(--fs-meta); }
+
+.sc, .ko, .sc .sd, time, .fs { font-variant-numeric: tabular-nums; }
+
+/* ---------------------------- شريط الأيام -------------------------------- */
+.dates-in { gap: 6px; align-items: stretch; }
+
+.dchip {
+  min-width: 56px;
+  padding: 6px 10px 7px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.dchip .w { line-height: 1.25; }
+.dchip .n { font-size: var(--fs-name); font-weight: 700; line-height: 1.25; font-variant-numeric: tabular-nums; }
+
+.dates-more {
+  margin-inline-start: auto;
+  align-self: center;
+  padding: 6px 4px;
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* --------------------------- رأس البطولة --------------------------------- */
+.comp {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  border-radius: 0;
+  margin: 0 0 24px;
+  overflow: visible;
+}
+
+.comp-h {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  gap: 10px;
+}
+
+.comp-n { font-size: var(--fs-sec); font-weight: 700; line-height: 1.35; }
+.comp-c { line-height: 1.4; }
+
+.comp-h .st-link {
+  margin-inline-start: auto;
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* --------------------------- كارت المباراة ------------------------------- */
+.matches { display: grid; gap: 8px; padding: 0; margin: 0; }
+.matches > li, .matches > li:nth-child(even), .matches > li:nth-child(odd) { background: transparent; }
+
+.m {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  transition: box-shadow .15s ease, border-color .15s ease;
+}
+
+.m:hover { box-shadow: 0 2px 10px rgba(12, 21, 18, .08); }
+.m.is-live { border-color: color-mix(in srgb, var(--live) 34%, var(--line)); }
+
+.m-in {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: transparent;
+  border-radius: var(--r-card);
+}
+
+.m-in:hover { background: transparent; }
+
+.m-st {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  min-width: 0;
+}
+
+.m-teams { display: grid; gap: 6px; min-width: 0; }
+.m-teams .side,
+.m-teams .side.away { justify-content: flex-start; text-align: start; gap: 8px; }
+
+.m-sc { text-align: end; font-variant-numeric: tabular-nums; }
+
+.m .tn {
+  font-size: var(--fs-name);
+  font-weight: 600;
+  line-height: 1.35;
+  -webkit-line-clamp: 1;
+}
+
+.m .crest { width: 24px; height: 24px; }
+.m .crest img { width: 19px; height: 19px; }
+
+.m .ko {
+  font-size: var(--fs-body);
+  font-weight: 700;
+  color: var(--ink);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.m .sc { font-size: var(--fs-name); font-weight: 700; color: var(--ink); justify-content: flex-end; }
+.m .sc .sd { color: var(--muted); }
+
+.m .st { color: var(--muted); line-height: 1.3; }
+
+.m .live-pill { font-size: var(--fs-meta); color: var(--live); background: var(--live-soft); }
+
+.m-meta {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+  padding: 0 12px 11px;
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* --------------------------------- الجوال -------------------------------- */
+@media (max-width: 719px) {
+  .m-in { grid-template-columns: 52px minmax(0, 1fr) 40px; gap: 10px; padding: 12px; }
+  .comp-h { padding: 10px 12px; flex-wrap: wrap; row-gap: 6px; }
+  .comp-h .comp-id { min-width: 0; flex: 1 1 100%; }
+  .comp-n { font-size: 18px; white-space: normal; overflow: visible; text-overflow: clip; }
+  .comp-h .st-link { margin-inline-start: auto; }
+  .comp { margin-bottom: 16px; }
+}
+
+/* ------------------------- الشبكة والعمود الجانبي ------------------------- */
+.day-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; }
+.day-main { min-width: 0; }
+
+@media (min-width: 1024px) {
+  .day-grid { grid-template-columns: minmax(0, 1fr) 320px; align-items: start; }
+  .rail { position: sticky; top: 88px; display: grid; gap: 16px; }
+}
+
+.rail-block {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  padding: 12px 14px 10px;
+}
+
+.rail-h { font-size: var(--fs-name); font-weight: 700; line-height: 1.35; margin: 0 0 8px; }
+
+.rail-list { gap: 0; }
+.rail-list .m { border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; }
+.rail-list .m:first-child { border-top: 0; }
+.rail-list .m:hover { box-shadow: none; }
+.rail-list .m-in { grid-template-columns: 46px minmax(0, 1fr) 34px; gap: 8px; padding: 9px 0; }
+.rail-list .m .tn { font-size: var(--fs-body); -webkit-line-clamp: 1; }
+.rail-list .m .ko { font-size: var(--fs-meta); }
+.rail-list .m .sc { font-size: var(--fs-body); }
+.rail-list .m .st { display: none; }
+.rail-list .m-meta { display: none; }
+
+.rail-more {
+  display: block;
+  margin-top: 8px;
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.rail .ad-slot { margin: 0; }
+
+
+/* ------------------------------ جداول البطولات --------------------------- */
+/* الجدول: 13px، حشو 8px، هيدر ثابت جوه الجدول، شريحة مركز 24px، شعار 18px،
+   عمود واحد لآخر 5 نتايج. مفيش تخطيط صفوف ولا خطوط رأسية. */
+.stb-sec { margin-top: 24px; }
+.stb-sec .sec-h { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 8px; }
+.stb-sec .sec-h h2 { margin: 0; }
+.sec-more { font-size: var(--fs-meta); color: var(--accent); text-decoration: none; white-space: nowrap; }
+.sec-more:hover { text-decoration: underline; }
+.stb-note { margin: 0 0 6px; color: var(--muted); font-size: var(--fs-meta); line-height: 1.6; }
+/* مفيش تمرير جوه الجدول: الجدول بيمشي مع الصفحة. على الموبايل بس بنسمح
+   بتمرير أفقي لو الاسم طويل، ومن غير أي تحديد للارتفاع. */
+.stb-wrap {
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--surface);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+@media (min-width: 720px) {
+  .stb-wrap { overflow: visible; }
+}
+.stb { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+.stb th, .stb td { padding: 8px 4px; text-align: center; white-space: nowrap; border: 0; border-bottom: 1px solid var(--line); }
+.stb thead th {
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.3;
+  box-shadow: inset 0 -1px 0 var(--line);
+}
+/* الهيدر بيثبت بس في جدول البطولة الكامل على الشاشات الكبيرة: الجدول طويل
+   فالعمود بيفضل معروف، وجدول صفحة اليوم قصير ومش محتاج. */
+@media (min-width: 720px) {
+  #p-table .stb thead th { position: sticky; top: 0; z-index: 2; }
+}
+.stb tbody tr:last-child th, .stb tbody tr:last-child td { border-bottom: 0; }
+.stb-pos { width: 34px; }
+.stb-chip {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 24px; height: 24px; border-radius: 6px;
+  background: var(--surface-2); color: var(--muted);
+  font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.stb-team { text-align: right; white-space: normal; font-weight: 600; line-height: 1.4; padding-inline-start: 6px; }
+.stb-crest { display: inline-block; width: 18px; height: 18px; vertical-align: -4px; margin-inline-end: 6px; }
+.stb-crest img { display: block; width: 18px; height: 18px; object-fit: contain; }
+.stb-nm { color: var(--ink); text-decoration: none; }
+a.stb-nm:hover, a.stb-nm:focus-visible { color: var(--accent); text-decoration: underline; }
+.stb-pts { font-weight: 700; }
+.stb-gd { color: var(--muted); }
+.stb-form { width: 104px; }
+.stb-form-in { display: inline-flex; gap: 3px; }
+.stb-noform { color: var(--muted); }
+.fch {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 16px; height: 16px; border-radius: 4px;
+  font-size: 10px; font-weight: 700; line-height: 1;
+}
+.fch-w { background: #e2efe7; color: #1c7a4a; }
+.fch-d { background: #eef1ef; color: #586862; }
+.fch-l { background: #f6e7e6; color: #a4402f; }
+@media (prefers-color-scheme: dark) {
+  .fch-w { background: rgba(75, 224, 143, 0.16); color: #4be08f; }
+  .fch-d { background: rgba(255, 255, 255, 0.08); color: #9aa8a2; }
+  .fch-l { background: rgba(255, 122, 110, 0.16); color: #ff7a6e; }
+}
+/* أعمدة الأهداف: مخفية على الموبايل والتابلت، وظاهرة في جدول البطولة من 720px وطالع */
+.stb-goals { display: none; }
+@media (min-width: 720px) { .stb-goals { display: table-cell; } }
+/* موبايل: ف/ت/خ الرقمية بتتشال لأن عمود آخر 5 بيقول نفس الحاجة، فالجدول يبقى مقروء */
+@media (max-width: 480px) {
+  .stb th:nth-child(4), .stb td:nth-child(4),
+  .stb th:nth-child(5), .stb td:nth-child(5),
+  .stb th:nth-child(6), .stb td:nth-child(6) { display: none; }
+  .stb th, .stb td { padding: 8px 3px; }
+  .stb-pos { width: 30px; }
+  .stb-form { width: 92px; }
+  .stb-team { padding-inline-start: 4px; }
+}
+
