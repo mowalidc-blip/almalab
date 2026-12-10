@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T14:10:39.621Z",
- "generated_at_cairo": "2026-12-10T16:10:39+02:00",
+ "generated_at": "2026-12-10T14:38:35.035Z",
+ "generated_at_cairo": "2026-12-10T16:38:35+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -8079,14 +8079,14 @@
    "id": "1845706",
    "comp": "saudi-pro-league",
    "stage_name": "Saudi Professional League",
-   "round": null,
+   "round": "15",
    "date": "2026-12-10",
    "kickoff_utc": "2026-12-10T12:30:00.000Z",
    "kickoff_cairo": "2026-12-10T14:30:00+02:00",
    "time_cairo": "14:30",
-   "state": "live",
-   "status_raw": "76'",
-   "minute": 76,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "4380",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/150414.png",
@@ -8126,8 +8126,8 @@
    "kickoff_cairo": "2026-12-10T15:00:00+02:00",
    "time_cairo": "15:00",
    "state": "live",
-   "status_raw": "46'",
-   "minute": 46,
+   "status_raw": "75'",
+   "minute": 75,
    "home": {
     "id": "6096",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102105.png",
@@ -8166,9 +8166,9 @@
    "kickoff_utc": "2026-12-10T14:30:00.000Z",
    "kickoff_cairo": "2026-12-10T16:30:00+02:00",
    "time_cairo": "16:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "6'",
+   "minute": 6,
    "home": {
     "id": "411872",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/2135449.png",
@@ -8185,8 +8185,14 @@
     "name_en": "Karbalaa",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
