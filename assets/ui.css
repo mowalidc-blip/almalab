@@ -402,3 +402,16 @@ a.stb-nm:hover, a.stb-nm:focus-visible { color: var(--accent); text-decoration: 
   .stb-wrap .stb th.stb-team,
   .stb-wrap .stb td.stb-team { white-space: normal; overflow-wrap: anywhere; }
 }
+
+/* almalab-row:v1 */
+@media (min-width: 1024px) {
+  .m-in { grid-template-columns: 56px minmax(0, max-content) 44px minmax(0, 1fr); }
+  .m-meta {
+    grid-column: 4;
+    grid-row: 1;
+    align-self: center;
+    justify-content: flex-end;
+    padding: 0 0 0 12px;
+    margin: 0;
+  }
+}
