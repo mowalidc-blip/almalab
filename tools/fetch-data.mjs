@@ -12,7 +12,7 @@
 // ============================================================================
 
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -190,18 +190,20 @@ const detailHasNames = (id) => {
   }
 };
 
-const detailHasIncidents = (id) => {
+// وقت كتابة الملف هو اللي بيقولنا إحنا في أنهي مرحلة: لو اتكتب قبل ما
+// المباراة تخلص، يبقى البيانات دي قديمة ولازم تتقرأ تاني بعد النهاية. ولو
+// اتكتب بعد النهاية، خلاص — مش بنعيدها تاني أبدًا.
+const detailWrittenAt = (id) => {
   try {
-    const d = JSON.parse(readFileSync(detailPath(id), 'utf8'));
-    return Array.isArray(d.incidents) && d.incidents.length > 0;
+    return statSync(detailPath(id)).mtimeMs;
   } catch (err) {
-    return false;
+    return null; // مفيش ملف
   }
 };
 
-// المباراة اللي ملفها موجود ومكتمل مش محتاجة نداء تاني: البيانات بتتغير بس
-// وهي شغالة، أو بعد ما تخلص على طول، أو لو الملف ناقص. وبره النافذة مفيش
-// جلب خالص — المباراة البعيدة هتستنى لحد ما تدخل النافذة.
+// المباراة اللي ملفها موجود ومكتوب في الوقت الصح مش محتاجة نداء تاني.
+// أقصى حاجة: قراءة قبل المباراة (تشكيلات) وقراءة بعد نهايتها (أحداث وإحصائيات)،
+// وبعد كده مفيش. وبره النافذة مفيش جلب خالص — المباراة البعيدة هتستنى لحد ما تدخل.
 const detailWindowDays = Number(arg('detail-window-days', 1));
 
 let detailWanted = [];
@@ -217,10 +219,16 @@ if (!detailsOff) {
     .filter((m) => {
       if (m.state === 'live') return true; // شغالة دلوقتي: النتيجة والأحداث بتتغير
       if (Math.abs(dayDiff(m.date, todayCairo)) > detailWindowDays) return false;
-      const has = detailExists(m.id);
-      if (!has) return true; // ملف ناقص: نجيبه
-      if (m.state === 'finished') return !detailHasNames(m.id) || !detailHasIncidents(m.id);
-      return false; // جوه النافذة والملف موجود: نحتفظ باللي عندنا
+      const written = detailWrittenAt(m.id);
+      if (written === null) return true; // مفيش ملف: نجيبه
+      const kick = Date.parse(m.kickoff_utc);
+      if (m.state === 'finished') {
+        // قراءة واحدة بعد صافرة النهاية. لو الملف اتكتب قبل كده، نعيدها مرة.
+        return written < kick + 2 * 3600 * 1000;
+      }
+      // لسه ما بدأتش: قراءة واحدة عند الدخول للنافذة، وواحدة في ساعة التشكيلات.
+      const lineupsFrom = kick - 90 * 60 * 1000;
+      return written < lineupsFrom && Date.now() >= lineupsFrom;
     })
     .sort((a, b) => priority(a) - priority(b) || a.kickoff_utc.localeCompare(b.kickoff_utc))
     .slice(0, detailMax);
