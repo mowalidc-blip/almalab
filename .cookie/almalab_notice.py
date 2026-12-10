@@ -79,6 +79,13 @@ def process(path, root, apply):
         html = fh.read()
     notes = []
     if "cookie-notice:begin" not in html:
+        # A verification stub or other non-document file (for example Google's
+        # google-site-verification file, which is a single line of text) is not
+        # a page: skip it untouched instead of refusing it. A real document that
+        # is missing a part we need is still refused below.
+        low = html.lower()
+        if "<html" not in low and "<!doctype" not in low and "</body>" not in low:
+            return "skipped", rel, "not an html document (stub)", None
         if "</head>" not in html or "</body>" not in html:
             return "refused", rel, "no </head> or </body>", None
         before = ads_of(html)
