@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T11:40:32.273Z",
- "generated_at_cairo": "2026-12-10T13:40:32+02:00",
+ "generated_at": "2026-12-10T12:03:59.797Z",
+ "generated_at_cairo": "2026-12-10T14:03:59+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -8043,9 +8043,9 @@
    "kickoff_utc": "2026-12-10T12:00:00.000Z",
    "kickoff_cairo": "2026-12-10T14:00:00+02:00",
    "time_cairo": "14:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "5'",
+   "minute": 5,
    "home": {
     "id": "376950",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1811191.png",
@@ -8062,8 +8062,14 @@
     "name_en": "Ghaz Al-Shamal SC",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
