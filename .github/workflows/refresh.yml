@@ -1,3 +1,4 @@
+
 name: Refresh fixtures
 
 on:
@@ -55,6 +56,12 @@ jobs:
           # The next run that can push will get the fixtures into the repo.
           git rebase --abort || true
           echo "::warning::could not push fixtures after 3 attempts; building and deploying the data this run fetched"
+
+      # أحداث كل مباراة منتهية (أهداف وبطاقات) — أساس جدول الهدافين. بتتنزّل هنا
+      # في الـ runner وبتتخزن مؤقتًا، مش بتتدخل الريبو، والبناء بيقراها من نفس
+      # المسار. المباريات القديمة ثابتة، فالتنزيل اليومي بيبقى الجديد بس.
+      - name: Fetch match incidents for the scorers table
+        run: node tools/fetch-scorers.mjs .
 
       # Build runs after the commit above, so the deploy can never ship data
       # older than what was just committed.
@@ -115,4 +122,3 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: a3a09b1ab25f0bac9ce864afb8d1c6ab
         run: npx --yes wrangler@4 pages deploy dist --project-name almalab --branch main --commit-dirty=true
-
