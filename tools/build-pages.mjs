@@ -274,8 +274,17 @@ function footer(rel) {
 </footer>`;
 }
 
+// Cloudflare Pages serves every page at the extensionless URL and answers the
+// .html form with a 308. The sitemap and the canonical tag are built from the
+// file names, so they used to advertise the redirecting form; both go through
+// this so what we publish is the URL a visitor actually lands on.
+function servedPath(p) {
+  if (!p || p === '/') return '/';
+  return p.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
+}
+
 function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, builtDate = homeDate, scripts = ['live.js'], ads = 'all' }) {
-  const canonical = BASE + urlPath;
+  const canonical = BASE + servedPath(urlPath);
   // صفحة المباريات: الإعلان الوحيد في العمود الجانبي، فمفيش إعلان جوّه القائمة.
   const withNativeAd = nav === 'home' ? content : (content.includes('</section>') ? content.replace('</section>', `</section>\n${nativeAdSlot()}`, ) : content + nativeAdSlot());
   const image = (og && og.image) || DEFAULT_OG;
@@ -1559,7 +1568,7 @@ try {
 }
 
 const urls = pages
-    .map((p) => `  <url>\n    <loc>${BASE}${p.urlPath}</loc>\n    <lastmod>${data.window.today}</lastmod>\n    <changefreq>${p.urlPath === '/' ? 'hourly' : 'daily'}</changefreq>\n    <priority>${p.priority}</priority>\n  </url>`)
+    .map((p) => `  <url>\n    <loc>${BASE}${servedPath(p.urlPath)}</loc>\n    <lastmod>${data.window.today}</lastmod>\n    <changefreq>${p.urlPath === '/' ? 'hourly' : 'daily'}</changefreq>\n    <priority>${p.priority}</priority>\n  </url>`)
     .join('\n');
   await writeFile(
     path.join(ROOT, 'sitemap.xml'),
