@@ -966,16 +966,21 @@ table.split tr:first-child td, table.split tr:first-child th { border-top: 0; }
   max-width: 100%;
 }
 
+/* قاعدة السلوت الهادي: الليبل بيظهر بس لما إعلان يتحمّل فعلاً في السلوت.
+   السلوت الفاضي ما بيرسمش إطار ولا ليبل ولا مساحة محجوزة. */
 .ad-slot-label {
-  font-size: 10px;
-  letter-spacing: .12em;
+  display: none;
+  font-size: 11px;
+  letter-spacing: .14em;
   text-transform: uppercase;
   color: var(--muted);
 }
+.ad-slot:has(iframe) .ad-slot-label,
+.ad-native:has(iframe) .ad-slot-label,
+.ad-slim:has(iframe) .ad-slot-label { display: block; }
 
 .ad-slot-box {
   width: 300px;
-  height: 250px;
   max-width: 100%;
   overflow: hidden;
   position: relative;
@@ -1003,7 +1008,7 @@ table.split tr:first-child td, table.split tr:first-child th { border-top: 0; }
 
 /* إعلان Native جوه المحتوى: عرض عمود المحتوى بالكامل */
 .ad-native{display:block;margin:22px 0 26px;text-align:center}
-.ad-native .ad-slot-label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ad-native .ad-slot-label{margin-bottom:6px}
 .ad-native #container-41235819fa2e6f9d0ea3b0a425f6b2f6{width:100%;overflow:hidden}
 /* شريط 320x50 رفيع فوق الفوتر، موبايل صغير بس */
 .ad-slim{display:none}
@@ -1011,3 +1016,4 @@ table.split tr:first-child td, table.split tr:first-child th { border-top: 0; }
   .ad-slim{display:block;margin:14px auto 10px}
   .ad-slim-box{width:320px;height:50px;margin:0 auto;overflow:hidden}
 }
+

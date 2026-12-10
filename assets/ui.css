@@ -352,3 +352,20 @@ a.stb-nm:hover, a.stb-nm:focus-visible { color: var(--accent); text-decoration: 
   .team-hero { gap: 12px; }
   .team-crest, .team-crest img { width: 44px; height: 44px; flex-basis: 44px; }
 }
+
+/* ------------------- كارت المباراة القادمة في صفحة الفريق ------------------ */
+/* الرابط والبطولة والجولة والعدّاد في سطر واحد تحت الكارت، مش في صندوق لوحده. */
+.nm-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin: 10px 0 4px;
+  font-size: var(--fs-meta);
+  color: var(--muted);
+}
+.nm-meta a { color: var(--accent); text-decoration: none; }
+.nm-meta a:hover { text-decoration: underline; }
+.nm-meta .dot { flex: none; }
+.nm-cd { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--fg); }
+.nm-link { margin-inline-start: auto; }
