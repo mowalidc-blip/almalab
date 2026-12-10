@@ -237,6 +237,7 @@ function nativeAdSlot() {
 const SLIM_UNIT = { key: 'f8ef6ea8bf7d4bf20330049d7c60a417', width: 320, height: 50 };
 function slimAdSlot() {
   return `<aside class="ad-slim" aria-label="Advertisement">
+  <span class="ad-slot-label">Advertisement</span>
   <div class="ad-slim-box">
 <script>atOptions={'key':'${SLIM_UNIT.key}','format':'iframe','height':${SLIM_UNIT.height},'width':${SLIM_UNIT.width},'params':{}};</script>
 <script data-cfasync="false" src="https://bauval.org/22/${SLIM_UNIT.key}"></script>
@@ -259,7 +260,7 @@ function footer(rel) {
 </footer>`;
 }
 
-function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, builtDate = homeDate, scripts = ['live.js'] }) {
+function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, builtDate = homeDate, scripts = ['live.js'], ads = 'all' }) {
   const canonical = BASE + urlPath;
   // صفحة المباريات: الإعلان الوحيد في العمود الجانبي، فمفيش إعلان جوّه القائمة.
   const withNativeAd = nav === 'home' ? content : (content.includes('</section>') ? content.replace('</section>', `</section>\n${nativeAdSlot()}`, ) : content + nativeAdSlot());
@@ -359,8 +360,8 @@ ${header(rel, nav)}
 <main id="main">
 ${withNativeAd}
 </main>
-${nav === 'home' ? '' : adSlot()}
-${nav === 'home' ? '' : slimAdSlot()}
+${nav === 'home' || ads === 'native' ? '' : adSlot()}
+${nav === 'home' || ads === 'native' ? '' : slimAdSlot()}
 ${footer(rel)}
 <script src="${rel}assets/app.js" defer></script>
 ${scripts.map((s) => `<script src="${rel}assets/${s}" defer></script>`).join('\n')}
@@ -747,6 +748,21 @@ for (const m of historyMatches) {
 for (const [id, list] of teamNext) list.sort((a, b) => String(a.kickoff_utc).localeCompare(String(b.kickoff_utc)));
 for (const [id, list] of teamLast) list.sort((a, b) => String(b.date).localeCompare(String(a.date)));
 
+// العدّاد بيتحسب في المتصفح من kickoff_cairo، والقيمة اللي في HTML هي حساب وقت
+// البناء عشان اللي من غير جافاسكريبت يشوف حاجة معقولة.
+function cdLabel(m) {
+  const t = Date.parse(m.kickoff_cairo || '');
+  if (!t) return '';
+  const mins = Math.round((t - Date.now()) / 60000);
+  if (mins <= 0) return 'بدأت';
+  if (mins < 60) return `بعد ${mins} دقيقة`;
+  const h = Math.floor(mins / 60), mm = mins % 60;
+  if (h < 24) return `بعد ${h} ساعة${mm ? ` و${mm} دقيقة` : ''}`;
+  const d = Math.floor(h / 24), hh = h % 24;
+  return `بعد ${d} يوم${hh ? ` و${hh} ساعة` : ''}`;
+}
+const CD_SCRIPT = `<script>(function(){var e=document.querySelector(".nm-cd[data-ko]");if(!e)return;var t=Date.parse(e.getAttribute("data-ko"));if(!t)return;function f(){var d=t-Date.now(),s;if(d<=0){s="بدأت";}else{var m=Math.round(d/60000);if(m<60){s="بعد "+m+" دقيقة";}else{var h=Math.floor(m/60),mm=m%60;s="بعد "+h+" ساعة"+(mm?" و"+mm+" دقيقة":"");if(h>=24){var dd=Math.floor(h/24),hh=h%24;s="بعد "+dd+" يوم"+(hh?" و"+hh+" ساعة":"");}}}e.textContent=s;}f();setInterval(f,60000);})();</script>`;
+
 function teamPage(entry) {
   const comp = teamComp(entry);
   const rel = '../';
@@ -767,11 +783,21 @@ function teamPage(entry) {
   </div>
 </div>`;
 
+  const nextMeta = next
+    ? [
+        comp ? `<a href="${rel}competition/${comp.slug}.html">${esc(comp.name_ar)}</a>` : '',
+        next.round ? `الجولة ${esc(next.round)}` : '',
+        next.kickoff_cairo ? `<span class="nm-cd" data-ko="${esc(next.kickoff_cairo)}">${esc(cdLabel(next))}</span>` : '',
+        `<a class="nm-link" href="${rel}match/${next.id}.html">صفحة المباراة</a>`
+      ].filter(Boolean).join('<span class="dot"></span>')
+    : '';
   const nextBlock = next
     ? `<section class="sec">
-  <div class="sec-h"><h2>المباراة القادمة</h2><a class="sec-more" href="${rel}match/${next.id}.html">صفحة المباراة</a></div>
+  <div class="sec-h"><h2>المباراة القادمة</h2></div>
   <ul class="matches">${matchRow(next, rel, { showDate: true, showBc: false })}</ul>
+  <p class="nm-meta">${nextMeta}</p>
   <p class="stb-note">${esc(comp && comp.broadcaster_ar ? `الناقل في مصر: ${comp.broadcaster_ar}` : 'القناة الناقلة تُعلن قبل المباراة')}</p>
+  ${CD_SCRIPT}
 </section>`
     : `<section class="sec"><div class="sec-h"><h2>المباراة القادمة</h2></div><p class="empty">مفيش مباراة قادمة معروفة للفريق في الفترة المعروضة.</p></section>`;
 
@@ -812,6 +838,7 @@ ${last5.map((m) => {
     urlPath: `/team/${entry.id}.html`,
     rel,
     nav: 'competitions',
+    ads: 'native',
     content: `<div class="wrap">
 <p class="crumbs"><a href="${rel}index.html">الرئيسية</a> / ${comp ? `<a href="${rel}competition/${comp.slug}.html">${esc(comp.name_ar)}</a> / ` : ''}${esc(entry.name)}</p>
 ${hero}
