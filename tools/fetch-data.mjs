@@ -171,6 +171,8 @@ matches.sort((a, b) => a.kickoff_utc.localeCompare(b.kickoff_utc) || a.id.locale
 // ----------------------------------------------------------------------------
 // السياسة: المباراة المنتهية تُحفظ مرة واحدة ولا تُعاد قراءتها (بياناتها ثابتة)،
 // والمباريات القريبة من اليوم تُحدَّث في كل مرة، والباقي يُجلب مرة واحدة للتاريخ.
+// بعد التعديل: مفيش جلب لتفاصيل أي مباراة بره نافذة اليوم (افتراضيًا يوم قبل ويوم
+// بعد)، والمباراة اللي ملفها مكتمل مش بتتعاد — الشغل بقى على اللي اتغير بس.
 // كل ملف في data/match-details/{id}.json، ولو فشل نداء المباراة يتخطاها ولا يوقف البقية.
 const detailsDir = path.join(ROOT, 'data/match-details');
 await mkdir(detailsDir, { recursive: true });
@@ -188,6 +190,20 @@ const detailHasNames = (id) => {
   }
 };
 
+const detailHasIncidents = (id) => {
+  try {
+    const d = JSON.parse(readFileSync(detailPath(id), 'utf8'));
+    return Array.isArray(d.incidents) && d.incidents.length > 0;
+  } catch (err) {
+    return false;
+  }
+};
+
+// المباراة اللي ملفها موجود ومكتمل مش محتاجة نداء تاني: البيانات بتتغير بس
+// وهي شغالة، أو بعد ما تخلص على طول، أو لو الملف ناقص. وبره النافذة مفيش
+// جلب خالص — المباراة البعيدة هتستنى لحد ما تدخل النافذة.
+const detailWindowDays = Number(arg('detail-window-days', 1));
+
 let detailWanted = [];
 if (!detailsOff) {
   const priority = (m) => {
@@ -199,10 +215,12 @@ if (!detailsOff) {
   };
   detailWanted = matches
     .filter((m) => {
+      if (m.state === 'live') return true; // شغالة دلوقتي: النتيجة والأحداث بتتغير
+      if (Math.abs(dayDiff(m.date, todayCairo)) > detailWindowDays) return false;
       const has = detailExists(m.id);
-      if (has && m.state === 'finished' && detailHasNames(m.id)) return false; // محفوظة وثابتة
-      if (has && m.state !== 'finished' && Math.abs(dayDiff(m.date, todayCairo)) > 2) return false;
-      return true;
+      if (!has) return true; // ملف ناقص: نجيبه
+      if (m.state === 'finished') return !detailHasNames(m.id) || !detailHasIncidents(m.id);
+      return false; // جوه النافذة والملف موجود: نحتفظ باللي عندنا
     })
     .sort((a, b) => priority(a) - priority(b) || a.kickoff_utc.localeCompare(b.kickoff_utc))
     .slice(0, detailMax);
