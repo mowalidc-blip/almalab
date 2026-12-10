@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-10T12:57:59.979Z",
- "generated_at_cairo": "2026-12-10T14:57:59+02:00",
+ "generated_at": "2026-12-10T13:17:55.607Z",
+ "generated_at_cairo": "2026-12-10T15:17:55+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -8044,8 +8044,8 @@
    "kickoff_cairo": "2026-12-10T14:00:00+02:00",
    "time_cairo": "14:00",
    "state": "live",
-   "status_raw": "HT",
-   "minute": null,
+   "status_raw": "61'",
+   "minute": 61,
    "home": {
     "id": "376950",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1811191.png",
@@ -8085,8 +8085,8 @@
    "kickoff_cairo": "2026-12-10T14:30:00+02:00",
    "time_cairo": "14:30",
    "state": "live",
-   "status_raw": "27'",
-   "minute": 27,
+   "status_raw": "45+3'",
+   "minute": "45+3",
    "home": {
     "id": "4380",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/150414.png",
@@ -8125,9 +8125,9 @@
    "kickoff_utc": "2026-12-10T13:00:00.000Z",
    "kickoff_cairo": "2026-12-10T15:00:00+02:00",
    "time_cairo": "15:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "18'",
+   "minute": 18,
    "home": {
     "id": "6096",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102105.png",
@@ -8144,8 +8144,14 @@
     "name_en": "CS Sfaxien",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
