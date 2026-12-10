@@ -19,14 +19,23 @@ const isArabic = (s) => AR.test(String(s || ''));
 // الاسم: عربي لو كل أجزائه عربية، وإلا اللاتيني كامل. ممنوع خلط خطين في اسم واحد.
 function nameOf(e) {
   const parts = [e.Fn, e.Ln].filter((x) => x && String(x).trim());
-  if (parts.length && parts.every(isArabic)) return { name: parts.join(' ').trim(), script: 'ar' };
-  const latin = String(e.Pn || '').trim();
-  if (latin) return { name: oneScript(latin), script: isArabic(oneScript(latin)) ? 'ar' : 'latin' };
-  if (parts.length) {
-    const n = oneScript(parts.join(' ').trim());
-    return { name: n, script: isArabic(n) ? 'ar' : 'latin' };
+  let name = '';
+  if (parts.length && parts.every(isArabic)) name = parts.join(' ');
+  else {
+    const latin = String(e.Pn || '').trim();
+    name = latin || parts.join(' ');
   }
-  return { name: '', script: '' };
+  name = fixOrder(oneScript(name));
+  return { name, script: isArabic(name) ? 'ar' : (name ? 'latin' : '') };
+}
+
+// المزوّد أحيانًا بيبعت الاسم "اللقب، الاسم الأول" بفاصلة. الصفحة مبتطبعش فاصلة
+// في اسم، والترتيب بيتقلب: "يامال، لامين" تبقى "لامين يامال".
+function fixOrder(name) {
+  if (!/[،,]/.test(name)) return name;
+  const parts = String(name).split(/[،,]/).map((x) => x.trim()).filter(Boolean);
+  if (parts.length !== 2) return parts.join(' ').trim();
+  return `${parts[1]} ${parts[0]}`.trim();
 }
 
 // المزوّد أحيانًا يبعت الاسم مختلط: "براين Linssen". نختار خط واحد للصف كله.
