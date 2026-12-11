@@ -13,6 +13,8 @@ on:
     # so the home page never shows yesterday's fixtures wearing today's date.
     # 01:07 Cairo in summer.
     - cron: '7 22 * * *'
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
