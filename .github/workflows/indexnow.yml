@@ -77,13 +77,39 @@ jobs:
 
           print("posting", len(send), "urls to https://api.indexnow.org/indexnow")
           print("host:", host, "keyLocation: https://" + host + "/" + key + ".txt")
+
+          def post():
+              return call("https://api.indexnow.org/indexnow", payload,
+                          "application/json; charset=utf-8")
+
           try:
-              with call("https://api.indexnow.org/indexnow", payload,
-                        "application/json; charset=utf-8") as r:
-                  print("submitted", len(send), "of", len(urls), "fresh urls, status", r.status)
+              with post() as r:
+                  status = r.status
           except urllib.error.HTTPError as e:
               body = e.read().decode("utf-8", "replace")
-              print("indexnow refused:", e.code, e.reason)
-              print("body:", body[:1000])
+              # IndexNow answers 403 SiteVerificationNotCompleted while it is still
+              # checking a host whose key file appeared minutes ago. That clears by
+              # itself, so wait once and try again. Every other refusal stays red:
+              # a wrong key must never be retried into looking fine.
+              if e.code == 403 and "SiteVerificationNotCompleted" in body:
+                  print("indexnow is still verifying the site; retrying once in 90s")
+                  print("body:", body[:500])
+                  time.sleep(90)
+                  try:
+                      with post() as r:
+                          status = r.status
+                  except urllib.error.HTTPError as e2:
+                      print("indexnow refused again:", e2.code, e2.reason)
+                      print("body:", e2.read().decode("utf-8", "replace")[:1000])
+                      raise SystemExit(1)
+              else:
+                  print("indexnow refused:", e.code, e.reason)
+                  print("body:", body[:1000])
+                  raise SystemExit(1)
+
+          # 200 submitted, 202 accepted and queued for validation. Both are success.
+          if status not in (200, 202):
+              print("unexpected status from indexnow:", status)
               raise SystemExit(1)
+          print("submitted", len(send), "of", len(urls), "fresh urls, status", status)
           PYEOF
