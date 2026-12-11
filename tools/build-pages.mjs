@@ -724,9 +724,15 @@ ${railScorers}
 ${adSlot()}
 ${railNext}
 </aside>`;
+  // صفحة اليوم بتقول للقارئ فين مواعيد الصلاة بتوقيت مدينته، مرة واحدة، جنب
+  // عمود المواعيد مش في الفوتر: اللينك يظهر وقت الحاجة له. الرئيسية مستثناة
+  // عشان اللينك مايتكررش على نفس المحتوى.
+  const prayerLine = rel
+    ? `<p class="sub">ولو محتاج تعرف مواعيد الصلاة في نفس اليوم، <a href="https://mawaqit-al-salah.pages.dev/">مواقيت الصلاة</a> بتوقيت مدينتك.</p>`
+    : '';
   return `<div class="wrap">
 <h1>${esc(heading)}</h1>
-<p class="sub">${esc(intro)}</p>
+<p class="sub">${esc(intro)}</p>${prayerLine}
 <div class="day-grid"><div class="day-main">${body}${stands}</div>${rail}</div>
 </div>`;
 }
