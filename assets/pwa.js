@@ -584,6 +584,37 @@
       });
   }
 
+
+  /* A device must never be told it is subscribed when nothing will arrive.
+     The Worker deletes its own record when FCM answers 410, but the flag that
+     says "subscribed" lives in this browser, so it outlives the record. Two
+     things reveal that: pushManager no longer has a subscription, or the Worker
+     answers that it does not know this endpoint. Either way the local flag is
+     wrong, and the dead endpoint is unsubscribed here so the next attempt
+     registers a fresh one instead of reposting the endpoint FCM gave up on. */
+  function dropStaleSubscription() {
+    try {
+      localStorage.removeItem(LS_SUB);
+      localStorage.removeItem(LS_SYNC);
+    } catch (err) {
+      /* ignore */
+    }
+    state.subscribed = false;
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.ready
+        .then(function (reg) {
+          return reg.pushManager.getSubscription();
+        })
+        .then(function (sub) {
+          return sub ? sub.unsubscribe() : null;
+        })
+        .catch(function () {
+          /* nothing to clean */
+        });
+    }
+    refreshFoot();
+  }
+
   function syncIfChanged() {
     if (!configured() || !supportsPush()) return;
     if (Notification.permission !== 'granted') return;
@@ -601,7 +632,10 @@
     navigator.serviceWorker.ready
       .then(function (reg) {
         return reg.pushManager.getSubscription().then(function (sub) {
-          if (!sub) return null;
+          if (!sub) {
+            dropStaleSubscription();
+            return null;
+          }
           return fetch(workerBase() + '/subscribe', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
@@ -617,6 +651,8 @@
           } catch (err) {
             /* ignore */
           }
+        } else if (res && (res.status === 410 || res.status === 404)) {
+          dropStaleSubscription();
         }
       })
       .catch(function () {
@@ -647,6 +683,18 @@
 
   function init() {
     loadPrefs();
+    if (state.subscribed && 'serviceWorker' in navigator) {
+      navigator.serviceWorker.ready
+        .then(function (reg) {
+          return reg.pushManager.getSubscription();
+        })
+        .then(function (sub) {
+          if (!sub) dropStaleSubscription();
+        })
+        .catch(function () {
+          /* the browser cannot answer; leave the flag alone */
+        });
+    }
     wireTriggers();
     if (document.getElementById('pwa-picked')) renderSummary();
     registerSW().then(function () {
