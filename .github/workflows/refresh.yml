@@ -93,28 +93,13 @@ jobs:
       - name: Inject cookie notice and Social Bar
         run: python3 .cookie/almalab_notice.py --root dist
 
-      # Cloudflare Web Analytics: put the beacon on every built page so the
-      # view counts survive each rebuild. The snippet has no vercel.app
-      # reference, so the guard below still passes.
-      - name: Inject Web Analytics beacon
-        run: |
-          python3 - <<'PY'
-          import json, pathlib
-          TOKEN = "89709c2941b347b5bc7c71deec742fba"
-          attr = json.dumps({"token": TOKEN})
-          snip = "<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='" + attr + "'></script>"
-          n = 0
-          for p in pathlib.Path("dist").rglob("*.html"):
-              s = p.read_text(encoding="utf-8", errors="surrogateescape")
-              if "cloudflareinsights.com" in s:
-                  continue
-              i = s.lower().rfind("</body>")
-              if i == -1:
-                  continue
-              p.write_text(s[:i] + snip + s[i:], encoding="utf-8", errors="surrogateescape")
-              n += 1
-          print("beacon injected into", n, "pages")
-          PY
+      # Cloudflare Web Analytics is injected at the edge for this project, with the
+      # account token, as a deferred script. A second, older module beacon used to be
+      # injected here with a token that belongs to no site in the account: the beacon
+      # library initialises once per page and the first tag wins, so that foreign tag
+      # took the slot and the correct one never fired. Analytics for this site recorded
+      # nothing as a result. Do not add a beacon here again - one is enough, and the
+      # edge supplies it.
       # Nothing in the published site should point at vercel.app any more.
       # If it does, stop before deploying rather than ship the regression.
       - name: Check for stale vercel references
