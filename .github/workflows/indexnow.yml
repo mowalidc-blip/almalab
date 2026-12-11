@@ -1,0 +1,66 @@
+name: IndexNow
+
+# Pings IndexNow (Bing, Yandex and the other participating engines) with the URLs
+# that changed in this push. Free, no account, no API key beyond the public key file.
+# Key file lives at the served root as 7d6f69566b1fd3eeac4e14d09e5d9977.txt
+# It waits 90 seconds so the Cloudflare Pages deploy is live, then reads the live
+# sitemap and submits URLs whose lastmod is today (or that have none), capped at 200.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Submit today's URLs
+        env:
+          SITE_HOST: almalab.pages.dev
+          INDEXNOW_KEY: 7d6f69566b1fd3eeac4e14d09e5d9977
+          MAX_URLS: 200
+        run: |
+          python3 - <<'PYEOF'
+          import os, re, json, time, datetime, urllib.request
+
+          host = os.environ["SITE_HOST"].strip()
+          key = os.environ["INDEXNOW_KEY"].strip()
+          cap = int(os.environ.get("MAX_URLS", "200"))
+          today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+
+          time.sleep(90)
+          xml = urllib.request.urlopen("https://" + host + "/sitemap.xml", timeout=30).read().decode("utf-8", "replace")
+
+          urls = []
+          for block in re.findall(r"<url>(.*?)</url>", xml, re.S):
+              loc = re.search(r"<loc>\s*(.*?)\s*</loc>", block)
+              if not loc:
+                  continue
+              lastmod = re.search(r"<lastmod>\s*(.*?)\s*</lastmod>", block)
+              fresh = lastmod is None or lastmod.group(1).startswith(today)
+              if fresh and loc.group(1).startswith("https://" + host + "/"):
+                  urls.append(loc.group(1))
+
+          if not urls:
+              print("nothing changed today, no ping")
+              raise SystemExit(0)
+
+          payload = json.dumps({
+              "host": host,
+              "key": key,
+              "keyLocation": "https://" + host + "/" + key + ".txt",
+              "urlList": urls[:cap],
+          }).encode("utf-8")
+
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          with urllib.request.urlopen(req, timeout=30) as r:
+              print("submitted", min(len(urls), cap), "of", len(urls), "fresh urls, status", r.status)
+          PYEOF
+
