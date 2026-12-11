@@ -5,6 +5,12 @@ name: IndexNow
 # Key file lives at the served root as 7d6f69566b1fd3eeac4e14d09e5d9977.txt
 # It waits 90 seconds so the Cloudflare Pages deploy is live, then reads the live
 # sitemap and submits URLs whose lastmod is today (or that have none), capped at 200.
+#
+# 11 Dec 2026: every run was failing with 403 and the job was continue-on-error, so
+# the badge said Success while nothing was submitted. The 403 was not IndexNow: it
+# was Cloudflare refusing the sitemap fetch because Python's default User-Agent is
+# "Python-urllib/3.11". The fetch now sends a normal one. continue-on-error is gone:
+# a refusal has to look like a failure.
 
 on:
   push:
@@ -14,7 +20,6 @@ on:
 jobs:
   ping:
     runs-on: ubuntu-latest
-    continue-on-error: true
     steps:
       - name: Submit today's URLs
         env:
@@ -23,15 +28,29 @@ jobs:
           MAX_URLS: 200
         run: |
           python3 - <<'PYEOF'
-          import os, re, json, time, datetime, urllib.request
+          import os, re, json, time, datetime, urllib.request, urllib.error
 
           host = os.environ["SITE_HOST"].strip()
           key = os.environ["INDEXNOW_KEY"].strip()
           cap = int(os.environ.get("MAX_URLS", "200"))
           today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+          UA = "Mozilla/5.0 (compatible; IndexNow/1.0; +https://" + host + "/)"
+
+          def call(url, data=None, ctype=None):
+              headers = {"User-Agent": UA, "Accept": "*/*"}
+              if ctype:
+                  headers["Content-Type"] = ctype
+              req = urllib.request.Request(url, data=data, headers=headers,
+                                           method="POST" if data else "GET")
+              return urllib.request.urlopen(req, timeout=30)
 
           time.sleep(90)
-          xml = urllib.request.urlopen("https://" + host + "/sitemap.xml", timeout=30).read().decode("utf-8", "replace")
+
+          try:
+              xml = call("https://" + host + "/sitemap.xml").read().decode("utf-8", "replace")
+          except urllib.error.HTTPError as e:
+              print("sitemap refused:", e.code, e.reason, "- check the User-Agent before blaming IndexNow")
+              raise SystemExit(1)
 
           urls = []
           for block in re.findall(r"<url>(.*?)</url>", xml, re.S):
@@ -43,24 +62,28 @@ jobs:
               if fresh and loc.group(1).startswith("https://" + host + "/"):
                   urls.append(loc.group(1))
 
+          print("sitemap:", len(urls), "fresh url(s) of", xml.count("<loc>"), "for", host)
           if not urls:
               print("nothing changed today, no ping")
               raise SystemExit(0)
 
+          send = urls[:cap]
           payload = json.dumps({
               "host": host,
               "key": key,
               "keyLocation": "https://" + host + "/" + key + ".txt",
-              "urlList": urls[:cap],
+              "urlList": send,
           }).encode("utf-8")
 
-          req = urllib.request.Request(
-              "https://api.indexnow.org/indexnow",
-              data=payload,
-              headers={"Content-Type": "application/json; charset=utf-8"},
-              method="POST",
-          )
-          with urllib.request.urlopen(req, timeout=30) as r:
-              print("submitted", min(len(urls), cap), "of", len(urls), "fresh urls, status", r.status)
+          print("posting", len(send), "urls to https://api.indexnow.org/indexnow")
+          print("host:", host, "keyLocation: https://" + host + "/" + key + ".txt")
+          try:
+              with call("https://api.indexnow.org/indexnow", payload,
+                        "application/json; charset=utf-8") as r:
+                  print("submitted", len(send), "of", len(urls), "fresh urls, status", r.status)
+          except urllib.error.HTTPError as e:
+              body = e.read().decode("utf-8", "replace")
+              print("indexnow refused:", e.code, e.reason)
+              print("body:", body[:1000])
+              raise SystemExit(1)
           PYEOF
-
