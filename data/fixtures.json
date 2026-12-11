@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T13:39:10.718Z",
- "generated_at_cairo": "2026-12-11T15:39:10+02:00",
+ "generated_at": "2026-12-11T15:20:59.183Z",
+ "generated_at_cairo": "2026-12-11T17:20:59+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -9519,9 +9519,9 @@
    "kickoff_utc": "2026-12-11T12:00:00.000Z",
    "kickoff_cairo": "2026-12-11T14:00:00+02:00",
    "time_cairo": "14:00",
-   "state": "live",
-   "status_raw": "82'",
-   "minute": 82,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "6391",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/191818.png",
@@ -9540,7 +9540,7 @@
    },
    "score": {
     "home": 0,
-    "away": 1
+    "away": 2
    },
    "ht": {
     "home": 0,
@@ -9560,8 +9560,8 @@
    "kickoff_utc": "2026-12-11T13:00:00.000Z",
    "kickoff_cairo": "2026-12-11T15:00:00+02:00",
    "time_cairo": "15:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "101797",
@@ -9579,8 +9579,14 @@
     "name_en": "Al-Hussein SC",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
    "pen": null,
    "coverage": 2,
    "broadcaster_ar": null,
@@ -9595,8 +9601,8 @@
    "kickoff_utc": "2026-12-11T14:15:00.000Z",
    "kickoff_cairo": "2026-12-11T16:15:00+02:00",
    "time_cairo": "16:15",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "live",
+   "status_raw": "HT",
    "minute": null,
    "home": {
     "id": "234402",
@@ -9614,8 +9620,14 @@
     "name_en": "Naft Maysan",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -9630,9 +9642,9 @@
    "kickoff_utc": "2026-12-11T14:50:00.000Z",
    "kickoff_cairo": "2026-12-11T16:50:00+02:00",
    "time_cairo": "16:50",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "29'",
+   "minute": 29,
    "home": {
     "id": "266865",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/al-kholood-2025.png",
@@ -9649,8 +9661,14 @@
     "name_en": "Al Hilal",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "ثمانية",
