@@ -3,11 +3,15 @@ name: Refresh fixtures
 
 on:
   schedule:
-    # 07:00 Cairo - the daily fixture refresh
-    - cron: '0 5 * * *'
-    # 00:05 Cairo - flip the site onto the new day right after midnight,
+    # 06:45 Cairo - the daily fixture refresh. Deliberately off the hour:
+    # GitHub drops or delays scheduled runs most often at the top of the hour,
+    # and an explicit timezone keeps 06:45 Cairo all year, DST included.
+    - cron: '45 6 * * *'
+      timezone: "Africa/Cairo"
+    # 00:07 Cairo - flip the site onto the new day right after midnight,
     # so the home page never shows yesterday's fixtures wearing today's date
-    - cron: '5 22 * * *'
+    - cron: '7 0 * * *'
+      timezone: "Africa/Cairo"
   workflow_dispatch:
 
 permissions:
