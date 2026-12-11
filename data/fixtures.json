@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T13:26:23.417Z",
- "generated_at_cairo": "2026-12-11T15:26:23+02:00",
+ "generated_at": "2026-12-11T13:39:10.718Z",
+ "generated_at_cairo": "2026-12-11T15:39:10+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -9473,14 +9473,14 @@
    "id": "1845711",
    "comp": "saudi-pro-league",
    "stage_name": "Saudi Professional League",
-   "round": null,
+   "round": "15",
    "date": "2026-12-11",
    "kickoff_utc": "2026-12-11T11:40:00.000Z",
    "kickoff_cairo": "2026-12-11T13:40:00+02:00",
    "time_cairo": "13:40",
-   "state": "live",
-   "status_raw": "87'",
-   "minute": 87,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "12006",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/al-qadsiah-2024.png",
@@ -9498,7 +9498,7 @@
     "translated": true
    },
    "score": {
-    "home": 1,
+    "home": 2,
     "away": 1
    },
    "ht": {
@@ -9520,8 +9520,8 @@
    "kickoff_cairo": "2026-12-11T14:00:00+02:00",
    "time_cairo": "14:00",
    "state": "live",
-   "status_raw": "69'",
-   "minute": 69,
+   "status_raw": "82'",
+   "minute": 82,
    "home": {
     "id": "6391",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/191818.png",
@@ -9540,7 +9540,7 @@
    },
    "score": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "ht": {
     "home": 0,
