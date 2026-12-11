@@ -2,17 +2,21 @@
 name: Refresh fixtures
 
 on:
+  # Re-saved 11 Dec 2026, minutes nudged. This file's crons had never produced a
+  # scheduled run: 43 runs, every one manual or commit-triggered. GitHub registers a
+  # schedule when the file changes, so the minutes move instead of the file being
+  # touched for nothing. Verify by a run whose event says Scheduled, not by a green run.
   schedule:
-    # 06:45 Cairo in December (UTC+2) - the daily fixture refresh. Plain UTC
+    # 06:47 Cairo in December (UTC+2) - the daily fixture refresh. Plain UTC
     # cron, no timezone key, and deliberately off the hour: GitHub drops or
     # delays scheduled runs most often at the top of the hour. Cairo moves to
     # UTC+3 from April, so this lands at 07:45 Cairo in summer - fine for a
-    # daily refresh, and the site still flips over at 00:07/01:07 Cairo below.
-    - cron: '45 4 * * *'
-    # 00:07 Cairo (UTC+2) - flip the site onto the new day right after midnight,
+    # daily refresh, and the site still flips over at 00:09/01:09 Cairo below.
+    - cron: '47 4 * * *'
+    # 00:09 Cairo (UTC+2) - flip the site onto the new day right after midnight,
     # so the home page never shows yesterday's fixtures wearing today's date.
     # 01:07 Cairo in summer.
-    - cron: '7 22 * * *'
+    - cron: '9 22 * * *'
   push:
     branches: [main]
   workflow_dispatch:
