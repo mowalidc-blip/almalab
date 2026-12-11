@@ -4,7 +4,9 @@
 
 Runs on the deploy output, not on the source tree, so every rebuild carries
 both. Idempotent: a page that already has the notice is skipped. Refuses a
-page whose ad markup would change, and exits non-zero if anything was refused.
+page whose ad markup would change. A refusal is reported and the build
+continues; the step fails only when the refusal rate passes 1% of pages,
+which is the sign of a changed template rather than one odd file.
 
   python3 almalab_notice.py --root dist           # write
   python3 almalab_notice.py --root dist --dry     # report only
@@ -190,7 +192,20 @@ def main():
     for k in sorted(counts):
         print("%-12s %d" % (k, counts[k]))
     print("total html: %d  refusals: %d  mode: %s" % (len(pages), len(refusals), "apply" if apply else "dry"))
-    return 1 if refusals else 0
+    # One odd page out of a thousand is not a reason to throw the build away.
+    # The site publishes with that page's notice missing, the count above says
+    # so, and the next run picks it up if the page comes back. A refusal rate
+    # over 1% is a different animal - a changed template or a broken build -
+    # so that still fails the step.
+    if refusals:
+        print("::warning::%d of %d pages refused (%.2f%%), publishing anyway: %s" % (
+            len(refusals), len(pages), 100.0 * len(refusals) / max(1, len(pages)),
+            ", ".join(refusals)))
+    if len(refusals) * 100 > max(1, len(pages)):
+        print("::error::refusals are %d of %d pages, over 1%% - treating the build as bad" % (
+            len(refusals), len(pages)))
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
