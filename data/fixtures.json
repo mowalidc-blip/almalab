@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T15:20:59.183Z",
- "generated_at_cairo": "2026-12-11T17:20:59+02:00",
+ "generated_at": "2026-12-11T19:30:17.130Z",
+ "generated_at_cairo": "2026-12-11T21:30:17+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -9601,8 +9601,8 @@
    "kickoff_utc": "2026-12-11T14:15:00.000Z",
    "kickoff_cairo": "2026-12-11T16:15:00+02:00",
    "time_cairo": "16:15",
-   "state": "live",
-   "status_raw": "HT",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "234402",
@@ -9621,8 +9621,8 @@
     "translated": true
    },
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
    "ht": {
     "home": 0,
@@ -9642,9 +9642,9 @@
    "kickoff_utc": "2026-12-11T14:50:00.000Z",
    "kickoff_cairo": "2026-12-11T16:50:00+02:00",
    "time_cairo": "16:50",
-   "state": "live",
-   "status_raw": "29'",
-   "minute": 29,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "266865",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/al-kholood-2025.png",
@@ -9662,11 +9662,11 @@
     "translated": true
    },
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 2,
+    "away": 2
    },
    "ht": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "pen": null,
@@ -9683,8 +9683,8 @@
    "kickoff_utc": "2026-12-11T16:00:00.000Z",
    "kickoff_cairo": "2026-12-11T18:00:00+02:00",
    "time_cairo": "18:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "11680",
@@ -9702,8 +9702,14 @@
     "name_en": "Al-Salt",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 2,
    "broadcaster_ar": null,
@@ -9718,8 +9724,8 @@
    "kickoff_utc": "2026-12-11T16:30:00.000Z",
    "kickoff_cairo": "2026-12-11T18:30:00+02:00",
    "time_cairo": "18:30",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "340620",
@@ -9737,8 +9743,14 @@
     "name_en": "Al Talaba",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -9748,13 +9760,13 @@
    "id": "1821090",
    "comp": "super-lig",
    "stage_name": "Süper Lig",
-   "round": "15",
+   "round": null,
    "date": "2026-12-11",
    "kickoff_utc": "2026-12-11T17:00:00.000Z",
    "kickoff_cairo": "2026-12-11T19:00:00+02:00",
    "time_cairo": "19:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "3762",
@@ -9772,8 +9784,14 @@
     "name_en": "Amed Sportif",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 4
+   },
+   "ht": {
+    "home": 0,
+    "away": 2
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -9788,8 +9806,8 @@
    "kickoff_utc": "2026-12-11T17:00:00.000Z",
    "kickoff_cairo": "2026-12-11T19:00:00+02:00",
    "time_cairo": "19:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "2972",
@@ -9807,8 +9825,14 @@
     "name_en": "MC Oran",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -9823,8 +9847,8 @@
    "kickoff_utc": "2026-12-11T17:30:00.000Z",
    "kickoff_cairo": "2026-12-11T19:30:00+02:00",
    "time_cairo": "19:30",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "347",
@@ -9842,8 +9866,14 @@
     "name_en": "Al Ahli",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "ثمانية",
@@ -9858,9 +9888,9 @@
    "kickoff_utc": "2026-12-11T18:00:00.000Z",
    "kickoff_cairo": "2026-12-11T20:00:00+02:00",
    "time_cairo": "20:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "70'",
+   "minute": 70,
    "home": {
     "id": "4564",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102042.png",
@@ -9877,8 +9907,14 @@
     "name_en": "MAT Tetouan",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -9893,9 +9929,9 @@
    "kickoff_utc": "2026-12-11T19:30:00.000Z",
    "kickoff_cairo": "2026-12-11T21:30:00+02:00",
    "time_cairo": "21:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "1'",
+   "minute": 1,
    "home": {
     "id": "265",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9790.png",
@@ -9912,8 +9948,14 @@
     "name_en": "Schalke 04",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
