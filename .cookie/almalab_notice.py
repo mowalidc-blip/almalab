@@ -6,7 +6,9 @@ Runs on the deploy output, not on the source tree, so every rebuild carries
 both. Idempotent: a page that already has the notice is skipped. Refuses a
 page whose ad markup would change. A refusal is reported and the build
 continues; the step fails only when the refusal rate passes 1% of pages,
-which is the sign of a changed template rather than one odd file.
+which is the sign of a changed template rather than one odd file. A missing or
+unfootered privacy page is a separate, hard failure: it is the notice's own
+settings link pointing at a 404.
 
   python3 almalab_notice.py --root dist           # write
   python3 almalab_notice.py --root dist --dry     # report only
@@ -158,6 +160,7 @@ def main():
                 pages.append(os.path.join(dp, f))
     counts = {}
     refusals = []
+    privacy_ok = True
     for p in sorted(pages):
         status, rel, detail, _ = process(p, root, apply)
         counts[status] = counts.get(status, 0) + 1
@@ -184,10 +187,10 @@ def main():
                 print("privacy      %s section before the footer" % ("inserted" if apply else "would insert"))
             else:
                 print("refused      privacy page has no <footer>")
-                refusals.append(PRIVACY)
+                privacy_ok = False
     else:
         print("refused      privacy page not found at %s" % priv)
-        refusals.append(PRIVACY)
+        privacy_ok = False
     print()
     for k in sorted(counts):
         print("%-12s %d" % (k, counts[k]))
@@ -201,6 +204,9 @@ def main():
         print("::warning::%d of %d pages refused (%.2f%%), publishing anyway: %s" % (
             len(refusals), len(pages), 100.0 * len(refusals) / max(1, len(pages)),
             ", ".join(refusals)))
+    if not privacy_ok:
+        print("::error::the privacy page is missing or unusable - the notice's settings link would 404, not publishing")
+        return 1
     if len(refusals) * 100 > max(1, len(pages)):
         print("::error::refusals are %d of %d pages, over 1%% - treating the build as bad" % (
             len(refusals), len(pages)))
