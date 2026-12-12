@@ -213,9 +213,17 @@ async function allItems() {
 }
 
 // ------------------------------ الفلترة -----------------------------------
-function listOf(params, name) {
-  const raw = String(params.get(name) || '');
-  return raw.split('|').map((k) => normalize(k)).filter((k) => k.length >= 3);
+// بيقرأ أكتر من اسم بارامتر (k / q / teams) ويرجّع مفاتيح موحّدة بدون تكرار،
+// عشان أي حد يجرّب الدالة بإيده بـ?q= يلاقي نفس النتيجة بدل صفر مربك.
+function listOf(params, ...names) {
+  const out = new Set();
+  for (const name of names) {
+    const raw = String(params.get(name) || '');
+    for (const k of raw.split('|').map((x) => normalize(x))) {
+      if (k.length >= 3) out.add(k);
+    }
+  }
+  return [...out];
 }
 
 // الأولوية: خبر يخص أحد الفريقين قبل خبر يخص البطولة وحدها
@@ -241,15 +249,19 @@ export async function onRequest(context) {
   };
   const json = (body) => new Response(JSON.stringify(body), { status: 200, headers });
   try {
-    const teamKeys = listOf(params, 'k');
-    const compKeys = listOf(params, 'c');
-    if (!teamKeys.length && !compKeys.length) return json({ ok: true, count: 0, items: [] });
+    const teamKeys = listOf(params, 'k', 'q', 'teams');
+    const compKeys = listOf(params, 'c', 'comp');
+    if (!teamKeys.length && !compKeys.length) {
+      // سبب صريح بدل صفر صامت: مفيش مفاتيح أصلًا
+      return json({ ok: true, count: 0, items: [], reason: 'no-keys', feeds: lastCounts });
+    }
     const all = await allItems();
     const items = filterItems(all, teamKeys, compKeys).slice(0, MAX_ITEMS);
-    const body = { ok: true, count: items.length, items };
-    if (params.get('debug')) body.feeds = lastCounts;
+    // feeds دايمًا في الرد: الفرق بين «المصادر فاضية» و«مفيش خبر مطابق»
+    const body = { ok: true, count: items.length, items, feeds: lastCounts };
+    if (!items.length) body.reason = all.length ? 'no-match' : 'feeds-empty';
     return json(body);
   } catch {
-    return json({ ok: false, count: 0, items: [] });
+    return json({ ok: false, count: 0, items: [], reason: 'error' });
   }
 }
