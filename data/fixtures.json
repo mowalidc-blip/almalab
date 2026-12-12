@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T14:52:57.709Z",
- "generated_at_cairo": "2026-12-12T16:52:57+02:00",
+ "generated_at": "2026-12-12T14:59:14.174Z",
+ "generated_at_cairo": "2026-12-12T16:59:14+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -9233,8 +9233,8 @@
    "kickoff_cairo": "2026-12-12T15:00:00+02:00",
    "time_cairo": "15:00",
    "state": "live",
-   "status_raw": "90+3'",
-   "minute": "90+3",
+   "status_raw": "90+10'",
+   "minute": "90+10",
    "home": {
     "id": "4164",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8581.png",
@@ -9273,9 +9273,9 @@
    "kickoff_utc": "2026-12-12T13:00:00.000Z",
    "kickoff_cairo": "2026-12-12T15:00:00+02:00",
    "time_cairo": "15:00",
-   "state": "live",
-   "status_raw": "90+2'",
-   "minute": "90+2",
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "247",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/4678.png",
@@ -9314,9 +9314,9 @@
    "kickoff_utc": "2026-12-12T13:00:00.000Z",
    "kickoff_cairo": "2026-12-12T15:00:00+02:00",
    "time_cairo": "15:00",
-   "state": "live",
-   "status_raw": "90'",
-   "minute": 90,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "4556",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102102.png",
@@ -9355,8 +9355,8 @@
    "kickoff_utc": "2026-12-12T13:00:00.000Z",
    "kickoff_cairo": "2026-12-12T15:00:00+02:00",
    "time_cairo": "15:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "101804",
@@ -9374,8 +9374,14 @@
     "name_en": "Ramtha SC",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
    "pen": null,
    "coverage": 2,
    "broadcaster_ar": null,
@@ -9432,8 +9438,8 @@
    "kickoff_cairo": "2026-12-12T16:15:00+02:00",
    "time_cairo": "16:15",
    "state": "live",
-   "status_raw": "35'",
-   "minute": 35,
+   "status_raw": "41'",
+   "minute": 41,
    "home": {
     "id": "376949",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1811195.png",
@@ -9508,8 +9514,8 @@
    "kickoff_cairo": "2026-12-12T16:25:00+02:00",
    "time_cairo": "16:25",
    "state": "live",
-   "status_raw": "28'",
-   "minute": 28,
+   "status_raw": "34'",
+   "minute": 34,
    "home": {
     "id": "2754",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101915.png",
@@ -9549,8 +9555,8 @@
    "kickoff_cairo": "2026-12-12T16:30:00+02:00",
    "time_cairo": "16:30",
    "state": "live",
-   "status_raw": "23'",
-   "minute": 23,
+   "status_raw": "29'",
+   "minute": 29,
    "home": {
     "id": "285",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8722.png",
@@ -9590,8 +9596,8 @@
    "kickoff_cairo": "2026-12-12T16:30:00+02:00",
    "time_cairo": "16:30",
    "state": "live",
-   "status_raw": "23'",
-   "minute": 23,
+   "status_raw": "30'",
+   "minute": 30,
    "home": {
     "id": "448",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9789.png",
@@ -9609,11 +9615,11 @@
     "translated": true
    },
    "score": {
-    "home": 1,
+    "home": 2,
     "away": 0
    },
    "ht": {
-    "home": 1,
+    "home": 2,
     "away": 0
    },
    "pen": null,
@@ -9631,8 +9637,8 @@
    "kickoff_cairo": "2026-12-12T16:30:00+02:00",
    "time_cairo": "16:30",
    "state": "live",
-   "status_raw": "23'",
-   "minute": 23,
+   "status_raw": "30'",
+   "minute": 30,
    "home": {
     "id": "2851",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8460.png",
@@ -9672,8 +9678,8 @@
    "kickoff_cairo": "2026-12-12T16:30:00+02:00",
    "time_cairo": "16:30",
    "state": "live",
-   "status_raw": "23'",
-   "minute": 23,
+   "status_raw": "29'",
+   "minute": 29,
    "home": {
     "id": "4378",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10269.png",
