@@ -15,6 +15,7 @@
   var LS_SYNC = 'almalab.follow.sync.v1';
   var LS_SUB = 'almalab.push.on.v1';
   var LS_ENDPOINT = 'almalab.push.endpoint.v1';
+  var LS_RETIRE = 'almalab.push.retire.v1';
   var DATA_URL = '/data/pwa/comps.json';
 
   var state = {
@@ -577,6 +578,34 @@
     refreshFoot();
   }
 
+  function pendingRetirements() {
+    try {
+      var value = JSON.parse(localStorage.getItem(LS_RETIRE) || '[]');
+      return Array.isArray(value) ? value.filter(function (ep) {
+        return typeof ep === 'string' && ep.indexOf('https://') === 0;
+      }) : [];
+    } catch (err) { return []; }
+  }
+
+  async function retireReplacedEndpoints(current) {
+    var pending = pendingRetirements();
+    for (var i = 0; i < pending.length; i += 1) {
+      var ep = pending[i];
+      if (ep === current) continue;
+      try {
+        var res = await fetch(workerBase() + '/unsubscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'omit',
+          body: JSON.stringify({ endpoint: ep })
+        });
+        if (res.ok) {
+          localStorage.setItem(LS_RETIRE, JSON.stringify(pendingRetirements().filter(function (value) { return value !== ep; })));
+        }
+      } catch (err) { /* retry cleanup next load without posting the subscription again */ }
+    }
+  }
+
   async function reconcileSubscription(force) {
     if (!configured() || !supportsPush() || !selectedCount()) return;
     if (Notification.permission !== 'granted' || (isIOS() && !isStandalone())) return;
@@ -592,10 +621,12 @@
       lastEndpoint = localStorage.getItem(LS_ENDPOINT) || '';
       lastHash = localStorage.getItem(LS_SYNC) || '';
     } catch (err) { /* check with the server when storage is unavailable */ }
-    if (!force && state.subscribed && sub && sub.endpoint === lastEndpoint && hash === lastHash) return;
+    if (!force && state.subscribed && sub && sub.endpoint === lastEndpoint && hash === lastHash) {
+      await retireReplacedEndpoints(sub.endpoint);
+      return;
+    }
     if (!sub || sub.endpoint !== lastEndpoint) clearSubscriptionState();
 
-    var retired = false;
     // One retry only: if the server rejects the endpoint as stale, replace it.
     for (var attempt = 0; attempt < 2; attempt += 1) {
       if (!sub) {
@@ -603,16 +634,6 @@
           userVisibleOnly: true,
           applicationServerKey: b64urlToBytes(CFG.vapidPublicKey)
         });
-      }
-      if (lastEndpoint && lastEndpoint !== sub.endpoint && !retired) {
-        var removal = await fetch(workerBase() + '/unsubscribe', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          credentials: 'omit',
-          body: JSON.stringify({ endpoint: lastEndpoint })
-        });
-        if (!removal.ok) throw new Error('تعذّر تحديث اشتراك الإشعارات. جرّب تاني بعد شوية.');
-        retired = true;
       }
       var res = await fetch(workerBase() + '/subscribe', {
         method: 'POST',
@@ -623,12 +644,16 @@
       if (res.ok) {
         savePrefs();
         try {
+          var pending = pendingRetirements().filter(function (ep) { return ep !== sub.endpoint; });
+          if (lastEndpoint && lastEndpoint !== sub.endpoint && pending.indexOf(lastEndpoint) < 0) pending.push(lastEndpoint);
+          localStorage.setItem(LS_RETIRE, JSON.stringify(pending));
           localStorage.setItem(LS_ENDPOINT, sub.endpoint);
           localStorage.setItem(LS_SYNC, hash);
           localStorage.setItem(LS_SUB, '1');
         } catch (err) { /* storage unavailable */ }
         state.subscribed = true;
         refreshFoot();
+        await retireReplacedEndpoints(sub.endpoint);
         return;
       }
       if (res.status === 410 || res.status === 404) {
