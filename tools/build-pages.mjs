@@ -90,9 +90,10 @@ const shareDir = path.join(ROOT, 'assets/share');
 const shareCard = (id) => (existsSync(path.join(shareDir, `${id}.png`)) ? `${BASE}/assets/share/${id}.png` : null);
 // كارت مشاركة واحد للSite كله، لأي صفحة ملهاش كارت خاص.
 const DEFAULT_OG = `${BASE}/assets/share/default.png`;
-// التوقعات مقفولة على النسخة الحالية: كارت توقّع النتيجة بيتخفي بالكامل
-// لحد ما خدمة التوقع تشتغل، لأن كارت مكتوب فيه "التوقع غير متاح" يبان مكسور.
-const PREDICT_ON = false;
+// التوقعات مفتوحة تاني من 12 ديسمبر 2026: /api/predict بقى موجود ومربوط بمخزن
+// KV (PREDICT)، والكارت بيرسم أرقام أصوات حقيقية. لو الدالة وقعت أو اتربطت
+// غلط، assets/predict.js بيقول للمستخدم "التوقعات مش مفعّلة" بدل ما يبان مكسور.
+const PREDICT_ON = true;
 const byDate = new Map();
 for (const m of matches) {
   if (!byDate.has(m.date)) byDate.set(m.date, []);
