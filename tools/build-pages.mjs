@@ -1238,7 +1238,7 @@ ${adBottom}
     content,
     jsonld: [jsonld, ldCrumbs([{ name: 'الرئيسية', url: `${BASE}/` }, { name: c.name_ar, url: `${BASE}/competition/${c.slug}.html` }, { name: `${m.home.name} × ${m.away.name}`, url: `${BASE}/match/${m.id}.html` }])],
     og: { image: card, alt: hasScore ? `${m.home.name} ${scoreTxt} ${m.away.name} — ${c.name_ar}` : `${m.home.name} ضد ${m.away.name} — ${c.name_ar}` },
-    scripts: ['predict.js', 'live.js', 'news.js', 'match-alerts.js']
+    scripts: ['predict.js', 'live.js', 'news.js', 'match-alerts.js', 'match-timeline.js']
   });
   await writeFile(path.join(ROOT, 'match', `${m.id}.html`), arTeamText(html));
   pages.push({ file: `match/${m.id}.html`, urlPath: `/match/${m.id}.html`, priority: '0.6' });
