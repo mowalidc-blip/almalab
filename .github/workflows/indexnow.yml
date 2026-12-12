@@ -36,6 +36,15 @@ jobs:
           today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
           UA = "Mozilla/5.0 (compatible; IndexNow/1.0; +https://" + host + "/)"
 
+          # The result belongs on the run page, not buried in the log: for two weeks
+          # this job reported success while submitting nothing, and nobody could see
+          # it without opening a log that GitHub renders lazily.
+          def summary(text):
+              path = os.environ.get("GITHUB_STEP_SUMMARY")
+              if path:
+                  with open(path, "a", encoding="utf-8") as fh:
+                      fh.write(text + "\n")
+
           def call(url, data=None, ctype=None):
               headers = {"User-Agent": UA, "Accept": "*/*"}
               if ctype:
@@ -50,6 +59,7 @@ jobs:
               xml = call("https://" + host + "/sitemap.xml").read().decode("utf-8", "replace")
           except urllib.error.HTTPError as e:
               print("sitemap refused:", e.code, e.reason, "- check the User-Agent before blaming IndexNow")
+              summary("IndexNow " + host + ": sitemap refused " + str(e.code) + " - check the User-Agent")
               raise SystemExit(1)
 
           urls = []
@@ -65,6 +75,7 @@ jobs:
           print("sitemap:", len(urls), "fresh url(s) of", xml.count("<loc>"), "for", host)
           if not urls:
               print("nothing changed today, no ping")
+              summary("IndexNow " + host + ": nothing changed today, no ping")
               raise SystemExit(0)
 
           send = urls[:cap]
@@ -112,4 +123,6 @@ jobs:
               print("unexpected status from indexnow:", status)
               raise SystemExit(1)
           print("submitted", len(send), "of", len(urls), "fresh urls, status", status)
+          summary("IndexNow " + host + ": submitted %d of %d fresh urls, status %d"
+                  % (len(send), len(urls), status))
           PYEOF
