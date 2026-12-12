@@ -208,8 +208,10 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
           sleep 10
-          curl -sS -X POST -H "x-admin-secret: $PREDICT_ADMIN_SECRET" -H 'Content-Type: application/json' \
-            --data '{"match":"1785443"}' https://almalab.pages.dev/api/predict-admin
-          echo
-          curl -sS "https://almalab.pages.dev/api/predict?match=1785443"; echo
+          for M in 1785443 1785448; do
+            curl -sS -X POST -H "x-admin-secret: $PREDICT_ADMIN_SECRET" -H 'Content-Type: application/json' \
+              --data "{\"match\":\"$M\"}" https://almalab.pages.dev/api/predict-admin
+            echo
+            curl -sS "https://almalab.pages.dev/api/predict?match=$M"; echo
+          done
 
