@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T13:56:26.731Z",
- "generated_at_cairo": "2026-12-12T15:56:26+02:00",
+ "generated_at": "2026-12-12T14:08:13.232Z",
+ "generated_at_cairo": "2026-12-12T16:08:13+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -9068,9 +9068,9 @@
    "kickoff_utc": "2026-12-12T12:00:00.000Z",
    "kickoff_cairo": "2026-12-12T14:00:00+02:00",
    "time_cairo": "14:00",
-   "state": "live",
-   "status_raw": "90+6'",
-   "minute": "90+6",
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "340619",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/165214.png",
@@ -9110,8 +9110,8 @@
    "kickoff_cairo": "2026-12-12T14:40:00+02:00",
    "time_cairo": "14:40",
    "state": "live",
-   "status_raw": "60'",
-   "minute": 60,
+   "status_raw": "71'",
+   "minute": 71,
    "home": {
     "id": "331851",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/neom-sc-2026.png",
@@ -9151,8 +9151,8 @@
    "kickoff_cairo": "2026-12-12T14:45:00+02:00",
    "time_cairo": "14:45",
    "state": "live",
-   "status_raw": "51'",
-   "minute": 51,
+   "status_raw": "63'",
+   "minute": 63,
    "home": {
     "id": "4670",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102117.png",
@@ -9192,8 +9192,8 @@
    "kickoff_cairo": "2026-12-12T14:45:00+02:00",
    "time_cairo": "14:45",
    "state": "live",
-   "status_raw": "50'",
-   "minute": 50,
+   "status_raw": "63'",
+   "minute": 63,
    "home": {
     "id": "4683",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/182933.png",
@@ -9212,7 +9212,7 @@
    },
    "score": {
     "home": 0,
-    "away": 2
+    "away": 3
    },
    "ht": {
     "home": 0,
@@ -9227,14 +9227,14 @@
    "id": "1810778",
    "comp": "laliga",
    "stage_name": "LaLiga",
-   "round": null,
+   "round": "16",
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T13:00:00.000Z",
    "kickoff_cairo": "2026-12-12T15:00:00+02:00",
    "time_cairo": "15:00",
    "state": "live",
-   "status_raw": "HT",
-   "minute": null,
+   "status_raw": "49'",
+   "minute": 49,
    "home": {
     "id": "4164",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8581.png",
@@ -9274,8 +9274,8 @@
    "kickoff_cairo": "2026-12-12T15:00:00+02:00",
    "time_cairo": "15:00",
    "state": "live",
-   "status_raw": "HT",
-   "minute": null,
+   "status_raw": "47'",
+   "minute": 47,
    "home": {
     "id": "247",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/4678.png",
@@ -9309,14 +9309,14 @@
    "id": "1873761",
    "comp": "tunisia-ligue-1",
    "stage_name": "Ligue I",
-   "round": "10",
+   "round": null,
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T13:00:00.000Z",
    "kickoff_cairo": "2026-12-12T15:00:00+02:00",
    "time_cairo": "15:00",
    "state": "live",
-   "status_raw": "HT",
-   "minute": null,
+   "status_raw": "46'",
+   "minute": 46,
    "home": {
     "id": "4556",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102102.png",
@@ -9390,9 +9390,9 @@
    "kickoff_utc": "2026-12-12T14:00:00.000Z",
    "kickoff_cairo": "2026-12-12T16:00:00+02:00",
    "time_cairo": "16:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "9'",
+   "minute": 9,
    "home": {
     "id": "2987",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8529.png",
@@ -9409,8 +9409,14 @@
     "name_en": "Venezia",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "STARZPLAY",
