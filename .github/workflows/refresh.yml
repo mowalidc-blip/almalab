@@ -176,8 +176,40 @@ jobs:
             "$API/accounts/$ACCT/pages/projects/almalab" \
             | python3 -c "import json,sys; d=json.load(sys.stdin); print('binding ok:', d.get('success'))"
 
+      # سرّ المسار الإداري (/api/predict-admin) بيتولّد في كل نشر وبيتحط في بيئة
+      # المشروع، فمفيش سرّ في الريبو. لو الخطوة دي اتشالت، السرّ اللي في المشروع
+      # بيفضل زي ما هو ومحدش يعرفه، والمسار يفضل مقفول.
+      - name: Set the predict admin secret
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -e
+          ACCT=a3a09b1ab25f0bac9ce864afb8d1c6ab
+          API=https://api.cloudflare.com/client/v4
+          AUTH="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          SECRET=$(python3 -c "import secrets; print(secrets.token_hex(24))")
+          echo "PREDICT_ADMIN_SECRET=$SECRET" >> "$GITHUB_ENV"
+          curl -sS -X PATCH -H "$AUTH" -H 'Content-Type: application/json' \
+            --data "{\"deployment_configs\":{\"production\":{\"env_vars\":{\"PREDICT_ADMIN_SECRET\":{\"type\":\"secret_text\",\"value\":\"$SECRET\"}}}}}" \
+            "$API/accounts/$ACCT/pages/projects/almalab" \
+            | python3 -c "import json,sys; d=json.load(sys.stdin); print('admin secret set:', d.get('success'))"
+
       - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: a3a09b1ab25f0bac9ce864afb8d1c6ab
         run: npx --yes wrangler@4 pages deploy dist --project-name almalab --branch main --commit-dirty=true
+      # خطوة مؤقتة (١٢ ديسمبر): مسح صوتين تجربة على مباراة 1785443 اتحطوا أثناء
+      # اختبار /api/predict. بتتشال بعد ما تتأكد إن العدّ رجع صفر.
+      - name: Clear the two test votes (one-off)
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          sleep 10
+          curl -sS -X POST -H "x-admin-secret: $PREDICT_ADMIN_SECRET" -H 'Content-Type: application/json' \
+            --data '{"match":"1785443"}' https://almalab.pages.dev/api/predict-admin
+          echo
+          curl -sS "https://almalab.pages.dev/api/predict?match=1785443"; echo
+
