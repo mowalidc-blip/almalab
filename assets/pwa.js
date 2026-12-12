@@ -14,6 +14,7 @@
   var LS_PREFS = 'almalab.follow.v1';
   var LS_SYNC = 'almalab.follow.sync.v1';
   var LS_SUB = 'almalab.push.on.v1';
+  var LS_ENDPOINT = 'almalab.push.endpoint.v1';
   var DATA_URL = '/data/pwa/comps.json';
 
   var state = {
@@ -95,7 +96,9 @@
     } catch (err) {
       state.prefs = { c: [], t: [] };
     }
-    state.subscribed = localStorage.getItem(LS_SUB) === '1';
+    try {
+      state.subscribed = localStorage.getItem(LS_SUB) === '1';
+    } catch (err) { /* storage unavailable */ }
   }
 
   function savePrefs() {
@@ -546,32 +549,9 @@
           : 'مفيش إذن إشعارات. جرّب تاني واختار "السماح".');
       }
 
-      var reg = await registerSW();
-      if (!reg) {
-        reg = await navigator.serviceWorker.ready;
-      }
-      await navigator.serviceWorker.ready;
-
-      var sub = await reg.pushManager.getSubscription();
-      if (!sub) {
-        sub = await reg.pushManager.subscribe({
-          userVisibleOnly: true,
-          applicationServerKey: b64urlToBytes(CFG.vapidPublicKey)
-        });
-      }
-
-      var res = await fetch(workerBase() + '/subscribe', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        credentials: 'omit',
-        body: JSON.stringify({ subscription: sub.toJSON(), prefs: state.prefs })
-      });
-      if (!res.ok) throw new Error('السيرفر رفض الاشتراك (' + res.status + '). جرّب تاني بعد شوية.');
-
-      savePrefs();
-      localStorage.setItem(LS_SUB, '1');
-      localStorage.setItem(LS_SYNC, prefsHash(state.prefs));
-      state.subscribed = true;
+      // Wait for any page-load repair, then save the explicit selections.
+      if (pushSync) await pushSync.catch(function () {});
+      await reconcileSubscription(true);
       status('تمام. هنبعتلك إشعار مع كل هدف للفريق أو البطولة اللي اخترتها.', 'ok');
       refreshFoot();
     })()
@@ -585,79 +565,93 @@
   }
 
 
-  /* A device must never be told it is subscribed when nothing will arrive.
-     The Worker deletes its own record when FCM answers 410, but the flag that
-     says "subscribed" lives in this browser, so it outlives the record. Two
-     things reveal that: pushManager no longer has a subscription, or the Worker
-     answers that it does not know this endpoint. Either way the local flag is
-     wrong, and the dead endpoint is unsubscribed here so the next attempt
-     registers a fresh one instead of reposting the endpoint FCM gave up on. */
-  function dropStaleSubscription() {
+  // Record the endpoint and preferences only after the server accepts them.
+  var pushSync = null;
+
+  function clearSubscriptionState() {
+    state.subscribed = false;
     try {
       localStorage.removeItem(LS_SUB);
       localStorage.removeItem(LS_SYNC);
-    } catch (err) {
-      /* ignore */
-    }
-    state.subscribed = false;
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.ready
-        .then(function (reg) {
-          return reg.pushManager.getSubscription();
-        })
-        .then(function (sub) {
-          return sub ? sub.unsubscribe() : null;
-        })
-        .catch(function () {
-          /* nothing to clean */
-        });
-    }
+    } catch (err) { /* storage unavailable */ }
     refreshFoot();
   }
 
-  function syncIfChanged() {
-    if (!configured() || !supportsPush()) return;
-    if (Notification.permission !== 'granted') return;
-    if (!state.subscribed) return;
-    if (!selectedCount()) return;
-    var hash = prefsHash(state.prefs);
-    var last = '';
+  async function reconcileSubscription(force) {
+    if (!configured() || !supportsPush() || !selectedCount()) return;
+    if (Notification.permission !== 'granted' || (isIOS() && !isStandalone())) return;
+    var reg = await registerSW();
+    if (!reg) throw new Error('تعذّر تشغيل الإشعارات على الجهاز ده.');
+    reg = await navigator.serviceWorker.ready;
+    var sub = await reg.pushManager.getSubscription();
+    var prefs = { c: state.prefs.c.slice(), t: state.prefs.t.slice() };
+    var hash = prefsHash(prefs);
+    var lastEndpoint = '';
+    var lastHash = '';
     try {
-      last = localStorage.getItem(LS_SYNC) || '';
-    } catch (err) {
-      last = '';
-    }
-    if (hash === last) return;
+      lastEndpoint = localStorage.getItem(LS_ENDPOINT) || '';
+      lastHash = localStorage.getItem(LS_SYNC) || '';
+    } catch (err) { /* check with the server when storage is unavailable */ }
+    if (!force && state.subscribed && sub && sub.endpoint === lastEndpoint && hash === lastHash) return;
+    if (!sub || sub.endpoint !== lastEndpoint) clearSubscriptionState();
 
-    navigator.serviceWorker.ready
-      .then(function (reg) {
-        return reg.pushManager.getSubscription().then(function (sub) {
-          if (!sub) {
-            dropStaleSubscription();
-            return null;
-          }
-          return fetch(workerBase() + '/subscribe', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            credentials: 'omit',
-            body: JSON.stringify({ subscription: sub.toJSON(), prefs: state.prefs })
-          });
+    var retired = false;
+    // One retry only: if the server rejects the endpoint as stale, replace it.
+    for (var attempt = 0; attempt < 2; attempt += 1) {
+      if (!sub) {
+        sub = await reg.pushManager.subscribe({
+          userVisibleOnly: true,
+          applicationServerKey: b64urlToBytes(CFG.vapidPublicKey)
         });
-      })
-      .then(function (res) {
-        if (res && res.ok) {
-          try {
-            localStorage.setItem(LS_SYNC, hash);
-          } catch (err) {
-            /* ignore */
-          }
-        } else if (res && (res.status === 410 || res.status === 404)) {
-          dropStaleSubscription();
-        }
-      })
-      .catch(function () {
-        /* الصفحة مش هتقع عشان تحديث اختيار فشل */
+      }
+      if (lastEndpoint && lastEndpoint !== sub.endpoint && !retired) {
+        var removal = await fetch(workerBase() + '/unsubscribe', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          credentials: 'omit',
+          body: JSON.stringify({ endpoint: lastEndpoint })
+        });
+        if (!removal.ok) throw new Error('تعذّر تحديث اشتراك الإشعارات. جرّب تاني بعد شوية.');
+        retired = true;
+      }
+      var res = await fetch(workerBase() + '/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        credentials: 'omit',
+        body: JSON.stringify({ subscription: sub.toJSON(), prefs: prefs })
       });
+      if (res.ok) {
+        savePrefs();
+        try {
+          localStorage.setItem(LS_ENDPOINT, sub.endpoint);
+          localStorage.setItem(LS_SYNC, hash);
+          localStorage.setItem(LS_SUB, '1');
+        } catch (err) { /* storage unavailable */ }
+        state.subscribed = true;
+        refreshFoot();
+        return;
+      }
+      if (res.status === 410 || res.status === 404) {
+        clearSubscriptionState();
+        // A route-wide 404 may persist. Don't mint endpoints indefinitely.
+        if (attempt === 0) {
+          await sub.unsubscribe();
+          sub = null;
+          continue;
+        }
+      }
+      throw new Error('السيرفر رفض الاشتراك (' + res.status + '). جرّب تاني بعد شوية.');
+    }
+  }
+
+  function syncIfChanged(force) {
+    if (pushSync || state.busy) return pushSync;
+    pushSync = reconcileSubscription(force).catch(function () {
+      /* A later page load can retry; never interrupt the page. */
+    }).then(function () {
+      pushSync = null;
+    });
+    return pushSync;
   }
 
   /* ------------------------------------------------------------- التشغيل */
@@ -683,18 +677,7 @@
 
   function init() {
     loadPrefs();
-    if (state.subscribed && 'serviceWorker' in navigator) {
-      navigator.serviceWorker.ready
-        .then(function (reg) {
-          return reg.pushManager.getSubscription();
-        })
-        .then(function (sub) {
-          if (!sub) dropStaleSubscription();
-        })
-        .catch(function () {
-          /* the browser cannot answer; leave the flag alone */
-        });
-    }
+    if (state.permission !== 'granted' && state.subscribed) clearSubscriptionState();
     wireTriggers();
     if (document.getElementById('pwa-picked')) renderSummary();
     registerSW().then(function () {
@@ -705,8 +688,7 @@
       navigator.serviceWorker.addEventListener('message', function (event) {
         var data = event.data || {};
         if (data.type === 'resubscribe-needed') {
-          state.subscribed = true;
-          syncIfChanged();
+          syncIfChanged(true);
         }
       });
     }
