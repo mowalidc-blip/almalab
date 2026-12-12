@@ -147,6 +147,35 @@ jobs:
 
       # wrangler picks up ./functions from the repo root, so /api/live and
       # /api/news deploy alongside the static files.
+      # /api/predict needs somewhere to keep votes: a KV namespace bound to the
+      # project as PREDICT. The binding lives in the project config, not in the
+      # repo, so it is created and attached here, before the deploy that ships the
+      # function. continue-on-error: if the API refuses, the deploy still runs and
+      # /api/predict answers 503 (the page then says predictions are off) instead
+      # of the whole refresh failing.
+      - name: Ensure the predict KV binding
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -e
+          ACCT=a3a09b1ab25f0bac9ce864afb8d1c6ab
+          API=https://api.cloudflare.com/client/v4
+          AUTH="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          id=$(curl -sS -H "$AUTH" "$API/accounts/$ACCT/storage/kv/namespaces?per_page=100" \
+               | python3 -c "import json,sys; d=json.load(sys.stdin); print(next((n['id'] for n in d['result'] if n['title']=='almalab-predict'), ''))")
+          if [ -z "$id" ]; then
+            id=$(curl -sS -X POST -H "$AUTH" -H 'Content-Type: application/json' \
+                 --data '{"title":"almalab-predict"}' "$API/accounts/$ACCT/storage/kv/namespaces" \
+                 | python3 -c "import json,sys; d=json.load(sys.stdin); print(d.get('result',{}).get('id',''))")
+          fi
+          echo "kv namespace: $id"
+          test -n "$id"
+          curl -sS -X PATCH -H "$AUTH" -H 'Content-Type: application/json' \
+            --data "{\"deployment_configs\":{\"production\":{\"kv_namespaces\":{\"PREDICT\":{\"namespace_id\":\"$id\"}}}}}" \
+            "$API/accounts/$ACCT/pages/projects/almalab" \
+            | python3 -c "import json,sys; d=json.load(sys.stdin); print('binding ok:', d.get('success'))"
+
       - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
