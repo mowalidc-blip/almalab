@@ -69,7 +69,34 @@ def banner_block(prefix):
 
 
 def social_bar():
-    return '<script data-cfasync="false" src="https://bauval.org/14/' + SOCIAL_BAR + '"></script>'
+    # Social Bar loader (12 Dec 2026). Mo wants the unit kept but tamed: it appears
+    # once per visitor, only after the reader has scrolled past the first screen, and
+    # a visitor who dismissed it never gets it again. We cannot hook the network's own
+    # close button, so "shown once" is how the dismissal is honoured: the flag is set
+    # the moment it is injected, not when it is closed.
+    # Storage: localStorage for a visitor who accepted cookies; sessionStorage for one
+    # who rejected them, so a rejecter gets one appearance per session and nothing
+    # persisted on the device.
+    return (
+        "<script data-sb-loader>\n"
+        "(function(){try{\n"
+        "  var KEY='sb-seen', c=null;\n"
+        "  try{var o=JSON.parse(localStorage.getItem('ck-notice')||'null');c=o&&o.c;}catch(e){}\n"
+        "  var store=(c==='no')?window.sessionStorage:window.localStorage;\n"
+        "  if(store.getItem(KEY))return;\n"
+        "  var done=false;\n"
+        "  function go(){if(done)return;done=true;try{store.setItem(KEY,'1');}catch(e){}\n"
+        "    var s=document.createElement('script');\n"
+        "    s.src='https://bauval.org/14/" + SOCIAL_BAR + "';\n"
+        "    s.setAttribute('data-cfasync','false');\n"
+        "    (document.body||document.documentElement).appendChild(s);}\n"
+        "  var t=setTimeout(go,20000);\n"
+        "  window.addEventListener('scroll',function(){\n"
+        "    if((window.scrollY||document.documentElement.scrollTop)>300){clearTimeout(t);go();}\n"
+        "  },{passive:true});\n"
+        "}catch(e){}})();\n"
+        "</script>"
+    )
 
 
 def depth_prefix(rel):
@@ -120,15 +147,13 @@ def process(path, root, apply):
     else:
         out = html
         notes.append("notice-already")
-    # Social Bar removed 12 Dec 2026 at Mo's instruction: it is the floating unit
-    # that repeats every few seconds and covers page content (and its creatives draw
-    # a fake "(1) New Message!" banner). The in-layout banner, native and slim units
-    # from tools/build-pages.mjs stay. Do not re-add a floating/push unit here.
-    if 'bauval.org/14/' + SOCIAL_BAR in out:
-        out = re.sub(r'<script[^>]*src="https?://[a-z0-9.-]*bauval\.org/14/' + SOCIAL_BAR + r'"[^>]*>\s*', '', out, flags=re.I)
-        notes.append("social-bar-removed")
+    if 'data-sb-loader' not in out:
+        if "</body>" not in out:
+            return "refused", rel, "no </body> for the Social Bar", None
+        out = out.replace("</body>", social_bar() + "\n</body>", 1)
+        notes.append("social-bar-loader")
     else:
-        notes.append("social-bar-absent")
+        notes.append("social-bar-loader-already")
     if out == html:
         return "skipped", rel, "already complete", None
     if apply:
