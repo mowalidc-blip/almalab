@@ -465,13 +465,23 @@ function teamLineupBlock(side, team, lu, esc) {
 export function renderLineups(detail, m, esc, crest) {
   const lu = detail.lineups;
   const prev = detail.previous_lineups;
-  const confirmed = lu && lu.status === 'confirmed';
+  // المصدر بيرجع status='confirmed' لتشكيل متوقع كمان (12 ديسمبر: 22 لاعب على الملعب
+  // 4 ساعات قبل الضربة، والتشكيل اتغير بين بناءين). فالحكم مش على status لوحده:
+  // مفيش تشكيل رسمي قبل صافرة البداية. لو المصدر قال confirmed والمباراة ما بدأتش،
+  // الصفحة بتقول «متوقع» وما بتقولش «رسمي» أبدًا.
+  const kick = m && (m.kickoff_utc || m.kickoff);
+  const kickMs = kick ? new Date(kick).getTime() : NaN;
+  const started = Boolean(m && (m.state === 'finished' || m.state === 'live')) ||
+    (Number.isFinite(kickMs) && Date.now() >= kickMs);
+  const sourceConfirmed = Boolean(lu && lu.status === 'confirmed');
+  const confirmed = sourceConfirmed && started;
+  const predicted = sourceConfirmed && !started;
   const prevSides = prev && prev.sides ? prev.sides : [];
   const hasPrev = prevSides.length > 0;
   const injuriesHome = (lu && lu.teams.find((t) => t.side === 'home')) || null;
   const injuriesAway = (lu && lu.teams.find((t) => t.side === 'away')) || null;
 
-  if (!confirmed && !hasPrev && !(injuriesHome || injuriesAway)) return '';
+  if (!confirmed && !predicted && !hasPrev && !(injuriesHome || injuriesAway)) return '';
 
   const teamOf = (side) => ({
     id: side === 'home' ? (m.home.id || m.home.name_en || m.home.name) : (m.away.id || m.away.name_en || m.away.name),
@@ -484,6 +494,13 @@ export function renderLineups(detail, m, esc, crest) {
   if (confirmed) {
     head = '<h2 id="lineups-h">التشكيل الرسمي</h2><span class="sec-n">التشكيل الرسمي</span>';
     body = `${PITCH_CSS}<div class="xi-grid is-pitch">
+      ${teamLineupBlock('home', teamOf('home'), lu.teams.find((t) => t.side === 'home'), esc)}
+      ${teamLineupBlock('away', teamOf('away'), lu.teams.find((t) => t.side === 'away'), esc)}
+    </div>`;
+  } else if (predicted) {
+    head = '<h2 id="lineups-h">التشكيل المتوقع</h2><span class="sec-n">مش رسمي لسه</span>';
+    body = `<p class="sec-note">التشكيل الرسمي لسه ما نزلش. اللي تحت تشكيل متوقع، وبيبقى رسمي لما المباراة تبدأ.</p>
+    ${PITCH_CSS}<div class="xi-grid is-pitch">
       ${teamLineupBlock('home', teamOf('home'), lu.teams.find((t) => t.side === 'home'), esc)}
       ${teamLineupBlock('away', teamOf('away'), lu.teams.find((t) => t.side === 'away'), esc)}
     </div>`;
