@@ -152,6 +152,13 @@ export async function onRequest(context) {
       }
       await kv.put(`${KEY_PREFIX}:${match}:${voterId}`, pick, { expirationTtl: TTL_SECONDS });
       const body2 = await payloadFor(context, match, voterId);
+      // KV بيأخّر ظهور الكتابة في القائمة لحد دقيقة تقريبًا، فالمصوّت نفسه ما كانش
+      // هيشوف صوته في الرد. بنحسب صوته في الرد ده بس، والقائمة بتلحقه بعد شوية.
+      if (!body2.myPick) {
+        body2.counts[pick] += 1;
+        body2.total += 1;
+        body2.myPick = pick;
+      }
       return json(body2, 200, setCookie ? { 'Set-Cookie': setCookie } : {});
     }
 
