@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T18:08:43.193Z",
- "generated_at_cairo": "2026-12-12T20:08:43+02:00",
+ "generated_at": "2026-12-12T18:43:37.794Z",
+ "generated_at_cairo": "2026-12-12T20:43:37+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -10175,9 +10175,9 @@
    "kickoff_utc": "2026-12-12T16:15:00.000Z",
    "kickoff_cairo": "2026-12-12T18:15:00+02:00",
    "time_cairo": "18:15",
-   "state": "live",
-   "status_raw": "90+2'",
-   "minute": "90+2",
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "3910",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9847.png",
@@ -10216,9 +10216,9 @@
    "kickoff_utc": "2026-12-12T16:30:00.000Z",
    "kickoff_cairo": "2026-12-12T18:30:00+02:00",
    "time_cairo": "18:30",
-   "state": "live",
-   "status_raw": "77'",
-   "minute": 77,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "6465",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101656.png",
@@ -10257,8 +10257,8 @@
    "kickoff_utc": "2026-12-12T16:35:00.000Z",
    "kickoff_cairo": "2026-12-12T18:35:00+02:00",
    "time_cairo": "18:35",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "3272",
@@ -10276,8 +10276,14 @@
     "name_en": "Al-Qadsia",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -10293,8 +10299,8 @@
    "kickoff_cairo": "2026-12-12T19:00:00+02:00",
    "time_cairo": "19:00",
    "state": "live",
-   "status_raw": "49'",
-   "minute": 49,
+   "status_raw": "84'",
+   "minute": 84,
    "home": {
     "id": "4411",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9888.png",
@@ -10334,8 +10340,8 @@
    "kickoff_cairo": "2026-12-12T19:30:00+02:00",
    "time_cairo": "19:30",
    "state": "live",
-   "status_raw": "38'",
-   "minute": 38,
+   "status_raw": "51'",
+   "minute": 51,
    "home": {
     "id": "12633",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8456.png",
@@ -10375,8 +10381,8 @@
    "kickoff_cairo": "2026-12-12T19:30:00+02:00",
    "time_cairo": "19:30",
    "state": "live",
-   "status_raw": "37'",
-   "minute": 37,
+   "status_raw": "51'",
+   "minute": 51,
    "home": {
     "id": "4442",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9864.png",
@@ -10395,11 +10401,11 @@
    },
    "score": {
     "home": 0,
-    "away": 2
+    "away": 3
    },
    "ht": {
     "home": 0,
-    "away": 2
+    "away": 3
    },
    "pen": null,
    "coverage": 0,
@@ -10416,8 +10422,8 @@
    "kickoff_cairo": "2026-12-12T19:30:00+02:00",
    "time_cairo": "19:30",
    "state": "live",
-   "status_raw": "39'",
-   "minute": 39,
+   "status_raw": "54'",
+   "minute": 54,
    "home": {
     "id": "364",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9788.png",
@@ -10451,14 +10457,14 @@
    "id": "1790288",
    "comp": "eredivisie",
    "stage_name": "Eredivisie",
-   "round": "16",
+   "round": null,
    "date": "2026-12-12",
    "kickoff_utc": "2026-12-12T17:45:00.000Z",
    "kickoff_cairo": "2026-12-12T19:45:00+02:00",
    "time_cairo": "19:45",
    "state": "live",
-   "status_raw": "20'",
-   "minute": 20,
+   "status_raw": "HT",
+   "minute": null,
    "home": {
     "id": "360",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10228.png",
@@ -10498,8 +10504,8 @@
    "kickoff_cairo": "2026-12-12T20:00:00+02:00",
    "time_cairo": "20:00",
    "state": "live",
-   "status_raw": "10'",
-   "minute": 10,
+   "status_raw": "45'",
+   "minute": 45,
    "home": {
     "id": "4274",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10212.png",
@@ -10518,11 +10524,11 @@
    },
    "score": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "ht": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "pen": null,
    "coverage": 0,
@@ -10539,8 +10545,8 @@
    "kickoff_cairo": "2026-12-12T20:00:00+02:00",
    "time_cairo": "20:00",
    "state": "live",
-   "status_raw": "9'",
-   "minute": 9,
+   "status_raw": "44'",
+   "minute": 44,
    "home": {
     "id": "4363",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102033.png",
