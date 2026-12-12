@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T10:21:47.376Z",
- "generated_at_cairo": "2026-12-12T12:21:47+02:00",
+ "generated_at": "2026-12-12T10:44:58.823Z",
+ "generated_at_cairo": "2026-12-12T12:44:58+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -9027,9 +9027,9 @@
    "kickoff_utc": "2026-12-12T10:30:00.000Z",
    "kickoff_cairo": "2026-12-12T12:30:00+02:00",
    "time_cairo": "12:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "15'",
+   "minute": 15,
    "home": {
     "id": "3578",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/erzurumspor.png",
@@ -9046,8 +9046,14 @@
     "name_en": "Kasımpaşa",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
