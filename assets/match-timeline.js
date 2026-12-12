@@ -12,10 +12,17 @@
    ========================================================================== */
 (function () {
   'use strict';
+  // بعض الصفحات (المنتهية واللايف) مش عليها data-match، فالمصدر الأول هو المسار.
+  var fromPath = (location.pathname.match(/\/match\/(\d+)/) || [])[1] || null;
   var host = document.querySelector('[data-match]');
-  if (!host) return;
-  var matchId = host.getAttribute('data-match');
+  var matchId = fromPath || (host && host.getAttribute('data-match')) || null;
   if (!matchId) return;
+
+  // أسماء الفريقين من ترويسة الصفحة: الأول أصحاب الأرض والتاني الضيوف.
+  var names = [].slice.call(document.querySelectorAll('.faceoff .fteam .fn')).map(function (n) {
+    return n.textContent.replace(/\s+/g, ' ').trim();
+  });
+  var SIDE = { home: names[0] || 'أصحاب الأرض', away: names[1] || 'الضيوف' };
 
   var LABELS = {
     'Goal': 'هدف',
@@ -51,7 +58,8 @@
     '.tl-k-goal .tl-min{background:#0b6b45;color:#fff}' +
     '.tl-k-red .tl-min{background:#a12b2b;color:#fff}' +
     '.tl-k-yellow .tl-min{background:#e0b400;color:#231f00}' +
-    '.tl-k-var .tl-min{background:#3a3a3a;color:#fff}';
+    '.tl-k-var .tl-min{background:#3a3a3a;color:#fff}' +
+    '.tl-team{font-size:13.5px;font-weight:700;margin:14px 0 0;opacity:.85}';
 
   function render(events) {
     var list = events.filter(function (e) { return e && e.type && LABELS[e.type]; });
@@ -70,17 +78,27 @@
     sec.className = 'sec tl-sec';
     sec.setAttribute('aria-labelledby', 'tl-h');
     var html = '<div class="sec-h"><h2 id="tl-h">أحداث الماتش</h2>' +
-      '<span class="sec-n">بالدقيقة</span></div><ul class="tl-list">';
-    for (var i = 0; i < list.length; i++) {
-      var e = list[i];
-      var kind = KIND[e.type] || 'other';
-      var who = e.player ? '<div class="tl-p">' + esc(e.player) +
-        (e.assist ? ' <span class="tl-side">(صناعة: ' + esc(e.assist) + ')</span>' : '') + '</div>' : '';
-      html += '<li class="tl-row tl-k-' + kind + '">' +
-        '<span class="tl-min">' + esc(String(e.minute || '')) + "'</span>" +
-        '<div class="tl-body"><div class="tl-t">' + esc(LABELS[e.type]) + '</div>' + who + '</div></li>';
+      '<span class="sec-n">بالدقيقة</span></div>';
+
+    var groups = [['home', list.filter(function (e) { return e.side === 'home'; })],
+                  ['away', list.filter(function (e) { return e.side === 'away'; })],
+                  ['', list.filter(function (e) { return e.side !== 'home' && e.side !== 'away'; })]];
+    for (var g = 0; g < groups.length; g++) {
+      var side = groups[g][0], rows = groups[g][1];
+      if (!rows.length) continue;
+      if (side) html += '<h3 class="tl-team">' + esc(SIDE[side]) + '</h3>';
+      html += '<ul class="tl-list">';
+      for (var i = 0; i < rows.length; i++) {
+        var e = rows[i];
+        var kind = KIND[e.type] || 'other';
+        var who = e.player ? '<div class="tl-p">' + esc(e.player) +
+          (e.assist ? ' <span class="tl-side">(صناعة: ' + esc(e.assist) + ')</span>' : '') + '</div>' : '';
+        html += '<li class="tl-row tl-k-' + kind + '">' +
+          '<span class="tl-min">' + esc(String(e.minute || '')) + "'</span>" +
+          '<div class="tl-body"><div class="tl-t">' + esc(LABELS[e.type]) + '</div>' + who + '</div></li>';
+      }
+      html += '</ul>';
     }
-    html += '</ul>';
     sec.innerHTML = html;
 
     var anchor = document.getElementById('lineups') || document.getElementById('events');
