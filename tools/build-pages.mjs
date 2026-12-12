@@ -1019,7 +1019,7 @@ ${st.ok ? `<div class="tab-panel" id="p-table" role="tabpanel" aria-labelledby="
 <h2>جدول ${esc(c.short_ar || c.name_ar)}</h2>
 ${renderStandings(st, esc, { crestOf: crest18, goals: true, hrefOf: (id) => `../team/${id}.html` })}
 </div>` : ''}
-${newsBlock('../', [], [c.name_ar, c.short_ar, c.name_en])}
+${newsBlock('../', [...new Set(upcoming.concat(done).flatMap((m) => [m.home.name, m.away.name]))], [c.name_ar, c.short_ar, c.name_en])}
 ${adIn}
 ${adBottom}
 </div>`;
