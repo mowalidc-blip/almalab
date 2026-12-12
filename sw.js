@@ -151,6 +151,12 @@ function parsePush(event) {
   }
 }
 
+// الإشعار ممكن يجي بشعار النادي مع الـpayload؛ بنستخدمه لو موجود وبس، وإلا الأيقونة الثابتة.
+function pushImg(v, fallback) {
+  const u = String(v || '').trim();
+  return /^https?:\/\//i.test(u) ? u : fallback;
+}
+
 self.addEventListener('push', (event) => {
   const payload = parsePush(event);
   if (!payload) return;
@@ -169,8 +175,8 @@ self.addEventListener('push', (event) => {
             body: String(goal.b || ''),
             dir: 'rtl',
             lang: 'ar',
-            icon: '/assets/icons/icon-192.png',
-            badge: '/assets/icons/badge-72.png',
+            icon: pushImg(goal.i || goal.icon, '/assets/icons/icon-192.png'),
+            badge: pushImg(goal.badge || goal.bd || goal.bdg, '/assets/icons/badge-72.png'),
             tag,
             renotify: true,
             requireInteraction: false,
