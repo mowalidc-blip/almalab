@@ -20,6 +20,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      source:
+        description: 'What started this run'
+        required: false
+        default: 'manual'
+        type: string
   # Sent by the Cloudflare Worker fallback when GitHub's own scheduler misses the
   # daily slot. A repository_dispatch run is visibly not a human pressing the button,
   # which is why the fallback uses this event instead of workflow_dispatch.
