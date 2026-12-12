@@ -120,13 +120,15 @@ def process(path, root, apply):
     else:
         out = html
         notes.append("notice-already")
-    if 'bauval.org/14/' + SOCIAL_BAR not in out:
-        if "</body>" not in out:
-            return "refused", rel, "no </body> for the Social Bar", None
-        out = out.replace("</body>", social_bar() + "\n</body>", 1)
-        notes.append("social-bar")
+    # Social Bar removed 12 Dec 2026 at Mo's instruction: it is the floating unit
+    # that repeats every few seconds and covers page content (and its creatives draw
+    # a fake "(1) New Message!" banner). The in-layout banner, native and slim units
+    # from tools/build-pages.mjs stay. Do not re-add a floating/push unit here.
+    if 'bauval.org/14/' + SOCIAL_BAR in out:
+        out = re.sub(r'<script[^>]*src="https?://[a-z0-9.-]*bauval\.org/14/' + SOCIAL_BAR + r'"[^>]*>\s*', '', out, flags=re.I)
+        notes.append("social-bar-removed")
     else:
-        notes.append("social-bar-already")
+        notes.append("social-bar-absent")
     if out == html:
         return "skipped", rel, "already complete", None
     if apply:
