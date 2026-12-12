@@ -89,7 +89,7 @@ if (existsSync(detailsDir)) {
 const shareDir = path.join(ROOT, 'assets/share');
 const shareCard = (id) => (existsSync(path.join(shareDir, `${id}.png`)) ? `${BASE}/assets/share/${id}.png` : null);
 // كارت مشاركة واحد للSite كله، لأي صفحة ملهاش كارت خاص.
-const DEFAULT_OG = `${BASE}/assets/share/default.png`;
+const DEFAULT_OG = `${BASE}/assets/2-almalab-og-share-1200x630.png`;
 // التوقعات مفتوحة تاني من 12 ديسمبر 2026: /api/predict بقى موجود ومربوط بمخزن
 // KV (PREDICT)، والكارت بيرسم أرقام أصوات حقيقية. لو الدالة وقعت أو اتربطت
 // غلط، assets/predict.js بيقول للمستخدم "التوقعات مش مفعّلة" بدل ما يبان مكسور.
@@ -199,7 +199,6 @@ const ICON = {
   share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.6 7.2L4 20l1.4-4.3A8 8 0 1 1 20 11.5z"/><path d="M9 11.5h6M12 8.5v6"/></svg>'
 };
 
-const MARK_SVG = `<svg class="mk" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="14" fill="var(--accent)"/><g fill="none" stroke="var(--accent-ink)" stroke-width="4"><rect x="12" y="16" width="40" height="32" rx="3"/><path d="M32 16v32"/></g><circle cx="32" cy="32" r="9" fill="var(--accent-ink)"/><circle cx="32" cy="32" r="4.5" fill="var(--live)"/></svg>`;
 
 // ------------------------------- الهيكل العام -------------------------------
 function header(rel, activeNav) {
@@ -208,8 +207,7 @@ function header(rel, activeNav) {
   return `<header class="hdr">
   <div class="wrap hdr-in">
     <a class="brand" href="${rel}index.html">
-      ${MARK_SVG}
-      <span class="brand-t"><span class="brand-b">${esc(BRAND)}</span><span class="brand-s">${esc(site.tagline_ar || '')}</span></span>
+      <img class="brand-lockup" src="/assets/1-almalab-header-ar.png" alt="${esc(BRAND)}" width="600" height="203" style="display:block;width:clamp(76px,24vw,154px);max-width:100%;height:auto;background:#171a1d;border-radius:6px">
     </a>
     <nav class="nav" aria-label="التنقل الرئيسي">
       ${item('index.html', 'المباريات', 'home')}
@@ -293,7 +291,7 @@ function layout({ title, desc, urlPath, rel, nav, content, jsonld, noindex, og, 
 <html lang="ar" dir="rtl" data-built-date="${builtDate}" data-page="${nav}">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="${rel}assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/3-favicon-B.ico" type="image/x-icon">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
 (function(){
