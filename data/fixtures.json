@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-12T14:21:42.176Z",
- "generated_at_cairo": "2026-12-12T16:21:42+02:00",
+ "generated_at": "2026-12-12T14:33:39.887Z",
+ "generated_at_cairo": "2026-12-12T16:33:39+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -9109,9 +9109,9 @@
    "kickoff_utc": "2026-12-12T12:40:00.000Z",
    "kickoff_cairo": "2026-12-12T14:40:00+02:00",
    "time_cairo": "14:40",
-   "state": "live",
-   "status_raw": "85'",
-   "minute": 85,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "331851",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/neom-sc-2026.png",
@@ -9151,8 +9151,8 @@
    "kickoff_cairo": "2026-12-12T14:45:00+02:00",
    "time_cairo": "14:45",
    "state": "live",
-   "status_raw": "77'",
-   "minute": 77,
+   "status_raw": "89'",
+   "minute": 89,
    "home": {
     "id": "4670",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102117.png",
@@ -9192,8 +9192,8 @@
    "kickoff_cairo": "2026-12-12T14:45:00+02:00",
    "time_cairo": "14:45",
    "state": "live",
-   "status_raw": "76'",
-   "minute": 76,
+   "status_raw": "88'",
+   "minute": 88,
    "home": {
     "id": "4683",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/182933.png",
@@ -9211,7 +9211,7 @@
     "translated": true
    },
    "score": {
-    "home": 0,
+    "home": 1,
     "away": 3
    },
    "ht": {
@@ -9233,8 +9233,8 @@
    "kickoff_cairo": "2026-12-12T15:00:00+02:00",
    "time_cairo": "15:00",
    "state": "live",
-   "status_raw": "62'",
-   "minute": 62,
+   "status_raw": "74'",
+   "minute": 74,
    "home": {
     "id": "4164",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8581.png",
@@ -9253,7 +9253,7 @@
    },
    "score": {
     "home": 3,
-    "away": 1
+    "away": 2
    },
    "ht": {
     "home": 2,
@@ -9274,8 +9274,8 @@
    "kickoff_cairo": "2026-12-12T15:00:00+02:00",
    "time_cairo": "15:00",
    "state": "live",
-   "status_raw": "60'",
-   "minute": 60,
+   "status_raw": "72'",
+   "minute": 72,
    "home": {
     "id": "247",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/4678.png",
@@ -9391,8 +9391,8 @@
    "kickoff_cairo": "2026-12-12T16:00:00+02:00",
    "time_cairo": "16:00",
    "state": "live",
-   "status_raw": "22'",
-   "minute": 22,
+   "status_raw": "34'",
+   "minute": 34,
    "home": {
     "id": "2987",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8529.png",
@@ -9432,8 +9432,8 @@
    "kickoff_cairo": "2026-12-12T16:15:00+02:00",
    "time_cairo": "16:15",
    "state": "live",
-   "status_raw": "4'",
-   "minute": 4,
+   "status_raw": "16'",
+   "minute": 16,
    "home": {
     "id": "376949",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1811195.png",
@@ -9507,9 +9507,9 @@
    "kickoff_utc": "2026-12-12T14:25:00.000Z",
    "kickoff_cairo": "2026-12-12T16:25:00+02:00",
    "time_cairo": "16:25",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "8'",
+   "minute": 8,
    "home": {
     "id": "2754",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101915.png",
@@ -9526,8 +9526,14 @@
     "name_en": "Al Hazm",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "ثمانية",
@@ -9542,9 +9548,9 @@
    "kickoff_utc": "2026-12-12T14:30:00.000Z",
    "kickoff_cairo": "2026-12-12T16:30:00+02:00",
    "time_cairo": "16:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "4'",
+   "minute": 4,
    "home": {
     "id": "285",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8722.png",
@@ -9561,8 +9567,14 @@
     "name_en": "RB Leipzig",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -9577,9 +9589,9 @@
    "kickoff_utc": "2026-12-12T14:30:00.000Z",
    "kickoff_cairo": "2026-12-12T16:30:00+02:00",
    "time_cairo": "16:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "4'",
+   "minute": 4,
    "home": {
     "id": "448",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9789.png",
@@ -9596,8 +9608,14 @@
     "name_en": "Augsburg",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -9612,9 +9630,9 @@
    "kickoff_utc": "2026-12-12T14:30:00.000Z",
    "kickoff_cairo": "2026-12-12T16:30:00+02:00",
    "time_cairo": "16:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "4'",
+   "minute": 4,
    "home": {
     "id": "2851",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8460.png",
@@ -9631,8 +9649,14 @@
     "name_en": "Elversberg",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -9647,9 +9671,9 @@
    "kickoff_utc": "2026-12-12T14:30:00.000Z",
    "kickoff_cairo": "2026-12-12T16:30:00+02:00",
    "time_cairo": "16:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "3'",
+   "minute": 3,
    "home": {
     "id": "4378",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10269.png",
@@ -9666,8 +9690,14 @@
     "name_en": "Union Berlin",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
