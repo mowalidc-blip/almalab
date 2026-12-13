@@ -1,6 +1,6 @@
 {
  "id": "1816507",
- "fetched_at": "2026-12-13T15:46:44.066Z",
+ "fetched_at": "2026-12-13T15:55:53.042Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -525,6 +525,27 @@
     "home": 1,
     "away": 1
    }
+  },
+  {
+   "period": 1,
+   "minute": 19,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "90272",
+    "name": "Guilherme Liberato",
+    "full_name": "Guilherme Liberato",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -532,11 +553,11 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 2,
-     "Ths": 2,
+     "Fls": 5,
+     "Ths": 5,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -544,7 +565,7 @@
      "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 2,
+     "Goa": 4,
      "Pss": 37,
      "Cos": 0,
      "Shon": 1
@@ -553,8 +574,8 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 0,
-     "Ths": 2,
+     "Fls": 1,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -576,11 +597,11 @@
    {
     "side": "home",
     "first": {
-     "Fls": 2,
-     "Ths": 2,
+     "Fls": 5,
+     "Ths": 5,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -588,7 +609,7 @@
      "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 2,
+     "Goa": 4,
      "Pss": 37,
      "Cos": 0,
      "Shon": 1
@@ -598,8 +619,8 @@
    {
     "side": "away",
     "first": {
-     "Fls": 0,
-     "Ths": 2,
+     "Fls": 1,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,

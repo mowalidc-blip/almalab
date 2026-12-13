@@ -1,6 +1,6 @@
 {
  "id": "1793634",
- "fetched_at": "2026-12-13T15:46:33.118Z",
+ "fetched_at": "2026-12-13T15:56:15.175Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -648,6 +648,38 @@
     "player_in_id": "20045",
     "player_out": "Jaouen Hadjam",
     "player_out_id": "38343"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "B. Johnson",
+    "player_in_id": "1620",
+    "player_out": "Merlin Rohl",
+    "player_out_id": "37480"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "M. Röhl",
+    "player_in_id": "37480",
+    "player_out": "Brennan Johnson",
+    "player_out_id": "1620"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "M. Svoboda",
+    "player_in_id": "15747",
+    "player_out": "Diego Gomez",
+    "player_out_id": "45865"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "D. Gómez",
+    "player_in_id": "45865",
+    "player_out": "Michael Svoboda",
+    "player_out_id": "15747"
    }
   ],
   "names_locale": "ar"
@@ -832,6 +864,48 @@
     "home": 2,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 2,
+   "side": "away",
+   "sort": 3009153325,
+   "type": "yellow",
+   "player": {
+    "id": "24785",
+    "name": "C. Alcaraz",
+    "full_name": "Carlos Alcaraz",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 4,
+   "side": "away",
+   "sort": 3009156503,
+   "type": "yellow",
+   "player": {
+    "id": "29246",
+    "name": "David William Moyes",
+    "full_name": "David Moyes",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -851,8 +925,8 @@
      "Shbl": 4,
      "Att": 0,
      "Gks": 1,
-     "Goa": 3,
-     "Pss": 49,
+     "Goa": 4,
+     "Pss": 46,
      "Cos": 1,
      "Shon": 6,
      "Xg": 1.83
@@ -861,23 +935,23 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 7,
-     "Ths": 26,
+     "Fls": 9,
+     "Ths": 28,
      "Ofs": 1,
-     "Crs": 4,
-     "Ycs": 1,
+     "Crs": 5,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 6,
+     "Shbl": 8,
      "Att": 0,
      "Gks": 4,
      "Goa": 8,
-     "Pss": 51,
-     "Cos": 5,
+     "Pss": 54,
+     "Cos": 6,
      "Shon": 3,
-     "Xg": 0.62
+     "Xg": 0.76
     }
    }
   ],
@@ -916,8 +990,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 1,
-     "Goa": 1,
-     "Pss": 36,
+     "Goa": 2,
+     "Pss": 33,
      "Cos": 0,
      "Shon": 2,
      "Xg": 0.34
@@ -945,23 +1019,23 @@
      "Xg": 0.16
     },
     "second": {
-     "Fls": 3,
-     "Ths": 7,
+     "Fls": 5,
+     "Ths": 9,
      "Ofs": 0,
-     "Crs": 3,
-     "Ycs": 0,
+     "Crs": 4,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 4,
+     "Shbl": 6,
      "Att": 0,
      "Gks": 1,
      "Goa": 2,
-     "Pss": 64,
-     "Cos": 4,
+     "Pss": 67,
+     "Cos": 5,
      "Shon": 3,
-     "Xg": 0.47
+     "Xg": 0.6
     }
    }
   ]

@@ -1,6 +1,6 @@
 {
  "id": "1793632",
- "fetched_at": "2026-12-13T15:46:31.361Z",
+ "fetched_at": "2026-12-13T15:56:12.852Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -660,6 +660,22 @@
     "player_in_id": "66004",
     "player_out": "Ben Gannon Doak",
     "player_out_id": "10726"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "M. Lewis-Skelly",
+    "player_in_id": "59297",
+    "player_out": "Bruno Guimarães",
+    "player_out_id": "30279"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "Bruno Guimarães",
+    "player_in_id": "30279",
+    "player_out": "Myles Lewis-Skelly",
+    "player_out_id": "59297"
    }
   ],
   "names_locale": "ar"
@@ -798,6 +814,27 @@
     "home": 4,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 3,
+   "side": "away",
+   "sort": 3009152091,
+   "type": "yellow",
+   "player": {
+    "id": "32241",
+    "name": "R. Christie",
+    "full_name": "Ryan Christie",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -806,7 +843,7 @@
     "side": "home",
     "stats": {
      "Fls": 6,
-     "Ths": 18,
+     "Ths": 21,
      "Ofs": 2,
      "Crs": 3,
      "Ycs": 0,
@@ -817,33 +854,33 @@
      "Shbl": 3,
      "Att": 0,
      "Gks": 2,
-     "Goa": 9,
-     "Pss": 52,
-     "Cos": 4,
-     "Shon": 6,
-     "Xg": 3.41
+     "Goa": 10,
+     "Pss": 54,
+     "Cos": 5,
+     "Shon": 8,
+     "Xg": 3.95
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 11,
+     "Fls": 12,
      "Ths": 16,
      "Ofs": 0,
      "Crs": 8,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 12,
      "Shwd": 0,
      "Shbl": 3,
      "Att": 0,
-     "Gks": 2,
-     "Goa": 6,
-     "Pss": 48,
+     "Gks": 4,
+     "Goa": 7,
+     "Pss": 46,
      "Cos": 6,
      "Shon": 3,
-     "Xg": 1.67
+     "Xg": 1.7
     }
    }
   ],
@@ -871,7 +908,7 @@
     },
     "second": {
      "Fls": 1,
-     "Ths": 7,
+     "Ths": 10,
      "Ofs": 1,
      "Crs": 1,
      "Ycs": 0,
@@ -882,11 +919,11 @@
      "Shbl": 3,
      "Att": 0,
      "Gks": 1,
-     "Goa": 5,
-     "Pss": 48,
-     "Cos": 2,
-     "Shon": 4,
-     "Xg": 1.81
+     "Goa": 6,
+     "Pss": 52,
+     "Cos": 3,
+     "Shon": 6,
+     "Xg": 2.35
     }
    },
    {
@@ -911,23 +948,23 @@
      "Xg": 1.28
     },
     "second": {
-     "Fls": 4,
+     "Fls": 5,
      "Ths": 7,
      "Ofs": 0,
      "Crs": 1,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 6,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 1,
-     "Pss": 52,
+     "Gks": 3,
+     "Goa": 2,
+     "Pss": 48,
      "Cos": 2,
      "Shon": 1,
-     "Xg": 0.39
+     "Xg": 0.41
     }
    }
   ]

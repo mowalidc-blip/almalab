@@ -1,6 +1,6 @@
 {
  "id": "1812774",
- "fetched_at": "2026-12-13T15:46:38.693Z",
+ "fetched_at": "2026-12-13T15:55:48.021Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -514,7 +514,24 @@
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "S. Becker",
+    "player_in_id": "7638",
+    "player_out": "Ransford Konigsdorffer",
+    "player_out_id": "15186"
+   },
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "R. Königsdörffer",
+    "player_in_id": "15186",
+    "player_out": "Sheraldo Becker",
+    "player_out_id": "7638"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -701,8 +718,8 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 10,
-     "Ths": 13,
+     "Fls": 11,
+     "Ths": 15,
      "Ofs": 0,
      "Crs": 3,
      "Ycs": 3,
@@ -712,8 +729,8 @@
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
-     "Gks": 3,
-     "Goa": 4,
+     "Gks": 4,
+     "Goa": 5,
      "Pss": 41,
      "Cos": 4,
      "Shon": 1,
@@ -724,9 +741,9 @@
     "side": "away",
     "stats": {
      "Fls": 3,
-     "Ths": 13,
+     "Ths": 15,
      "Ofs": 0,
-     "Crs": 2,
+     "Crs": 3,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
@@ -737,9 +754,9 @@
      "Gks": 0,
      "Goa": 2,
      "Pss": 59,
-     "Cos": 2,
-     "Shon": 5,
-     "Xg": 0.81
+     "Cos": 3,
+     "Shon": 6,
+     "Xg": 1.29
     }
    }
   ],
@@ -766,8 +783,8 @@
      "Xg": 0.2
     },
     "second": {
-     "Fls": 1,
-     "Ths": 2,
+     "Fls": 2,
+     "Ths": 4,
      "Ofs": 0,
      "Crs": 1,
      "Ycs": 1,
@@ -777,9 +794,9 @@
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 2,
-     "Pss": 54,
+     "Gks": 2,
+     "Goa": 3,
+     "Pss": 47,
      "Cos": 1,
      "Shon": 0,
      "Xg": 0.02
@@ -808,9 +825,9 @@
     },
     "second": {
      "Fls": 1,
-     "Ths": 5,
+     "Ths": 7,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
@@ -820,10 +837,10 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 1,
-     "Pss": 46,
-     "Cos": 0,
-     "Shon": 1,
-     "Xg": 0.19
+     "Pss": 53,
+     "Cos": 1,
+     "Shon": 2,
+     "Xg": 0.67
     }
    }
   ]

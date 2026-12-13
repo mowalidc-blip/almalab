@@ -1,6 +1,6 @@
 {
  "id": "1785447",
- "fetched_at": "2026-12-13T15:46:29.508Z",
+ "fetched_at": "2026-12-13T15:56:11.212Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -955,6 +955,58 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 89,
+   "extra": null,
+   "side": "home",
+   "sort": 3009146563,
+   "type": "goal",
+   "player": {
+    "id": "16025",
+    "name": "L. Martínez",
+    "full_name": "Lautaro Martínez",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "16021",
+    "name": "N. Barella",
+    "full_name": "Nicolò Barella",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 3,
+    "away": 3
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 2,
+   "side": "home",
+   "sort": 3009150511,
+   "type": "yellow",
+   "player": {
+    "id": "1618",
+    "name": "D. Spence",
+    "full_name": "Djed Spence",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -962,29 +1014,29 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 9,
-     "Ths": 28,
+     "Fls": 10,
+     "Ths": 29,
      "Ofs": 2,
-     "Crs": 9,
-     "Ycs": 0,
+     "Crs": 11,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 11,
+     "Shof": 12,
      "Shwd": 0,
-     "Shbl": 3,
+     "Shbl": 5,
      "Att": 0,
      "Gks": 2,
      "Goa": 9,
-     "Pss": 65,
-     "Cos": 7,
+     "Pss": 67,
+     "Cos": 9,
      "Shon": 7,
-     "Xg": 2.02
+     "Xg": 2.68
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 11,
+     "Fls": 12,
      "Ths": 12,
      "Ofs": 2,
      "Crs": 4,
@@ -995,9 +1047,9 @@
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 5,
-     "Goa": 9,
-     "Pss": 35,
+     "Gks": 4,
+     "Goa": 11,
+     "Pss": 33,
      "Cos": 6,
      "Shon": 5,
      "Xg": 1.11
@@ -1027,23 +1079,23 @@
      "Xg": 0.79
     },
     "second": {
-     "Fls": 6,
-     "Ths": 19,
+     "Fls": 7,
+     "Ths": 20,
      "Ofs": 1,
-     "Crs": 6,
-     "Ycs": 0,
+     "Crs": 8,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 7,
+     "Shof": 8,
      "Shwd": 0,
-     "Shbl": 3,
+     "Shbl": 5,
      "Att": 0,
      "Gks": 1,
      "Goa": 5,
-     "Pss": 73,
-     "Cos": 4,
+     "Pss": 76,
+     "Cos": 6,
      "Shon": 4,
-     "Xg": 1.23
+     "Xg": 1.88
     }
    },
    {
@@ -1068,7 +1120,7 @@
      "Xg": 0.4
     },
     "second": {
-     "Fls": 4,
+     "Fls": 5,
      "Ths": 6,
      "Ofs": 1,
      "Crs": 1,
@@ -1079,9 +1131,9 @@
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 3,
-     "Goa": 5,
-     "Pss": 27,
+     "Gks": 2,
+     "Goa": 7,
+     "Pss": 24,
      "Cos": 2,
      "Shon": 2,
      "Xg": 0.71
