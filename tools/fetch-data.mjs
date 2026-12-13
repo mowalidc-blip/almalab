@@ -187,6 +187,10 @@ const savedDetail = (id) => {
 };
 const completeXI = (d) => d?.lineups?.status === 'confirmed' && ['home', 'away'].every(side =>
   d.lineups.teams?.find(t => t.side === side)?.starters?.length === 11);
+// ملفات قديمة اتكتبت قبل ما الأحداث تحتفظ بمعرّف اللاعب، فقاموس الأسماء مش قادر يطابقها.
+// نعيد قراءتها مرة واحدة لحد ما الأحداث تبقى بمعرّفات.
+const missingIncidentIds = (d) => Array.isArray(d?.incidents) &&
+  d.incidents.some((e) => e && e.player && typeof e.player === 'object' && !e.player.id);
 const backfillLeagues = new Set(['egyptian-premier-league', 'saudi-pro-league', 'premier-league', 'laliga', 'serie-a', 'bundesliga', 'ligue-1']);
 const backfillMax = Math.min(24, Math.max(0, Number(arg('lineup-backfill-max', 0)) || 0));
 
@@ -211,7 +215,7 @@ if (!detailsOff) {
       const kick = Date.parse(m.kickoff_utc);
       if (m.state === 'finished') {
         // قراءة واحدة بعد صافرة النهاية. لو الملف اتكتب قبل كده، نعيدها مرة.
-        return !completeXI(previous) || written < kick + 2 * 3600 * 1000;
+        return !completeXI(previous) || missingIncidentIds(previous) || written < kick + 2 * 3600 * 1000;
       }
       // لسه ما بدأتش: قراءة واحدة عند الدخول للنافذة، وواحدة في ساعة التشكيلات.
       const lineupsFrom = kick - 90 * 60 * 1000;
