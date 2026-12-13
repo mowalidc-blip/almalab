@@ -1,12 +1,12 @@
 {
  "id": "1810773",
- "fetched_at": "2026-12-13T17:38:19.703Z",
+ "fetched_at": "2026-12-13T17:41:47.135Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": "4-2-3-1",
+    "formation": "4-4-2",
     "starters": [
      {
       "id": "18644",
@@ -25,7 +25,7 @@
       "shirt": 2,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.5,
+      "rate": 9.2,
       "name_ar": "جون أرامبورو"
      },
      {
@@ -35,7 +35,7 @@
       "shirt": 19,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.7,
+      "rate": 6.6,
       "name_ar": "مامادو سار"
      },
      {
@@ -45,7 +45,7 @@
       "shirt": 6,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.6,
+      "rate": 6.7,
       "name_ar": "جون مارتن"
      },
      {
@@ -59,14 +59,14 @@
       "name_ar": "أيهن مونوز"
      },
      {
-      "id": "76471",
-      "name": "Jon Gorrotxategi",
-      "full_name": "Jon Gorrotxategi",
-      "shirt": 4,
+      "id": "18701",
+      "name": "Takefusa Kubo",
+      "full_name": "Takefusa Kubo",
+      "shirt": 14,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.4,
-      "name_ar": "جون جوروتكساتيجي"
+      "rate": 6,
+      "name_ar": "تاكيفوسا كوبو"
      },
      {
       "id": "18730",
@@ -75,28 +75,18 @@
       "shirt": 18,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null,
+      "rate": 6.5,
       "name_ar": "كارلوس سولير"
      },
      {
-      "id": "18701",
-      "name": "Takefusa Kubo",
-      "full_name": "Takefusa Kubo",
-      "shirt": 14,
+      "id": "76471",
+      "name": "Jon Gorrotxategi",
+      "full_name": "Jon Gorrotxategi",
+      "shirt": 4,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.1,
-      "name_ar": "تاكيفوسا كوبو"
-     },
-     {
-      "id": "18646",
-      "name": "Mikel Oyarzabal",
-      "full_name": "Mikel Oyarzabal",
-      "shirt": 10,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": 6.6,
-      "name_ar": "ميكيل أويارزابال"
+      "rate": 6.5,
+      "name_ar": "جون جوروتكساتيجي"
      },
      {
       "id": "1217766418",
@@ -106,6 +96,16 @@
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
+     },
+     {
+      "id": "18646",
+      "name": "Mikel Oyarzabal",
+      "full_name": "Mikel Oyarzabal",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 6.4,
+      "name_ar": "ميكيل أويارزابال"
      },
      {
       "id": "38198",
@@ -289,7 +289,7 @@
    },
    {
     "side": "away",
-    "formation": "4-4-2",
+    "formation": "4-5-1",
     "starters": [
      {
       "id": "19229",
@@ -298,7 +298,7 @@
       "shirt": 13,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": null,
+      "rate": 6.8,
       "name_ar": "دافيد سوريا"
      },
      {
@@ -328,7 +328,7 @@
       "shirt": 24,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.7,
+      "rate": 6.4,
       "name_ar": "زيد روميرو"
      },
      {
@@ -342,14 +342,14 @@
       "name_ar": "يوهان موخيكا"
      },
      {
-      "id": "12119",
-      "name": "Ramon Terrats",
-      "full_name": "Ramon Terrats",
-      "shirt": 11,
+      "id": "18389",
+      "name": "Ivan Azon Monzon",
+      "full_name": "Ivan Azon Monzon",
+      "shirt": 20,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6,
-      "name_ar": "رامون تيراتس"
+      "rate": 5.9,
+      "name_ar": "إيفان أثون"
      },
      {
       "id": "1097120073",
@@ -367,18 +367,28 @@
       "shirt": 6,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.8,
+      "rate": 5.6,
       "name_ar": "ماريو مارتن ريليفز"
      },
      {
-      "id": "18389",
-      "name": "Ivan Azon Monzon",
-      "full_name": "Ivan Azon Monzon",
-      "shirt": 20,
+      "id": "12119",
+      "name": "Ramon Terrats",
+      "full_name": "Ramon Terrats",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6,
+      "name_ar": "رامون تيراتس"
+     },
+     {
+      "id": "3378",
+      "name": "Martin Satriano",
+      "full_name": "Martin Satriano",
+      "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": 5.9,
-      "name_ar": "إيفان أثون"
+      "name_ar": "مارتن ساتريانو"
      },
      {
       "id": "19223",
@@ -389,16 +399,6 @@
       "pos_name": "Forward",
       "rate": 6.2,
       "name_ar": "إينيس أونال"
-     },
-     {
-      "id": "3378",
-      "name": "Martin Satriano",
-      "full_name": "Martin Satriano",
-      "shirt": 10,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": 5.9,
-      "name_ar": "مارتن ساتريانو"
      }
     ],
     "bench": [
@@ -588,7 +588,7 @@
     "side": "home",
     "stats": {
      "Fls": 0,
-     "Ths": 0,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -608,8 +608,8 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 1,
-     "Ths": 2,
+     "Fls": 2,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -620,7 +620,7 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
+     "Goa": 1,
      "Pss": 24,
      "Cos": 0,
      "Shon": 0
@@ -632,7 +632,7 @@
     "side": "home",
     "first": {
      "Fls": 0,
-     "Ths": 0,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -653,8 +653,8 @@
    {
     "side": "away",
     "first": {
-     "Fls": 1,
-     "Ths": 2,
+     "Fls": 2,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -665,7 +665,7 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
+     "Goa": 1,
      "Pss": 24,
      "Cos": 0,
      "Shon": 0

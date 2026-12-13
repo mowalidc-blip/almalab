@@ -1,6 +1,6 @@
 {
  "id": "1793639",
- "fetched_at": "2026-12-13T17:38:15.072Z",
+ "fetched_at": "2026-12-13T17:41:42.118Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -632,6 +632,37 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 49,
+   "extra": null,
+   "side": "away",
+   "sort": 3009285755,
+   "type": "goal",
+   "player": {
+    "id": "18530",
+    "name": "N. Jackson",
+    "full_name": "Nicolas Jackson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "71029",
+    "name": "J. Manzambi",
+    "full_name": "Johan Manzambi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 3
+   }
   }
  ],
  "statistics": {
@@ -639,8 +670,8 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 4,
-     "Ths": 14,
+     "Fls": 6,
+     "Ths": 15,
      "Ofs": 1,
      "Crs": 2,
      "Ycs": 1,
@@ -652,7 +683,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 2,
-     "Pss": 54,
+     "Pss": 52,
      "Cos": 3,
      "Shon": 0,
      "Xg": 0.51
@@ -674,9 +705,9 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 7,
-     "Pss": 46,
+     "Pss": 48,
      "Cos": 4,
-     "Shon": 3,
+     "Shon": 4,
      "Xg": 1.1
     }
    }
@@ -704,8 +735,8 @@
      "Xg": 0.51
     },
     "second": {
-     "Fls": 0,
-     "Ths": 0,
+     "Fls": 2,
+     "Ths": 1,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -717,7 +748,7 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 0,
+     "Pss": 30,
      "Cos": 0,
      "Shon": 0,
      "Xg": 0
@@ -758,10 +789,10 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 0,
+     "Pss": 70,
      "Cos": 0,
-     "Shon": 0,
-     "Xg": 0
+     "Shon": 1,
+     "Xg": 0.69
     }
    }
   ]
