@@ -3,130 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>أندية أُضيفت للقاموس العربي — 72 ناديًا</title>
-<meta name="description" content="قائمة الأندية التي أُضيفت أسماؤها العربية الموثقة إلى قاموس أسماء الأندية المشترك في 13 ديسمبر 2026.">
+<title>أندية أضيفت أسماؤها العربية الموثقة | الملعب</title>
+<meta name="description" content="قائمة الأندية التي لها اسم عربي موثق بمصدر في قاموس أسماء الأندية المشترك، مع عددها محسوبًا من القاموس نفسه.">
 <style>
   :root { --ink:#14201d; --muted:#5d6b66; --line:#e2e7e4; --accent:#0f6b4f; --bg:#fbfcfb; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink);
-    font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Arial",sans-serif;
-    font-size:16px; line-height:1.6; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif; font-size:16px; line-height:1.6; }
   main { max-width:760px; margin:0 auto; padding:24px 16px 64px; }
   h1 { font-size:1.4rem; line-height:1.4; margin:0 0 8px; }
   .lead { color:var(--muted); margin:0 0 6px; }
-  .note { background:#fff; border:1px solid var(--line); border-radius:12px;
-    padding:12px 14px; margin:16px 0 20px; font-size:14.5px; }
-  .count { display:inline-block; background:var(--accent); color:#fff;
-    border-radius:999px; padding:2px 12px; font-size:14px; margin-inline-start:6px; }
-  table { width:100%; border-collapse:collapse; background:#fff;
-    border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .note { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:16px 0 20px; font-size:14.5px; }
+  .count { display:inline-block; background:var(--accent); color:#fff; border-radius:999px; padding:2px 12px; font-size:14px; margin-inline-start:6px; }
+  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
   caption { text-align:start; padding:10px 4px; color:var(--muted); font-size:14px; }
-  th,td { padding:10px 10px; border-bottom:1px solid var(--line); text-align:start; vertical-align:top; }
+  th,td { padding:10px; border-bottom:1px solid var(--line); text-align:start; vertical-align:top; }
   th { background:#f2f5f3; font-size:13.5px; font-weight:600; color:var(--muted); }
   tr:last-child td { border-bottom:0; }
-  td.ar { font-weight:600; font-size:16px; }
+  td.ar { font-weight:600; }
   td.en { color:var(--muted); font-size:14px; font-family:"Segoe UI",Arial,sans-serif; }
   td.co { font-size:14px; color:var(--muted); }
   td.src a { color:var(--accent); font-size:13.5px; }
   footer { margin-top:22px; color:var(--muted); font-size:13.5px; }
-  @media (max-width:520px) {
-    main { padding:18px 12px 48px; }
-    th,td { padding:9px 7px; }
-    th:nth-child(3),td.co { display:none; }
-    td.src a { font-size:12.5px; }
-  }
+  @media (max-width:520px) { main { padding:18px 12px 48px; } th,td { padding:9px 7px; } th:nth-child(3),td.co { display:none; } }
 </style>
 </head>
 <body>
 <main>
-  <h1>أندية أُضيفت أسماؤها العربية الموثقة<span class="count">72 ناديًا</span></h1>
-  <p class="lead">قاموس أسماء الأندية المشترك — 13 ديسمبر 2026</p>
+  <h1>أندية أضيفت أسماؤها العربية الموثقة<span class="count" id="cnt">…</span></h1>
+  <p class="lead">قاموس أسماء الأندية المشترك — محدَّث من الملف نفسه</p>
   <div class="note">
-    كل اسم في هذه القائمة مأخوذ من مقالة النادي نفسها على ويكيبيديا العربية، وتم التحقق من هوية النادي بالبلد والمسابقة قبل الإضافة. الأندية التي لم نجد لها مصدرًا موثوقًا تُركت بأسمائها اللاتينية ولم تُضف.
+    كل اسم هنا مأخوذ من مقالة النادي نفسه على ويكيبيديا العربية، وتم التحقق من هوية النادي بالبلد والمسابقة قبل الإضافة. الأندية التي لم نجد لها مصدرًا موثوقًا تُركت بأسمائها اللاتينية.
     <br>
-    هذه القائمة تفيد التطبيق أولًا: فجوة الـ415 ناديًا كانت في بيانات التطبيق، وهي تغطي دوريات لا يغطيها الموقع، ولذلك لن تظهر هذه الأسماء على صفحات الموقع حتى يبدأ الموقع في تغطية تلك المسابقات.
+    القائمة والعدد يُقرآن مباشرة من <a href="/data/arabic-names.v1.json">قاموس الأسماء</a> عند فتح الصفحة، فأي إضافة جديدة تظهر هنا تلقائيًا. هذه الأسماء تفيد التطبيق أولًا: فجوة الأندية كانت في بيانات التطبيق، وهي تغطي دوريات لا يغطيها الموقع.
   </div>
   <table>
     <caption>الاسم العربي، الاسم اللاتيني كما يرده المصدر، البلد، ورابط المقالة التي أُخذ منها الاسم.</caption>
-    <thead>
-      <tr><th>الاسم العربي</th><th>الاسم اللاتيني</th><th>البلد</th><th>المصدر</th></tr>
-    </thead>
-    <tbody>
-<tr><td class="ar">نادي نوا</td><td class="en" dir="ltr">FC Noah</td><td class="co">أرمينيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%86%D9%88%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">وسترن سيدني واندررز</td><td class="en" dir="ltr">Western Sydney Wanderers FC</td><td class="co">أستراليا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%88%D8%B3%D8%AA%D8%B1%D9%86_%D8%B3%D9%8A%D8%AF%D9%86%D9%8A_%D9%88%D8%A7%D9%86%D8%AF%D8%B1%D8%B1%D8%B2" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">فورتونا كولن</td><td class="en" dir="ltr">Fortuna Cologne</td><td class="co">ألمانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%81%D9%88%D8%B1%D8%AA%D9%88%D9%86%D8%A7_%D9%83%D9%88%D9%84%D9%86" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي أوردينغن 05</td><td class="en" dir="ltr">KFC Uerdingen</td><td class="co">ألمانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A3%D9%88%D8%B1%D8%AF%D9%8A%D9%86%D8%BA%D9%86_05" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">هانزا روستوك</td><td class="en" dir="ltr">Hansa Rostock</td><td class="co">ألمانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%87%D8%A7%D9%86%D8%B2%D8%A7_%D8%B1%D9%88%D8%B3%D8%AA%D9%88%D9%83" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">تشورنومورتس أوديسا</td><td class="en" dir="ltr">Chornomorets Odesa</td><td class="co">أوكرانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%AA%D8%B4%D9%88%D8%B1%D9%86%D9%88%D9%85%D9%88%D8%B1%D8%AA%D8%B3_%D8%A3%D9%88%D8%AF%D9%8A%D8%B3%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">كولوس كوفاليفكا</td><td class="en" dir="ltr">FC Kolos Kovalivka</td><td class="co">أوكرانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%83%D9%88%D9%84%D9%88%D8%B3_%D9%83%D9%88%D9%81%D8%A7%D9%84%D9%8A%D9%81%D9%83%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">أتلتيكو سانلوكينو</td><td class="en" dir="ltr">Atletico Sanluqueno CF</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83%D9%88_%D8%B3%D8%A7%D9%86%D9%84%D9%88%D9%83%D9%8A%D9%86%D9%88" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">أريناس غوتكسو</td><td class="en" dir="ltr">Arenas Getxo</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A3%D8%B1%D9%8A%D9%86%D8%A7%D8%B3_%D8%BA%D9%88%D8%AA%D9%83%D8%B3%D9%88" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">إيبار ب</td><td class="en" dir="ltr">Eibar B</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A5%D9%8A%D8%A8%D8%A7%D8%B1_%D8%A8" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">خيتافي ب</td><td class="en" dir="ltr">Getafe B</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%AE%D9%8A%D8%AA%D8%A7%D9%81%D9%8A_%D8%A8" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">ديبورتيفو ألافيس ب</td><td class="en" dir="ltr">Deportivo Alaves B</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D8%A8%D9%88%D8%B1%D8%AA%D9%8A%D9%81%D9%88_%D8%A3%D9%84%D8%A7%D9%81%D9%8A%D8%B3_%D8%A8" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">رايو كانتابريا</td><td class="en" dir="ltr">Rayo Cantabria</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%B1%D8%A7%D9%8A%D9%88_%D9%83%D8%A7%D9%86%D8%AA%D8%A7%D8%A8%D8%B1%D9%8A%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">ريال أفيلا</td><td class="en" dir="ltr">Real Avila</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D8%A3%D9%81%D9%8A%D9%84%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">ريال أفيليس إندستريال</td><td class="en" dir="ltr">Real Aviles Industrial</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D8%A3%D9%81%D9%8A%D9%84%D9%8A%D8%B3_%D8%A5%D9%86%D8%AF%D8%B3%D8%AA%D8%B1%D9%8A%D8%A7%D9%84" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">ريال بلد الوليد ب</td><td class="en" dir="ltr">Real Valladolid Promesas</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D8%A8%D9%84%D8%AF_%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF_%D8%A8" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">ريال سوسيداد للسيدات</td><td class="en" dir="ltr">Real Sociedad W</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D8%B3%D9%88%D8%B3%D9%8A%D8%AF%D8%A7%D8%AF_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">ريال مدريد ج</td><td class="en" dir="ltr">Real Madrid C</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%B1%D9%8A%D8%A7%D9%84_%D9%85%D8%AF%D8%B1%D9%8A%D8%AF_%D8%AC" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">فالنسيا ميستايا</td><td class="en" dir="ltr">Valencia B</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%81%D8%A7%D9%84%D9%86%D8%B3%D9%8A%D8%A7_%D9%85%D9%8A%D8%B3%D8%AA%D8%A7%D9%8A%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي أرينتيرو</td><td class="en" dir="ltr">CD Arenteiro</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A3%D8%B1%D9%8A%D9%86%D8%AA%D9%8A%D8%B1%D9%88" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي أورنيس</td><td class="en" dir="ltr">Ourense CF</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A3%D9%88%D8%B1%D9%86%D9%8A%D8%B3" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي أولوت</td><td class="en" dir="ltr">UE Olot</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A3%D9%88%D9%84%D9%88%D8%AA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي إسبانيول للسيدات</td><td class="en" dir="ltr">Espanyol W</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D9%88%D9%84_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي إيبيزا</td><td class="en" dir="ltr">UD Ibiza</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A5%D9%8A%D8%A8%D9%8A%D8%B2%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي برشلونة أتلتيك</td><td class="en" dir="ltr">Barca Atletic</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9_%D8%A3%D8%AA%D9%84%D8%AA%D9%8A%D9%83" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي بيرغانتينوس</td><td class="en" dir="ltr">Bergantinos CF</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A8%D9%8A%D8%B1%D8%BA%D8%A7%D9%86%D8%AA%D9%8A%D9%86%D9%88%D8%B3" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي تارازونا</td><td class="en" dir="ltr">SD Tarazona</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%AA%D8%A7%D8%B1%D8%A7%D8%B2%D9%88%D9%86%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي طلبيرة</td><td class="en" dir="ltr">CF Talavera de la Reina</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%B7%D9%84%D8%A8%D9%8A%D8%B1%D8%A9" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي كاسيرينو</td><td class="en" dir="ltr">Cacereno</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%83%D8%A7%D8%B3%D9%8A%D8%B1%D9%8A%D9%86%D9%88" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي يانيرا</td><td class="en" dir="ltr">UD Llanera</td><td class="co">إسبانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%8A%D8%A7%D9%86%D9%8A%D8%B1%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">أستون فيلا للسيدات</td><td class="en" dir="ltr">Aston Villa W</td><td class="co">إنجلترا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A3%D8%B3%D8%AA%D9%88%D9%86_%D9%81%D9%8A%D9%84%D8%A7_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">مانشستر سيتي للسيدات</td><td class="en" dir="ltr">Manchester City W</td><td class="co">إنجلترا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1_%D8%B3%D9%8A%D8%AA%D9%8A_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">مانشستر يونايتد للسيدات</td><td class="en" dir="ltr">Manchester United W</td><td class="co">إنجلترا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1_%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي ليفربول لكرة القدم للسيدات</td><td class="en" dir="ltr">Liverpool W</td><td class="co">إنجلترا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84_%D9%84%D9%83%D8%B1%D8%A9_%D8%A7%D9%84%D9%82%D8%AF%D9%85_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">وست هام يونايتد للسيدات</td><td class="en" dir="ltr">West Ham United W</td><td class="co">إنجلترا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%88%D8%B3%D8%AA_%D9%87%D8%A7%D9%85_%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF_%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">ديوا يونايتد بانتن</td><td class="en" dir="ltr">Dewa United</td><td class="co">إندونيسيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%88%D8%A7_%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF_%D8%A8%D8%A7%D9%86%D8%AA%D9%86" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي بورنيو</td><td class="en" dir="ltr">Borneo FC Samarinda</td><td class="co">إندونيسيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A8%D9%88%D8%B1%D9%86%D9%8A%D9%88" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">فيغور لاميتسيا</td><td class="en" dir="ltr">Vigor Lamezia</td><td class="co">إيطاليا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%BA%D9%88%D8%B1_%D9%84%D8%A7%D9%85%D9%8A%D8%AA%D8%B3%D9%8A%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي أنكونا</td><td class="en" dir="ltr">U.S. Ancona</td><td class="co">إيطاليا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A3%D9%86%D9%83%D9%88%D9%86%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي باري</td><td class="en" dir="ltr">Bari</td><td class="co">إيطاليا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A8%D8%A7%D8%B1%D9%8A" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي رافينا</td><td class="en" dir="ltr">Ravenna</td><td class="co">إيطاليا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%B1%D8%A7%D9%81%D9%8A%D9%86%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي ريجينا</td><td class="en" dir="ltr">Reggina</td><td class="co">إيطاليا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%B1%D9%8A%D8%AC%D9%8A%D9%86%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي سيينا</td><td class="en" dir="ltr">Siena FC</td><td class="co">إيطاليا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%B3%D9%8A%D9%8A%D9%86%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">إنديبندينتي ديل فال</td><td class="en" dir="ltr">Independiente del Valle</td><td class="co">الإكوادور</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A5%D9%86%D8%AF%D9%8A%D8%A8%D9%86%D8%AF%D9%8A%D9%86%D8%AA%D9%8A_%D8%AF%D9%8A%D9%84_%D9%81%D8%A7%D9%84" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">ليغا دو كيتو</td><td class="en" dir="ltr">LDU de Quito</td><td class="co">الإكوادور</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%84%D9%8A%D8%BA%D8%A7_%D8%AF%D9%88_%D9%83%D9%8A%D8%AA%D9%88" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي برشلونة (الإكوادور)</td><td class="en" dir="ltr">Barcelona SC</td><td class="co">الإكوادور</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9_%28%D8%A7%D9%84%D8%A5%D9%83%D9%88%D8%A7%D8%AF%D9%88%D8%B1%29" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">جيلييزنيتشار ساراييفو</td><td class="en" dir="ltr">Zeljeznicar</td><td class="co">البوسنة والهرسك</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%AC%D9%8A%D9%84%D9%8A%D9%8A%D8%B2%D9%86%D9%8A%D8%AA%D8%B4%D8%A7%D8%B1_%D8%B3%D8%A7%D8%B1%D8%A7%D9%8A%D9%8A%D9%81%D9%88" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي رادنيك بيلينا</td><td class="en" dir="ltr">Radnik Bijeljina</td><td class="co">البوسنة والهرسك</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%B1%D8%A7%D8%AF%D9%86%D9%8A%D9%83_%D8%A8%D9%8A%D9%84%D9%8A%D9%86%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي لويس أنخيل فيربو</td><td class="en" dir="ltr">CD Luis Angel Firpo</td><td class="co">السلفادور</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%84%D9%88%D9%8A%D8%B3_%D8%A3%D9%86%D8%AE%D9%8A%D9%84_%D9%81%D9%8A%D8%B1%D8%A8%D9%88" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">بودابست هونفيد</td><td class="en" dir="ltr">Budapest Honved</td><td class="co">المجر</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D8%AF%D8%A7%D8%A8%D8%B3%D8%AA_%D9%87%D9%88%D9%86%D9%81%D9%8A%D8%AF" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي إيست بنغال</td><td class="en" dir="ltr">East Bengal Club</td><td class="co">الهند</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%A5%D9%8A%D8%B3%D8%AA_%D8%A8%D9%86%D8%BA%D8%A7%D9%84" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">فيربرودرينغ دندر إندرخت هكلغام</td><td class="en" dir="ltr">FCV Dender EH</td><td class="co">بلجيكا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%81%D9%8A%D8%B1%D8%A8%D8%B1%D9%88%D8%AF%D8%B1%D9%8A%D9%86%D8%BA_%D8%AF%D9%86%D8%AF%D8%B1_%D8%A5%D9%86%D8%AF%D8%B1%D8%AE%D8%AA_%D9%87%D9%83%D9%84%D8%BA%D8%A7%D9%85" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي سسكا صوفيا 1948</td><td class="en" dir="ltr">CSKA 1948 Sofia</td><td class="co">بلغاريا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%B3%D8%B3%D9%83%D8%A7_%D8%B5%D9%88%D9%81%D9%8A%D8%A7_1948" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي دوانس</td><td class="en" dir="ltr">AS Douanes Ouagadougou</td><td class="co">بوركينا فاسو</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%AF%D9%88%D8%A7%D9%86%D8%B3" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي تاتونغ</td><td class="en" dir="ltr">Taipei City Tatung</td><td class="co">تايوان</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%AA%D8%A7%D8%AA%D9%88%D9%86%D8%BA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">أنقرة غوجو</td><td class="en" dir="ltr">Ankaragucu</td><td class="co">تركيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A3%D9%86%D9%82%D8%B1%D8%A9_%D8%BA%D9%88%D8%AC%D9%88" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">عمرانية سبور</td><td class="en" dir="ltr">Umraniyespor</td><td class="co">تركيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9_%D8%B3%D8%A8%D9%88%D8%B1" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">معمورة العزيز سبور</td><td class="en" dir="ltr">Elazigspor</td><td class="co">تركيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D9%85%D9%88%D8%B1%D8%A9_%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2_%D8%B3%D8%A8%D9%88%D8%B1" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">مينمين سبور</td><td class="en" dir="ltr">Menemen FK</td><td class="co">تركيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D9%86%D9%85%D9%8A%D9%86_%D8%B3%D8%A8%D9%88%D8%B1" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">بوهيميانز 1905</td><td class="en" dir="ltr">Bohemians 1905</td><td class="co">جمهورية التشيك</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%87%D9%8A%D9%85%D9%8A%D8%A7%D9%86%D8%B2_1905" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي سلوفان ليبيريتس</td><td class="en" dir="ltr">Slovan Liberec</td><td class="co">جمهورية التشيك</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D8%B3%D9%84%D9%88%D9%81%D8%A7%D9%86_%D9%84%D9%8A%D8%A8%D9%8A%D8%B1%D9%8A%D8%AA%D8%B3" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">بوليتنيكا تيميشوارا</td><td class="en" dir="ltr">ASU Politehnica Timisoara</td><td class="co">رومانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A8%D9%88%D9%84%D9%8A%D8%AA%D9%86%D9%8A%D9%83%D8%A7_%D8%AA%D9%8A%D9%85%D9%8A%D8%B4%D9%88%D8%A7%D8%B1%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">دينامو بوخارست</td><td class="en" dir="ltr">Dinamo Bucuresti</td><td class="co">رومانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%AF%D9%8A%D9%86%D8%A7%D9%85%D9%88_%D8%A8%D9%88%D8%AE%D8%A7%D8%B1%D8%B3%D8%AA" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي فولنتاري</td><td class="en" dir="ltr">FC Voluntari</td><td class="co">رومانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%81%D9%88%D9%84%D9%86%D8%AA%D8%A7%D8%B1%D9%8A" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">يو تي أي أراد</td><td class="en" dir="ltr">UTA Arad</td><td class="co">رومانيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%8A%D9%88_%D8%AA%D9%8A_%D8%A3%D9%8A_%D8%A3%D8%B1%D8%A7%D8%AF" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي نوشاتل زاماكس</td><td class="en" dir="ltr">Xamax</td><td class="co">سويسرا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%86%D9%88%D8%B4%D8%A7%D8%AA%D9%84_%D8%B2%D8%A7%D9%85%D8%A7%D9%83%D8%B3" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي ميدياما</td><td class="en" dir="ltr">Medeama SC</td><td class="co">غانا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%85%D9%8A%D8%AF%D9%8A%D8%A7%D9%85%D8%A7" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي فاراجدين (2012)</td><td class="en" dir="ltr">NK Varazdin</td><td class="co">كرواتيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%81%D8%A7%D8%B1%D8%A7%D8%AC%D8%AF%D9%8A%D9%86_%282012%29" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">بروناي دي بي إم إم</td><td class="en" dir="ltr">Brunei DPMM</td><td class="co">ماليزيا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A8%D8%B1%D9%88%D9%86%D8%A7%D9%8A_%D8%AF%D9%8A_%D8%A8%D9%8A_%D8%A5%D9%85_%D8%A5%D9%85" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي وي</td><td class="en" dir="ltr">Itesalat</td><td class="co">مصر</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%88%D9%8A" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">بيندل إنشورانس</td><td class="en" dir="ltr">Bendel Insurance</td><td class="co">نيجيريا</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D8%A8%D9%8A%D9%86%D8%AF%D9%84_%D8%A5%D9%86%D8%B4%D9%88%D8%B1%D8%A7%D9%86%D8%B3" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-<tr><td class="ar">نادي كيتشي</td><td class="en" dir="ltr">Kitchee</td><td class="co">هونغ كونغ</td><td class="src"><a href="https://ar.wikipedia.org/wiki/%D9%86%D8%A7%D8%AF%D9%8A_%D9%83%D9%8A%D8%AA%D8%B4%D9%8A" rel="noopener" dir="ltr">ويكيبيديا</a></td></tr>
-    </tbody>
+    <thead><tr><th>الاسم العربي</th><th>الاسم اللاتيني</th><th>البلد</th><th>المصدر</th></tr></thead>
+    <tbody id="rows"><tr><td colspan="4">جارٍ التحميل…</td></tr></tbody>
   </table>
-  <footer>القاموس: <a href="/data/arabic-names.v1.json" dir="ltr">arabic-names.v1.json</a> — الأسماء الكاملة المرتبطة بمعرّفات LiveScore للأندية.</footer>
+  <footer>المصدر: <a href="/data/arabic-names.v1.json" dir="ltr">data/arabic-names.v1.json</a> — الأسماء مرتبطة بمعرّفات LiveScore للأندية.</footer>
 </main>
+<script>
+const HINTS = {"102102": {"latin": "AS Douanes Ouagadougou", "country": "بوركينا فاسو"}, "11852": {"latin": "Bendel Insurance", "country": "نيجيريا"}, "12113": {"latin": "CD Luis Angel Firpo", "country": "السلفادور"}, "202112": {"latin": "Manchester United W", "country": "إنجلترا"}, "208356": {"latin": "Itesalat", "country": "مصر"}, "227906": {"latin": "Dewa United", "country": "إندونيسيا"}, "232094": {"latin": "Real Madrid C", "country": "إسبانيا"}, "2711": {"latin": "Espanyol W", "country": "إسبانيا"}, "3120": {"latin": "Reggina", "country": "إيطاليا"}, "333954": {"latin": "Real Avila", "country": "إسبانيا"}, "334652": {"latin": "Eibar B", "country": "إسبانيا"}, "3392": {"latin": "Manchester City W", "country": "إنجلترا"}, "3430": {"latin": "FCV Dender EH", "country": "بلجيكا"}, "3445": {"latin": "Ankaragucu", "country": "تركيا"}, "3490": {"latin": "Menemen FK", "country": "تركيا"}, "3505": {"latin": "Elazigspor", "country": "تركيا"}, "3543": {"latin": "Umraniyespor", "country": "تركيا"}, "3548": {"latin": "UD Ibiza", "country": "إسبانيا"}, "3566": {"latin": "Arenas Getxo", "country": "إسبانيا"}, "3583": {"latin": "Getafe B", "country": "إسبانيا"}, "372758": {"latin": "Vigor Lamezia", "country": "إيطاليا"}, "3744": {"latin": "Liverpool W", "country": "إنجلترا"}, "3783": {"latin": "Real Sociedad W", "country": "إسبانيا"}, "3785": {"latin": "Cacereno", "country": "إسبانيا"}, "3848": {"latin": "U.S. Ancona", "country": "إيطاليا"}, "3892": {"latin": "Ravenna", "country": "إيطاليا"}, "3923": {"latin": "West Ham United W", "country": "إنجلترا"}, "3979": {"latin": "Budapest Honved", "country": "المجر"}, "4016": {"latin": "Bari", "country": "إيطاليا"}, "404": {"latin": "Western Sydney Wanderers FC", "country": "أستراليا"}, "405": {"latin": "Hibernian", "country": "إسكتلندا"}, "4173": {"latin": "Real Valladolid Promesas", "country": "إسبانيا"}, "4299": {"latin": "Valencia B", "country": "إسبانيا"}, "4314": {"latin": "VfL Osnabrück", "country": "ألمانيا"}, "4318": {"latin": "Hansa Rostock", "country": "ألمانيا"}, "4401": {"latin": "Siena FC", "country": "إيطاليا"}, "4458": {"latin": "East Bengal Club", "country": "الهند"}, "4460": {"latin": "UE Olot", "country": "إسبانيا"}, "4481": {"latin": "Barca Atletic", "country": "إسبانيا"}, "4484": {"latin": "CF Talavera de la Reina", "country": "إسبانيا"}, "4486": {"latin": "Aston Villa W", "country": "إنجلترا"}, "4491": {"latin": "Deportivo Alaves B", "country": "إسبانيا"}, "4493": {"latin": "Atletico Sanluqueno CF", "country": "إسبانيا"}, "4517": {"latin": "Kitchee", "country": "هونغ كونغ"}, "4629": {"latin": "Xamax", "country": "سويسرا"}, "5015": {"latin": "Barcelona SC", "country": "الإكوادور"}, "5051": {"latin": "Fortuna Cologne", "country": "ألمانيا"}, "5177": {"latin": "KFC Uerdingen", "country": "ألمانيا"}, "6071": {"latin": "Borneo FC Samarinda", "country": "إندونيسيا"}, "6072": {"latin": "FC Voluntari", "country": "رومانيا"}, "6113": {"latin": "Bohemians 1905", "country": "جمهورية التشيك"}, "6140": {"latin": "Dinamo Bucuresti", "country": "رومانيا"}, "6146": {"latin": "Slovan Liberec", "country": "جمهورية التشيك"}, "6271": {"latin": "NK Varazdin", "country": "كرواتيا"}, "6327": {"latin": "Bergantinos CF", "country": "إسبانيا"}, "6336": {"latin": "SD Tarazona", "country": "إسبانيا"}, "6457": {"latin": "LDU de Quito", "country": "الإكوادور"}, "6725": {"latin": "FC Kolos Kovalivka", "country": "أوكرانيا"}, "7285": {"latin": "UTA Arad", "country": "رومانيا"}, "7426": {"latin": "Zeljeznicar", "country": "البوسنة والهرسك"}, "7469": {"latin": "ASU Politehnica Timisoara", "country": "رومانيا"}, "7477": {"latin": "Radnik Bijeljina", "country": "البوسنة والهرسك"}, "7521": {"latin": "CSKA 1948 Sofia", "country": "بلغاريا"}, "7839": {"latin": "Independiente del Valle", "country": "الإكوادور"}, "7907": {"latin": "FC Noah", "country": "أرمينيا"}, "8016": {"latin": "Taipower", "country": "تايوان"}, "8017": {"latin": "Taipei City Tatung", "country": "تايوان"}, "82410": {"latin": "Real Aviles Industrial", "country": "إسبانيا"}, "82555": {"latin": "Ourense CF", "country": "إسبانيا"}, "82580": {"latin": "Rayo Cantabria", "country": "إسبانيا"}, "82584": {"latin": "Medeama SC", "country": "غانا"}, "82586": {"latin": "CD Arenteiro", "country": "إسبانيا"}, "82587": {"latin": "UD Llanera", "country": "إسبانيا"}, "83205": {"latin": "FC Rapid 1923", "country": "رومانيا"}, "8785": {"latin": "Chornomorets Odesa", "country": "أوكرانيا"}, "9994": {"latin": "Brunei DPMM", "country": "ماليزيا"}};
+const tbody = document.getElementById("rows");
+const cnt = document.getElementById("cnt");
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"})[c]; }); }
+fetch("/data/arabic-names.v1.json", {cache:"no-store"})
+  .then(function(r){ return r.json(); })
+  .then(function(d){
+    const clubs = (d && d.clubs) || {};
+    const items = Object.keys(clubs).filter(function(id){ return /^https?:/.test(String((clubs[id]||{}).source||"")); })
+      .map(function(id){ const v = clubs[id] || {}; const h = HINTS[id] || {}; return {id:id, ar:v.ar, src:v.source, latin:h.latin||"", country:h.country||""}; })
+      .sort(function(a,b){ return (a.country||"~").localeCompare(b.country||"~","ar") || String(a.ar).localeCompare(String(b.ar),"ar"); });
+    cnt.textContent = items.length + " ناديًا";
+    tbody.innerHTML = items.map(function(x){
+      return "<tr><td class=\"ar\">" + esc(x.ar) + "</td><td class=\"en\" dir=\"ltr\">" + esc(x.latin) + "</td><td class=\"co\">" + esc(x.country) + "</td><td class=\"src\"><a href=\"" + esc(x.src) + "\" rel=\"noopener\" dir=\"ltr\">المصدر</a></td></tr>";
+    }).join("");
+  })
+  .catch(function(){ tbody.innerHTML = "<tr><td colspan=\"4\">تعذر تحميل القاموس.</td></tr>"; cnt.textContent = "—"; });
+</script>
 </body>
 </html>
