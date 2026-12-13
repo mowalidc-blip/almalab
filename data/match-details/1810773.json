@@ -1,6 +1,6 @@
 {
  "id": "1810773",
- "fetched_at": "2026-12-13T18:16:21.122Z",
+ "fetched_at": "2026-12-13T18:32:38.807Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -25,7 +25,7 @@
       "shirt": 2,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.3,
+      "rate": 6.1,
       "name_ar": "جون أرامبورو"
      },
      {
@@ -35,7 +35,7 @@
       "shirt": 19,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.6,
+      "rate": 6.4,
       "name_ar": "مامادو سار"
      },
      {
@@ -55,7 +55,7 @@
       "shirt": 3,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.4,
+      "rate": 6.3,
       "name_ar": "أيهن مونوز"
      },
      {
@@ -65,7 +65,7 @@
       "shirt": 14,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.6,
+      "rate": 6.7,
       "name_ar": "تاكيفوسا كوبو"
      },
      {
@@ -85,7 +85,7 @@
       "shirt": 4,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 7.9,
+      "rate": 7.7,
       "name_ar": "جون جوروتكساتيجي"
      },
      {
@@ -104,7 +104,7 @@
       "shirt": 10,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.2,
+      "rate": 5.9,
       "name_ar": "ميكيل أويارزابال"
      },
      {
@@ -114,7 +114,7 @@
       "shirt": 9,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.7,
+      "rate": 6.9,
       "name_ar": "أوري أوسكارسون"
      }
     ],
@@ -308,7 +308,7 @@
       "shirt": 21,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 5.3,
+      "rate": 5.2,
       "name_ar": "اندريه جارسيا"
      },
      {
@@ -318,7 +318,7 @@
       "shirt": 8,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.8,
+      "rate": 6.7,
       "name_ar": "نيمانيا غوديلي"
      },
      {
@@ -338,7 +338,7 @@
       "shirt": 22,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.2,
+      "rate": 6.1,
       "name_ar": "يوهان موخيكا"
      },
      {
@@ -348,7 +348,7 @@
       "shirt": 20,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6,
+      "rate": 6.1,
       "name_ar": "إيفان أثون"
      },
      {
@@ -387,7 +387,7 @@
       "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.7,
+      "rate": 5.1,
       "name_ar": "مارتن ساتريانو"
      },
      {
@@ -692,6 +692,27 @@
     "home": 1,
     "away": 0
    }
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 4,
+   "side": "away",
+   "sort": 3009329575,
+   "type": "yellow",
+   "player": {
+    "id": "3378",
+    "name": "M. Satriano",
+    "full_name": "Martin Satriano",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -700,32 +721,32 @@
     "side": "home",
     "stats": {
      "Fls": 6,
-     "Ths": 4,
+     "Ths": 6,
      "Ofs": 1,
-     "Crs": 1,
+     "Crs": 2,
      "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 3,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 2,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 2,
-     "Pss": 74,
-     "Cos": 7,
+     "Pss": 75,
+     "Cos": 8,
      "Shon": 3,
-     "Xg": 0.64
+     "Xg": 0.74
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 7,
-     "Ths": 7,
+     "Fls": 9,
+     "Ths": 8,
      "Ofs": 1,
      "Crs": 1,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 3,
@@ -734,7 +755,7 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 3,
-     "Pss": 26,
+     "Pss": 25,
      "Cos": 0,
      "Shon": 1,
      "Xg": 0.45
@@ -746,33 +767,33 @@
     "side": "home",
     "first": {
      "Fls": 6,
-     "Ths": 4,
+     "Ths": 6,
      "Ofs": 1,
-     "Crs": 1,
+     "Crs": 2,
      "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 3,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 2,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 2,
-     "Pss": 74,
-     "Cos": 7,
+     "Pss": 75,
+     "Cos": 8,
      "Shon": 3,
-     "Xg": 0.64
+     "Xg": 0.74
     },
     "second": {}
    },
    {
     "side": "away",
     "first": {
-     "Fls": 7,
-     "Ths": 7,
+     "Fls": 9,
+     "Ths": 8,
      "Ofs": 1,
      "Crs": 1,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 3,
@@ -781,7 +802,7 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 3,
-     "Pss": 26,
+     "Pss": 25,
      "Cos": 0,
      "Shon": 1,
      "Xg": 0.45

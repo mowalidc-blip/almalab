@@ -1,6 +1,6 @@
 {
  "id": "1793639",
- "fetched_at": "2026-12-13T18:16:15.313Z",
+ "fetched_at": "2026-12-13T18:33:34.125Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -902,6 +902,37 @@
     "home": 0,
     "away": 5
    }
+  },
+  {
+   "period": 2,
+   "minute": 89,
+   "extra": null,
+   "side": "away",
+   "sort": 3009327903,
+   "type": "goal",
+   "player": {
+    "id": "18530",
+    "name": "N. Jackson",
+    "full_name": "Nicolas Jackson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "30505",
+    "name": "E. Buendía",
+    "full_name": "Emiliano Buendía",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 6
+   }
   }
  ],
  "statistics": {
@@ -911,7 +942,7 @@
     "stats": {
      "Fls": 11,
      "Ths": 19,
-     "Ofs": 4,
+     "Ofs": 5,
      "Crs": 3,
      "Ycs": 2,
      "Rcs": 0,
@@ -922,7 +953,7 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 3,
-     "Pss": 56,
+     "Pss": 54,
      "Cos": 4,
      "Shon": 0,
      "Xg": 1
@@ -931,9 +962,9 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 9,
-     "Ths": 11,
-     "Ofs": 4,
+     "Fls": 10,
+     "Ths": 14,
+     "Ofs": 5,
      "Crs": 2,
      "Ycs": 2,
      "Rcs": 0,
@@ -944,10 +975,10 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 12,
-     "Pss": 44,
-     "Cos": 5,
-     "Shon": 7,
-     "Xg": 2.57
+     "Pss": 46,
+     "Cos": 6,
+     "Shon": 8,
+     "Xg": 3.39
     }
    }
   ],
@@ -976,7 +1007,7 @@
     "second": {
      "Fls": 7,
      "Ths": 5,
-     "Ofs": 3,
+     "Ofs": 4,
      "Crs": 1,
      "Ycs": 1,
      "Rcs": 0,
@@ -987,7 +1018,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 1,
-     "Pss": 59,
+     "Pss": 54,
      "Cos": 1,
      "Shon": 0,
      "Xg": 0.49
@@ -1015,9 +1046,9 @@
      "Xg": 1.1
     },
     "second": {
-     "Fls": 5,
-     "Ths": 5,
-     "Ofs": 2,
+     "Fls": 6,
+     "Ths": 8,
+     "Ofs": 3,
      "Crs": 0,
      "Ycs": 2,
      "Rcs": 0,
@@ -1028,10 +1059,10 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 5,
-     "Pss": 41,
-     "Cos": 1,
-     "Shon": 4,
-     "Xg": 1.47
+     "Pss": 46,
+     "Cos": 2,
+     "Shon": 5,
+     "Xg": 2.28
     }
    }
   ]

@@ -1,6 +1,6 @@
 {
  "id": "1812778",
- "fetched_at": "2026-12-13T18:16:17.248Z",
+ "fetched_at": "2026-12-13T18:33:38.105Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -704,6 +704,38 @@
     "player_in_id": "102829",
     "player_out": null,
     "player_out_id": "9wq9jfeoj8s655u5l4lukrmdw"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "N. Abraha",
+    "player_in_id": null,
+    "player_out": "Fisnik Asllani",
+    "player_out_id": "14745"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "F. Asllani",
+    "player_in_id": "14745",
+    "player_out": null,
+    "player_out_id": "bkv5ge7a86k8cl7v7bbnk9v6c"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "A. Kramarić",
+    "player_in_id": "14725",
+    "player_out": "Adam Daghim",
+    "player_out_id": "1228"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "A. Daghim",
+    "player_in_id": "1228",
+    "player_out": "Andrej Kramarić",
+    "player_out_id": "14725"
    }
   ],
   "names_locale": "ar"
@@ -891,6 +923,27 @@
     "home": 3,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 3,
+   "side": "home",
+   "sort": 3009328743,
+   "type": "yellow",
+   "player": {
+    "id": "13289",
+    "name": "W. Burger",
+    "full_name": "Wouter Burger",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -898,14 +951,14 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 8,
-     "Ths": 9,
+     "Fls": 9,
+     "Ths": 10,
      "Ofs": 2,
-     "Crs": 5,
-     "Ycs": 2,
+     "Crs": 6,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 9,
+     "Shof": 10,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
@@ -914,14 +967,14 @@
      "Pss": 38,
      "Cos": 4,
      "Shon": 9,
-     "Xg": 3.72
+     "Xg": 4.11
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 6,
-     "Ths": 20,
+     "Fls": 7,
+     "Ths": 23,
      "Ofs": 3,
      "Crs": 0,
      "Ycs": 0,
@@ -932,7 +985,7 @@
      "Shbl": 2,
      "Att": 0,
      "Gks": 5,
-     "Goa": 7,
+     "Goa": 8,
      "Pss": 62,
      "Cos": 3,
      "Shon": 2,
@@ -963,14 +1016,14 @@
      "Xg": 2.08
     },
     "second": {
-     "Fls": 6,
-     "Ths": 4,
+     "Fls": 7,
+     "Ths": 5,
      "Ofs": 2,
-     "Crs": 1,
-     "Ycs": 2,
+     "Crs": 2,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 6,
+     "Shof": 7,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
@@ -979,7 +1032,7 @@
      "Pss": 38,
      "Cos": 2,
      "Shon": 6,
-     "Xg": 1.64
+     "Xg": 2.03
     }
    },
    {
@@ -1004,8 +1057,8 @@
      "Xg": 0.98
     },
     "second": {
-     "Fls": 1,
-     "Ths": 8,
+     "Fls": 2,
+     "Ths": 11,
      "Ofs": 2,
      "Crs": 0,
      "Ycs": 0,
@@ -1016,7 +1069,7 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 4,
-     "Goa": 4,
+     "Goa": 5,
      "Pss": 62,
      "Cos": 1,
      "Shon": 0,
@@ -1028,7 +1081,7 @@
  "info": {
   "venue": "PreZero Arena",
   "city": "Sinsheim",
-  "spectators": null,
+  "spectators": 30150,
   "neutral": false,
   "referee": "Felix Zwayer",
   "referee_country": "Germany"
