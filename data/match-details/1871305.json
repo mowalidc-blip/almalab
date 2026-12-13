@@ -1,8 +1,33 @@
 {
  "id": "1871305",
- "fetched_at": "2026-12-13T15:40:53.540Z",
+ "fetched_at": "2026-12-13T15:46:46.205Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 13,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "penalty_goal",
+   "player": {
+    "id": "11343",
+    "name": "Ibrahim Bayesh",
+    "full_name": "Ibrahim Bayesh",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

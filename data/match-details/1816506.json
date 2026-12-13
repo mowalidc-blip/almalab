@@ -1,6 +1,6 @@
 {
  "id": "1816506",
- "fetched_at": "2026-12-13T15:40:49.809Z",
+ "fetched_at": "2026-12-13T15:46:42.317Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -240,7 +240,7 @@
    },
    {
     "side": "away",
-    "formation": "4-2-3-1",
+    "formation": "4-1-4-1",
     "starters": [
      {
       "id": "81329",
@@ -299,6 +299,15 @@
       "name_ar": "ماتيوس دياس"
      },
      {
+      "id": "dbez8vagahwb60g6agdhdm1ka",
+      "name": "Min-Kyu Song",
+      "full_name": "Min-Kyu Song",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
       "id": "94515",
       "name": "Chiheb Labidi",
       "full_name": "Chiheb Labidi",
@@ -307,15 +316,6 @@
       "pos_name": "Midfielder",
       "rate": null,
       "name_ar": "شهاب العبيدي"
-     },
-     {
-      "id": "dbez8vagahwb60g6agdhdm1ka",
-      "name": "Min-Kyu Song",
-      "full_name": "Min-Kyu Song",
-      "shirt": 12,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null
      },
      {
       "id": "39210",
@@ -453,8 +453,8 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 0,
-     "Ths": 1,
+     "Fls": 1,
+     "Ths": 4,
      "Ofs": 1,
      "Crs": 0,
      "Ycs": 0,
@@ -465,8 +465,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 51,
+     "Goa": 1,
+     "Pss": 50,
      "Cos": 0,
      "Shon": 0
     }
@@ -474,8 +474,8 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 1,
-     "Ths": 6,
+     "Fls": 2,
+     "Ths": 8,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -487,7 +487,7 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 49,
+     "Pss": 50,
      "Cos": 0,
      "Shon": 0
     }
@@ -497,8 +497,8 @@
    {
     "side": "home",
     "first": {
-     "Fls": 0,
-     "Ths": 1,
+     "Fls": 1,
+     "Ths": 4,
      "Ofs": 1,
      "Crs": 0,
      "Ycs": 0,
@@ -509,8 +509,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 51,
+     "Goa": 1,
+     "Pss": 50,
      "Cos": 0,
      "Shon": 0
     },
@@ -519,8 +519,8 @@
    {
     "side": "away",
     "first": {
-     "Fls": 1,
-     "Ths": 6,
+     "Fls": 2,
+     "Ths": 8,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -532,7 +532,7 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 49,
+     "Pss": 50,
      "Cos": 0,
      "Shon": 0
     },

@@ -1,6 +1,6 @@
 {
  "id": "1793656",
- "fetched_at": "2026-12-13T15:40:42.972Z",
+ "fetched_at": "2026-12-13T15:46:35.184Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -651,6 +651,22 @@
     "player_in_id": "48693",
     "player_out": "Habib Diarra",
     "player_out_id": "2616"
+   },
+   {
+    "minute": 84,
+    "side": "away",
+    "player_in": "C. Wood",
+    "player_in_id": "30256",
+    "player_out": "Liam Delap",
+    "player_out_id": "3258"
+   },
+   {
+    "minute": 84,
+    "side": "away",
+    "player_in": "L. Delap",
+    "player_in_id": "3258",
+    "player_out": "Chris Wood",
+    "player_out_id": "30256"
    }
   ],
   "names_locale": "ar"
@@ -800,6 +816,48 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 81,
+   "extra": null,
+   "side": "away",
+   "sort": 3009137743,
+   "type": "yellow",
+   "player": {
+    "id": "49122",
+    "name": "Murillo",
+    "full_name": "Murillo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 86,
+   "extra": null,
+   "side": "home",
+   "sort": 3009145121,
+   "type": "yellow",
+   "player": {
+    "id": "28459",
+    "name": "N. Mukiele",
+    "full_name": "Nordi Mukiele",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -807,7 +865,7 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 9,
+     "Fls": 11,
      "Ths": 16,
      "Ofs": 1,
      "Crs": 2,
@@ -820,32 +878,32 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 4,
-     "Pss": 44,
+     "Pss": 43,
      "Cos": 3,
      "Shon": 3,
-     "Xg": 1.87
+     "Xg": 1.91
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 16,
+     "Fls": 17,
      "Ths": 14,
      "Ofs": 1,
-     "Crs": 3,
-     "Ycs": 1,
+     "Crs": 4,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 3,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 3,
      "Att": 0,
      "Gks": 1,
      "Goa": 8,
-     "Pss": 56,
+     "Pss": 57,
      "Cos": 2,
      "Shon": 5,
-     "Xg": 1.95
+     "Xg": 2.02
     }
    }
   ],
@@ -872,7 +930,7 @@
      "Xg": 0.92
     },
     "second": {
-     "Fls": 4,
+     "Fls": 6,
      "Ths": 8,
      "Ofs": 0,
      "Crs": 1,
@@ -885,10 +943,10 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 2,
-     "Pss": 54,
+     "Pss": 50,
      "Cos": 2,
      "Shon": 1,
-     "Xg": 0.96
+     "Xg": 1
     }
    },
    {
@@ -913,23 +971,23 @@
      "Xg": 0.9
     },
     "second": {
-     "Fls": 7,
+     "Fls": 8,
      "Ths": 4,
      "Ofs": 1,
-     "Crs": 1,
-     "Ycs": 1,
+     "Crs": 2,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 0,
      "Goa": 6,
-     "Pss": 46,
+     "Pss": 50,
      "Cos": 0,
      "Shon": 2,
-     "Xg": 1.06
+     "Xg": 1.13
     }
    }
   ]

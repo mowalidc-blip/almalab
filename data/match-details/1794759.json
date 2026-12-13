@@ -1,0 +1,643 @@
+{
+ "id": "1794759",
+ "fetched_at": "2026-12-13T15:47:45.326Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "id": "61362",
+      "name": "Guillaume Restes",
+      "full_name": "Guillaume Restes",
+      "shirt": 16,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "غيوم ريستس"
+     },
+     {
+      "id": "1217632316",
+      "name": "Ismaïl Diallo",
+      "full_name": "Ismaïl Diallo",
+      "shirt": 94,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "109574",
+      "name": "Seny Koumbassa",
+      "full_name": "Seny Koumbassa",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "سيني كومباسا"
+     },
+     {
+      "id": "19425",
+      "name": "Mark McKenzie",
+      "full_name": "Mark McKenzie",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "مارك ماكنزي"
+     },
+     {
+      "id": "1217706245",
+      "name": "Christ Tapé",
+      "full_name": "Christ Tapé",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "67459",
+      "name": "Thomas Jorgensen",
+      "full_name": "Thomas Jorgensen",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "توماس يورجنسن"
+     },
+     {
+      "id": "66236",
+      "name": "Niko Sigur",
+      "full_name": "Niko Sigur",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "13410",
+      "name": "Cristian Cásseres Jr",
+      "full_name": "Cristian Cásseres Jr",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كريستيان كاسيريس جونيور"
+     },
+     {
+      "id": "1218270199",
+      "name": "Sion Oppong",
+      "full_name": "Sion Oppong",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "46506",
+      "name": "Jacen Russell-Rowe",
+      "full_name": "Jacen Russell-Rowe",
+      "shirt": 13,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "46647",
+      "name": "Casper Tengstedt",
+      "full_name": "Casper Tengstedt",
+      "shirt": 20,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "كاسبر تنغستيدت"
+     }
+    ],
+    "bench": [
+     {
+      "id": "67450",
+      "name": "Mathys Niflore",
+      "full_name": "Mathys Niflore",
+      "shirt": 60,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "109575",
+      "name": "Alexis Vossah",
+      "full_name": "Alexis Vossah",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أليكسيس فوساه"
+     },
+     {
+      "id": "645",
+      "name": "Aron Dønnum",
+      "full_name": "Aron Dønnum",
+      "shirt": 15,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "آرون دونوم"
+     },
+     {
+      "id": "1247",
+      "name": "Abu Francis",
+      "full_name": "Abu Francis",
+      "shirt": 17,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أبو فرانسيس"
+     },
+     {
+      "id": "72545",
+      "name": "Mathis Amougou",
+      "full_name": "Mathis Amougou",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماتيس أموجو"
+     },
+     {
+      "id": "13962",
+      "name": "Niklas Schmidt",
+      "full_name": "Niklas Schmidt",
+      "shirt": 31,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نيكلاس شميت"
+     },
+     {
+      "id": "109904",
+      "name": "Julian Vignolo",
+      "full_name": "Julian Vignolo",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جوليان فيجنولو"
+     },
+     {
+      "id": "24611",
+      "name": "Santiago Hidalgo",
+      "full_name": "Santiago Hidalgo",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "سانتياغو هيدالغو"
+     },
+     {
+      "id": "103538",
+      "name": "Ilyas Azizi",
+      "full_name": "Ilyas Azizi",
+      "shirt": 37,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "إلياس عزيزي"
+     }
+    ],
+    "coach": {
+     "id": "52456",
+     "name": "Jens Berthel Askou",
+     "full_name": "Jens Berthel Askou",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "1217424340",
+      "name": "Rafik Messali",
+      "full_name": "Rafik Messali",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "3017",
+      "name": "Rasmus Nicolaisen",
+      "full_name": "Rasmus Nicolaisen",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December",
+      "name_ar": "راسموس نيكولايسن"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "27536",
+      "name": "Matvey Safonov",
+      "full_name": "Matvey Safonov",
+      "shirt": 39,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ماتفي سافونوف"
+     },
+     {
+      "id": "9082",
+      "name": "Warren Zaïre-Emery",
+      "full_name": "Warren Zaïre-Emery",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "وارن زائير إيمري"
+     },
+     {
+      "id": "26205",
+      "name": "Illia Zabarnyi",
+      "full_name": "Illia Zabarnyi",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إيليا زبرني"
+     },
+     {
+      "id": "2133",
+      "name": "Marquinhos",
+      "full_name": "Marquinhos",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماركينهوس"
+     },
+     {
+      "id": "2144",
+      "name": "Nuno Mendes",
+      "full_name": "Nuno Mendes",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "نونو مينديز"
+     },
+     {
+      "id": "42116",
+      "name": "João Neves",
+      "full_name": "João Neves",
+      "shirt": 87,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جواو نيفيس"
+     },
+     {
+      "id": "21246",
+      "name": "Vitinha",
+      "full_name": "Vitinha",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "فيتور فيريرا"
+     },
+     {
+      "id": "18443",
+      "name": "Ousmane Dembélé",
+      "full_name": "Ousmane Dembélé",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "عثمان ديمبيلي"
+     },
+     {
+      "id": "81222",
+      "name": "Senny Mayulu",
+      "full_name": "Senny Mayulu",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "سيني مايولو"
+     },
+     {
+      "id": "56888",
+      "name": "Mika Godts",
+      "full_name": "Mika Godts",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ميكا غودتس"
+     },
+     {
+      "id": "18446",
+      "name": "Ferran Torres",
+      "full_name": "Ferran Torres",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "فيران توريس"
+     }
+    ],
+    "bench": [
+     {
+      "id": "35132",
+      "name": "Lucas Chevalier",
+      "full_name": "Lucas Chevalier",
+      "shirt": 30,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "لوكاس شوفالييه"
+     },
+     {
+      "id": "2141",
+      "name": "Achraf Hakimi",
+      "full_name": "Achraf Hakimi",
+      "shirt": 2,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أشرف حكيمي"
+     },
+     {
+      "id": "5954",
+      "name": "Lucas Beraldo",
+      "full_name": "Lucas Beraldo",
+      "shirt": 4,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لوكاس بيرالدو"
+     },
+     {
+      "id": "30493",
+      "name": "Lucas Digne",
+      "full_name": "Lucas Digne",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لوكاس دين"
+     },
+     {
+      "id": "15383",
+      "name": "Lucas Hernández",
+      "full_name": "Lucas Hernández",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لوكاس هيرنانديز"
+     },
+     {
+      "id": "19379",
+      "name": "Willian Pacho",
+      "full_name": "Willian Pacho",
+      "shirt": 51,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ويليام باتشو"
+     },
+     {
+      "id": "2430",
+      "name": "Maghnes Akliouche",
+      "full_name": "Maghnes Akliouche",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماغنس عقلك"
+     },
+     {
+      "id": "112126",
+      "name": "Pedro Fernandez",
+      "full_name": "Pedro Fernandez",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "درو فرنانديز"
+     },
+     {
+      "id": "88168",
+      "name": "Quentin Ndjantou",
+      "full_name": "Quentin Ndjantou",
+      "shirt": 47,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "كوينتين نجانتو مبيتشا"
+     }
+    ],
+    "coach": {
+     "id": "32246",
+     "name": "Luis Enrique",
+     "full_name": "Luis Enrique",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "لويس إنريكي"
+    },
+    "unavailable": [
+     {
+      "id": "16578",
+      "name": "Fabián Ruiz",
+      "full_name": "Fabián Ruiz",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December",
+      "name_ar": "فابيان رويز"
+     },
+     {
+      "id": "1096660781",
+      "name": "Alessandro Longoni",
+      "full_name": "Alessandro Longoni",
+      "shirt": null,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December"
+     },
+     {
+      "id": "33117",
+      "name": "Khvicha Kvaratskhelia",
+      "full_name": "Khvicha Kvaratskhelia",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "After season",
+      "name_ar": "خفيتشا كفاراتسخيليا"
+     },
+     {
+      "id": "2590",
+      "name": "Désiré Doué",
+      "full_name": "Désiré Doué",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season",
+      "name_ar": "ديزاير دو"
+     }
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "minute": 59,
+    "side": "away",
+    "player_in": "M. Akliouche",
+    "player_in_id": "2430",
+    "player_out": "Ousmane Dembélé",
+    "player_out_id": "18443"
+   },
+   {
+    "minute": 59,
+    "side": "away",
+    "player_in": "O. Dembélé",
+    "player_in_id": "18443",
+    "player_out": "Maghnes Akliouche",
+    "player_out_id": "2430"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "L. Hernández",
+    "player_in_id": "15383",
+    "player_out": "Nuno Mendes",
+    "player_out_id": "2144"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "Nuno Mendes",
+    "player_in_id": "2144",
+    "player_out": "Lucas Hernández",
+    "player_out_id": "15383"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "Lucas Beraldo",
+    "player_in_id": "5954",
+    "player_out": "Vitinha",
+    "player_out_id": "21246"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "Vitinha",
+    "player_in_id": "21246",
+    "player_out": "Lucas Beraldo",
+    "player_out_id": "5954"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "S. Hidalgo",
+    "player_in_id": "24611",
+    "player_out": "Jacen Russell-Rowe",
+    "player_out_id": "46506"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "J. Russell-Rowe",
+    "player_in_id": "46506",
+    "player_out": "Santiago Hidalgo",
+    "player_out_id": "24611"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "I. Azizi",
+    "player_in_id": "103538",
+    "player_out": null,
+    "player_out_id": "99673"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "S. Oppong",
+    "player_in_id": "99673",
+    "player_out": "Ilyas Azizi",
+    "player_out_id": "103538"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "A. Dønnum",
+    "player_in_id": "645",
+    "player_out": null,
+    "player_out_id": "8kc4ody94t1mu45ozb7fayoes"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "I. Diallo",
+    "player_in_id": null,
+    "player_out": "Aron Dønnum",
+    "player_out_id": "645"
+   },
+   {
+    "minute": 81,
+    "side": "away",
+    "player_in": "W. Pacho",
+    "player_in_id": "19379",
+    "player_out": "Marquinhos",
+    "player_out_id": "2133"
+   },
+   {
+    "minute": 81,
+    "side": "away",
+    "player_in": "Marquinhos",
+    "player_in_id": "2133",
+    "player_out": "Willian Pacho",
+    "player_out_id": "19379"
+   },
+   {
+    "minute": 81,
+    "side": "away",
+    "player_in": "Dro Fernández",
+    "player_in_id": "112126",
+    "player_out": "Ferran Torres",
+    "player_out_id": "18446"
+   },
+   {
+    "minute": 81,
+    "side": "away",
+    "player_in": "Ferran Torres",
+    "player_in_id": "18446",
+    "player_out": "Pedro Fernandez",
+    "player_out_id": "112126"
+   }
+  ],
+  "names_locale": "ar"
+ }
+}

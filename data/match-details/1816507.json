@@ -1,6 +1,6 @@
 {
  "id": "1816507",
- "fetched_at": "2026-12-13T15:40:51.483Z",
+ "fetched_at": "2026-12-13T15:46:44.066Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -494,6 +494,37 @@
     "home": 1,
     "away": 0
    }
+  },
+  {
+   "period": 1,
+   "minute": 11,
+   "extra": null,
+   "side": "away",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "25627",
+    "name": "G. Koutsias",
+    "full_name": "Georgios Koutsias",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "",
+    "name": "Pedro Bondo",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
   }
  ],
  "statistics": {
@@ -514,7 +545,7 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 2,
-     "Pss": 23,
+     "Pss": 37,
      "Cos": 0,
      "Shon": 1
     }
@@ -534,10 +565,10 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 77,
+     "Goa": 2,
+     "Pss": 63,
      "Cos": 3,
-     "Shon": 0
+     "Shon": 1
     }
    }
   ],
@@ -558,7 +589,7 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 2,
-     "Pss": 23,
+     "Pss": 37,
      "Cos": 0,
      "Shon": 1
     },
@@ -579,10 +610,10 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 77,
+     "Goa": 2,
+     "Pss": 63,
      "Cos": 3,
-     "Shon": 0
+     "Shon": 1
     },
     "second": {}
    }

@@ -1,6 +1,6 @@
 {
  "id": "1794763",
- "fetched_at": "2026-12-13T15:40:44.635Z",
+ "fetched_at": "2026-12-13T15:46:36.941Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -650,6 +650,22 @@
     "player_in_id": "20364",
     "player_out": "Romain Perraud",
     "player_out_id": "31869"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "O. Aiyegun",
+    "player_in_id": "12599",
+    "player_out": null,
+    "player_out_id": "115520"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "M. Koné",
+    "player_in_id": "115520",
+    "player_out": "Tosin Aiyegun",
+    "player_out_id": "12599"
    }
   ],
   "names_locale": "ar"
@@ -696,6 +712,37 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 84,
+   "extra": null,
+   "side": "home",
+   "sort": 3009141725,
+   "type": "goal",
+   "player": {
+    "id": "19348",
+    "name": "N. Mbamba",
+    "full_name": "Noah Mbamba",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "12599",
+    "name": "O. Aiyegun",
+    "full_name": "Tosin Aiyegun",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": true,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
   }
  ],
  "statistics": {
@@ -703,14 +750,14 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 10,
-     "Ths": 9,
+     "Fls": 11,
+     "Ths": 11,
      "Ofs": 2,
-     "Crs": 7,
+     "Crs": 8,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 12,
+     "Shof": 13,
      "Shwd": 0,
      "Shbl": 9,
      "Att": 0,
@@ -718,15 +765,15 @@
      "Goa": 5,
      "Pss": 54,
      "Cos": 7,
-     "Shon": 8,
-     "Xg": 1.89
+     "Shon": 9,
+     "Xg": 2.09
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 4,
-     "Ths": 13,
+     "Fls": 6,
+     "Ths": 14,
      "Ofs": 2,
      "Crs": 4,
      "Ycs": 1,
@@ -737,7 +784,7 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 8,
-     "Goa": 15,
+     "Goa": 17,
      "Pss": 46,
      "Cos": 1,
      "Shon": 2,
@@ -768,23 +815,23 @@
      "Xg": 0.76
     },
     "second": {
-     "Fls": 4,
-     "Ths": 2,
+     "Fls": 5,
+     "Ths": 4,
      "Ofs": 0,
-     "Crs": 3,
+     "Crs": 4,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 5,
+     "Shof": 6,
      "Shwd": 0,
      "Shbl": 4,
      "Att": 0,
      "Gks": 0,
      "Goa": 2,
-     "Pss": 66,
+     "Pss": 65,
      "Cos": 2,
-     "Shon": 5,
-     "Xg": 1.13
+     "Shon": 6,
+     "Xg": 1.33
     }
    },
    {
@@ -809,8 +856,8 @@
      "Xg": 0.45
     },
     "second": {
-     "Fls": 1,
-     "Ths": 7,
+     "Fls": 3,
+     "Ths": 8,
      "Ofs": 1,
      "Crs": 1,
      "Ycs": 1,
@@ -821,8 +868,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 5,
-     "Goa": 5,
-     "Pss": 34,
+     "Goa": 7,
+     "Pss": 35,
      "Cos": 0,
      "Shon": 0,
      "Xg": 0.02
