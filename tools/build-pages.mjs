@@ -1220,7 +1220,7 @@ for (const m of matches.filter(hasPage)) {
   <div><dt>القناة الناقلة</dt><dd>${esc(bcText(m))}</dd></div>
   <div><dt>الحالة</dt><dd${live ? ' data-live-facts' : ''}>${statusHtml}</dd></div>
   ${arOrBlank(info.venue) ? `<div><dt>الملعب</dt><dd><bdi>${esc(arOrBlank(info.venue))}</bdi>${arOrBlank(info.city) ? ` · ${esc(arOrBlank(info.city))}` : ''}</dd></div>` : ''}
-  ${info.referee ? `<div><dt>الحكم</dt><dd><bdi>${esc(info.referee)}</bdi></dd></div>` : ''}
+  ${info.referee ? `<div><dt>الحكم</dt><dd><bdi>${esc(refAr(info.referee) || info.referee)}</bdi></dd></div>` : ''}
 </dl>`;
 
   const nameSources = detail?.squadNameSources || [];
