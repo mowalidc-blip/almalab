@@ -222,7 +222,7 @@ export function renderEvents(detail, m, esc) {
       extra: e.extra,
       side: e.side,
       type: e.type,
-      player: e.player ? e.player.name : '',
+      player: e.player ? (e.player.name_ar || e.player.name) : '',
       assist: e.assist ? e.assist.name : '',
       reason: e.reason || '',
       score: e.score
@@ -649,7 +649,7 @@ export function renderSummary(detail, m, esc, fixtures) {
   const scorers = (detail.incidents || []).filter((e) => ['goal', 'penalty_goal', 'own_goal'].includes(e.type));
   if (scorers.length) {
     const bySide = { home: [], away: [] };
-    for (const s of scorers) bySide[s.side].push(`${esc(s.player ? s.player.name : '')} ${esc(minuteLabel(s.minute, s.extra))}${s.type === 'own_goal' ? ' (عكسي)' : ''}${s.type === 'penalty_goal' ? ' (ج)' : ''}`);
+    for (const s of scorers) bySide[s.side].push(`${esc(s.player ? (s.player.name_ar || s.player.name) : '')} ${esc(minuteLabel(s.minute, s.extra))}${s.type === 'own_goal' ? ' (عكسي)' : ''}${s.type === 'penalty_goal' ? ' (ج)' : ''}`);
     const row = (team, list) => list.length ? `<span class="fm-team"><bdi>${esc(team.name)}</bdi><span class="muted">${list.join('، ')}</span></span>` : '';
     items.push(`<div class="sm-i"><dt>الأهداف</dt><dd class="fm-row">${row(m.home, bySide.home)}${row(m.away, bySide.away)}</dd></div>`);
   }
@@ -674,4 +674,3 @@ export function renderSectionNav(detail, m, esc) {
   if (!items.length) return '';
   return `<nav class="sec-nav" aria-label="أقسام المباراة">${items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join('')}</nav>`;
 }
-
