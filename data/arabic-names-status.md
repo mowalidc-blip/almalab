@@ -7,18 +7,18 @@ Live file: `data/arabic-names.v1.json`, served at https://almalab.pages.dev/data
 ## What it holds
 
 - 459 clubs
-- 2,229 players
+- 4,877 players
 - 1 coach
 
-Live coverage in the current Egypt window (34 match pages, measured 13 December 2026): 747 of 928 lineup name slots Arabic, 80.5%. Fully Arabic pages 10, partly Arabic 24, all-Latin 0.
+Live coverage, measured on 13 December 2026 from the rendered pages: Egypt lineup name slots 867 of 928 Arabic (93.4%), events 32 of 108, referees 4 of 4. Fully Arabic pages 17, partly Arabic 17, all-Latin 0. Foreign players across the 24 competitions in the window: 4,377 of 6,837 (64.0%), up from 1,780 (26.0%) before the batch job.
 
 ## Tiers, and what each one means for trust
 
 | tier | clubs | players | coaches | what it means |
 |---|---|---|---|---|
-| `owner-verified` | - | 27 | - | Supplied by Mo himself, the owner of the product, with the provenance recorded in `source` ("Mo, WhatsApp, 13 Dec 2026"). This is the highest tier: a name he typed beats any website, and no script may overwrite it. |
-| `verified` | 76 | 274 | 1 | The name was read from a source that names that exact squad or person, and the URL is stored in `source`. Safe to publish: anyone can open the source and check. |
-| `provider-ar` | - | 1,928 | - | The provider's own `locale=ar` lineup payload, matched by the same player id we store. The id match is exact, but the provider's Arabic is unreviewed and sometimes wrong (Jeremy Jacquet comes back as سترة، جيريمي). Better than Latin, not editorially checked. |
+| `owner-verified` | - | 83 | - | Supplied by Mo himself, the owner of the product, with the provenance recorded in `source` ("Mo, WhatsApp, 13 Dec 2026"). This is the highest tier: a name he typed beats any website, and no script may overwrite it. |
+| `verified` | 76 | 766 | 1 | The name was read from a source that names that exact squad or person, and the URL is stored in `source`. Safe to publish: anyone can open the source and check. |
+| `provider-ar` | - | 4,028 | - | The provider's own `locale=ar` lineup payload, matched by the same player id we store. The id match is exact, but the provider's Arabic is unreviewed and sometimes wrong (Jeremy Jacquet comes back as سترة، جيريمي). Better than Latin, not editorially checked. |
 | no tier | 383 | - | - | Club names carried over from `data/teams-ar.json`, hand-maintained over time, no external URL. These are club names only, never player names. |
 
 No entry exists without a source string. Nothing is transliterated by guess.
@@ -35,3 +35,15 @@ No entry exists without a source string. Nothing is transliterated by guess.
 - Joining `egyptianproleague.com` squads (620 players): the same shirt-number mismatch.
 - Wikidata SPARQL and exact-title `langlinks` over the 415 club gap: produced 6 and 103 candidates, of which 4 and 68 survived review. The tail has no Arabic source.
 - Transliteration by rule: produces plausible Arabic that is wrong in spelling and order, which is the exact complaint that started this work.
+
+## Filling the foreign gap (measured 13 December 2026)
+
+A random sample of 100 still-Latin non-Egyptian players, seed 13, tested against three routes in order:
+
+- Provider `locale=ar` keyed by the same player id: 47 of 100. It works in every competition, not just the big five; the Arabic simply had never been pulled. Run across the whole window it added 2,098 entries in one pass. Names often come back family-name-first with a comma, so the reversal rule must run before anything is written.
+- Wikidata through the exact English Wikipedia title and the arwiki sitelink: 8 of the 53 the first step missed. There is no provider-to-QID join key, so this is a name join and only fires on an exact title match. Batched 50 titles per request it added 489 entries.
+- Arabic outlets, spot-checked on 20 players: 6 gave a real Arabic name, 5 more had Arabic page furniture with the name still Latin and were refused. Capped at 100 searches per run and only for the big leagues; added 64 entries, 43 arwiki and 21 machine-generated fotmob Arabic.
+
+Extrapolated ceiling for non-Egyptian players: about 77%, with roughly 64% reachable from the first two steps alone. The rest has no Arabic source.
+
+Cost: step a is one request per match (579 in the window), step b is about 100 batched requests, step c is one search per player and is the only expensive one. None of it runs at page render time; the dictionary is a batch artefact.
