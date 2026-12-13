@@ -57,16 +57,25 @@ async function api(params) {
 // قالبان مختلفان: {{تشكيلة لاعب|الرقم=|مركز=|اسم=[[..]]}} و{{لاعب تشكيلة كرة قدم|no=|pos=|name=[[..]]}}
 function parseSquad(wikitext) {
   const players = [];
-  const re1 = /\{\{تشكيلة لاعب\s*\|([^}]*)\}\}/g;
-  const re2 = /\{\{لاعب تشكيلة كرة قدم\s*\|([^}]*)\}\}/g;
+  const re1 = /\{\{تشكيلة لاعب\s*\|/g;
+  const re2 = /\{\{لاعب تشكيلة كرة قدم\s*\|/g;
   const grab = (body, keys) => {
     const out = {};
-    for (const part of body.match(/(?:\[\[[^\]]+\]\]|[^|])+/g) || []) {
+    const parts = [];
+    let last = 0, templates = 0, links = 0;
+    for (let i = 0; i < body.length; i++) {
+      const pair = body.slice(i, i + 2);
+      if (pair === '{{') { templates++; i++; }
+      else if (pair === '}}') { templates--; i++; }
+      else if (pair === '[[') { links++; i++; }
+      else if (pair === ']]') { links--; i++; }
+      else if (body[i] === '|' && !templates && !links) { parts.push(body.slice(last, i)); last = i + 1; }
+    }
+    parts.push(body.slice(last));
+    for (const part of parts) {
       const m = part.match(/^\s*([^=]+?)\s*=\s*(.*)$/s);
       if (!m) continue;
-      const k = m[1].trim();
-      const v = m[2].trim();
-      for (const [canon, names] of Object.entries(keys)) if (names.includes(k)) out[canon] = v;
+      for (const [canon, names] of Object.entries(keys)) if (names.includes(m[1].trim())) out[canon] = m[2].trim();
     }
     return out;
   };
@@ -75,9 +84,18 @@ function parseSquad(wikitext) {
   for (const [re, keys] of [[re1, K1], [re2, K2]]) {
     let m;
     while ((m = re.exec(wikitext))) {
-      const f = grab(m[1], keys);
+      const start = re.lastIndex;
+      let depth = 1, end = start;
+      for (; end < wikitext.length - 1; end++) {
+        const pair = wikitext.slice(end, end + 2);
+        if (pair === '{{') { depth++; end++; }
+        else if (pair === '}}') { if (--depth === 0) break; end++; }
+      }
+      if (depth) throw new Error('Unbalanced Wikipedia squad row');
+      const f = grab(wikitext.slice(start, end), keys);
+      re.lastIndex = end + 2;
       const link = (f.name || '').match(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/);
-      const ar = link ? (link[2] || link[1]).trim() : (f.name || '').trim();
+      const ar = link ? (link[2] || link[1]).trim() : (f.name || '').replace(/\{\{بدون لف\|([^}]+)\}\}/g, '$1').trim();
       if (!ar) continue;
       players.push({ ar, article: link ? link[1].trim() : null, no: f.no || null, pos: f.pos || null, nat: f.nat || null });
     }
