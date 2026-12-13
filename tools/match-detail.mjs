@@ -223,7 +223,7 @@ export function renderEvents(detail, m, esc) {
       side: e.side,
       type: e.type,
       player: e.player ? (e.player.name_ar || e.player.name) : '',
-      assist: e.assist ? e.assist.name : '',
+      assist: e.assist ? (e.assist.name_ar || e.assist.name) : '',
       reason: e.reason || '',
       score: e.score
     });
