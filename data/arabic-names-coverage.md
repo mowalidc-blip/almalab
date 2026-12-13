@@ -34,3 +34,11 @@ Why the tail cannot be closed: the method is the club's own Arabic Wikipedia art
 ## Tools in this repository
 
 Nothing in the build depends on this note. The dictionary is read by `tools/build-pages.mjs` and by the app.
+
+## Event text and the referee (13 December 2026)
+
+The provider does not localize these. `/incidents/soccer/<id>` and `/info/soccer/<id>` return byte-identical English with `locale=ar`; only `/lineups/soccer/<id>` returns Arabic. Verified on match 1857576: incidents 1,350 bytes with zero Arabic characters in both locales, referee "Mahmoud Nagi" in both.
+
+So the event names are resolved the same way as the lineup names: the player dictionary by id, then the club-scoped squad map from `data/names-ar.json`, then Latin. That means a match page reads Arabic end to end only when the players themselves have a verified Arabic name; for clubs with no Arabic squad source, the lineup, the goals and the cards all stay Latin together. Transliteration is not used to fill the gap.
+
+The referee has no Arabic source at all today. If the app's referee mapping is shared, wire it the same way: verified entries only, Latin otherwise.
