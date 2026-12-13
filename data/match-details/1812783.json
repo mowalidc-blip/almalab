@@ -1,6 +1,6 @@
 {
  "id": "1812783",
- "fetched_at": "2026-12-13T18:48:16.679Z",
+ "fetched_at": "2026-12-13T18:56:48.399Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -583,7 +583,29 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": [],
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 24,
+   "extra": null,
+   "side": "away",
+   "sort": 3009351085,
+   "type": "yellow",
+   "player": {
+    "id": "12105",
+    "name": "Aleix García",
+    "full_name": "Aleix García",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
  "statistics": {
   "teams": [
    {
@@ -601,8 +623,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 3,
-     "Pss": 33,
+     "Goa": 5,
+     "Pss": 35,
      "Cos": 0,
      "Shon": 0,
      "Xg": 0.07
@@ -611,11 +633,11 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 1,
-     "Ths": 2,
+     "Fls": 2,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -623,8 +645,8 @@
      "Shbl": 2,
      "Att": 0,
      "Gks": 0,
-     "Goa": 1,
-     "Pss": 67,
+     "Goa": 2,
+     "Pss": 65,
      "Cos": 2,
      "Shon": 0,
      "Xg": 0.13
@@ -647,8 +669,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 3,
-     "Pss": 33,
+     "Goa": 5,
+     "Pss": 35,
      "Cos": 0,
      "Shon": 0,
      "Xg": 0.07
@@ -658,11 +680,11 @@
    {
     "side": "away",
     "first": {
-     "Fls": 1,
-     "Ths": 2,
+     "Fls": 2,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -670,8 +692,8 @@
      "Shbl": 2,
      "Att": 0,
      "Gks": 0,
-     "Goa": 1,
-     "Pss": 67,
+     "Goa": 2,
+     "Pss": 65,
      "Cos": 2,
      "Shon": 0,
      "Xg": 0.13
