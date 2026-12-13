@@ -1,6 +1,6 @@
 {
  "id": "1901379",
- "fetched_at": "2026-12-13T16:36:34.751Z",
+ "fetched_at": "2026-12-13T16:44:31.596Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -463,7 +463,40 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Hussain Mahdi",
+    "player_in_id": null,
+    "player_out": "Issam Faiz",
+    "player_out_id": "9dvvxx0na36cofsmn7wdxkpd6"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Issam Faiz",
+    "player_in_id": null,
+    "player_out": "Hussain Mahdi Mohammad Mahdi Sadeq",
+    "player_out_id": "700ogpygnrsrvxuswk5xxvey2"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "C. Bedia",
+    "player_in_id": "12524",
+    "player_out": "Salem Sultan Salem Saeed Al Sharji",
+    "player_out_id": "7doxtfgtwcvl778gjfwutt239"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Salem Sultan",
+    "player_in_id": null,
+    "player_out": "Chris Bedia",
+    "player_out_id": "12524"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -539,6 +572,27 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 48,
+   "extra": null,
+   "side": "away",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "",
+    "name": "A. Sanogo",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -553,13 +607,13 @@
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 1,
      "Goa": 8,
-     "Pss": 39,
+     "Pss": 37,
      "Cos": 1,
      "Shon": 2
     }
@@ -567,20 +621,20 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 8,
-     "Ths": 7,
+     "Fls": 10,
+     "Ths": 9,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 2,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 5,
+     "Shof": 6,
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
      "Gks": 1,
-     "Goa": 3,
-     "Pss": 61,
+     "Goa": 4,
+     "Pss": 63,
      "Cos": 4,
      "Shon": 1
     }
@@ -607,7 +661,24 @@
      "Cos": 1,
      "Shon": 2
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 17,
+     "Cos": 0,
+     "Shon": 0
+    }
    },
    {
     "side": "away",
@@ -629,7 +700,24 @@
      "Cos": 4,
      "Shon": 1
     },
-    "second": {}
+    "second": {
+     "Fls": 2,
+     "Ths": 2,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 1,
+     "Pss": 83,
+     "Cos": 0,
+     "Shon": 0
+    }
    }
   ]
  },

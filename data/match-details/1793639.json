@@ -1,6 +1,6 @@
 {
  "id": "1793639",
- "fetched_at": "2026-12-13T16:36:45.402Z",
+ "fetched_at": "2026-12-13T16:44:44.483Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -512,17 +512,66 @@
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 7,
+    "side": "away",
+    "player_in": "João Gomes",
+    "player_in_id": "37761",
+    "player_out": "Leon Goretzka",
+    "player_out_id": "15377"
+   },
+   {
+    "minute": 7,
+    "side": "away",
+    "player_in": "L. Goretzka",
+    "player_in_id": "15377",
+    "player_out": "João Gomes",
+    "player_out_id": "37761"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": [],
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 13,
+   "extra": null,
+   "side": "away",
+   "sort": 3009216221,
+   "type": "goal",
+   "player": {
+    "id": "18530",
+    "name": "N. Jackson",
+    "full_name": "Nicolas Jackson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "30500",
+    "name": "J. McGinn",
+    "full_name": "John McGinn",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ ],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
      "Fls": 2,
-     "Ths": 0,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -534,17 +583,17 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 14,
+     "Pss": 46,
      "Cos": 0,
      "Shon": 0,
-     "Xg": 0.04
+     "Xg": 0.09
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 1,
-     "Ths": 1,
+     "Fls": 2,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -555,10 +604,11 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 86,
+     "Goa": 1,
+     "Pss": 54,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 1,
+     "Xg": 0.04
     }
    }
   ],
@@ -567,7 +617,7 @@
     "side": "home",
     "first": {
      "Fls": 2,
-     "Ths": 0,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -579,18 +629,18 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 14,
+     "Pss": 46,
      "Cos": 0,
      "Shon": 0,
-     "Xg": 0.04
+     "Xg": 0.09
     },
     "second": {}
    },
    {
     "side": "away",
     "first": {
-     "Fls": 1,
-     "Ths": 1,
+     "Fls": 2,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -601,10 +651,11 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 86,
+     "Goa": 1,
+     "Pss": 54,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 1,
+     "Xg": 0.04
     },
     "second": {}
    }
