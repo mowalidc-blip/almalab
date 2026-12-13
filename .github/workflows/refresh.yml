@@ -51,7 +51,7 @@ jobs:
           node-version: '22'
 
       - name: Fetch fixtures
-        run: node tools/fetch-data.mjs --max-minutes 24 --days-back 13 --lineup-backfill-max 24
+        run: node tools/fetch-data.mjs --max-minutes 24 --days-back 13 --lineup-backfill-max 24 ${{ inputs.source == 'refetch-details' && '--detail-window-days 14 --detail-max 600' || '' }}
 
       - name: Fetch Arabic squad names (daily)
         if: (github.event_name == 'schedule' && github.event.schedule == '47 4 * * *') || (github.event_name == 'workflow_dispatch' && inputs.source == 'squad-names')
