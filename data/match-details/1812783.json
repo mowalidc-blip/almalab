@@ -1,6 +1,6 @@
 {
  "id": "1812783",
- "fetched_at": "2026-12-13T18:32:50.931Z",
+ "fetched_at": "2026-12-13T18:40:26.540Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -583,28 +583,29 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": null,
+ "incidents": [],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
      "Fls": 0,
-     "Ths": 0,
+     "Ths": 3,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
      "Goa": 1,
-     "Pss": 0,
+     "Pss": 40,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 0,
+     "Xg": 0.07
     }
    },
    {
@@ -619,13 +620,14 @@
      "YRcs": 0,
      "Shof": 0,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 0,
-     "Cos": 0,
-     "Shon": 0
+     "Goa": 1,
+     "Pss": 60,
+     "Cos": 1,
+     "Shon": 0,
+     "Xg": 0.01
     }
    }
   ],
@@ -634,21 +636,22 @@
     "side": "home",
     "first": {
      "Fls": 0,
-     "Ths": 0,
+     "Ths": 3,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
      "Goa": 1,
-     "Pss": 0,
+     "Pss": 40,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 0,
+     "Xg": 0.07
     },
     "second": {}
    },
@@ -664,13 +667,14 @@
      "YRcs": 0,
      "Shof": 0,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 0,
-     "Cos": 0,
-     "Shon": 0
+     "Goa": 1,
+     "Pss": 60,
+     "Cos": 1,
+     "Shon": 0,
+     "Xg": 0.01
     },
     "second": {}
    }

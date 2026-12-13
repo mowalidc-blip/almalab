@@ -1,6 +1,6 @@
 {
  "id": "1912730",
- "fetched_at": "2026-12-08T20:08:07.597Z",
+ "fetched_at": "2026-12-13T18:43:53.428Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -213,7 +213,8 @@
       "shirt": 32,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": null
+      "rate": null,
+      "name_ar": "بشير بن سعيد"
      },
      {
       "id": "6h2ook9hxtzchc47twwn4ipnu",
@@ -240,7 +241,8 @@
       "shirt": 6,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null
+      "rate": null,
+      "name_ar": "حمزة الجلاصي"
      },
      {
       "id": "12747",
@@ -249,7 +251,8 @@
       "shirt": 13,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null
+      "rate": null,
+      "name_ar": "محمد دراجر"
      },
      {
       "id": "9644",
@@ -276,7 +279,8 @@
       "shirt": 21,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null
+      "rate": null,
+      "name_ar": "عبد الرحمن كوناتي"
      },
      {
       "id": "12402",
@@ -294,7 +298,8 @@
       "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null
+      "rate": null,
+      "name_ar": "لوكاس ريبيرو"
      },
      {
       "id": "3376",
@@ -303,7 +308,8 @@
       "shirt": 11,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": null
+      "rate": null,
+      "name_ar": "يوسف بلايلي"
      }
     ],
     "bench": [
@@ -323,7 +329,8 @@
       "shirt": 2,
       "pos": null,
       "pos_name": "Defender",
-      "rate": null
+      "rate": null,
+      "name_ar": "محمد بن علي"
      },
      {
       "id": "b8r6xhw00y4fnfd6dq15oky6s",
@@ -359,7 +366,8 @@
       "shirt": 31,
       "pos": null,
       "pos_name": "Midfielder",
-      "rate": null
+      "rate": null,
+      "name_ar": "شهاب جبالي"
      },
      {
       "id": "101971",
@@ -368,7 +376,8 @@
       "shirt": 27,
       "pos": null,
       "pos_name": "Forward",
-      "rate": null
+      "rate": null,
+      "name_ar": "حازم المستوري"
      },
      {
       "id": "85761",
@@ -377,7 +386,8 @@
       "shirt": 1,
       "pos": null,
       "pos_name": "Goalkeeper",
-      "rate": null
+      "rate": null,
+      "name_ar": "أمان الله مميش"
      },
      {
       "id": "17648",
@@ -386,7 +396,8 @@
       "shirt": 8,
       "pos": null,
       "pos_name": "Midfielder",
-      "rate": null
+      "rate": null,
+      "name_ar": "حمزة رفيعة"
      }
     ],
     "coach": {
@@ -406,123 +417,164 @@
     "minute": 46,
     "side": "home",
     "player_in": "A. Ba",
-    "player_out": "Mohamed Saïd"
+    "player_in_id": null,
+    "player_out": "Mohamed Saïd",
+    "player_out_id": "6e6vqse1fp01djxbff5u4mfx0"
    },
    {
     "minute": 46,
     "side": "home",
     "player_in": "M. Saïd",
-    "player_out": "Amadou Ba"
+    "player_in_id": null,
+    "player_out": "Amadou Ba",
+    "player_out_id": "m7r55eni1rvj8yoaf7xcurdg"
    },
    {
     "minute": 60,
     "side": "home",
     "player_in": "C. Hattab",
-    "player_out": "Kartier Dembélé"
+    "player_in_id": null,
+    "player_out": "Kartier Dembélé",
+    "player_out_id": "5f2iktjcxe90x99ksben8smqc"
    },
    {
     "minute": 60,
     "side": "home",
     "player_in": "K. Dembélé",
-    "player_out": "Cheikh Hattab"
+    "player_in_id": null,
+    "player_out": "Cheikh Hattab",
+    "player_out_id": "6xgi3fhcyqgksu991s13akd90"
    },
    {
     "minute": 64,
     "side": "away",
     "player_in": "M. Hadj Ali",
-    "player_out": "Abdramane Konate"
+    "player_in_id": null,
+    "player_out": "Abdramane Konate",
+    "player_out_id": "101680"
    },
    {
     "minute": 64,
     "side": "away",
     "player_in": "A. Konaté",
-    "player_out": "Moez Hadj Ali"
+    "player_in_id": "101680",
+    "player_out": "Moez Hadj Ali",
+    "player_out_id": "4uvqg501ykpn2adipx0co5990"
    },
    {
     "minute": 70,
     "side": "home",
     "player_in": "M. Hawbott",
-    "player_out": "Amadou Soumaré"
+    "player_in_id": null,
+    "player_out": "Amadou Soumaré",
+    "player_out_id": "6h85fjfh1v57jb3z374wewys4"
    },
    {
     "minute": 70,
     "side": "home",
     "player_in": "A. Soumaré",
-    "player_out": "Mohamed Hawbott"
+    "player_in_id": null,
+    "player_out": "Mohamed Hawbott",
+    "player_out_id": "3le7rfdpx8j9mxgv80tsn26tw"
    },
    {
     "minute": 81,
     "side": "away",
     "player_in": "A. Jabri",
-    "player_out": "Youcef Belaili"
+    "player_in_id": null,
+    "player_out": "Youcef Belaili",
+    "player_out_id": "3376"
    },
    {
     "minute": 81,
     "side": "away",
     "player_in": "Y. Belaïli",
-    "player_out": "Achref Jabri"
+    "player_in_id": "3376",
+    "player_out": "Achref Jabri",
+    "player_out_id": "6aozkhw5q1ynmbheosjrsasd0"
    },
    {
     "minute": 81,
     "side": "away",
     "player_in": "H. Rafia",
-    "player_out": "Lucas Ribeiro"
+    "player_in_id": "17648",
+    "player_out": "Lucas Ribeiro",
+    "player_out_id": "71565"
    },
    {
     "minute": 81,
     "side": "away",
     "player_in": "Lucas Ribeiro Costa",
-    "player_out": "Hamza Rafia"
+    "player_in_id": "71565",
+    "player_out": "Hamza Rafia",
+    "player_out_id": "17648"
    },
    {
     "minute": 81,
     "side": "home",
     "player_in": "M. Ball",
-    "player_out": "Yassin El Welly"
+    "player_in_id": null,
+    "player_out": "Yassin El Welly",
+    "player_out_id": "209mre6gszjmvsgzy8ijby7oq"
    },
    {
     "minute": 81,
     "side": "home",
     "player_in": "Y. El Welly",
-    "player_out": "Moussa Ball"
+    "player_in_id": null,
+    "player_out": "Moussa Ball",
+    "player_out_id": "887g5ztb2vkpcds12dypux15g"
    },
    {
     "minute": 81,
     "side": "home",
     "player_in": "M. Idriss",
-    "player_out": "Abdallahi Mahmoud"
+    "player_in_id": null,
+    "player_out": "Abdallahi Mahmoud",
+    "player_out_id": "b2lykzjegnrivjpr3p6cx0pka"
    },
    {
     "minute": 81,
     "side": "home",
     "player_in": "A. Mahmoud",
-    "player_out": "Moulaye Idriss"
+    "player_in_id": null,
+    "player_out": "Moulaye Idriss",
+    "player_out_id": "4goph6qbevyx8ctpif9u7gmqc"
    },
    {
     "minute": 90,
     "side": "away",
     "player_in": "C. Jebali",
-    "player_out": "Imad Faraj"
+    "player_in_id": "100100",
+    "player_out": "Imad Faraj",
+    "player_out_id": "e13ji27z75hc3akzpbzwykvzd"
    },
    {
     "minute": 90,
     "side": "away",
     "player_in": "I. Faraj",
-    "player_out": "Chiheb Jebali"
+    "player_in_id": null,
+    "player_out": "Chiheb Jebali",
+    "player_out_id": "100100"
    },
    {
     "minute": 90,
     "side": "away",
     "player_in": "Y. Becha",
-    "player_out": "Mohamad Belhadj Mahmoud"
+    "player_in_id": null,
+    "player_out": "Mohamad Belhadj Mahmoud",
+    "player_out_id": "12402"
    },
    {
     "minute": 90,
     "side": "away",
     "player_in": "H. Mahmoud",
-    "player_out": "Youssef Becha"
+    "player_in_id": "12402",
+    "player_out": "Youssef Becha",
+    "player_out_id": "bjr5yukwkdobhzmbh93q7lgk4"
    }
-  ]
+  ],
+  "names_locale": "ar"
  },
  "incidents": [
   {
@@ -573,7 +625,7 @@
     "rate": null
    },
    "assist": {
-    "id": "",
+    "id": "e13ji27z75hc3akzpbzwykvzd",
     "name": "I. Faraj",
     "full_name": "",
     "shirt": null,
@@ -595,7 +647,7 @@
    "sort": 1000,
    "type": "yellow",
    "player": {
-    "id": "",
+    "id": "6h85fjfh1v57jb3z374wewys4",
     "name": "A. Soumaré",
     "full_name": "",
     "shirt": null,
@@ -616,7 +668,7 @@
    "sort": 1001,
    "type": "yellow",
    "player": {
-    "id": "",
+    "id": "4uvqg501ykpn2adipx0co5990",
     "name": "M. Hadj Ali",
     "full_name": "",
     "shirt": null,
@@ -637,7 +689,7 @@
    "sort": 1000000,
    "type": "penalty_missed",
    "player": {
-    "id": "",
+    "id": "4goph6qbevyx8ctpif9u7gmqc",
     "name": "M. Idriss",
     "full_name": "",
     "shirt": null,
@@ -692,7 +744,7 @@
    "sort": 6,
    "type": "penalty_goal",
    "player": {
-    "id": "",
+    "id": "6xgi3fhcyqgksu991s13akd90",
     "name": "C. Hattab",
     "full_name": "",
     "shirt": null,

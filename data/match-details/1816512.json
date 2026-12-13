@@ -1,6 +1,6 @@
 {
  "id": "1816512",
- "fetched_at": "2026-12-13T18:32:42.444Z",
+ "fetched_at": "2026-12-13T18:40:22.613Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -499,6 +499,37 @@
     "home": 1,
     "away": 0
    }
+  },
+  {
+   "period": 1,
+   "minute": 37,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "575pl0igxsevhmf6nfmjwwyxh",
+    "name": "Samu",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "59304",
+    "name": "Gonçalo Nogueira",
+    "full_name": "Goncalo Nogueira",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
   }
  ],
  "statistics": {
@@ -506,22 +537,22 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 4,
-     "Ths": 5,
+     "Fls": 5,
+     "Ths": 7,
      "Ofs": 1,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 1,
-     "Pss": 46,
-     "Cos": 1,
-     "Shon": 1
+     "Goa": 2,
+     "Pss": 49,
+     "Cos": 4,
+     "Shon": 3
     }
    },
    {
@@ -538,9 +569,9 @@
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 1,
-     "Pss": 54,
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 51,
      "Cos": 0,
      "Shon": 0
     }
@@ -550,22 +581,22 @@
    {
     "side": "home",
     "first": {
-     "Fls": 4,
-     "Ths": 5,
+     "Fls": 5,
+     "Ths": 7,
      "Ofs": 1,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 1,
-     "Pss": 46,
-     "Cos": 1,
-     "Shon": 1
+     "Goa": 2,
+     "Pss": 49,
+     "Cos": 4,
+     "Shon": 3
     },
     "second": {}
    },
@@ -583,9 +614,9 @@
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 1,
-     "Pss": 54,
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 51,
      "Cos": 0,
      "Shon": 0
     },

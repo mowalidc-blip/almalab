@@ -1,6 +1,6 @@
 {
  "id": "1810773",
- "fetched_at": "2026-12-13T18:32:38.807Z",
+ "fetched_at": "2026-12-13T18:40:21.106Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -15,7 +15,7 @@
       "shirt": 1,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": 7.2,
+      "rate": 7.3,
       "name_ar": "أليكس ريميرو"
      },
      {
@@ -25,7 +25,7 @@
       "shirt": 2,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.1,
+      "rate": 7.1,
       "name_ar": "جون أرامبورو"
      },
      {
@@ -35,7 +35,7 @@
       "shirt": 19,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.4,
+      "rate": 6.5,
       "name_ar": "مامادو سار"
      },
      {
@@ -45,7 +45,7 @@
       "shirt": 6,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.3,
+      "rate": 7.3,
       "name_ar": "جون مارتن"
      },
      {
@@ -55,7 +55,7 @@
       "shirt": 3,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.3,
+      "rate": 7.2,
       "name_ar": "أيهن مونوز"
      },
      {
@@ -65,7 +65,7 @@
       "shirt": 14,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.7,
+      "rate": 5.8,
       "name_ar": "تاكيفوسا كوبو"
      },
      {
@@ -75,7 +75,7 @@
       "shirt": 18,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 8.2,
+      "rate": 8.5,
       "name_ar": "كارلوس سولير"
      },
      {
@@ -85,7 +85,7 @@
       "shirt": 4,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 7.7,
+      "rate": 7.6,
       "name_ar": "جون جوروتكساتيجي"
      },
      {
@@ -104,7 +104,7 @@
       "shirt": 10,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 5.9,
+      "rate": 5.3,
       "name_ar": "ميكيل أويارزابال"
      },
      {
@@ -114,7 +114,7 @@
       "shirt": 9,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.9,
+      "rate": 6.4,
       "name_ar": "أوري أوسكارسون"
      }
     ],
@@ -298,7 +298,7 @@
       "shirt": 13,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": 6.6,
+      "rate": 6.7,
       "name_ar": "دافيد سوريا"
      },
      {
@@ -308,7 +308,7 @@
       "shirt": 21,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 5.2,
+      "rate": 5.5,
       "name_ar": "اندريه جارسيا"
      },
      {
@@ -318,7 +318,7 @@
       "shirt": 8,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.7,
+      "rate": 7.1,
       "name_ar": "نيمانيا غوديلي"
      },
      {
@@ -328,7 +328,7 @@
       "shirt": 24,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.1,
+      "rate": 6.6,
       "name_ar": "زيد روميرو"
      },
      {
@@ -338,7 +338,7 @@
       "shirt": 22,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.1,
+      "rate": 6.5,
       "name_ar": "يوهان موخيكا"
      },
      {
@@ -348,7 +348,7 @@
       "shirt": 20,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.1,
+      "rate": 5.4,
       "name_ar": "إيفان أثون"
      },
      {
@@ -367,7 +367,7 @@
       "shirt": 6,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.8,
+      "rate": 5.3,
       "name_ar": "ماريو مارتن ريليفز"
      },
      {
@@ -387,7 +387,7 @@
       "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.1,
+      "rate": 4.7,
       "name_ar": "مارتن ساتريانو"
      },
      {
@@ -397,7 +397,7 @@
       "shirt": 19,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.3,
+      "rate": 5.8,
       "name_ar": "إينيس أونال"
      }
     ],
@@ -594,6 +594,22 @@
     "player_in_id": "12119",
     "player_out": null,
     "player_out_id": "106412"
+   },
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "Jon Pacheco",
+    "player_in_id": "12281",
+    "player_out": "Mamadou Sarr",
+    "player_out_id": "9086"
+   },
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "M. Sarr",
+    "player_in_id": "9086",
+    "player_out": "Jon Pacheco",
+    "player_out_id": "12281"
    }
   ],
   "names_locale": "ar"
@@ -784,7 +800,25 @@
      "Shon": 3,
      "Xg": 0.74
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 0,
+     "Cos": 0,
+     "Shon": 0,
+     "Xg": 0
+    }
    },
    {
     "side": "away",
@@ -807,7 +841,25 @@
      "Shon": 1,
      "Xg": 0.45
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 100,
+     "Cos": 0,
+     "Shon": 0,
+     "Xg": 0
+    }
    }
   ]
  },

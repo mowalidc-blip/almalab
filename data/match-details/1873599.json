@@ -1,6 +1,6 @@
 {
  "id": "1873599",
- "fetched_at": "2026-12-08T20:08:13.969Z",
+ "fetched_at": "2026-12-13T18:43:58.962Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -33,7 +33,8 @@
       "shirt": 4,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null
+      "rate": null,
+      "name_ar": "زيد تحسين"
      },
      {
       "id": "12bx1no9vth2vuqlb56llaiok",
@@ -60,7 +61,8 @@
       "shirt": 23,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null
+      "rate": null,
+      "name_ar": "عبد الرؤوف بوريف"
      },
      {
       "id": "c329fgrkoidrc94x0rzm551xw",
@@ -134,7 +136,8 @@
       "shirt": 29,
       "pos": null,
       "pos_name": "Forward",
-      "rate": null
+      "rate": null,
+      "name_ar": "أيمن حسين"
      },
      {
       "id": "5mzmfcltxw9c1aikgmcssmlzp",
@@ -161,7 +164,8 @@
       "shirt": 11,
       "pos": null,
       "pos_name": "Forward",
-      "rate": null
+      "rate": null,
+      "name_ar": "خوزيمات إركينوف"
      },
      {
       "id": "27135",
@@ -249,7 +253,8 @@
       "shirt": 3,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null
+      "rate": null,
+      "name_ar": "سوجا خليل زاده"
      },
      {
       "id": "27419",
@@ -258,7 +263,8 @@
       "shirt": 5,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null
+      "rate": null,
+      "name_ar": "أوديليجون هامروبيكوف"
      },
      {
       "id": "44148",
@@ -267,7 +273,8 @@
       "shirt": 11,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null
+      "rate": null,
+      "name_ar": "دانيال إسماعيلفار"
      },
      {
       "id": "93485",
@@ -285,7 +292,8 @@
       "shirt": 7,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null
+      "rate": null,
+      "name_ar": "تيبور هاليلوفيتش"
      },
      {
       "id": "36783",
@@ -294,7 +302,8 @@
       "shirt": 2,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null
+      "rate": null,
+      "name_ar": "مهدي شيري"
      },
      {
       "id": "46556",
@@ -321,7 +330,8 @@
       "shirt": 99,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": null
+      "rate": null,
+      "name_ar": "أميرحسين حسين زاده"
      }
     ],
     "bench": [
@@ -386,7 +396,8 @@
       "shirt": 18,
       "pos": null,
       "pos_name": "Defender",
-      "rate": null
+      "rate": null,
+      "name_ar": "صادق موهارامي"
      },
      {
       "id": "ktwb8rq3t7habme12s197c44",
@@ -424,99 +435,132 @@
     "minute": 73,
     "side": "home",
     "player_in": "H. Erkinov",
-    "player_out": "Quvanishbek Saydaliyev"
+    "player_in_id": "27433",
+    "player_out": "Quvanishbek Saydaliyev",
+    "player_out_id": "c329fgrkoidrc94x0rzm551xw"
    },
    {
     "minute": 73,
     "side": "home",
     "player_in": "Q. Saydaliyev",
-    "player_out": "Khozimat Erkinov"
+    "player_in_id": null,
+    "player_out": "Khozimat Erkinov",
+    "player_out_id": "27433"
    },
    {
     "minute": 73,
     "side": "home",
     "player_in": "Aymen Hussein",
-    "player_out": "Stephen Chinedu"
+    "player_in_id": "33203",
+    "player_out": "Stephen Chinedu",
+    "player_out_id": "avo66ap167q6hu55lc0x42ove"
    },
    {
     "minute": 73,
     "side": "home",
     "player_in": "S. Chinedu",
-    "player_out": "Aymen Hussein"
+    "player_in_id": null,
+    "player_out": "Aymen Hussein",
+    "player_out_id": "33203"
    },
    {
     "minute": 82,
     "side": "away",
     "player_in": "T. Štrkalj",
-    "player_out": "Seyed Mehdi Hosseini"
+    "player_in_id": "53733",
+    "player_out": "Seyed Mehdi Hosseini",
+    "player_out_id": "93485"
    },
    {
     "minute": 82,
     "side": "away",
     "player_in": "M. Hosseini",
-    "player_out": "Tomislav Strkalj"
+    "player_in_id": "93485",
+    "player_out": "Tomislav Strkalj",
+    "player_out_id": "53733"
    },
    {
     "minute": 82,
     "side": "home",
     "player_in": "M. Abdukarimov",
-    "player_out": "Ibrokhim Ibragimov"
+    "player_in_id": null,
+    "player_out": "Ibrokhim Ibragimov",
+    "player_out_id": "e91gh5bq3043wqt0huy9v6kx6"
    },
    {
     "minute": 82,
     "side": "home",
     "player_in": "I. Ibragimov",
-    "player_out": "Miraziz Abdukarimov"
+    "player_in_id": null,
+    "player_out": "Miraziz Abdukarimov",
+    "player_out_id": "4cvy378wdtz83rtayis9terys"
    },
    {
     "minute": 82,
     "side": "home",
     "player_in": "S. Nasrullaev",
-    "player_out": "Oybek Bozorov"
+    "player_in_id": "27135",
+    "player_out": "Oybek Bozorov",
+    "player_out_id": "8sp54gk3xlnm6o46mpvu9n6ne"
    },
    {
     "minute": 82,
     "side": "home",
     "player_in": "O. Bozorov",
-    "player_out": "Sherzod Nasrullaev"
+    "player_in_id": null,
+    "player_out": "Sherzod Nasrullaev",
+    "player_out_id": "27135"
    },
    {
     "minute": 86,
     "side": "home",
     "player_in": "M. Dilshodbekov",
-    "player_out": "Diyor Ermanov"
+    "player_in_id": null,
+    "player_out": "Diyor Ermanov",
+    "player_out_id": "akdxtr6zdl7l1walszpowqmtw"
    },
    {
     "minute": 86,
     "side": "home",
     "player_in": "D. Ermanov",
-    "player_out": "Muhammadali Dilshodbekov"
+    "player_in_id": null,
+    "player_out": "Muhammadali Dilshodbekov",
+    "player_out_id": "8kzbnsxpa9xhebnwjjpzqyoes"
    },
    {
     "minute": 89,
     "side": "away",
     "player_in": "S. Karimazar",
-    "player_out": "Milad Zakipour"
+    "player_in_id": "93491",
+    "player_out": "Milad Zakipour",
+    "player_out_id": "6cb57z8ihi7l5nnm1strgu86h"
    },
    {
     "minute": 89,
     "side": "away",
     "player_in": "M. Zakipour",
-    "player_out": "Saeid Karimazar"
+    "player_in_id": null,
+    "player_out": "Saeid Karimazar",
+    "player_out_id": "93491"
    },
    {
     "minute": 89,
     "side": "away",
     "player_in": "H. Habibinejad",
-    "player_out": "Mehdi Shiri"
+    "player_in_id": null,
+    "player_out": "Mehdi Shiri",
+    "player_out_id": "36783"
    },
    {
     "minute": 89,
     "side": "away",
     "player_in": "M. Shiri",
-    "player_out": "Hadi Habibinejad"
+    "player_in_id": "36783",
+    "player_out": "Hadi Habibinejad",
+    "player_out_id": "wk195u4etx547kzn2i4juk7p"
    }
-  ]
+  ],
+  "names_locale": "ar"
  },
  "incidents": [
   {
@@ -527,7 +571,7 @@
    "sort": 0,
    "type": "goal",
    "player": {
-    "id": "",
+    "id": "avo66ap167q6hu55lc0x42ove",
     "name": "S. Chinedu",
     "full_name": "",
     "shirt": null,
@@ -536,7 +580,7 @@
     "rate": null
    },
    "assist": {
-    "id": "",
+    "id": "e91gh5bq3043wqt0huy9v6kx6",
     "name": "I. Ibragimov",
     "full_name": "",
     "shirt": null,
@@ -558,7 +602,7 @@
    "sort": 2,
    "type": "goal",
    "player": {
-    "id": "",
+    "id": "8sp54gk3xlnm6o46mpvu9n6ne",
     "name": "O. Bozorov",
     "full_name": "",
     "shirt": null,
@@ -567,7 +611,7 @@
     "rate": null
    },
    "assist": {
-    "id": "",
+    "id": "akdxtr6zdl7l1walszpowqmtw",
     "name": "D. Ermanov",
     "full_name": "",
     "shirt": null,
@@ -662,7 +706,7 @@
    "sort": 6,
    "type": "goal",
    "player": {
-    "id": "",
+    "id": "6cb57z8ihi7l5nnm1strgu86h",
     "name": "M. Zakipour",
     "full_name": "",
     "shirt": null,
@@ -693,7 +737,7 @@
    "sort": 8,
    "type": "goal",
    "player": {
-    "id": "",
+    "id": "8sp54gk3xlnm6o46mpvu9n6ne",
     "name": "O. Bozorov",
     "full_name": "",
     "shirt": null,
@@ -702,7 +746,7 @@
     "rate": null
    },
    "assist": {
-    "id": "",
+    "id": "fwe18mdmg11x3keraunqwmp5",
     "name": "Flamarion",
     "full_name": "",
     "shirt": null,
