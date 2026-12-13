@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T15:55:29.982Z",
- "generated_at_cairo": "2026-12-13T17:55:29+02:00",
+ "generated_at": "2026-12-13T16:36:15.041Z",
+ "generated_at_cairo": "2026-12-13T18:36:15+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -14521,9 +14521,9 @@
    "kickoff_utc": "2026-12-13T14:00:00.000Z",
    "kickoff_cairo": "2026-12-13T16:00:00+02:00",
    "time_cairo": "16:00",
-   "state": "live",
-   "status_raw": "90+6'",
-   "minute": "90+6",
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "2949",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8472.png",
@@ -14603,8 +14603,8 @@
    "kickoff_utc": "2026-12-13T14:20:00.000Z",
    "kickoff_cairo": "2026-12-13T16:20:00+02:00",
    "time_cairo": "16:20",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "101589",
@@ -14622,8 +14622,14 @@
     "name_en": "Al-Tadhamon",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -14638,9 +14644,9 @@
    "kickoff_utc": "2026-12-13T14:30:00.000Z",
    "kickoff_cairo": "2026-12-13T16:30:00+02:00",
    "time_cairo": "16:30",
-   "state": "live",
-   "status_raw": "67'",
-   "minute": 67,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "3310",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9905.png",
@@ -14659,7 +14665,7 @@
    },
    "score": {
     "home": 1,
-    "away": 2
+    "away": 4
    },
    "ht": {
     "home": 1,
@@ -14715,8 +14721,8 @@
    "kickoff_cairo": "2026-12-13T17:15:00+02:00",
    "time_cairo": "17:15",
    "state": "live",
-   "status_raw": "39'",
-   "minute": 39,
+   "status_raw": "61'",
+   "minute": 61,
    "home": {
     "id": "12636",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9783.png",
@@ -14756,8 +14762,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "25'",
-   "minute": 25,
+   "status_raw": "50'",
+   "minute": 50,
    "home": {
     "id": "3130",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/212821.png",
@@ -14776,11 +14782,11 @@
    },
    "score": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "ht": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "pen": null,
    "coverage": 0,
@@ -14797,8 +14803,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "26'",
-   "minute": 26,
+   "status_raw": "48'",
+   "minute": 48,
    "home": {
     "id": "261",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8348.png",
@@ -14816,11 +14822,11 @@
     "translated": true
    },
    "score": {
-    "home": 1,
+    "home": 2,
     "away": 1
    },
    "ht": {
-    "home": 1,
+    "home": 2,
     "away": 1
    },
    "pen": null,
@@ -14838,8 +14844,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "26'",
-   "minute": 26,
+   "status_raw": "HT",
+   "minute": null,
    "home": {
     "id": "6464",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101649.png",
@@ -14879,8 +14885,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "23'",
-   "minute": 23,
+   "status_raw": "HT",
+   "minute": null,
    "home": {
     "id": "4706",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102118.png",
@@ -14898,11 +14904,11 @@
     "translated": true
    },
    "score": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "ht": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "pen": null,
@@ -14920,8 +14926,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "24'",
-   "minute": 24,
+   "status_raw": "49'",
+   "minute": 49,
    "home": {
     "id": "272547",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1552577.png",
@@ -14961,8 +14967,8 @@
    "kickoff_cairo": "2026-12-13T17:45:00+02:00",
    "time_cairo": "17:45",
    "state": "live",
-   "status_raw": "10'",
-   "minute": 10,
+   "status_raw": "HT",
+   "minute": null,
    "home": {
     "id": "236",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10229.png",
@@ -14981,11 +14987,11 @@
    },
    "score": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "ht": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "pen": null,
    "coverage": 0,
@@ -14996,14 +15002,14 @@
    "id": "1821098",
    "comp": "super-lig",
    "stage_name": "Süper Lig",
-   "round": "15",
+   "round": null,
    "date": "2026-12-13",
    "kickoff_utc": "2026-12-13T16:00:00.000Z",
    "kickoff_cairo": "2026-12-13T18:00:00+02:00",
    "time_cairo": "18:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "34'",
+   "minute": 34,
    "home": {
     "id": "4452",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/fenerbahce-120-years.png",
@@ -15020,8 +15026,14 @@
     "name_en": "Trabzonspor",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15036,9 +15048,9 @@
    "kickoff_utc": "2026-12-13T16:00:00.000Z",
    "kickoff_cairo": "2026-12-13T18:00:00+02:00",
    "time_cairo": "18:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "35'",
+   "minute": 35,
    "home": {
     "id": "2730",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/316657.png",
@@ -15055,8 +15067,14 @@
     "name_en": "RS Berkane",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15071,9 +15089,9 @@
    "kickoff_utc": "2026-12-13T16:15:00.000Z",
    "kickoff_cairo": "2026-12-13T18:15:00+02:00",
    "time_cairo": "18:15",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "21'",
+   "minute": 21,
    "home": {
     "id": "205",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9851.png",
@@ -15090,8 +15108,14 @@
     "name_en": "AS Monaco",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15106,9 +15130,9 @@
    "kickoff_utc": "2026-12-13T16:30:00.000Z",
    "kickoff_cairo": "2026-12-13T18:30:00+02:00",
    "time_cairo": "18:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "6'",
+   "minute": 6,
    "home": {
     "id": "3039",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8669.png",
@@ -15125,8 +15149,14 @@
     "name_en": "Aston Villa",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "beIN Sports",
@@ -15141,9 +15171,9 @@
    "kickoff_utc": "2026-12-13T16:30:00.000Z",
    "kickoff_cairo": "2026-12-13T18:30:00+02:00",
    "time_cairo": "18:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "7'",
+   "minute": 7,
    "home": {
     "id": "3333",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8226.png",
@@ -15160,8 +15190,14 @@
     "name_en": "Bayern Munich",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -22867,7 +22903,7 @@
   "teams_with_crest": 1142,
   "teams_without_crest": 16,
   "coverage_reduced": 15,
-  "details_fetched": 28,
+  "details_fetched": 37,
   "details_failed": 0,
   "details_stored": 236,
   "untranslated_team_names": []

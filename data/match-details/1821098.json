@@ -1,6 +1,6 @@
 {
  "id": "1821098",
- "fetched_at": "2026-12-13T15:33:50.629Z",
+ "fetched_at": "2026-12-13T16:36:40.034Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -89,16 +89,6 @@
       "name_ar": "أوغوز أيدين"
      },
      {
-      "id": "22037",
-      "name": "İrfan Kahveci",
-      "full_name": "İrfan Kahveci",
-      "shirt": 17,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "عرفان قهوجي"
-     },
-     {
       "id": "60677",
       "name": "Mason Greenwood",
       "full_name": "Mason Greenwood",
@@ -107,6 +97,16 @@
       "pos_name": "Midfielder",
       "rate": null,
       "name_ar": "ماسون جرينوود"
+     },
+     {
+      "id": "22037",
+      "name": "İrfan Kahveci",
+      "full_name": "İrfan Kahveci",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "عرفان قهوجي"
      },
      {
       "id": "1822",
@@ -456,8 +456,176 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 10,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "31483",
+    "name": "Mohamed Salah",
+    "full_name": "Mohamed Salah",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "22038",
+    "name": "O. Tufan",
+    "full_name": "Ozan Tufan",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 27,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "18905",
+    "name": "S. Savić",
+    "full_name": "Stefan Savic",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 29,
+   "extra": null,
+   "side": "home",
+   "sort": 1000000,
+   "type": "penalty_missed",
+   "player": {
+    "id": "1822",
+    "name": "V. Muriqi",
+    "full_name": "Vedat Muriqi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "VAR",
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 3,
+     "Ths": 5,
+     "Ofs": 0,
+     "Crs": 4,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 60,
+     "Cos": 2,
+     "Shon": 5
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 3,
+     "Ths": 7,
+     "Ofs": 0,
+     "Crs": 2,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 2,
+     "Pss": 40,
+     "Cos": 2,
+     "Shon": 2
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 3,
+     "Ths": 5,
+     "Ofs": 0,
+     "Crs": 4,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 60,
+     "Cos": 2,
+     "Shon": 5
+    },
+    "second": {}
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 3,
+     "Ths": 7,
+     "Ofs": 0,
+     "Crs": 2,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 2,
+     "Pss": 40,
+     "Cos": 2,
+     "Shon": 2
+    },
+    "second": {}
+   }
+  ]
+ },
  "info": {
   "venue": "Ulker Stadyumu Fenerbahce Sukru Saracoglu Spor Kompleksi",
   "city": "İstanbul",

@@ -1,6 +1,6 @@
 {
  "id": "1816507",
- "fetched_at": "2026-12-13T15:55:53.042Z",
+ "fetched_at": "2026-12-13T16:36:31.036Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -467,7 +467,40 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 46,
+    "side": "home",
+    "player_in": "Leandro Santos",
+    "player_in_id": "92892",
+    "player_out": "Chipyoka Songa",
+    "player_out_id": "22omu9e5f519ntjz8sa03fthw"
+   },
+   {
+    "minute": 46,
+    "side": "home",
+    "player_in": "C. Songa",
+    "player_in_id": null,
+    "player_out": "Leandro Santos",
+    "player_out_id": "92892"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Tamás Szűcs",
+    "player_in_id": "4635",
+    "player_out": "Paulo Daniel Valente Moreira",
+    "player_out_id": "92261"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Paulo Moreira",
+    "player_in_id": "92261",
+    "player_out": "Tamas Szucs",
+    "player_out_id": "4635"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -546,6 +579,51 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 1,
+   "minute": 42,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "21134",
+    "name": "Dinis Pinto",
+    "full_name": "Dinis Pinto",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 2,
+   "side": "home",
+   "sort": 3,
+   "type": "goal",
+   "player": {
+    "id": "72740",
+    "name": "L. Vonić",
+    "full_name": "Leonardo Vonic",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
   }
  ],
  "statistics": {
@@ -553,11 +631,11 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 5,
-     "Ths": 5,
-     "Ofs": 0,
+     "Fls": 8,
+     "Ths": 10,
+     "Ofs": 1,
      "Crs": 0,
-     "Ycs": 1,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -566,16 +644,16 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 4,
-     "Pss": 37,
-     "Cos": 0,
-     "Shon": 1
+     "Pss": 47,
+     "Cos": 4,
+     "Shon": 2
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 1,
-     "Ths": 3,
+     "Fls": 5,
+     "Ths": 10,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -586,8 +664,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 2,
-     "Pss": 63,
+     "Goa": 4,
+     "Pss": 53,
      "Cos": 3,
      "Shon": 1
     }
@@ -597,11 +675,11 @@
    {
     "side": "home",
     "first": {
-     "Fls": 5,
-     "Ths": 5,
-     "Ofs": 0,
+     "Fls": 7,
+     "Ths": 9,
+     "Ofs": 1,
      "Crs": 0,
-     "Ycs": 1,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -610,17 +688,13 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 4,
-     "Pss": 37,
-     "Cos": 0,
-     "Shon": 1
+     "Pss": 49,
+     "Cos": 4,
+     "Shon": 2
     },
-    "second": {}
-   },
-   {
-    "side": "away",
-    "first": {
+    "second": {
      "Fls": 1,
-     "Ths": 3,
+     "Ths": 1,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -631,12 +705,50 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 2,
-     "Pss": 63,
+     "Goa": 0,
+     "Pss": 16,
+     "Cos": 0,
+     "Shon": 0
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 5,
+     "Ths": 10,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 4,
+     "Pss": 51,
      "Cos": 3,
      "Shon": 1
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 84,
+     "Cos": 0,
+     "Shon": 0
+    }
    }
   ]
  },

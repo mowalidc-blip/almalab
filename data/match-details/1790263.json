@@ -1,6 +1,6 @@
 {
  "id": "1790263",
- "fetched_at": "2026-12-13T15:56:01.617Z",
+ "fetched_at": "2026-12-13T16:36:38.522Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -608,49 +608,147 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": [],
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 28,
+   "extra": null,
+   "side": "away",
+   "sort": 102,
+   "type": "shot_missed",
+   "player": {
+    "id": "2804",
+    "name": "N. Lebreton",
+    "full_name": "Noe Lebreton",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "no_goal",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 30,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "14737",
+    "name": "D. Geiger",
+    "full_name": "Dennis Geiger",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 32,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "20255",
+    "name": "B. Linssen",
+    "full_name": "Bryan Linssen",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "22022",
+    "name": "A. Kaplan",
+    "full_name": "Ahmetcan Kaplan",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 33,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "81573",
+    "name": "M. Chávez",
+    "full_name": "Mateo Chavez",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
-     "Fls": 1,
-     "Ths": 1,
-     "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 0,
+     "Fls": 4,
+     "Ths": 9,
+     "Ofs": 1,
+     "Crs": 1,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 37,
-     "Cos": 0,
-     "Shon": 0
+     "Goa": 3,
+     "Pss": 42,
+     "Cos": 1,
+     "Shon": 1
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 2,
-     "Ths": 5,
-     "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 0,
+     "Fls": 7,
+     "Ths": 10,
+     "Ofs": 1,
+     "Crs": 4,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 3,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 4,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 0,
-     "Pss": 63,
-     "Cos": 1,
-     "Shon": 0
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 58,
+     "Cos": 5,
+     "Shon": 1
     }
    }
   ],
@@ -658,44 +756,44 @@
    {
     "side": "home",
     "first": {
-     "Fls": 1,
-     "Ths": 1,
-     "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 0,
+     "Fls": 4,
+     "Ths": 9,
+     "Ofs": 1,
+     "Crs": 1,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 37,
-     "Cos": 0,
-     "Shon": 0
+     "Goa": 3,
+     "Pss": 42,
+     "Cos": 1,
+     "Shon": 1
     },
     "second": {}
    },
    {
     "side": "away",
     "first": {
-     "Fls": 2,
-     "Ths": 5,
-     "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 0,
+     "Fls": 7,
+     "Ths": 10,
+     "Ofs": 1,
+     "Crs": 4,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 3,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 4,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 0,
-     "Pss": 63,
-     "Cos": 1,
-     "Shon": 0
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 58,
+     "Cos": 5,
+     "Shon": 1
     },
     "second": {}
    }
