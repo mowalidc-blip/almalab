@@ -51,7 +51,7 @@ jobs:
           node-version: '22'
 
       - name: Fetch fixtures
-        run: node tools/fetch-data.mjs --max-minutes 20
+        run: node tools/fetch-data.mjs --max-minutes 24 --days-back 13 --lineup-backfill-max 24
 
       - name: Fetch Arabic squad names (daily)
         if: (github.event_name == 'schedule' && github.event.schedule == '47 4 * * *') || (github.event_name == 'workflow_dispatch' && inputs.source == 'squad-names')
@@ -59,12 +59,12 @@ jobs:
         continue-on-error: true
         run: node tools/fetch-names.mjs
 
-      - name: Commit fixtures and squad names
+      - name: Commit fixtures, squad names and match details
         run: |
           git config user.name mowalidc-blip
           git config user.email mowalidc-blip@users.noreply.github.com
-          git add data/fixtures.json data/names-ar.json
-          git commit -m "refresh fixtures and squad names" || echo "nothing to commit"
+          git add data/fixtures.json data/names-ar.json data/match-details/
+          git commit -m "refresh fixtures, squad names and match details" || echo "nothing to commit"
           # main can move while this job is fetching data. Rebase onto whatever
           # is there and retry the push instead of failing the whole run.
           for attempt in 1 2 3; do
