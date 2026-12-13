@@ -1,6 +1,6 @@
 {
  "id": "1810773",
- "fetched_at": "2026-12-13T17:47:00.571Z",
+ "fetched_at": "2026-12-13T18:16:21.122Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -15,7 +15,7 @@
       "shirt": 1,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": 6.8,
+      "rate": 7.2,
       "name_ar": "أليكس ريميرو"
      },
      {
@@ -25,7 +25,7 @@
       "shirt": 2,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 8.7,
+      "rate": 6.3,
       "name_ar": "جون أرامبورو"
      },
      {
@@ -35,7 +35,7 @@
       "shirt": 19,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.7,
+      "rate": 6.6,
       "name_ar": "مامادو سار"
      },
      {
@@ -45,7 +45,7 @@
       "shirt": 6,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 8.8,
+      "rate": 6.3,
       "name_ar": "جون مارتن"
      },
      {
@@ -65,7 +65,7 @@
       "shirt": 14,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.2,
+      "rate": 6.6,
       "name_ar": "تاكيفوسا كوبو"
      },
      {
@@ -75,7 +75,7 @@
       "shirt": 18,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 7.1,
+      "rate": 8.2,
       "name_ar": "كارلوس سولير"
      },
      {
@@ -85,7 +85,7 @@
       "shirt": 4,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.9,
+      "rate": 7.9,
       "name_ar": "جون جوروتكساتيجي"
      },
      {
@@ -104,7 +104,7 @@
       "shirt": 10,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.9,
+      "rate": 6.2,
       "name_ar": "ميكيل أويارزابال"
      },
      {
@@ -114,7 +114,7 @@
       "shirt": 9,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.3,
+      "rate": 6.7,
       "name_ar": "أوري أوسكارسون"
      }
     ],
@@ -298,7 +298,7 @@
       "shirt": 13,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": 7.2,
+      "rate": 6.6,
       "name_ar": "دافيد سوريا"
      },
      {
@@ -308,7 +308,7 @@
       "shirt": 21,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.7,
+      "rate": 5.3,
       "name_ar": "اندريه جارسيا"
      },
      {
@@ -318,7 +318,7 @@
       "shirt": 8,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 9.5,
+      "rate": 6.8,
       "name_ar": "نيمانيا غوديلي"
      },
      {
@@ -328,7 +328,7 @@
       "shirt": 24,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.5,
+      "rate": 6.1,
       "name_ar": "زيد روميرو"
      },
      {
@@ -338,7 +338,7 @@
       "shirt": 22,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 9.5,
+      "rate": 6.2,
       "name_ar": "يوهان موخيكا"
      },
      {
@@ -348,7 +348,7 @@
       "shirt": 20,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.9,
+      "rate": 6,
       "name_ar": "إيفان أثون"
      },
      {
@@ -377,7 +377,7 @@
       "shirt": 11,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 8.5,
+      "rate": 6.5,
       "name_ar": "رامون تيراتس"
      },
      {
@@ -387,7 +387,7 @@
       "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 7.4,
+      "rate": 5.7,
       "name_ar": "مارتن ساتريانو"
      },
      {
@@ -397,7 +397,7 @@
       "shirt": 19,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.4,
+      "rate": 6.3,
       "name_ar": "إينيس أونال"
      }
     ],
@@ -578,53 +578,166 @@
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 21,
+    "side": "away",
+    "player_in": "Davinchi",
+    "player_in_id": "106412",
+    "player_out": "Ramon Terrats",
+    "player_out_id": "12119"
+   },
+   {
+    "minute": 21,
+    "side": "away",
+    "player_in": "Ramón Terrats",
+    "player_in_id": "12119",
+    "player_out": null,
+    "player_out_id": "106412"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": [],
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 17,
+   "extra": null,
+   "side": "home",
+   "sort": 3009299613,
+   "type": "yellow",
+   "player": {
+    "id": "18650",
+    "name": "Aihen Muñoz",
+    "full_name": "Aihen Muñoz",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 32,
+   "extra": null,
+   "side": "home",
+   "sort": 3009314099,
+   "type": "yellow",
+   "player": {
+    "id": "18730",
+    "name": "Carlos Soler",
+    "full_name": "Carlos Soler",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 32,
+   "extra": null,
+   "side": "home",
+   "sort": 3009314895,
+   "type": "yellow",
+   "player": {
+    "id": "9086",
+    "name": "M. Sarr",
+    "full_name": "Mamadou Sarr",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 36,
+   "extra": null,
+   "side": "home",
+   "sort": 3009318125,
+   "type": "goal",
+   "player": {
+    "id": "18730",
+    "name": "Carlos Soler",
+    "full_name": "Carlos Soler",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "38198",
+    "name": "O. Óskarsson",
+    "full_name": "Orri Óskarsson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ ],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
-     "Fls": 0,
-     "Ths": 3,
-     "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 0,
+     "Fls": 6,
+     "Ths": 4,
+     "Ofs": 1,
+     "Crs": 1,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 80,
-     "Cos": 2,
-     "Shon": 1,
-     "Xg": 0.17
+     "Goa": 2,
+     "Pss": 74,
+     "Cos": 7,
+     "Shon": 3,
+     "Xg": 0.64
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 2,
-     "Ths": 3,
-     "Ofs": 0,
-     "Crs": 0,
+     "Fls": 7,
+     "Ths": 7,
+     "Ofs": 1,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 3,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 1,
-     "Pss": 20,
+     "Gks": 2,
+     "Goa": 3,
+     "Pss": 26,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 1,
+     "Xg": 0.45
     }
    }
   ],
@@ -632,45 +745,46 @@
    {
     "side": "home",
     "first": {
-     "Fls": 0,
-     "Ths": 3,
-     "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 0,
+     "Fls": 6,
+     "Ths": 4,
+     "Ofs": 1,
+     "Crs": 1,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 80,
-     "Cos": 2,
-     "Shon": 1,
-     "Xg": 0.17
+     "Goa": 2,
+     "Pss": 74,
+     "Cos": 7,
+     "Shon": 3,
+     "Xg": 0.64
     },
     "second": {}
    },
    {
     "side": "away",
     "first": {
-     "Fls": 2,
-     "Ths": 3,
-     "Ofs": 0,
-     "Crs": 0,
+     "Fls": 7,
+     "Ths": 7,
+     "Ofs": 1,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 3,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 1,
-     "Pss": 20,
+     "Gks": 2,
+     "Goa": 3,
+     "Pss": 26,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 1,
+     "Xg": 0.45
     },
     "second": {}
    }

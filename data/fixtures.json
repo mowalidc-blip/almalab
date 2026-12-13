@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T17:46:35.599Z",
- "generated_at_cairo": "2026-12-13T19:46:35+02:00",
+ "generated_at": "2026-12-13T18:15:59.991Z",
+ "generated_at_cairo": "2026-12-13T20:15:59+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -15013,9 +15013,9 @@
    "kickoff_utc": "2026-12-13T16:00:00.000Z",
    "kickoff_cairo": "2026-12-13T18:00:00+02:00",
    "time_cairo": "18:00",
-   "state": "live",
-   "status_raw": "84'",
-   "minute": 84,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "4452",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/fenerbahce-120-years.png",
@@ -15054,9 +15054,9 @@
    "kickoff_utc": "2026-12-13T16:00:00.000Z",
    "kickoff_cairo": "2026-12-13T18:00:00+02:00",
    "time_cairo": "18:00",
-   "state": "live",
-   "status_raw": "86'",
-   "minute": 86,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "2730",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/316657.png",
@@ -15095,9 +15095,9 @@
    "kickoff_utc": "2026-12-13T16:15:00.000Z",
    "kickoff_cairo": "2026-12-13T18:15:00+02:00",
    "time_cairo": "18:15",
-   "state": "live",
-   "status_raw": "71'",
-   "minute": 71,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "205",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9851.png",
@@ -15115,7 +15115,7 @@
     "translated": true
    },
    "score": {
-    "home": 2,
+    "home": 4,
     "away": 2
    },
    "ht": {
@@ -15137,8 +15137,8 @@
    "kickoff_cairo": "2026-12-13T18:30:00+02:00",
    "time_cairo": "18:30",
    "state": "live",
-   "status_raw": "55'",
-   "minute": 55,
+   "status_raw": "84'",
+   "minute": 84,
    "home": {
     "id": "3039",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8669.png",
@@ -15157,7 +15157,7 @@
    },
    "score": {
     "home": 0,
-    "away": 3
+    "away": 5
    },
    "ht": {
     "home": 0,
@@ -15178,8 +15178,8 @@
    "kickoff_cairo": "2026-12-13T18:30:00+02:00",
    "time_cairo": "18:30",
    "state": "live",
-   "status_raw": "58'",
-   "minute": 58,
+   "status_raw": "88'",
+   "minute": 88,
    "home": {
     "id": "3333",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8226.png",
@@ -15197,7 +15197,7 @@
     "translated": true
    },
    "score": {
-    "home": 1,
+    "home": 3,
     "away": 1
    },
    "ht": {
@@ -15254,8 +15254,8 @@
    "kickoff_cairo": "2026-12-13T19:00:00+02:00",
    "time_cairo": "19:00",
    "state": "live",
-   "status_raw": "45+2'",
-   "minute": "45+2",
+   "status_raw": "60'",
+   "minute": 60,
    "home": {
     "id": "4410",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10167.png",
@@ -15295,8 +15295,8 @@
    "kickoff_cairo": "2026-12-13T19:30:00+02:00",
    "time_cairo": "19:30",
    "state": "live",
-   "status_raw": "13'",
-   "minute": 13,
+   "status_raw": "43'",
+   "minute": 43,
    "home": {
     "id": "4169",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8560.png",
@@ -15314,11 +15314,11 @@
     "translated": true
    },
    "score": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "ht": {
-    "home": 0,
+    "home": 1,
     "away": 0
    },
    "pen": null,
@@ -15335,9 +15335,9 @@
    "kickoff_utc": "2026-12-13T18:00:00.000Z",
    "kickoff_cairo": "2026-12-13T20:00:00+02:00",
    "time_cairo": "20:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "15'",
+   "minute": 15,
    "home": {
     "id": "4275",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/7844.png",
@@ -15354,8 +15354,14 @@
     "name_en": "Alverca",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15370,9 +15376,9 @@
    "kickoff_utc": "2026-12-13T18:00:00.000Z",
    "kickoff_cairo": "2026-12-13T20:00:00+02:00",
    "time_cairo": "20:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "11'",
+   "minute": 11,
    "home": {
     "id": "3292",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102050.png",
@@ -15389,8 +15395,14 @@
     "name_en": "MAS Fes",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -22921,7 +22933,7 @@
   "teams_with_crest": 1142,
   "teams_without_crest": 16,
   "coverage_reduced": 15,
-  "details_fetched": 385,
+  "details_fetched": 51,
   "details_failed": 0,
   "details_stored": 579,
   "untranslated_team_names": []
