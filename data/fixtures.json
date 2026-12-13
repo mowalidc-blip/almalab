@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T15:16:06.238Z",
- "generated_at_cairo": "2026-12-13T17:16:06+02:00",
+ "generated_at": "2026-12-13T15:26:02.663Z",
+ "generated_at_cairo": "2026-12-13T17:26:02+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -9022,14 +9022,14 @@
    "id": "1790268",
    "comp": "eredivisie",
    "stage_name": "Eredivisie",
-   "round": null,
+   "round": "16",
    "date": "2026-12-13",
    "kickoff_utc": "2026-12-13T13:30:00.000Z",
    "kickoff_cairo": "2026-12-13T15:30:00+02:00",
    "time_cairo": "15:30",
-   "state": "live",
-   "status_raw": "85'",
-   "minute": 85,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "406",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8525.png",
@@ -9069,8 +9069,8 @@
    "kickoff_cairo": "2026-12-13T15:30:00+02:00",
    "time_cairo": "15:30",
    "state": "live",
-   "status_raw": "85'",
-   "minute": 85,
+   "status_raw": "90+5'",
+   "minute": "90+5",
    "home": {
     "id": "2970",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8674.png",
@@ -9088,8 +9088,8 @@
     "translated": true
    },
    "score": {
-    "home": 5,
-    "away": 3
+    "home": 6,
+    "away": 5
    },
    "ht": {
     "home": 3,
@@ -9110,8 +9110,8 @@
    "kickoff_cairo": "2026-12-13T16:00:00+02:00",
    "time_cairo": "16:00",
    "state": "live",
-   "status_raw": "59'",
-   "minute": 59,
+   "status_raw": "69'",
+   "minute": 69,
    "home": {
     "id": "3415",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8636.png",
@@ -9130,7 +9130,7 @@
    },
    "score": {
     "home": 2,
-    "away": 2
+    "away": 3
    },
    "ht": {
     "home": 1,
@@ -9151,8 +9151,8 @@
    "kickoff_cairo": "2026-12-13T16:00:00+02:00",
    "time_cairo": "16:00",
    "state": "live",
-   "status_raw": "58'",
-   "minute": 58,
+   "status_raw": "68'",
+   "minute": 68,
    "home": {
     "id": "2773",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9825.png",
@@ -9192,8 +9192,8 @@
    "kickoff_cairo": "2026-12-13T16:00:00+02:00",
    "time_cairo": "16:00",
    "state": "live",
-   "status_raw": "57'",
-   "minute": 57,
+   "status_raw": "67'",
+   "minute": 67,
    "home": {
     "id": "2918",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10204.png",
@@ -9211,7 +9211,7 @@
     "translated": true
    },
    "score": {
-    "home": 1,
+    "home": 2,
     "away": 0
    },
    "ht": {
@@ -9233,8 +9233,8 @@
    "kickoff_cairo": "2026-12-13T16:00:00+02:00",
    "time_cairo": "16:00",
    "state": "live",
-   "status_raw": "57'",
-   "minute": 57,
+   "status_raw": "67'",
+   "minute": 67,
    "home": {
     "id": "2949",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8472.png",
@@ -9252,7 +9252,7 @@
     "translated": true
    },
    "score": {
-    "home": 1,
+    "home": 2,
     "away": 2
    },
    "ht": {
@@ -9274,8 +9274,8 @@
    "kickoff_cairo": "2026-12-13T16:00:00+02:00",
    "time_cairo": "16:00",
    "state": "live",
-   "status_raw": "57'",
-   "minute": 57,
+   "status_raw": "67'",
+   "minute": 67,
    "home": {
     "id": "4403",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8689.png",
@@ -9350,8 +9350,8 @@
    "kickoff_cairo": "2026-12-13T16:30:00+02:00",
    "time_cairo": "16:30",
    "state": "live",
-   "status_raw": "45+1'",
-   "minute": "45+1",
+   "status_raw": "HT",
+   "minute": null,
    "home": {
     "id": "3310",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9905.png",
@@ -9425,9 +9425,9 @@
    "kickoff_utc": "2026-12-13T15:15:00.000Z",
    "kickoff_cairo": "2026-12-13T17:15:00+02:00",
    "time_cairo": "17:15",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "9'",
+   "minute": 9,
    "home": {
     "id": "12636",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9783.png",
@@ -9444,8 +9444,14 @@
     "name_en": "Athletic Club",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "beIN Sports",
