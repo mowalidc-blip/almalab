@@ -1,6 +1,6 @@
 {
  "id": "1816512",
- "fetched_at": "2026-12-13T19:32:36.851Z",
+ "fetched_at": "2026-12-13T19:40:21.640Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -56,16 +56,6 @@
       "rate": null
      },
      {
-      "id": "59304",
-      "name": "Goncalo Nogueira",
-      "full_name": "Goncalo Nogueira",
-      "shirt": 8,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "جونكالو نوغويرا"
-     },
-     {
       "id": "2251",
       "name": "Lohann Doucet",
       "full_name": "Lohann Doucet",
@@ -74,6 +64,16 @@
       "pos_name": "Midfielder",
       "rate": null,
       "name_ar": "لوهان دوسيت"
+     },
+     {
+      "id": "59304",
+      "name": "Goncalo Nogueira",
+      "full_name": "Goncalo Nogueira",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جونكالو نوغويرا"
      },
      {
       "id": "86090",
@@ -536,6 +536,54 @@
     "player_in_id": "86090",
     "player_out": "Miguel Nogueira",
     "player_out_id": "102842"
+   },
+   {
+    "minute": 76,
+    "side": "away",
+    "player_in": "Toni Tamarit",
+    "player_in_id": "109729",
+    "player_out": "Diogo Spencer",
+    "player_out_id": "42124"
+   },
+   {
+    "minute": 76,
+    "side": "away",
+    "player_in": "Diogo Spencer",
+    "player_in_id": "42124",
+    "player_out": "Toni Tamarit Tamarit",
+    "player_out_id": "109729"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "Alan",
+    "player_in_id": null,
+    "player_out": "Fábio Samuel Amorim da Silva",
+    "player_out_id": "575pl0igxsevhmf6nfmjwwyxh"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "Samu",
+    "player_in_id": null,
+    "player_out": "Alan de Souza Guimarães",
+    "player_out_id": "2bdwdmbf1ty0nwmu6hjysupk9"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "A. Jakupović",
+    "player_in_id": "11967",
+    "player_out": "Alioune Ndoye",
+    "player_out_id": "69463"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "A. Ndoye",
+    "player_in_id": "69463",
+    "player_out": "Arnel Jakupovic",
+    "player_out_id": "11967"
    }
   ],
   "names_locale": "ar"
@@ -696,7 +744,7 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 14,
+     "Fls": 16,
      "Ths": 10,
      "Ofs": 1,
      "Crs": 0,
@@ -707,7 +755,7 @@
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
-     "Gks": 1,
+     "Gks": 2,
      "Goa": 6,
      "Pss": 44,
      "Cos": 5,
@@ -717,8 +765,8 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 10,
-     "Ths": 21,
+     "Fls": 14,
+     "Ths": 24,
      "Ofs": 2,
      "Crs": 0,
      "Ycs": 0,
@@ -732,7 +780,7 @@
      "Goa": 3,
      "Pss": 56,
      "Cos": 2,
-     "Shon": 2
+     "Shon": 3
     }
    }
   ],
@@ -758,7 +806,7 @@
      "Shon": 3
     },
     "second": {
-     "Fls": 7,
+     "Fls": 9,
      "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
@@ -769,9 +817,9 @@
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 1,
+     "Gks": 2,
      "Goa": 4,
-     "Pss": 48,
+     "Pss": 45,
      "Cos": 1,
      "Shon": 0
     }
@@ -797,8 +845,8 @@
      "Shon": 0
     },
     "second": {
-     "Fls": 3,
-     "Ths": 3,
+     "Fls": 7,
+     "Ths": 6,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -810,9 +858,9 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 52,
+     "Pss": 55,
      "Cos": 1,
-     "Shon": 2
+     "Shon": 3
     }
    }
   ]
