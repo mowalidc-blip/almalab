@@ -1,8 +1,33 @@
 {
  "id": "1901383",
- "fetched_at": "2026-12-13T15:33:18.314Z",
+ "fetched_at": "2026-12-13T15:40:57.782Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 8,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "",
+    "name": "",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

@@ -1,6 +1,6 @@
 {
  "id": "1810774",
- "fetched_at": "2026-12-13T15:33:10.114Z",
+ "fetched_at": "2026-12-13T15:40:48.147Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -25,7 +25,7 @@
       "shirt": 2,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 9.2,
+      "rate": 8.1,
       "name_ar": "أدريا التيميرا رينالدوس"
      },
      {
@@ -35,7 +35,7 @@
       "shirt": 20,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 9.2,
+      "rate": 8.2,
       "name_ar": "خوسي خيمينيز"
      },
      {
@@ -45,7 +45,7 @@
       "shirt": 15,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 9.2,
+      "rate": 8.2,
       "name_ar": "وريرو"
      },
      {
@@ -74,7 +74,7 @@
       "shirt": 16,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 7.5,
+      "rate": 6.6,
       "name_ar": "لورنزو أماتوتشي"
      },
      {
@@ -84,7 +84,7 @@
       "shirt": 6,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 7.5,
+      "rate": 6.9,
       "name_ar": "مارك كاسادو توراس"
      },
      {
@@ -94,7 +94,7 @@
       "shirt": 11,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 9.2
+      "rate": 8
      },
      {
       "id": "113445",
@@ -103,7 +103,7 @@
       "shirt": 32,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.5
+      "rate": 9.2
      },
      {
       "id": "18434",
@@ -112,7 +112,7 @@
       "shirt": 7,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 5,
+      "rate": 5.1,
       "name_ar": "إيميريك أوباميانغ بيير"
      }
     ],
@@ -277,7 +277,7 @@
       "shirt": 1,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": 6.8,
+      "rate": 5,
       "name_ar": "أوناي سيمون"
      },
      {
@@ -287,7 +287,7 @@
       "shirt": 12,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 9.3,
+      "rate": 7.9,
       "name_ar": "يسوع أريسو"
      },
      {
@@ -297,7 +297,7 @@
       "shirt": 4,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 9.3,
+      "rate": 8,
       "name_ar": "آيتور باريديس"
      },
      {
@@ -317,7 +317,7 @@
       "shirt": 17,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 9.3,
+      "rate": 8.2,
       "name_ar": "يوري برشيش"
      },
      {
@@ -327,7 +327,7 @@
       "shirt": 16,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 8.5,
+      "rate": 7.5,
       "name_ar": "انيجو رويز ديجالاريتا"
      },
      {
@@ -337,7 +337,7 @@
       "shirt": 6,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 8.5,
+      "rate": 7.5,
       "name_ar": "بينات برادوس دياز"
      },
      {
@@ -347,7 +347,7 @@
       "shirt": 7,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.6,
+      "rate": 5.7,
       "name_ar": "اليكس بيرينغوير"
      },
      {
@@ -357,7 +357,7 @@
       "shirt": 8,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.2,
+      "rate": 6.4,
       "name_ar": "أوهيان سانسيت"
      },
      {
@@ -367,7 +367,7 @@
       "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 7.3,
+      "rate": 6.5,
       "name_ar": "نيكو ويليامز"
      },
      {
@@ -377,7 +377,7 @@
       "shirt": 9,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.2,
+      "rate": 6.1,
       "name_ar": "ايناكي وليامز"
      }
     ],
@@ -552,15 +552,71 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": [],
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 17,
+   "extra": null,
+   "side": "away",
+   "sort": 3009131097000,
+   "type": "shot_missed",
+   "player": {
+    "id": "18666",
+    "name": "I. Williams",
+    "full_name": "Iñaki Williams",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "no_goal",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 19,
+   "extra": null,
+   "side": "home",
+   "sort": 3009131401,
+   "type": "goal",
+   "player": {
+    "id": "113445",
+    "name": "B. Nsongo",
+    "full_name": "Bil Nsongo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "54172",
+    "name": "Miguel Loureiro",
+    "full_name": "Miguel Loureiro Ameijenda",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ ],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
-     "Fls": 0,
-     "Ths": 3,
-     "Ofs": 0,
+     "Fls": 1,
+     "Ths": 5,
+     "Ofs": 1,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
@@ -571,16 +627,16 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 1,
-     "Pss": 45,
+     "Pss": 38,
      "Cos": 0,
-     "Shon": 0,
-     "Xg": 0.02
+     "Shon": 1,
+     "Xg": 0.56
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 4,
+     "Fls": 5,
      "Ths": 6,
      "Ofs": 0,
      "Crs": 0,
@@ -589,14 +645,14 @@
      "YRcs": 0,
      "Shof": 2,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 0,
      "Goa": 1,
-     "Pss": 55,
-     "Cos": 0,
+     "Pss": 62,
+     "Cos": 1,
      "Shon": 1,
-     "Xg": 0.15
+     "Xg": 0.17
     }
    }
   ],
@@ -604,9 +660,9 @@
    {
     "side": "home",
     "first": {
-     "Fls": 0,
-     "Ths": 3,
-     "Ofs": 0,
+     "Fls": 1,
+     "Ths": 5,
+     "Ofs": 1,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
@@ -617,17 +673,17 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 1,
-     "Pss": 45,
+     "Pss": 38,
      "Cos": 0,
-     "Shon": 0,
-     "Xg": 0.02
+     "Shon": 1,
+     "Xg": 0.56
     },
     "second": {}
    },
    {
     "side": "away",
     "first": {
-     "Fls": 4,
+     "Fls": 5,
      "Ths": 6,
      "Ofs": 0,
      "Crs": 0,
@@ -636,14 +692,14 @@
      "YRcs": 0,
      "Shof": 2,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 0,
      "Goa": 1,
-     "Pss": 55,
-     "Cos": 0,
+     "Pss": 62,
+     "Cos": 1,
      "Shon": 1,
-     "Xg": 0.15
+     "Xg": 0.17
     },
     "second": {}
    }

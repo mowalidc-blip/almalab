@@ -1,6 +1,6 @@
 {
  "id": "1816507",
- "fetched_at": "2026-12-13T15:33:13.145Z",
+ "fetched_at": "2026-12-13T15:40:51.483Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -28,19 +28,19 @@
       "rate": null
      },
      {
-      "id": "86077",
-      "name": "Kevyn Monteiro",
-      "full_name": "Kevyn Monteiro",
-      "shirt": 4,
+      "id": "19mq6gsvnfvnzugpbfwniqj1l",
+      "name": "Jóbson de Brito Gonzaga",
+      "full_name": "Jóbson de Brito Gonzaga",
+      "shirt": 26,
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null
      },
      {
-      "id": "19mq6gsvnfvnzugpbfwniqj1l",
-      "name": "Jóbson de Brito Gonzaga",
-      "full_name": "Jóbson de Brito Gonzaga",
-      "shirt": 26,
+      "id": "86077",
+      "name": "Kevyn Monteiro",
+      "full_name": "Kevyn Monteiro",
+      "shirt": 4,
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null
@@ -56,19 +56,19 @@
       "name_ar": "دينيس بينتو"
      },
      {
-      "id": "fwjwegjstc3k5oj7ywlm702c",
-      "name": "Rodrigo Alonso Martín",
-      "full_name": "Rodrigo Alonso Martín",
-      "shirt": 21,
+      "id": "90272",
+      "name": "Guilherme Liberato",
+      "full_name": "Guilherme Liberato",
+      "shirt": 65,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
      },
      {
-      "id": "90272",
-      "name": "Guilherme Liberato",
-      "full_name": "Guilherme Liberato",
-      "shirt": 65,
+      "id": "fwjwegjstc3k5oj7ywlm702c",
+      "name": "Rodrigo Alonso Martín",
+      "full_name": "Rodrigo Alonso Martín",
+      "shirt": 21,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -470,14 +470,39 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 9,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "",
+    "name": "C. Songa",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ ],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
-     "Fls": 0,
-     "Ths": 1,
+     "Fls": 2,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -488,17 +513,17 @@
      "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 15,
+     "Goa": 2,
+     "Pss": 23,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 1
     }
    },
    {
     "side": "away",
     "stats": {
      "Fls": 0,
-     "Ths": 0,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -510,8 +535,8 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 85,
-     "Cos": 0,
+     "Pss": 77,
+     "Cos": 3,
      "Shon": 0
     }
    }
@@ -520,8 +545,8 @@
    {
     "side": "home",
     "first": {
-     "Fls": 0,
-     "Ths": 1,
+     "Fls": 2,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -532,10 +557,10 @@
      "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 15,
+     "Goa": 2,
+     "Pss": 23,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 1
     },
     "second": {}
    },
@@ -543,7 +568,7 @@
     "side": "away",
     "first": {
      "Fls": 0,
-     "Ths": 0,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -555,8 +580,8 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 85,
-     "Cos": 0,
+     "Pss": 77,
+     "Cos": 3,
      "Shon": 0
     },
     "second": {}

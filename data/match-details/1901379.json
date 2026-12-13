@@ -1,6 +1,6 @@
 {
  "id": "1901379",
- "fetched_at": "2026-12-13T15:33:16.816Z",
+ "fetched_at": "2026-12-13T15:40:55.930Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -18,13 +18,14 @@
       "rate": null
      },
      {
-      "id": "4k0i6aiusn16hxs20cyzcvuvo",
-      "name": "Yousif Ahmed Saeed Ebrahim Al Marzooqi",
-      "full_name": "Yousif Ahmed Saeed Ebrahim Al Marzooqi",
-      "shirt": 26,
+      "id": "5589",
+      "name": "Vinicius Serafim",
+      "full_name": "Vinicius Serafim",
+      "shirt": 4,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null
+      "rate": null,
+      "name_ar": "سيرافيم"
      },
      {
       "id": "61huc8rado1jmr8ilgyv2aqxh",
@@ -36,14 +37,13 @@
       "rate": null
      },
      {
-      "id": "5589",
-      "name": "Vinicius Serafim",
-      "full_name": "Vinicius Serafim",
-      "shirt": 4,
+      "id": "4k0i6aiusn16hxs20cyzcvuvo",
+      "name": "Yousif Ahmed Saeed Ebrahim Al Marzooqi",
+      "full_name": "Yousif Ahmed Saeed Ebrahim Al Marzooqi",
+      "shirt": 26,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null,
-      "name_ar": "سيرافيم"
+      "rate": null
      },
      {
       "id": "yli36z0ead9yvggj4nz8rt9l",
@@ -64,15 +64,6 @@
       "rate": null
      },
      {
-      "id": "6ilwzikxxijl9pprtzz8bxf6c",
-      "name": "Zackariah Mohammed",
-      "full_name": "Zackariah Mohammed",
-      "shirt": 8,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null
-     },
-     {
       "id": "cxzkpg9a9jgucv9ddygcxjfh0",
       "name": "Rostand Delord Menpweh Djooh",
       "full_name": "Rostand Delord Menpweh Djooh",
@@ -82,10 +73,10 @@
       "rate": null
      },
      {
-      "id": "9f680rll0jt230uktyv87z0lx",
-      "name": "Khalid Abdulraheem Mohamed Salem Bawazir",
-      "full_name": "Khalid Abdulraheem Mohamed Salem Bawazir",
-      "shirt": 14,
+      "id": "6ilwzikxxijl9pprtzz8bxf6c",
+      "name": "Zackariah Mohammed",
+      "full_name": "Zackariah Mohammed",
+      "shirt": 8,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -95,8 +86,8 @@
       "name": "Marcelo José de Lima Filho",
       "full_name": "Marcelo José de Lima Filho",
       "shirt": 7,
-      "pos": "FW",
-      "pos_name": "Forward",
+      "pos": "MF",
+      "pos_name": "Midfielder",
       "rate": null
      },
      {
@@ -104,6 +95,15 @@
       "name": "Karim El Berkaoui",
       "full_name": "Karim El Berkaoui",
       "shirt": 95,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "9f680rll0jt230uktyv87z0lx",
+      "name": "Khalid Abdulraheem Mohamed Salem Bawazir",
+      "full_name": "Khalid Abdulraheem Mohamed Salem Bawazir",
+      "shirt": 14,
       "pos": "FW",
       "pos_name": "Forward",
       "rate": null
@@ -473,7 +473,7 @@
     "side": "home",
     "stats": {
      "Fls": 0,
-     "Ths": 0,
+     "Ths": 1,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -484,8 +484,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 100,
+     "Goa": 1,
+     "Pss": 26,
      "Cos": 0,
      "Shon": 0
     }
@@ -493,8 +493,8 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 1,
-     "Ths": 0,
+     "Fls": 2,
+     "Ths": 1,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -502,12 +502,12 @@
      "YRcs": 0,
      "Shof": 0,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 2,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 0,
-     "Cos": 0,
+     "Goa": 1,
+     "Pss": 74,
+     "Cos": 2,
      "Shon": 0
     }
    }
@@ -517,7 +517,7 @@
     "side": "home",
     "first": {
      "Fls": 0,
-     "Ths": 0,
+     "Ths": 1,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -528,8 +528,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 100,
+     "Goa": 1,
+     "Pss": 26,
      "Cos": 0,
      "Shon": 0
     },
@@ -538,8 +538,8 @@
    {
     "side": "away",
     "first": {
-     "Fls": 1,
-     "Ths": 0,
+     "Fls": 2,
+     "Ths": 1,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -547,12 +547,12 @@
      "YRcs": 0,
      "Shof": 0,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 2,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 0,
-     "Cos": 0,
+     "Goa": 1,
+     "Pss": 74,
+     "Cos": 2,
      "Shon": 0
     },
     "second": {}

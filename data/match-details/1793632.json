@@ -1,6 +1,6 @@
 {
  "id": "1793632",
- "fetched_at": "2026-12-13T15:32:59.928Z",
+ "fetched_at": "2026-12-13T15:40:39.427Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -736,13 +736,41 @@
     "pos_name": null,
     "rate": null
    },
-   "assist": null,
+   "assist": {
+    "id": "15331",
+    "name": "C. Tzolis",
+    "full_name": "Christos Tzolis",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
    "sub": false,
-   "reason": null,
    "score": {
     "home": 4,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 82,
+   "extra": null,
+   "side": "away",
+   "sort": 3009137409,
+   "type": "other",
+   "player": {
+    "id": "66004",
+    "name": "Rayan",
+    "full_name": "Rayan",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -762,33 +790,33 @@
      "Shbl": 3,
      "Att": 0,
      "Gks": 1,
-     "Goa": 7,
-     "Pss": 56,
+     "Goa": 8,
+     "Pss": 54,
      "Cos": 4,
-     "Shon": 5,
-     "Xg": 3.16
+     "Shon": 6,
+     "Xg": 3.41
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 10,
-     "Ths": 13,
+     "Fls": 11,
+     "Ths": 14,
      "Ofs": 0,
      "Crs": 8,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 9,
+     "Shof": 11,
      "Shwd": 0,
      "Shbl": 3,
      "Att": 0,
-     "Gks": 1,
+     "Gks": 2,
      "Goa": 6,
-     "Pss": 44,
+     "Pss": 46,
      "Cos": 6,
      "Shon": 2,
-     "Xg": 1.39
+     "Xg": 1.57
     }
    }
   ],
@@ -827,11 +855,11 @@
      "Shbl": 3,
      "Att": 0,
      "Gks": 0,
-     "Goa": 3,
-     "Pss": 55,
+     "Goa": 4,
+     "Pss": 51,
      "Cos": 2,
-     "Shon": 3,
-     "Xg": 1.56
+     "Shon": 4,
+     "Xg": 1.81
     }
    },
    {
@@ -856,23 +884,23 @@
      "Xg": 1.28
     },
     "second": {
-     "Fls": 3,
-     "Ths": 4,
+     "Fls": 4,
+     "Ths": 5,
      "Ofs": 0,
      "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 3,
+     "Shof": 5,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 1,
-     "Pss": 45,
+     "Pss": 49,
      "Cos": 2,
      "Shon": 0,
-     "Xg": 0.1
+     "Xg": 0.29
     }
    }
   ]
