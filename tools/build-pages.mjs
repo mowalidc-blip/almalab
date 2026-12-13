@@ -122,9 +122,33 @@ function withSquadNames(detail, game) {
     const coach = checkedName(s.coach, officialArabic.coaches);
     return {...s, ...(coach ? {coach: {...s.coach, name_ar: coach}} : {}), ...Object.fromEntries(['starters', 'bench', 'unavailable'].filter(k => Array.isArray(s[k])).map(k => [k, s[k].map(localize)]))};
   };
+  // نفس قاعدة التشكيل على الأحداث: قاموس اللاعبين بالمعرّف، وبعده خريطة أسماء الفريق
+  // بمفتاح الاسم المطبَّع. الأحداث بترجع من المزود إنجليزي في locale=en و ar الاتنين،
+  // فمفيش مصدر عربي غير اللي بنستخدمه في التشكيل.
+  const mapSideIncident = (p, side) => {
+    if (!p || typeof p !== 'object') return p;
+    const team = side === 'home' ? game.home : side === 'away' ? game.away : null;
+    const clubName = team?.name_en || team?.name;
+    const entries = Object.hasOwn(eligibleNames, clubName) ? eligibleNames[clubName].names : null;
+    const preferred = p && p.id && Object.hasOwn(officialArabic.players, String(p.id)) ? officialArabic.players[String(p.id)].ar : null;
+    if (preferred) return {...p, name_ar: preferred};
+    if (!entries) return p;
+    for (const name of [p.full_name, p.name]) {
+      const key = squadKey(name);
+      if (Object.hasOwn(entries, key) && /[\p{Script=Arabic}]/u.test(entries[key].ar || '')) {
+        usedSources.add(eligibleNames[clubName].page);
+        return {...p, name_ar: entries[key].ar};
+      }
+    }
+    return p;
+  };
+  const localizeIncidents = (list) => Array.isArray(list) ? list.map((inc) => ({...inc,
+    player: mapSideIncident(inc.player, inc.side),
+    assist: mapSideIncident(inc.assist, inc.side)})) : list;
   const localized = { ...detail,
     lineups: Array.isArray(detail.lineups?.teams) ? { ...detail.lineups, teams: detail.lineups.teams.map(mapSide) } : detail.lineups,
-    previous_lineups: Array.isArray(detail.previous_lineups?.sides) ? { ...detail.previous_lineups, sides: detail.previous_lineups.sides.map(mapSide) } : detail.previous_lineups
+    previous_lineups: Array.isArray(detail.previous_lineups?.sides) ? { ...detail.previous_lineups, sides: detail.previous_lineups.sides.map(mapSide) } : detail.previous_lineups,
+    incidents: localizeIncidents(detail.incidents)
   };
   return { ...localized, squadNameSources: [...usedSources].filter(Boolean) };
 }
