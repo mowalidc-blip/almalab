@@ -1,6 +1,6 @@
 {
  "id": "1821098",
- "fetched_at": "2026-12-13T17:10:25.398Z",
+ "fetched_at": "2026-12-13T17:18:52.520Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -570,6 +570,58 @@
     "home": 2,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 49,
+   "extra": null,
+   "side": "away",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "31487",
+    "name": "Fabinho",
+    "full_name": "Fabinho",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 51,
+   "extra": null,
+   "side": "home",
+   "sort": 6,
+   "type": "goal",
+   "player": {
+    "id": "60677",
+    "name": "M. Greenwood",
+    "full_name": "Mason Greenwood",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "12467",
+    "name": "A. Brown",
+    "full_name": "Archie Brown",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 3,
+    "away": 1
+   }
   }
  ],
  "statistics": {
@@ -577,32 +629,32 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 5,
-     "Ths": 9,
+     "Fls": 6,
+     "Ths": 10,
      "Ofs": 1,
      "Crs": 7,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 4,
+     "Shof": 5,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 1,
-     "Goa": 3,
-     "Pss": 60,
+     "Goa": 4,
+     "Pss": 57,
      "Cos": 3,
-     "Shon": 6
+     "Shon": 7
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 3,
-     "Ths": 7,
+     "Fls": 5,
+     "Ths": 12,
      "Ofs": 0,
      "Crs": 3,
-     "Ycs": 1,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 3,
@@ -610,8 +662,8 @@
      "Shbl": 2,
      "Att": 0,
      "Gks": 4,
-     "Goa": 6,
-     "Pss": 40,
+     "Goa": 8,
+     "Pss": 43,
      "Cos": 3,
      "Shon": 2
     }
@@ -639,22 +691,22 @@
      "Shon": 5
     },
     "second": {
-     "Fls": 0,
-     "Ths": 0,
+     "Fls": 1,
+     "Ths": 1,
      "Ofs": 0,
      "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 46,
+     "Goa": 1,
+     "Pss": 36,
      "Cos": 0,
-     "Shon": 1
+     "Shon": 2
     }
    },
    {
@@ -678,11 +730,11 @@
      "Shon": 2
     },
     "second": {
-     "Fls": 0,
-     "Ths": 0,
+     "Fls": 2,
+     "Ths": 5,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -690,8 +742,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 54,
+     "Goa": 2,
+     "Pss": 64,
      "Cos": 0,
      "Shon": 0
     }

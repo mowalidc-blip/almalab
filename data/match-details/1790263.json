@@ -1,6 +1,6 @@
 {
  "id": "1790263",
- "fetched_at": "2026-12-13T17:10:23.625Z",
+ "fetched_at": "2026-12-13T17:18:50.789Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -653,6 +653,38 @@
     "player_in_id": "19980",
     "player_out": "Denso Kasius",
     "player_out_id": "15643"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "J. Hartog",
+    "player_in_id": "54482",
+    "player_out": "Elijah Dijkstra",
+    "player_out_id": "66506"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "E. Dijkstra",
+    "player_in_id": "66506",
+    "player_out": "Jasper Hartog",
+    "player_out_id": "54482"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "D. Fonville",
+    "player_in_id": "36489",
+    "player_out": "Bryan Linssen",
+    "player_out_id": "20255"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "B. Linssen",
+    "player_in_id": "20255",
+    "player_out": "Deveron Fonville",
+    "player_out_id": "36489"
    }
   ],
   "names_locale": "ar"
@@ -775,6 +807,27 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 75,
+   "extra": null,
+   "side": "away",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "15602",
+    "name": "M. Bakker",
+    "full_name": "Mitchel Bakker",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -782,8 +835,8 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 8,
-     "Ths": 12,
+     "Fls": 9,
+     "Ths": 16,
      "Ofs": 1,
      "Crs": 1,
      "Ycs": 1,
@@ -793,9 +846,9 @@
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 5,
-     "Pss": 48,
+     "Pss": 47,
      "Cos": 3,
      "Shon": 4
     }
@@ -804,21 +857,21 @@
     "side": "away",
     "stats": {
      "Fls": 10,
-     "Ths": 13,
+     "Ths": 14,
      "Ofs": 1,
-     "Crs": 4,
-     "Ycs": 2,
+     "Crs": 6,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 3,
      "Shwd": 0,
-     "Shbl": 4,
+     "Shbl": 5,
      "Att": 0,
      "Gks": 3,
      "Goa": 3,
-     "Pss": 52,
-     "Cos": 5,
-     "Shon": 1
+     "Pss": 53,
+     "Cos": 6,
+     "Shon": 2
     }
    }
   ],
@@ -844,8 +897,8 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 4,
-     "Ths": 3,
+     "Fls": 5,
+     "Ths": 7,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -855,9 +908,9 @@
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 2,
-     "Pss": 61,
+     "Pss": 55,
      "Cos": 2,
      "Shon": 3
     }
@@ -884,21 +937,21 @@
     },
     "second": {
      "Fls": 3,
-     "Ths": 3,
+     "Ths": 4,
      "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 1,
+     "Crs": 2,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 2,
      "Goa": 1,
-     "Pss": 39,
-     "Cos": 0,
-     "Shon": 0
+     "Pss": 45,
+     "Cos": 1,
+     "Shon": 1
     }
    }
   ]

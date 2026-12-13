@@ -1,6 +1,6 @@
 {
  "id": "1816507",
- "fetched_at": "2026-12-13T17:10:14.588Z",
+ "fetched_at": "2026-12-13T17:18:42.320Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -611,6 +611,22 @@
     "player_in_id": "25627",
     "player_out": "Umar Abubakar",
     "player_out_id": "108337"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "Landerson",
+    "player_in_id": "109686",
+    "player_out": "Tiago Andrade",
+    "player_out_id": "87901"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "Tiago Andrade",
+    "player_in_id": "87901",
+    "player_out": "Landerson Costa Araujo",
+    "player_out_id": "109686"
    }
   ],
   "names_locale": "ar"
@@ -784,7 +800,7 @@
    "minute": 52,
    "extra": null,
    "side": "home",
-   "sort": 1005,
+   "sort": 1006,
    "type": "yellow",
    "player": {
     "id": "",
@@ -851,6 +867,27 @@
     "home": 2,
     "away": 2
    }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": null,
+   "side": "home",
+   "sort": 1005,
+   "type": "yellow",
+   "player": {
+    "id": "32275",
+    "name": "N. John",
+    "full_name": "Nile John",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -859,7 +896,7 @@
     "side": "home",
     "stats": {
      "Fls": 14,
-     "Ths": 18,
+     "Ths": 21,
      "Ofs": 1,
      "Crs": 0,
      "Ycs": 3,
@@ -867,11 +904,11 @@
      "YRcs": 0,
      "Shof": 0,
      "Shwd": 0,
-     "Shbl": 3,
+     "Shbl": 4,
      "Att": 0,
      "Gks": 1,
-     "Goa": 8,
-     "Pss": 46,
+     "Goa": 10,
+     "Pss": 47,
      "Cos": 5,
      "Shon": 2
     }
@@ -880,19 +917,19 @@
     "side": "away",
     "stats": {
      "Fls": 11,
-     "Ths": 15,
+     "Ths": 20,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
      "Gks": 0,
      "Goa": 4,
-     "Pss": 54,
+     "Pss": 53,
      "Cos": 6,
      "Shon": 3
     }
@@ -921,7 +958,7 @@
     },
     "second": {
      "Fls": 7,
-     "Ths": 9,
+     "Ths": 12,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 1,
@@ -929,11 +966,11 @@
      "YRcs": 0,
      "Shof": 0,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 3,
      "Att": 0,
      "Gks": 1,
-     "Goa": 4,
-     "Pss": 43,
+     "Goa": 6,
+     "Pss": 44,
      "Cos": 1,
      "Shon": 0
     }
@@ -960,19 +997,19 @@
     },
     "second": {
      "Fls": 6,
-     "Ths": 5,
+     "Ths": 10,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 57,
+     "Pss": 56,
      "Cos": 3,
      "Shon": 2
     }

@@ -1,6 +1,6 @@
 {
  "id": "1793639",
- "fetched_at": "2026-12-13T17:10:31.960Z",
+ "fetched_at": "2026-12-13T17:18:58.449Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -611,6 +611,27 @@
     "home": 0,
     "away": 2
    }
+  },
+  {
+   "period": 1,
+   "minute": 40,
+   "extra": null,
+   "side": "home",
+   "sort": 3009248971,
+   "type": "yellow",
+   "player": {
+    "id": "20438",
+    "name": "M. van Ewijk",
+    "full_name": "Milan van Ewijk",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -619,29 +640,29 @@
     "side": "home",
     "stats": {
      "Fls": 4,
-     "Ths": 8,
+     "Ths": 11,
      "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 0,
+     "Crs": 1,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 3,
+     "Shof": 4,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 1,
-     "Goa": 1,
-     "Pss": 51,
-     "Cos": 0,
+     "Goa": 2,
+     "Pss": 53,
+     "Cos": 2,
      "Shon": 0,
-     "Xg": 0.21
+     "Xg": 0.39
     }
    },
    {
     "side": "away",
     "stats": {
      "Fls": 4,
-     "Ths": 4,
+     "Ths": 6,
      "Ofs": 2,
      "Crs": 2,
      "Ycs": 0,
@@ -652,8 +673,8 @@
      "Shbl": 6,
      "Att": 0,
      "Gks": 0,
-     "Goa": 5,
-     "Pss": 49,
+     "Goa": 6,
+     "Pss": 47,
      "Cos": 4,
      "Shon": 3,
      "Xg": 1.15
@@ -665,22 +686,22 @@
     "side": "home",
     "first": {
      "Fls": 4,
-     "Ths": 8,
+     "Ths": 11,
      "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 0,
+     "Crs": 1,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 3,
+     "Shof": 4,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 1,
-     "Goa": 1,
-     "Pss": 51,
-     "Cos": 0,
+     "Goa": 2,
+     "Pss": 53,
+     "Cos": 2,
      "Shon": 0,
-     "Xg": 0.21
+     "Xg": 0.39
     },
     "second": {}
    },
@@ -688,7 +709,7 @@
     "side": "away",
     "first": {
      "Fls": 4,
-     "Ths": 4,
+     "Ths": 6,
      "Ofs": 2,
      "Crs": 2,
      "Ycs": 0,
@@ -699,8 +720,8 @@
      "Shbl": 6,
      "Att": 0,
      "Gks": 0,
-     "Goa": 5,
-     "Pss": 49,
+     "Goa": 6,
+     "Pss": 47,
      "Cos": 4,
      "Shon": 3,
      "Xg": 1.15
