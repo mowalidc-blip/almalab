@@ -1,6 +1,6 @@
 {
  "id": "1793642",
- "fetched_at": "2026-12-13T20:47:33.113Z",
+ "fetched_at": "2026-12-13T20:58:15.244Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -841,6 +841,27 @@
     "home": 2,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 6,
+   "side": "home",
+   "sort": 3009404535,
+   "type": "yellow",
+   "player": {
+    "id": "15445",
+    "name": "D. Kamada",
+    "full_name": "Daichi Kamada",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -848,11 +869,11 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 9,
-     "Ths": 14,
+     "Fls": 10,
+     "Ths": 16,
      "Ofs": 3,
      "Crs": 2,
-     "Ycs": 1,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 4,
@@ -860,8 +881,8 @@
      "Shbl": 1,
      "Att": 0,
      "Gks": 7,
-     "Goa": 9,
-     "Pss": 37,
+     "Goa": 12,
+     "Pss": 36,
      "Cos": 0,
      "Shon": 4,
      "Xg": 1.83
@@ -871,22 +892,22 @@
     "side": "away",
     "stats": {
      "Fls": 11,
-     "Ths": 17,
+     "Ths": 19,
      "Ofs": 1,
-     "Crs": 3,
+     "Crs": 7,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 7,
+     "Shof": 11,
      "Shwd": 0,
-     "Shbl": 3,
+     "Shbl": 6,
      "Att": 0,
      "Gks": 2,
      "Goa": 6,
-     "Pss": 63,
-     "Cos": 7,
+     "Pss": 64,
+     "Cos": 10,
      "Shon": 8,
-     "Xg": 2.39
+     "Xg": 2.74
     }
    }
   ],
@@ -913,11 +934,11 @@
      "Xg": 1.34
     },
     "second": {
-     "Fls": 6,
-     "Ths": 7,
+     "Fls": 7,
+     "Ths": 9,
      "Ofs": 1,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 1,
@@ -925,7 +946,7 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 5,
-     "Goa": 4,
+     "Goa": 7,
      "Pss": 19,
      "Cos": 0,
      "Shon": 1,
@@ -955,22 +976,22 @@
     },
     "second": {
      "Fls": 5,
-     "Ths": 12,
+     "Ths": 14,
      "Ofs": 0,
-     "Crs": 3,
+     "Crs": 7,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 3,
+     "Shof": 7,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 5,
      "Att": 0,
      "Gks": 0,
      "Goa": 2,
      "Pss": 81,
-     "Cos": 6,
+     "Cos": 9,
      "Shon": 6,
-     "Xg": 1.59
+     "Xg": 1.94
     }
    }
   ]

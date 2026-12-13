@@ -1,6 +1,6 @@
 {
  "id": "1785449",
- "fetched_at": "2026-12-13T20:47:34.649Z",
+ "fetched_at": "2026-12-13T20:57:37.395Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -625,11 +625,83 @@
     "player_in_id": "19995",
     "player_out": "Benoît Badiashile",
     "player_out_id": "2416"
+   },
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "M. Politano",
+    "player_in_id": "16574",
+    "player_out": null,
+    "player_out_id": "1e03r0jzxkpqbfiao98w06cr8"
+   },
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "Giovane",
+    "player_in_id": null,
+    "player_out": "Matteo Politano",
+    "player_out_id": "16574"
    }
   ],
   "names_locale": "ar"
  },
- "incidents": [],
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 46,
+   "extra": null,
+   "side": "away",
+   "sort": 3009403411,
+   "type": "goal",
+   "player": {
+    "id": "29935",
+    "name": "C. Pulisic",
+    "full_name": "Christian Pulisic",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 52,
+   "extra": null,
+   "side": "home",
+   "sort": 3009405147,
+   "type": "goal",
+   "player": {
+    "id": "27778",
+    "name": "S. McTominay",
+    "full_name": "Scott McTominay",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "3239",
+    "name": "K. De Bruyne",
+    "full_name": "Kevin De Bruyne",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ ],
  "statistics": {
   "teams": [
    {
@@ -648,17 +720,17 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 1,
-     "Pss": 58,
+     "Pss": 59,
      "Cos": 3,
-     "Shon": 4,
-     "Xg": 1.1
+     "Shon": 5,
+     "Xg": 1.25
     }
    },
    {
     "side": "away",
     "stats": {
      "Fls": 1,
-     "Ths": 11,
+     "Ths": 12,
      "Ofs": 0,
      "Crs": 1,
      "Ycs": 0,
@@ -670,10 +742,10 @@
      "Att": 0,
      "Gks": 4,
      "Goa": 6,
-     "Pss": 42,
+     "Pss": 41,
      "Cos": 1,
-     "Shon": 2,
-     "Xg": 0.21
+     "Shon": 3,
+     "Xg": 0.37
     }
    }
   ],
@@ -697,9 +769,27 @@
      "Pss": 58,
      "Cos": 3,
      "Shon": 4,
-     "Xg": 1.1
+     "Xg": 1.11
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 64,
+     "Cos": 0,
+     "Shon": 1,
+     "Xg": 0.14
+    }
    },
    {
     "side": "away",
@@ -720,9 +810,27 @@
      "Pss": 42,
      "Cos": 1,
      "Shon": 2,
-     "Xg": 0.21
+     "Xg": 0.23
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 1,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 36,
+     "Cos": 0,
+     "Shon": 1,
+     "Xg": 0.15
+    }
    }
   ]
  },

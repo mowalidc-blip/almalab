@@ -1,6 +1,6 @@
 {
  "id": "1816509",
- "fetched_at": "2026-12-13T20:47:41.866Z",
+ "fetched_at": "2026-12-13T20:57:44.508Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -479,38 +479,60 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": [],
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 20,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "64599",
+    "name": "Bernardo Schappo",
+    "full_name": "Bernardo Schappo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
-     "Fls": 1,
-     "Ths": 5,
-     "Ofs": 0,
+     "Fls": 2,
+     "Ths": 9,
+     "Ofs": 1,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 1,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 2,
      "Att": 0,
      "Gks": 0,
-     "Goa": 1,
-     "Pss": 67,
-     "Cos": 1,
+     "Goa": 2,
+     "Pss": 64,
+     "Cos": 2,
      "Shon": 2
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 1,
-     "Ths": 2,
+     "Fls": 3,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -519,7 +541,7 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 1,
-     "Pss": 33,
+     "Pss": 36,
      "Cos": 0,
      "Shon": 0
     }
@@ -529,21 +551,21 @@
    {
     "side": "home",
     "first": {
-     "Fls": 1,
-     "Ths": 5,
-     "Ofs": 0,
+     "Fls": 2,
+     "Ths": 9,
+     "Ofs": 1,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 1,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 2,
      "Att": 0,
      "Gks": 0,
-     "Goa": 1,
-     "Pss": 67,
-     "Cos": 1,
+     "Goa": 2,
+     "Pss": 64,
+     "Cos": 2,
      "Shon": 2
     },
     "second": {}
@@ -551,11 +573,11 @@
    {
     "side": "away",
     "first": {
-     "Fls": 1,
-     "Ths": 2,
+     "Fls": 3,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -564,7 +586,7 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 1,
-     "Pss": 33,
+     "Pss": 36,
      "Cos": 0,
      "Shon": 0
     },
