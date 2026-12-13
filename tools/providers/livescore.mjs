@@ -346,6 +346,27 @@ function normalizeInfo(raw) {
   };
 }
 
+// A separate, paced fetch for the historical lineup-only pass. Do not retry
+// throttling in-line: stop this batch and keep the captured data.
+let nextFinalLineupAt = 0;
+export async function fetchFinalLineups(eventId) {
+  const id = String(eventId);
+  if (!/^\d+$/.test(id)) return null;
+  const fetchLocale = async (locale) => {
+    await new Promise(r => setTimeout(r, Math.max(0, nextFinalLineupAt - Date.now())));
+    const res = await fetch(`${DETAIL_API}/lineups/soccer/${id}?countryCode=EG&locale=${locale}`, {
+      headers: {'User-Agent': UA, Accept: 'application/json'}, signal: AbortSignal.timeout(15000)
+    });
+    nextFinalLineupAt = Date.now() + 2000;
+    if (res.status === 404) return null;
+    if (!res.ok) throw new Error(`LiveScore HTTP ${res.status}`);
+    return res.json();
+  };
+  const lineups = normalizeLineups(await fetchLocale('en'));
+  if (lineups?.teams?.length !== 2 || !lineups.teams.every(t => t.starters.length === 11)) return null;
+  return applyArabicNames(lineups, await fetchLocale('ar'));
+}
+
 // كل تفاصيل مباراة واحدة. النداءات متتابعة بفاصل صغير: المزود غير موثّق.
 export async function fetchMatchDetail(eventId, { gapMs = 250 } = {}) {
   const id = String(eventId);
