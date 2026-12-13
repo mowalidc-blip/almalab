@@ -1,6 +1,6 @@
 {
  "id": "1812778",
- "fetched_at": "2026-12-13T17:25:26.917Z",
+ "fetched_at": "2026-12-13T17:33:37.165Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -592,7 +592,24 @@
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "W. Burger",
+    "player_in_id": "13289",
+    "player_out": "Alexander Prass",
+    "player_out_id": "6571"
+   },
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "A. Prass",
+    "player_in_id": "6571",
+    "player_out": "Wouter Burger",
+    "player_out_id": "13289"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -694,7 +711,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 3,
-     "Pss": 38,
+     "Pss": 39,
      "Cos": 2,
      "Shon": 3,
      "Xg": 2.08
@@ -716,7 +733,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 3,
-     "Pss": 62,
+     "Pss": 61,
      "Cos": 2,
      "Shon": 2,
      "Xg": 0.98
@@ -740,12 +757,29 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 3,
-     "Pss": 38,
+     "Pss": 39,
      "Cos": 2,
      "Shon": 3,
      "Xg": 2.08
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 0,
+     "Cos": 0,
+     "Shon": 0
+    }
    },
    {
     "side": "away",
@@ -763,12 +797,29 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 3,
-     "Pss": 62,
+     "Pss": 61,
      "Cos": 2,
      "Shon": 2,
      "Xg": 0.98
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 0,
+     "Cos": 0,
+     "Shon": 0
+    }
    }
   ]
  },

@@ -1,6 +1,6 @@
 {
  "id": "1821098",
- "fetched_at": "2026-12-13T17:25:19.570Z",
+ "fetched_at": "2026-12-13T17:33:29.236Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -453,7 +453,56 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "M. Eskihellaç",
+    "player_in_id": "13091",
+    "player_out": "Fabinho",
+    "player_out_id": "31487"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "Fabinho",
+    "player_in_id": "31487",
+    "player_out": "Mustafa Eskihellaç",
+    "player_out_id": "13091"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "T. Jabol-Folcarelli",
+    "player_in_id": "72225",
+    "player_out": "Mohamed Salah",
+    "player_out_id": "31483"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "Mohamed Salah",
+    "player_in_id": "31483",
+    "player_out": "Tim Jabol Folcarelli",
+    "player_out_id": "72225"
+   },
+   {
+    "minute": 65,
+    "side": "home",
+    "player_in": "D. Nene",
+    "player_in_id": "6517",
+    "player_out": "Oguz Aydin",
+    "player_out_id": "39525"
+   },
+   {
+    "minute": 65,
+    "side": "home",
+    "player_in": "O. Aydın",
+    "player_in_id": "39525",
+    "player_out": "Nene Dorgeles",
+    "player_out_id": "6517"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -622,6 +671,48 @@
     "home": 3,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 67,
+   "extra": null,
+   "side": "home",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "12467",
+    "name": "A. Brown",
+    "full_name": "Archie Brown",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 70,
+   "extra": null,
+   "side": "home",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "60677",
+    "name": "M. Greenwood",
+    "full_name": "Mason Greenwood",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -629,11 +720,11 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 7,
-     "Ths": 10,
+     "Fls": 9,
+     "Ths": 11,
      "Ofs": 1,
      "Crs": 7,
-     "Ycs": 0,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 6,
@@ -642,7 +733,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 5,
-     "Pss": 56,
+     "Pss": 60,
      "Cos": 3,
      "Shon": 7
     }
@@ -650,8 +741,8 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 5,
-     "Ths": 13,
+     "Fls": 6,
+     "Ths": 15,
      "Ofs": 0,
      "Crs": 3,
      "Ycs": 2,
@@ -663,7 +754,7 @@
      "Att": 0,
      "Gks": 4,
      "Goa": 9,
-     "Pss": 44,
+     "Pss": 40,
      "Cos": 3,
      "Shon": 2
     }
@@ -691,11 +782,11 @@
      "Shon": 5
     },
     "second": {
-     "Fls": 2,
-     "Ths": 1,
+     "Fls": 4,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 1,
-     "Ycs": 0,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 2,
@@ -704,7 +795,7 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 2,
-     "Pss": 40,
+     "Pss": 57,
      "Cos": 0,
      "Shon": 2
     }
@@ -730,8 +821,8 @@
      "Shon": 2
     },
     "second": {
-     "Fls": 2,
-     "Ths": 6,
+     "Fls": 3,
+     "Ths": 8,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 1,
@@ -743,7 +834,7 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 3,
-     "Pss": 60,
+     "Pss": 43,
      "Cos": 0,
      "Shon": 0
     }

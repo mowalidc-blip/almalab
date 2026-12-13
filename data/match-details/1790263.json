@@ -1,6 +1,6 @@
 {
  "id": "1790263",
- "fetched_at": "2026-12-13T17:25:17.917Z",
+ "fetched_at": "2026-12-13T17:33:27.132Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -685,6 +685,54 @@
     "player_in_id": "20255",
     "player_out": "Deveron Fonville",
     "player_out_id": "36489"
+   },
+   {
+    "minute": 85,
+    "side": "home",
+    "player_in": "V. Byskov",
+    "player_in_id": "51398",
+    "player_out": "Wouter Goes",
+    "player_out_id": "32105"
+   },
+   {
+    "minute": 85,
+    "side": "home",
+    "player_in": "W. Goes",
+    "player_in_id": "32105",
+    "player_out": "Valdemar Byskov",
+    "player_out_id": "51398"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "K. Kers",
+    "player_in_id": null,
+    "player_out": "Adam Tahaui",
+    "player_out_id": "92775"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "A. Tahaui",
+    "player_in_id": "92775",
+    "player_out": null,
+    "player_out_id": "1vszjcob0ipvdbvfloq3x7or8"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "W. Willumsson",
+    "player_in_id": "38188",
+    "player_out": "Dennis Geiger",
+    "player_out_id": "14737"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "D. Geiger",
+    "player_in_id": "14737",
+    "player_out": "Willum Thor Willumsson",
+    "player_out_id": "38188"
    }
   ],
   "names_locale": "ar"
@@ -849,6 +897,27 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 89,
+   "extra": null,
+   "side": "home",
+   "sort": 1005,
+   "type": "yellow",
+   "player": {
+    "id": "20648",
+    "name": "M. de Wit",
+    "full_name": "Mees De Wit",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -856,8 +925,8 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 11,
-     "Ths": 17,
+     "Fls": 12,
+     "Ths": 18,
      "Ofs": 1,
      "Crs": 1,
      "Ycs": 1,
@@ -867,8 +936,8 @@
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 5,
+     "Gks": 2,
+     "Goa": 7,
      "Pss": 47,
      "Cos": 3,
      "Shon": 4
@@ -877,10 +946,10 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 11,
-     "Ths": 17,
+     "Fls": 12,
+     "Ths": 18,
      "Ofs": 1,
-     "Crs": 7,
+     "Crs": 8,
      "Ycs": 4,
      "Rcs": 0,
      "YRcs": 0,
@@ -891,8 +960,8 @@
      "Gks": 3,
      "Goa": 3,
      "Pss": 53,
-     "Cos": 8,
-     "Shon": 2
+     "Cos": 9,
+     "Shon": 3
     }
    }
   ],
@@ -918,8 +987,8 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 7,
-     "Ths": 8,
+     "Fls": 8,
+     "Ths": 9,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -929,8 +998,8 @@
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 2,
+     "Gks": 2,
+     "Goa": 4,
      "Pss": 53,
      "Cos": 2,
      "Shon": 3
@@ -957,10 +1026,10 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 4,
-     "Ths": 7,
+     "Fls": 5,
+     "Ths": 8,
      "Ofs": 0,
-     "Crs": 3,
+     "Crs": 4,
      "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
@@ -971,8 +1040,8 @@
      "Gks": 2,
      "Goa": 1,
      "Pss": 47,
-     "Cos": 3,
-     "Shon": 1
+     "Cos": 4,
+     "Shon": 2
     }
    }
   ]
