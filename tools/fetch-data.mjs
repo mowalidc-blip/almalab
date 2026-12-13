@@ -12,7 +12,7 @@
 // ============================================================================
 
 import { writeFile, readFile, mkdir } from 'node:fs/promises';
-import { existsSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -180,30 +180,16 @@ await mkdir(detailsDir, { recursive: true });
 const dayDiff = (a, b) => Math.round((Date.parse(`${a}T00:00:00Z`) - Date.parse(`${b}T00:00:00Z`)) / 86400000);
 const detailPath = (id) => path.join(detailsDir, `${id}.json`);
 const detailExists = (id) => existsSync(detailPath(id));
-// المباراة المنتهية تُحفظ مرة واحدة، لكن التشكيلات المحفوظة قبل إضافة الأسماء
-// العربية لا تحتوي name_ar. نعيد قراءتها مرة واحدة حتى تأخذ أسماءها ثم تُحفظ.
-const detailHasNames = (id) => {
-  try {
-    return readFileSync(detailPath(id), 'utf8').includes('"name_ar"');
-  } catch (err) {
-    return false;
-  }
+// Git checkout mtime is not the time we fetched the match.
+const savedDetail = (id) => {
+  try { return JSON.parse(readFileSync(detailPath(id), 'utf8')); }
+  catch { return null; }
 };
+const completeXI = (d) => d?.lineups?.status === 'confirmed' && ['home', 'away'].every(side =>
+  d.lineups.teams?.find(t => t.side === side)?.starters?.length === 11);
+const backfillLeagues = new Set(['egyptian-premier-league', 'saudi-pro-league', 'premier-league', 'laliga', 'serie-a', 'bundesliga', 'ligue-1']);
+const backfillMax = Math.min(24, Math.max(0, Number(arg('lineup-backfill-max', 0)) || 0));
 
-// وقت كتابة الملف هو اللي بيقولنا إحنا في أنهي مرحلة: لو اتكتب قبل ما
-// المباراة تخلص، يبقى البيانات دي قديمة ولازم تتقرأ تاني بعد النهاية. ولو
-// اتكتب بعد النهاية، خلاص — مش بنعيدها تاني أبدًا.
-const detailWrittenAt = (id) => {
-  try {
-    return statSync(detailPath(id)).mtimeMs;
-  } catch (err) {
-    return null; // مفيش ملف
-  }
-};
-
-// المباراة اللي ملفها موجود ومكتوب في الوقت الصح مش محتاجة نداء تاني.
-// أقصى حاجة: قراءة قبل المباراة (تشكيلات) وقراءة بعد نهايتها (أحداث وإحصائيات)،
-// وبعد كده مفيش. وبره النافذة مفيش جلب خالص — المباراة البعيدة هتستنى لحد ما تدخل.
 const detailWindowDays = Number(arg('detail-window-days', 1));
 
 let detailWanted = [];
@@ -219,12 +205,13 @@ if (!detailsOff) {
     .filter((m) => {
       if (m.state === 'live') return true; // شغالة دلوقتي: النتيجة والأحداث بتتغير
       if (Math.abs(dayDiff(m.date, todayCairo)) > detailWindowDays) return false;
-      const written = detailWrittenAt(m.id);
-      if (written === null) return true; // مفيش ملف: نجيبه
+      const previous = savedDetail(m.id);
+      const written = Date.parse(previous?.fetched_at || '');
+      if (!Number.isFinite(written)) return true; // مفيش ملف: نجيبه
       const kick = Date.parse(m.kickoff_utc);
       if (m.state === 'finished') {
         // قراءة واحدة بعد صافرة النهاية. لو الملف اتكتب قبل كده، نعيدها مرة.
-        return written < kick + 2 * 3600 * 1000;
+        return !completeXI(previous) || written < kick + 2 * 3600 * 1000;
       }
       // لسه ما بدأتش: قراءة واحدة عند الدخول للنافذة، وواحدة في ساعة التشكيلات.
       const lineupsFrom = kick - 90 * 60 * 1000;
@@ -258,10 +245,11 @@ for (const m of detailWanted) {
     continue;
   }
   detailFailsInRow = 0;
-  // لو الملف موجود ومباراة لم تنته، ندمج: لا نمحي تفاصيل قديمة بنداء ناقص
-  if (detailExists(m.id) && m.state !== 'finished') {
+  // Don't replace a captured XI with an empty or partial response.
+  if (detailExists(m.id)) {
     try {
       const old = JSON.parse(await readFile(detailPath(m.id), 'utf8'));
+      if (completeXI(old) && !completeXI(detail)) detail.lineups = old.lineups;
       for (const key of ['lineups', 'incidents', 'statistics', 'info', 'previous_lineups']) {
         if (!detail[key] && old[key]) detail[key] = old[key];
       }
@@ -269,6 +257,31 @@ for (const m of detailWanted) {
   }
   await writeFile(detailPath(m.id), JSON.stringify(detail, null, 1), 'utf8');
   detailOk++;
+}
+
+// Historical pass: only missing final XIs in the selected leagues. A completed
+// XI is never requested again by this pass. Previously rendered files are kept.
+if (backfillMax && provider.fetchFinalLineups) {
+  const candidates = matches.filter(m => m.state === 'finished' && backfillLeagues.has(m.comp) &&
+    dayDiff(m.date, todayCairo) >= -13 && dayDiff(m.date, todayCairo) <= 0 && !completeXI(savedDetail(m.id)))
+    .sort((a, b) => b.date.localeCompare(a.date) || String(a.id).localeCompare(String(b.id)));
+  let stored = 0, missing = 0, attempted = 0;
+  for (const m of candidates.slice(0, backfillMax)) {
+    stageLabel = `historical XI ${m.id}`;
+    try {
+      attempted++;
+      const lineups = await provider.fetchFinalLineups(m.id);
+      if (!completeXI({lineups})) { missing++; continue; }
+      const old = savedDetail(m.id);
+      await writeFile(detailPath(m.id), JSON.stringify({...old, id: String(m.id),
+        fetched_at: old?.fetched_at || new Date().toISOString(), lineups}, null, 1), 'utf8');
+      stored++;
+    } catch (e) {
+      console.warn(`::warning::Historical lineup backfill paused at ${m.id}: ${e.message}`);
+      break;
+    }
+  }
+  console.log(`lineup-backfill eligible=${candidates.length} attempted=${attempted} stored=${stored} upstream_incomplete=${missing} remaining=${candidates.length-stored}`);
 }
 
 const perComp = {};
@@ -328,4 +341,3 @@ if (failures.length) {
   console.error(`✗ خلص بمشاكل: ${failures.length} — الملف اتكتب، بس راجع اللوج`);
   process.exit(1);
 }
-
