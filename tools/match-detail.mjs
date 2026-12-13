@@ -608,7 +608,7 @@ export function renderSummary(detail, m, esc, fixtures) {
   const items = [];
 
   const vn = arOrBlank(info.venue); if (vn) items.push(`<div class="sm-i"><dt>الملعب</dt><dd><bdi>${esc(vn)}</bdi>${arOrBlank(info.city) ? ` · ${esc(arOrBlank(info.city))}` : ''}${info.spectators ? ` · الحضور ${esc(String(info.spectators))}` : ''}</dd></div>`);
-  if (info.referee) items.push(`<div class="sm-i"><dt>الحكم</dt><dd><bdi>${esc(info.referee)}</bdi>${arOrBlank(info.referee_country) ? ` · ${esc(arOrBlank(info.referee_country))}` : ''}</dd></div>`);
+  if (info.referee) items.push(`<div class="sm-i"><dt>الحكم</dt><dd><bdi>${esc(info.referee_ar || info.referee)}</bdi>${arOrBlank(info.referee_country) ? ` · ${esc(arOrBlank(info.referee_country))}` : ''}</dd></div>`);
 
   const formHome = formOf(m.home.id, fixtures);
   const formAway = formOf(m.away.id, fixtures);
