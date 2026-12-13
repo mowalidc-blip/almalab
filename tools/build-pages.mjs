@@ -45,7 +45,12 @@ try {
 const site = Object.assign({}, data.site || {}, siteFile);
 
 // أسماء الفرق بالإنجليزية قد تظهر داخل تفاصيل المباراة (مثل اسم الخصم في التشكيل السابق) — نستبدلها بالعربية
+const officialArabic = JSON.parse(await readFile(path.join(ROOT, 'data/arabic-names.v1.json'), 'utf8'));
+if (officialArabic.schema_version !== 1 || officialArabic.namespace !== 'livescore') throw new Error('Invalid Arabic name dictionary');
 const TEAMS_AR = JSON.parse(await readFile(path.join(ROOT, 'data/teams-ar.json'), 'utf8')).teams || {};
+for (const [id, name] of Object.entries(officialArabic.clubs)) {
+  TEAMS_AR[id] = { ...TEAMS_AR[id], ar: name.ar };
+}
 const EN2AR = Object.values(TEAMS_AR)
   .filter((t) => t.en && t.ar && t.en.length >= 4)
   .sort((a, b) => b.en.length - a.en.length)
@@ -99,8 +104,12 @@ function withSquadNames(detail, game) {
     const team = s.side === 'home' ? game.home : s.side === 'away' ? game.away : null;
     const clubName = team?.name_en || team?.name;
     const map = Object.hasOwn(eligibleNames, clubName) ? eligibleNames[clubName].names : null;
-    if (!map) return s;
+    const checkedName = (p, entries) => p && Object.hasOwn(entries, String(p.id)) ? entries[String(p.id)].ar : null;
     const localize = (p) => {
+      if (!p) return p;
+      const preferred = checkedName(p, officialArabic.players);
+      if (preferred) return {...p, name_ar: preferred};
+      if (!map) return p;
       for (const name of [p.full_name, p.name]) {
         const key = squadKey(name);
         if (Object.hasOwn(map, key) && /[\p{Script=Arabic}]/u.test(map[key].ar || '')) {
@@ -110,7 +119,8 @@ function withSquadNames(detail, game) {
       }
       return p;
     };
-    return {...s, ...Object.fromEntries(['starters', 'bench', 'unavailable'].filter(k => Array.isArray(s[k])).map(k => [k, s[k].map(localize)]))};
+    const coach = checkedName(s.coach, officialArabic.coaches);
+    return {...s, ...(coach ? {coach: {...s.coach, name_ar: coach}} : {}), ...Object.fromEntries(['starters', 'bench', 'unavailable'].filter(k => Array.isArray(s[k])).map(k => [k, s[k].map(localize)]))};
   };
   const localized = { ...detail,
     lineups: Array.isArray(detail.lineups?.teams) ? { ...detail.lineups, teams: detail.lineups.teams.map(mapSide) } : detail.lineups,
@@ -1729,4 +1739,3 @@ console.log(`built ${pages.length} pages`);
 console.log(`home date: ${homeDate} | window ${windowFrom} → ${windowTo}`);
 console.log(`match pages: ${matches.filter(hasPage).length} | day pages: ${byDate.size - 1}`);
 console.log(`competition marks: ${Object.keys(compMarks).length}/${comps.length} | contact form: ${CONTACT.form || 'off'}`);
-
