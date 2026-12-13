@@ -1,6 +1,6 @@
 {
  "id": "1794766",
- "fetched_at": "2026-12-13T17:33:33.670Z",
+ "fetched_at": "2026-12-13T17:38:13.576Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -651,6 +651,27 @@
     "home": 2,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 58,
+   "extra": null,
+   "side": "home",
+   "sort": 3009276867,
+   "type": "yellow",
+   "player": {
+    "id": "2556",
+    "name": "Eliezer Mayenda",
+    "full_name": "Eliezer Mayenda",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -658,30 +679,30 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 6,
+     "Fls": 8,
      "Ths": 8,
      "Ofs": 0,
      "Crs": 5,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 6,
+     "Shof": 7,
      "Shwd": 0,
-     "Shbl": 7,
+     "Shbl": 9,
      "Att": 0,
      "Gks": 1,
      "Goa": 1,
-     "Pss": 63,
-     "Cos": 11,
+     "Pss": 62,
+     "Cos": 12,
      "Shon": 5,
-     "Xg": 0.73
+     "Xg": 1.01
     }
    },
    {
     "side": "away",
     "stats": {
      "Fls": 9,
-     "Ths": 10,
+     "Ths": 11,
      "Ofs": 0,
      "Crs": 1,
      "Ycs": 0,
@@ -693,7 +714,7 @@
      "Att": 0,
      "Gks": 3,
      "Goa": 6,
-     "Pss": 37,
+     "Pss": 38,
      "Cos": 1,
      "Shon": 2,
      "Xg": 0.43
@@ -723,23 +744,23 @@
      "Xg": 0.66
     },
     "second": {
-     "Fls": 1,
+     "Fls": 3,
      "Ths": 2,
      "Ofs": 0,
      "Crs": 1,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 4,
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 66,
-     "Cos": 2,
+     "Pss": 61,
+     "Cos": 3,
      "Shon": 2,
-     "Xg": 0.07
+     "Xg": 0.35
     }
    },
    {
@@ -765,7 +786,7 @@
     },
     "second": {
      "Fls": 3,
-     "Ths": 2,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -777,7 +798,7 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 0,
-     "Pss": 34,
+     "Pss": 39,
      "Cos": 0,
      "Shon": 0,
      "Xg": 0
