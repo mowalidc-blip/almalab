@@ -1,6 +1,6 @@
 {
  "id": "1816509",
- "fetched_at": "2026-12-13T19:29:03.315Z",
+ "fetched_at": "2026-12-13T20:47:41.866Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -29,16 +29,6 @@
       "name_ar": "مارتيم فرنانديز"
      },
      {
-      "id": "31867",
-      "name": "Jan Bednarek",
-      "full_name": "Jan Bednarek",
-      "shirt": 5,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "name_ar": "جان بدناريك"
-     },
-     {
       "id": "17161",
       "name": "Jakub Kiwior",
       "full_name": "Jakub Kiwior",
@@ -47,6 +37,16 @@
       "pos_name": "Defender",
       "rate": null,
       "name_ar": "جاكوب كيويور"
+     },
+     {
+      "id": "31867",
+      "name": "Jan Bednarek",
+      "full_name": "Jan Bednarek",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جان بدناريك"
      },
      {
       "id": "52893",
@@ -88,14 +88,13 @@
       "name_ar": "فيكتور مو فروهولت"
      },
      {
-      "id": "21249",
-      "name": "Pepê",
-      "full_name": "Pepê",
-      "shirt": 11,
+      "id": "88187",
+      "name": "Oskar Pietuszewski",
+      "full_name": "Oskar Pietuszewski",
+      "shirt": 77,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": null,
-      "name_ar": "بيبي"
+      "rate": null
      },
      {
       "id": "28453",
@@ -108,35 +107,26 @@
       "name_ar": "أندريه سيلفا"
      },
      {
-      "id": "88187",
-      "name": "Oskar Pietuszewski",
-      "full_name": "Oskar Pietuszewski",
-      "shirt": 77,
+      "id": "21249",
+      "name": "Pepê",
+      "full_name": "Pepê",
+      "shirt": 11,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": null
+      "rate": null,
+      "name_ar": "بيبي"
      }
     ],
     "bench": [
      {
-      "id": "21232",
-      "name": "Cláudio Ramos",
-      "full_name": "Cláudio Ramos",
-      "shirt": 14,
+      "id": "2262",
+      "name": "Seko Fofana",
+      "full_name": "Seko Fofana",
+      "shirt": 42,
       "pos": null,
-      "pos_name": "Goalkeeper",
+      "pos_name": "Midfielder",
       "rate": null,
-      "name_ar": "كلاوديو راموس"
-     },
-     {
-      "id": "16195",
-      "name": "Chris Smalling",
-      "full_name": "Chris Smalling",
-      "shirt": 6,
-      "pos": null,
-      "pos_name": "Defender",
-      "rate": null,
-      "name_ar": "كريس سمولنج"
+      "name_ar": "سيكو فوفانا"
      },
      {
       "id": "79179",
@@ -149,24 +139,14 @@
       "name_ar": "ويليام جوميز"
      },
      {
-      "id": "96313",
-      "name": "Samu Aghehowa",
-      "full_name": "Samu Aghehowa",
-      "shirt": 9,
+      "id": "42501",
+      "name": "Hwang In-beom",
+      "full_name": "Hwang In-beom",
+      "shirt": 16,
       "pos": null,
-      "pos_name": "Forward",
+      "pos_name": "Midfielder",
       "rate": null,
-      "name_ar": "صموئيل أغيهوا"
-     },
-     {
-      "id": "21251",
-      "name": "Zaidu Sanusi",
-      "full_name": "Zaidu Sanusi",
-      "shirt": 12,
-      "pos": null,
-      "pos_name": "Defender",
-      "rate": null,
-      "name_ar": "زيدو السنوسي"
+      "name_ar": "إن-بيوم هوانغ"
      },
      {
       "id": "2661",
@@ -179,24 +159,24 @@
       "name_ar": "بابلو روزاريو"
      },
      {
-      "id": "42501",
-      "name": "Hwang In-beom",
-      "full_name": "Hwang In-beom",
-      "shirt": 16,
-      "pos": null,
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "إن-بيوم هوانغ"
-     },
-     {
-      "id": "9421",
-      "name": "Borja Sainz",
-      "full_name": "Borja Sainz",
-      "shirt": 17,
+      "id": "96313",
+      "name": "Samu Aghehowa",
+      "full_name": "Samu Aghehowa",
+      "shirt": 9,
       "pos": null,
       "pos_name": "Forward",
       "rate": null,
-      "name_ar": "بورخا ساينز"
+      "name_ar": "صموئيل أغيهوا"
+     },
+     {
+      "id": "21232",
+      "name": "Cláudio Ramos",
+      "full_name": "Cláudio Ramos",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "كلاوديو راموس"
      },
      {
       "id": "15954",
@@ -209,24 +189,14 @@
       "name_ar": "نوهين بيريز"
      },
      {
-      "id": "78286",
-      "name": "Souza",
-      "full_name": "Souza",
-      "shirt": 33,
+      "id": "9421",
+      "name": "Borja Sainz",
+      "full_name": "Borja Sainz",
+      "shirt": 17,
       "pos": null,
-      "pos_name": "Defender",
+      "pos_name": "Forward",
       "rate": null,
-      "name_ar": "سوزا"
-     },
-     {
-      "id": "2262",
-      "name": "Seko Fofana",
-      "full_name": "Seko Fofana",
-      "shirt": 42,
-      "pos": null,
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "سيكو فوفانا"
+      "name_ar": "بورخا ساينز"
      },
      {
       "id": "9555",
@@ -234,9 +204,38 @@
       "full_name": "Francisco Moura",
       "shirt": 74,
       "pos": null,
-      "pos_name": "Forward",
+      "pos_name": "Defender",
       "rate": null,
       "name_ar": "فرانسيسكو مورا"
+     },
+     {
+      "id": "21251",
+      "name": "Zaidu Sanusi",
+      "full_name": "Zaidu Sanusi",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "زيدو السنوسي"
+     },
+     {
+      "id": "16195",
+      "name": "Chris Smalling",
+      "full_name": "Chris Smalling",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كريس سمولنج"
+     },
+     {
+      "id": "3ejs2v072imy9uf3nmg43i0ic",
+      "name": "João Victor de Souza Menezes",
+      "full_name": "João Victor de Souza Menezes",
+      "shirt": 33,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
      }
     ],
     "coach": {
@@ -266,6 +265,25 @@
       "name_ar": "ليو لينك"
      },
      {
+      "id": "73479",
+      "name": "Lucas Mincarelli",
+      "full_name": "Lucas Mincarelli",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لوكاس مينكاريلي دافين"
+     },
+     {
+      "id": "64599",
+      "name": "Bernardo Schappo",
+      "full_name": "Bernardo Schappo",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
       "id": "5774",
       "name": "Luan Patrick",
       "full_name": "Luan Patrick",
@@ -286,28 +304,9 @@
       "name_ar": "ستيفان ليكوفيتش"
      },
      {
-      "id": "64599",
-      "name": "Bernardo Schappo",
-      "full_name": "Bernardo Schappo",
-      "shirt": 4,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null
-     },
-     {
-      "id": "73479",
-      "name": "Lucas Mincarelli",
-      "full_name": "Lucas Mincarelli",
-      "shirt": 3,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "name_ar": "لوكاس مينكاريلي دافين"
-     },
-     {
-      "id": "27382",
-      "name": "Kevin Hoog Jansson",
-      "full_name": "Kevin Hoog Jansson",
+      "id": "34e59kt77fthmmbc8sp9mya96",
+      "name": "Kevin Höög Jansson",
+      "full_name": "Kevin Höög Jansson",
       "shirt": 6,
       "pos": "MF",
       "pos_name": "Midfielder",
@@ -324,10 +323,10 @@
       "name_ar": "خوان جوردان"
      },
      {
-      "id": "111351",
-      "name": "Alisson Souza",
-      "full_name": "Alisson Souza",
-      "shirt": 80,
+      "id": "26136",
+      "name": "Ianis Stoica",
+      "full_name": "Ianis Stoica",
+      "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -343,10 +342,10 @@
       "name_ar": "زفوناريك لفرو"
      },
      {
-      "id": "26136",
-      "name": "Ianis Stoica",
-      "full_name": "Ianis Stoica",
-      "shirt": 10,
+      "id": "111351",
+      "name": "Alisson Souza",
+      "full_name": "Alisson Souza",
+      "shirt": 80,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -373,29 +372,46 @@
       "rate": null
      },
      {
-      "id": "66160",
-      "name": "Diogo Pinto",
-      "full_name": "Diogo Pinto",
-      "shirt": 51,
+      "id": "36015",
+      "name": "Atanas Chernev",
+      "full_name": "Atanas Chernev",
+      "shirt": 79,
       "pos": null,
-      "pos_name": "Goalkeeper",
-      "rate": null,
-      "name_ar": "ديوغو بينتو"
+      "pos_name": "Defender",
+      "rate": null
      },
      {
-      "id": "2054",
-      "name": "Tom Moustier",
-      "full_name": "Tom Moustier",
-      "shirt": 28,
+      "id": "c7ssypokoa0z3mts1d6bpwu8k",
+      "name": "Eddy Doué",
+      "full_name": "Eddy Doué",
+      "shirt": 39,
       "pos": null,
       "pos_name": "Midfielder",
       "rate": null
      },
      {
-      "id": "1897206",
-      "name": "Eddy Doue",
-      "full_name": "Eddy Doue",
-      "shirt": 39,
+      "id": "265g4zot3np9fi9lg29xudmok",
+      "name": "Santiago Ferreira e Serra",
+      "full_name": "Santiago Ferreira e Serra",
+      "shirt": 78,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "440x44utqxoe1yslxbpsi0aac",
+      "name": "Henrique Gabriel Kremer Poniewas",
+      "full_name": "Henrique Gabriel Kremer Poniewas",
+      "shirt": 72,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "92541",
+      "name": "Beni Souza",
+      "full_name": "Beni Souza",
+      "shirt": 93,
       "pos": null,
       "pos_name": "Midfielder",
       "rate": null
@@ -410,6 +426,24 @@
       "rate": null
      },
      {
+      "id": "b229okcdelkic4y5py3pyoufo",
+      "name": "Tom Moustier",
+      "full_name": "Tom Moustier",
+      "shirt": 28,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "c8l9zcsoc4j4qpmcgw4br6bdg",
+      "name": "Emerson Pedro Vanga",
+      "full_name": "Emerson Pedro Vanga",
+      "shirt": 71,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
       "id": "21440",
       "name": "Rafa Soares",
       "full_name": "Rafa Soares",
@@ -420,55 +454,20 @@
       "name_ar": "رافا"
      },
      {
-      "id": "1808093",
-      "name": "Emerson Pedro Vanga",
-      "full_name": "Emerson Pedro Vanga",
-      "shirt": 71,
+      "id": "66160",
+      "name": "Diogo Pinto",
+      "full_name": "Diogo Pinto",
+      "shirt": 51,
       "pos": null,
-      "pos_name": "Midfielder",
-      "rate": null
-     },
-     {
-      "id": "1796175",
-      "name": "Henrique Poniewas",
-      "full_name": "Henrique Poniewas",
-      "shirt": 72,
-      "pos": null,
-      "pos_name": "Forward",
-      "rate": null
-     },
-     {
-      "id": "1797326",
-      "name": "Santiago Serra",
-      "full_name": "Santiago Serra",
-      "shirt": 78,
-      "pos": null,
-      "pos_name": "Midfielder",
-      "rate": null
-     },
-     {
-      "id": "36015",
-      "name": "Atanas Chernev",
-      "full_name": "Atanas Chernev",
-      "shirt": 79,
-      "pos": null,
-      "pos_name": "Defender",
-      "rate": null
-     },
-     {
-      "id": "92541",
-      "name": "Beni Souza",
-      "full_name": "Beni Souza",
-      "shirt": 93,
-      "pos": null,
-      "pos_name": "Midfielder",
-      "rate": null
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ديوغو بينتو"
      }
     ],
     "coach": {
-     "id": "764269",
-     "name": "Pepa",
-     "full_name": "Pepa",
+     "id": "enjmk92elr8jz6f3bpl84q95h",
+     "name": "Pedro Miguel Marques da Costa Filipe",
+     "full_name": "Pedro Miguel Marques da Costa Filipe",
      "shirt": null,
      "pos": null,
      "pos_name": "COACH",
@@ -480,8 +479,99 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 1,
+     "Ths": 5,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 1,
+     "Pss": 67,
+     "Cos": 1,
+     "Shon": 2
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 1,
+     "Ths": 2,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 1,
+     "Pss": 33,
+     "Cos": 0,
+     "Shon": 0
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 1,
+     "Ths": 5,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 1,
+     "Pss": 67,
+     "Cos": 1,
+     "Shon": 2
+    },
+    "second": {}
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 1,
+     "Ths": 2,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 1,
+     "Pss": 33,
+     "Cos": 0,
+     "Shon": 0
+    },
+    "second": {}
+   }
+  ]
+ },
  "info": {
   "venue": "Estadio do Dragao",
   "city": "Porto",

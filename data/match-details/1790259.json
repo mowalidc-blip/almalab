@@ -1,6 +1,6 @@
 {
  "id": "1790259",
- "fetched_at": "2026-12-13T20:28:56.439Z",
+ "fetched_at": "2026-12-13T20:47:31.544Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -668,6 +668,54 @@
     "player_in_id": null,
     "player_out": null,
     "player_out_id": "dzupo6nhx5h49to74n46bs3ys"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "S. Bouhoudane",
+    "player_in_id": null,
+    "player_out": "Nicolas Binder",
+    "player_out_id": "6646"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "N. Binder",
+    "player_in_id": "6646",
+    "player_out": null,
+    "player_out_id": "d2g3nqaeldjxd1um0o4k3unmc"
+   },
+   {
+    "minute": 84,
+    "side": "away",
+    "player_in": "W. Kooistra",
+    "player_in_id": null,
+    "player_out": null,
+    "player_out_id": "17411"
+   },
+   {
+    "minute": 84,
+    "side": "away",
+    "player_in": "D. Bouah",
+    "player_in_id": "17411",
+    "player_out": null,
+    "player_out_id": "78p3n8qluaev2d82rantcj9ck"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "M. Abdalla",
+    "player_in_id": null,
+    "player_out": "Davy Klaassen",
+    "player_out_id": "20077"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "D. Klaassen",
+    "player_in_id": "20077",
+    "player_out": null,
+    "player_out_id": "qbianttmr932drta2agkunf8"
    }
   ],
   "names_locale": "ar"
@@ -748,6 +796,114 @@
     "home": 1,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 73,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "21181",
+    "name": "Y. Bissouma",
+    "full_name": "Yves Bissouma",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 79,
+   "extra": null,
+   "side": "home",
+   "sort": 3,
+   "type": "goal",
+   "player": {
+    "id": "497",
+    "name": "O. Edvardsen",
+    "full_name": "Oliver Valaker Edvardsen",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 83,
+   "extra": null,
+   "side": "away",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "109321",
+    "name": "I. Baouf",
+    "full_name": "Ismael Baouf",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 84,
+   "extra": null,
+   "side": "away",
+   "sort": 1003,
+   "type": "second_yellow",
+   "player": {
+    "id": "109321",
+    "name": "I. Baouf",
+    "full_name": "Ismael Baouf",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 87,
+   "extra": null,
+   "side": "away",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "78p3n8qluaev2d82rantcj9ck",
+    "name": "W. Kooistra",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -755,43 +911,43 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 7,
-     "Ths": 14,
+     "Fls": 8,
+     "Ths": 16,
      "Ofs": 0,
-     "Crs": 6,
-     "Ycs": 1,
+     "Crs": 7,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 7,
      "Shwd": 0,
      "Shbl": 6,
      "Att": 0,
-     "Gks": 5,
-     "Goa": 6,
-     "Pss": 59,
+     "Gks": 6,
+     "Goa": 8,
+     "Pss": 58,
      "Cos": 3,
-     "Shon": 4
+     "Shon": 6
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 6,
-     "Ths": 5,
+     "Fls": 10,
+     "Ths": 6,
      "Ofs": 0,
      "Crs": 5,
-     "Ycs": 0,
-     "Rcs": 0,
+     "Ycs": 1,
+     "Rcs": 1,
      "YRcs": 0,
-     "Shof": 5,
+     "Shof": 7,
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 3,
-     "Goa": 8,
-     "Pss": 41,
+     "Gks": 4,
+     "Goa": 9,
+     "Pss": 42,
      "Cos": 3,
-     "Shon": 6
+     "Shon": 7
     }
    }
   ],
@@ -817,22 +973,22 @@
      "Shon": 2
     },
     "second": {
-     "Fls": 2,
-     "Ths": 1,
+     "Fls": 3,
+     "Ths": 3,
      "Ofs": 0,
-     "Crs": 1,
-     "Ycs": 0,
+     "Crs": 2,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 4,
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 4,
-     "Goa": 2,
+     "Gks": 5,
+     "Goa": 4,
      "Pss": 50,
      "Cos": 1,
-     "Shon": 2
+     "Shon": 4
     }
    },
    {
@@ -856,22 +1012,22 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 1,
-     "Ths": 2,
+     "Fls": 5,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 3,
-     "Ycs": 0,
-     "Rcs": 0,
+     "Ycs": 1,
+     "Rcs": 1,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 4,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
-     "Gks": 2,
-     "Goa": 6,
+     "Gks": 3,
+     "Goa": 7,
      "Pss": 50,
      "Cos": 2,
-     "Shon": 5
+     "Shon": 6
     }
    }
   ]

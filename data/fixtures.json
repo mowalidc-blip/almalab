@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T20:28:43.510Z",
- "generated_at_cairo": "2026-12-13T22:28:43+02:00",
+ "generated_at": "2026-12-13T20:47:18.375Z",
+ "generated_at_cairo": "2026-12-13T22:47:18+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -15465,8 +15465,8 @@
    "kickoff_cairo": "2026-12-13T21:00:00+02:00",
    "time_cairo": "21:00",
    "state": "live",
-   "status_raw": "71'",
-   "minute": 71,
+   "status_raw": "90'",
+   "minute": 90,
    "home": {
     "id": "3476",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/ajax-2026.png",
@@ -15484,7 +15484,7 @@
     "translated": true
    },
    "score": {
-    "home": 1,
+    "home": 2,
     "away": 1
    },
    "ht": {
@@ -15506,8 +15506,8 @@
    "kickoff_cairo": "2026-12-13T21:00:00+02:00",
    "time_cairo": "21:00",
    "state": "live",
-   "status_raw": "72'",
-   "minute": 72,
+   "status_raw": "90+1'",
+   "minute": "90+1",
    "home": {
     "id": "2772",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9826.png",
@@ -15526,7 +15526,7 @@
    },
    "score": {
     "home": 2,
-    "away": 0
+    "away": 1
    },
    "ht": {
     "home": 1,
@@ -15547,8 +15547,8 @@
    "kickoff_cairo": "2026-12-13T21:45:00+02:00",
    "time_cairo": "21:45",
    "state": "live",
-   "status_raw": "43'",
-   "minute": 43,
+   "status_raw": "HT",
+   "minute": null,
    "home": {
     "id": "3460",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9875.png",
@@ -15588,8 +15588,8 @@
    "kickoff_cairo": "2026-12-13T21:45:00+02:00",
    "time_cairo": "21:45",
    "state": "live",
-   "status_raw": "44'",
-   "minute": 44,
+   "status_raw": "HT",
+   "minute": null,
    "home": {
     "id": "3656",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9748.png",
@@ -15629,8 +15629,8 @@
    "kickoff_cairo": "2026-12-13T22:00:00+02:00",
    "time_cairo": "22:00",
    "state": "live",
-   "status_raw": "27'",
-   "minute": 27,
+   "status_raw": "45+1'",
+   "minute": "45+1",
    "home": {
     "id": "4009",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8633.png",
@@ -15670,8 +15670,8 @@
    "kickoff_cairo": "2026-12-13T22:00:00+02:00",
    "time_cairo": "22:00",
    "state": "live",
-   "status_raw": "28'",
-   "minute": 28,
+   "status_raw": "45+2'",
+   "minute": "45+2",
    "home": {
     "id": "102106",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/320835.png",
@@ -15710,9 +15710,9 @@
    "kickoff_utc": "2026-12-13T20:30:00.000Z",
    "kickoff_cairo": "2026-12-13T22:30:00+02:00",
    "time_cairo": "22:30",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "16'",
+   "minute": 16,
    "home": {
     "id": "262",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9773.png",
@@ -15729,8 +15729,14 @@
     "name_en": "CF Estrela da Amadora",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -22981,7 +22987,7 @@
   "teams_with_crest": 1142,
   "teams_without_crest": 16,
   "coverage_reduced": 15,
-  "details_fetched": 34,
+  "details_fetched": 35,
   "details_failed": 0,
   "details_stored": 579,
   "untranslated_team_names": []
