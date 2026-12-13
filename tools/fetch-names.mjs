@@ -11,7 +11,7 @@
 //     تاريخ الصفحة والمصدر عشان الصفحة تعرضهم.
 //   • اللاعب اللي مش في القالب ما بيتخترعش له اسم: بيفضل لاتيني.
 // ============================================================================
-import { writeFile, mkdir, readFile } from 'node:fs/promises';
+import { writeFile, mkdir, rename } from 'node:fs/promises';
 
 const UA = 'almalab-build/1.0 (squad names; contact via site)';
 const OUT = 'data/names-ar.json';
@@ -26,25 +26,32 @@ const CLUBS = {
 const AR_MONTHS = { يناير: 0, فبراير: 1, مارس: 2, ابريل: 3, أبريل: 3, مايو: 4, يونيو: 5, يوليو: 6, اغسطس: 7, أغسطس: 7, سبتمبر: 8, اكتوبر: 9, أكتوبر: 9, نوفمبر: 10, ديسمبر: 11 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const PACE_MS = 1500;
+let nextRequestAt = 0;
 
-// سياسة ويكيبيديا: طلبات مسلسلة بـUser-Agent واضح. أي 429 بيتستنى ويتكرر،
-// وإلا الطلبات بتضيع في صمت والتغطية تطلع ناقصة من غير سبب ظاهر.
-async function api(params, tries = 5) {
-  const u = 'https://ar.wikipedia.org/w/api.php?' + new URLSearchParams({ format: 'json', formatversion: '2', ...params });
-  for (let i = 0; i < tries; i++) {
-    const r = await fetch(u, { headers: { 'User-Agent': UA, 'Accept': 'application/json' } });
-    if (r.status === 429 || r.status === 503) {
-      const wait = Number(r.headers.get('retry-after') || 0) * 1000 || (800 * (i + 1));
-      console.warn('throttled', r.status, 'waiting', wait);
-      await sleep(wait);
+function retryAfter(value) {
+  if (!value) return 0;
+  return /^\d+$/.test(value) ? Number(value) * 1000 : Math.max(0, Date.parse(value) - Date.now()) || 0;
+}
+
+async function api(params) {
+  const url = 'https://ar.wikipedia.org/w/api.php?' + new URLSearchParams({format: 'json', formatversion: '2', maxlag: '5', ...params});
+  for (let attempt = 0; attempt < 5; attempt++) {
+    await sleep(Math.max(0, nextRequestAt - Date.now()));
+    const r = await fetch(url, {headers: {'User-Agent': UA, Accept: 'application/json'}, signal: AbortSignal.timeout(20000)});
+    nextRequestAt = Date.now() + PACE_MS;
+    let data;
+    if (r.ok) data = await r.json();
+    if (r.status === 429 || r.status === 503 || data?.error?.code === 'maxlag' || data?.error?.code === 'ratelimited') {
+      const wait = Math.max(retryAfter(r.headers.get('retry-after')), PACE_MS * 2 ** attempt);
+      console.warn(`Wikipedia throttled (${data?.error?.code || r.status}); retry delay ${wait}ms`);
+      if (wait > 120000 || attempt === 4) throw new Error('Wikipedia throttled; keeping previous cache');
+      nextRequestAt = Date.now() + wait;
       continue;
     }
-    if (!r.ok) throw new Error('wikipedia ' + r.status);
-    const j = await r.json();
-    await sleep(250);
-    return j;
+    if (!r.ok || data?.error) throw new Error(`Wikipedia ${data?.error?.code || r.status}`);
+    return data;
   }
-  throw new Error('wikipedia throttled after ' + tries + ' tries');
 }
 
 // قالبان مختلفان: {{تشكيلة لاعب|الرقم=|مركز=|اسم=[[..]]}} و{{لاعب تشكيلة كرة قدم|no=|pos=|name=[[..]]}}
@@ -54,7 +61,7 @@ function parseSquad(wikitext) {
   const re2 = /\{\{لاعب تشكيلة كرة قدم\s*\|([^}]*)\}\}/g;
   const grab = (body, keys) => {
     const out = {};
-    for (const part of body.split('|')) {
+    for (const part of body.match(/(?:\[\[[^\]]+\]\]|[^|])+/g) || []) {
       const m = part.match(/^\s*([^=]+?)\s*=\s*(.*)$/s);
       if (!m) continue;
       const k = m[1].trim();
@@ -101,39 +108,51 @@ function norm(s) {
 async function main() {
   const out = { generated_at: new Date().toISOString(), source: 'ar.wikipedia.org (CC BY-SA 4.0)', clubs: {} };
   for (const [club, page] of Object.entries(CLUBS)) {
-    const res = await api({ action: 'parse', page, prop: 'wikitext' });
+    const res = await api({ action: 'parse', page, prop: 'wikitext', redirects: '1' });
     const wt = res?.parse?.wikitext;
-    if (!wt) { out.clubs[club] = { page, error: 'missing' }; continue; }
+    if (!wt) throw new Error(`Missing Wikipedia squad source for ${club}; keeping previous cache`);
     const players = parseSquad(wt);
     const updated = parseUpdated(wt);
     const fresh = updated ? (Date.now() - Date.parse(updated)) / 86400000 <= FRESH_DAYS : false;
 
     // langlinks للربط: مقالة اللاعب العربي -> عنوان مقاله الإنجليزي
-    const titles = players.map((p) => p.article).filter(Boolean);
-    const links = {};
+    if (!players.length) throw new Error(`No squad rows parsed for ${club}; keeping previous cache`);
+    const titles = [...new Set(players.map((p) => p.article).filter(Boolean))];
+    const links = Object.create(null);
     for (let i = 0; i < titles.length; i += 40) {
       const batch = titles.slice(i, i + 40);
-      const r = await api({ action: 'query', prop: 'langlinks', lllang: 'en', titles: batch.join('|'), redirects: '1' });
-      // الـAPI بيرجّع العناوين بعد التطبيع والتحويل، فبنفكّ السلسلة عشان نربط
-      // العنوان اللي طلبناه بالعنوان اللي رجع فعلاً.
-      const toFinal = {};
-      for (const n of r?.query?.normalized || []) toFinal[n.from] = n.to;
-      for (const rd of r?.query?.redirects || []) toFinal[rd.from] = rd.to;
-      const finalTitle = (t) => { let x = t, guard = 0; while (toFinal[x] && guard++ < 5) x = toFinal[x]; return x; };
-      const byTitle = {};
-      for (const pg of r?.query?.pages || []) byTitle[pg.title] = pg;
+      const toFinal = Object.create(null);
+      const byTitle = Object.create(null);
+      let continuation = {};
+      const seenContinuations = new Set();
+      do {
+        const r = await api({ action: 'query', prop: 'langlinks', lllang: 'en', lllimit: 'max', titles: batch.join('|'), redirects: '1', ...continuation });
+        for (const n of [...(r.query?.normalized || []), ...(r.query?.redirects || [])]) toFinal[n.from] = n.to;
+        for (const pg of r.query?.pages || []) {
+          const en = pg.langlinks?.find((link) => link.lang === 'en')?.title;
+          if (en) byTitle[pg.title] = en;
+        }
+        continuation = r.continue || null;
+        if (continuation) {
+          const token = JSON.stringify(continuation);
+          if (seenContinuations.has(token)) throw new Error('Repeated Wikipedia continuation; keeping previous cache');
+          seenContinuations.add(token);
+        }
+      } while (continuation);
       for (const t of batch) {
-        const pg = byTitle[finalTitle(t)];
-        const en = pg?.langlinks?.[0]?.title;
-        if (en) links[t] = en;
+        let final = t;
+        for (let hop = 0; toFinal[final] && hop < 10; hop++) final = toFinal[final];
+        if (byTitle[final]) links[t] = byTitle[final];
       }
     }
 
-    const map = {};
+    const map = Object.create(null);
     for (const p of players) {
       const en = p.article ? links[p.article] : null;
       if (!en) continue;                      // مفيش ربط: الاسم يفضل لاتيني
-      map[norm(en)] = {
+      const key = norm(en.replace(/\s+\([^)]*\)$/, ''));
+      if (!key) continue;
+      map[key] = {
         ar: p.ar,
         no: fresh ? p.no : null,              // الرقم والمركز من صفحة حديثة بس
         pos: fresh ? p.pos : null,
@@ -142,11 +161,14 @@ async function main() {
         updated
       };
     }
-    out.clubs[club] = { page, updated, fresh, players: players.length, mapped: Object.keys(map).length, names: map };
+    const mapped = Object.keys(map).length;
+    out.clubs[club] = { page, updated, fresh, players: players.length, mapped, coverage_percent: Math.round(mapped * 10000 / players.length) / 100, names: map };
     console.log(`${club}: ${players.length} players, ${Object.keys(map).length} mapped, page updated ${updated || 'unknown'}${fresh ? '' : ' (stale: names only)'}`);
   }
   await mkdir('data', { recursive: true });
-  await writeFile(OUT, JSON.stringify(out, null, 1), 'utf8');
+  const tmp = `${OUT}.${process.pid}.tmp`;
+  await writeFile(tmp, JSON.stringify(out, null, 1) + '\n', 'utf8');
+  await rename(tmp, OUT);
   console.log('wrote', OUT);
 }
 
