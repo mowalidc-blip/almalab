@@ -114,7 +114,7 @@ const POS_LABEL = { 1: 'GK', 2: 'DF', 3: 'MF', 4: 'FW' };
 function playerOf(p) {
   if (!p) return null;
   return {
-    id: String(p.Aid || p.Pid || ''),
+    id: String(p.Aid || p.Pid || p.ID || ''),
     name: String(p.Pn || `${p.Fn || ''} ${p.Ln || ''}`).trim(),
     full_name: String(`${p.Fn || ''} ${p.Ln || ''}`).trim(),
     shirt: p.Snu ?? null,
