@@ -1,6 +1,6 @@
 {
  "id": "1816512",
- "fetched_at": "2026-12-13T18:56:44.025Z",
+ "fetched_at": "2026-12-13T19:28:21.822Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -472,7 +472,72 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "André Vidigal",
+    "player_in_id": "21415",
+    "player_out": "Lucas Figueiredo",
+    "player_out_id": "62831"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Figueiredo",
+    "player_in_id": "62831",
+    "player_out": "André Vidigal",
+    "player_out_id": "21415"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Matheus França",
+    "player_in_id": "37766",
+    "player_out": "Julian Martinez",
+    "player_out_id": "67167"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "J. Martínez",
+    "player_in_id": "67167",
+    "player_out": "Matheus França",
+    "player_out_id": "37766"
+   },
+   {
+    "minute": 61,
+    "side": "away",
+    "player_in": "Rayan Lucas",
+    "player_in_id": null,
+    "player_out": "Ian Luccas Ian Luccas",
+    "player_out_id": "62776"
+   },
+   {
+    "minute": 61,
+    "side": "away",
+    "player_in": "Ian Luccas",
+    "player_in_id": "62776",
+    "player_out": "Rayan Lucas Marques de Souza",
+    "player_out_id": "1cqli1u7ft8pdckg8bzulso44"
+   },
+   {
+    "minute": 66,
+    "side": "home",
+    "player_in": "Miguel Nogueira",
+    "player_in_id": "102842",
+    "player_out": "Oumar Camara",
+    "player_out_id": "86090"
+   },
+   {
+    "minute": 66,
+    "side": "home",
+    "player_in": "O. Camara",
+    "player_in_id": "86090",
+    "player_out": "Miguel Nogueira",
+    "player_out_id": "102842"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -530,6 +595,100 @@
     "home": 2,
     "away": 0
    }
+  },
+  {
+   "period": 2,
+   "minute": 46,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "69463",
+    "name": "A. Ndoye",
+    "full_name": "Alioune Ndoye",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 49,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "21450",
+    "name": "T. Borevković",
+    "full_name": "Toni Borevkovic",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 52,
+   "extra": null,
+   "side": "away",
+   "sort": 3,
+   "type": "goal",
+   "player": {
+    "id": "12128",
+    "name": "D. Camara",
+    "full_name": "Dawda Camara",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "21161",
+    "name": "Chiquinho",
+    "full_name": "Chiquinho",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 65,
+   "extra": null,
+   "side": "home",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "575pl0igxsevhmf6nfmjwwyxh",
+    "name": "Samu",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -537,32 +696,11 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 7,
-     "Ths": 8,
+     "Fls": 13,
+     "Ths": 10,
      "Ofs": 1,
      "Crs": 0,
-     "Ycs": 0,
-     "Rcs": 0,
-     "YRcs": 0,
-     "Shof": 2,
-     "Shwd": 0,
-     "Shbl": 1,
-     "Att": 0,
-     "Gks": 0,
-     "Goa": 2,
-     "Pss": 43,
-     "Cos": 4,
-     "Shon": 3
-    }
-   },
-   {
-    "side": "away",
-    "stats": {
-     "Fls": 7,
-     "Ths": 18,
-     "Ofs": 2,
-     "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 2,
@@ -570,10 +708,31 @@
      "Shbl": 1,
      "Att": 0,
      "Gks": 1,
+     "Goa": 6,
+     "Pss": 45,
+     "Cos": 5,
+     "Shon": 3
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 10,
+     "Ths": 19,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 1,
      "Goa": 3,
-     "Pss": 57,
-     "Cos": 1,
-     "Shon": 0
+     "Pss": 55,
+     "Cos": 2,
+     "Shon": 2
     }
    }
   ],
@@ -598,7 +757,24 @@
      "Cos": 4,
      "Shon": 3
     },
-    "second": {}
+    "second": {
+     "Fls": 6,
+     "Ths": 2,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 4,
+     "Pss": 51,
+     "Cos": 1,
+     "Shon": 0
+    }
    },
    {
     "side": "away",
@@ -620,7 +796,24 @@
      "Cos": 1,
      "Shon": 0
     },
-    "second": {}
+    "second": {
+     "Fls": 3,
+     "Ths": 1,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 49,
+     "Cos": 1,
+     "Shon": 2
+    }
    }
   ]
  },

@@ -1,12 +1,12 @@
 {
  "id": "1793642",
- "fetched_at": "2026-12-13T17:34:05.580Z",
+ "fetched_at": "2026-12-13T19:28:30.251Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": "3-4-3",
+    "formation": "3-4-2-1",
     "starters": [
      {
       "id": "27774",
@@ -59,16 +59,6 @@
       "name_ar": "أوسكار مينجويزا"
      },
      {
-      "id": "32070",
-      "name": "Adam Wharton",
-      "full_name": "Adam Wharton",
-      "shirt": 20,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "آدم وارتون"
-     },
-     {
       "id": "15445",
       "name": "Daichi Kamada",
       "full_name": "Daichi Kamada",
@@ -79,24 +69,43 @@
       "name_ar": "دياتشي كامادا"
      },
      {
-      "id": "67184",
-      "name": "Anan Khalaili",
-      "full_name": "Anan Khalaili",
-      "shirt": 25,
+      "id": "32070",
+      "name": "Adam Wharton",
+      "full_name": "Adam Wharton",
+      "shirt": 20,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null,
-      "name_ar": "عنان الخلايلي"
+      "name_ar": "آدم وارتون"
      },
      {
-      "id": "38083",
-      "name": "Dwight McNeil",
-      "full_name": "Dwight McNeil",
-      "shirt": 11,
-      "pos": "FW",
-      "pos_name": "Forward",
+      "id": "29934",
+      "name": "Ben Chilwell",
+      "full_name": "Ben Chilwell",
+      "shirt": 33,
+      "pos": "MF",
+      "pos_name": "Midfielder",
       "rate": null,
-      "name_ar": "دوايت ماكنيل"
+      "name_ar": "بن شيلويل"
+     },
+     {
+      "id": "87580",
+      "name": "Darío Osorio",
+      "full_name": "Darío Osorio",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "18526",
+      "name": "Yéremy Pino",
+      "full_name": "Yéremy Pino",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "يريمي بينو"
      },
      {
       "id": "40912",
@@ -107,19 +116,100 @@
       "pos_name": "Forward",
       "rate": null,
       "name_ar": "جان فيليب ماتيتا"
-     },
-     {
-      "id": "18526",
-      "name": "Yéremy Pino",
-      "full_name": "Yéremy Pino",
-      "shirt": 10,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "name_ar": "يريمي بينو"
      }
     ],
-    "bench": [],
+    "bench": [
+     {
+      "id": "40911",
+      "name": "Remi Matthews",
+      "full_name": "Remi Matthews",
+      "shirt": 31,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ريمي ماتيوس"
+     },
+     {
+      "id": "31020",
+      "name": "Takehiro Tomiyasu",
+      "full_name": "Takehiro Tomiyasu",
+      "shirt": 17,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "تاكيهيرو توميياسو"
+     },
+     {
+      "id": "67184",
+      "name": "Anan Khalaili",
+      "full_name": "Anan Khalaili",
+      "shirt": 25,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "عنان الخلايلي"
+     },
+     {
+      "id": "33693",
+      "name": "Jefferson Lerma",
+      "full_name": "Jefferson Lerma",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جيفرسون ليرما"
+     },
+     {
+      "id": "40909",
+      "name": "Will Hughes",
+      "full_name": "Will Hughes",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ويل هيوز"
+     },
+     {
+      "id": "19922",
+      "name": "Quinten Timber",
+      "full_name": "Quinten Timber",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كوينتن الأخشاب"
+     },
+     {
+      "id": "31022",
+      "name": "Eddie Nketiah",
+      "full_name": "Eddie Nketiah",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "إدي نكيتياه"
+     },
+     {
+      "id": "38083",
+      "name": "Dwight McNeil",
+      "full_name": "Dwight McNeil",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "دوايت ماكنيل"
+     },
+     {
+      "id": "9320",
+      "name": "Jørgen Strand Larsen",
+      "full_name": "Jørgen Strand Larsen",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "يورغن ستراند لارسن"
+     }
+    ],
     "coach": {
      "id": "34921",
      "name": "Thomas Frank",
@@ -168,30 +258,6 @@
       "name_ar": "كاليب كبورها"
      },
      {
-      "id": "29934",
-      "name": "Ben Chilwell",
-      "full_name": "Ben Chilwell",
-      "shirt": 33,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "reason": "Unknown",
-      "return_label": "Mid-December",
-      "name_ar": "بن شيلويل"
-     },
-     {
-      "id": "9320",
-      "name": "Jørgen Strand Larsen",
-      "full_name": "Jørgen Strand Larsen",
-      "shirt": 22,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "reason": "Ankle injury",
-      "return_label": "Late December",
-      "name_ar": "يورغن ستراند لارسن"
-     },
-     {
       "id": "32357",
       "name": "Tyrick Mitchell",
       "full_name": "Tyrick Mitchell",
@@ -230,16 +296,6 @@
       "name_ar": "ديوجو دالوت"
      },
      {
-      "id": "15703",
-      "name": "Matthijs de Ligt",
-      "full_name": "Matthijs de Ligt",
-      "shirt": 4,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "name_ar": "ماتياس دي ليخت"
-     },
-     {
       "id": "27768",
       "name": "Harry Maguire",
       "full_name": "Harry Maguire",
@@ -248,6 +304,16 @@
       "pos_name": "Defender",
       "rate": null,
       "name_ar": "هاري ماجواير"
+     },
+     {
+      "id": "83179",
+      "name": "Ayden Heaven",
+      "full_name": "Ayden Heaven",
+      "shirt": 26,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ايدين هيفين"
      },
      {
       "id": "27769",
@@ -310,17 +376,106 @@
       "name_ar": "ماسون مونت"
      },
      {
-      "id": "18924",
-      "name": "Matheus Cunha",
-      "full_name": "Matheus Cunha",
-      "shirt": 10,
+      "id": "19557",
+      "name": "Joshua Zirkzee",
+      "full_name": "Joshua Zirkzee",
+      "shirt": 11,
       "pos": "FW",
       "pos_name": "Forward",
       "rate": null,
-      "name_ar": "ماتيوس كونيا"
+      "name_ar": "جوشوا زيركزي"
      }
     ],
-    "bench": [],
+    "bench": [
+     {
+      "id": "30262",
+      "name": "Karl Darlow",
+      "full_name": "Karl Darlow",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "كارل دارلو"
+     },
+     {
+      "id": "20083",
+      "name": "Noussair Mazraoui",
+      "full_name": "Noussair Mazraoui",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "نصير مزراوي"
+     },
+     {
+      "id": "70056",
+      "name": "Patrick Dorgu",
+      "full_name": "Patrick Dorgu",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "باتريك دورجو"
+     },
+     {
+      "id": "1213346925",
+      "name": "Harry Amass",
+      "full_name": "Harry Amass",
+      "shirt": 41,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "1214033815",
+      "name": "Daniel Armer",
+      "full_name": "Daniel Armer",
+      "shirt": 57,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "57303",
+      "name": "Kobbie Mainoo",
+      "full_name": "Kobbie Mainoo",
+      "shirt": 37,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كوبي ماينو"
+     },
+     {
+      "id": "27777",
+      "name": "Marcus Rashford",
+      "full_name": "Marcus Rashford",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ماركوس راشفورد"
+     },
+     {
+      "id": "10680",
+      "name": "Amad Diallo",
+      "full_name": "Amad Diallo",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "عماد ديالو"
+     },
+     {
+      "id": "78315",
+      "name": "Shea Lacey",
+      "full_name": "Shea Lacey",
+      "shirt": 31,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "شيا لاسي"
+     }
+    ],
     "coach": {
      "id": "2118",
      "name": "Mauricio Pochettino",
@@ -332,6 +487,30 @@
      "name_ar": "موريسيو بوتشيتينو"
     },
     "unavailable": [
+     {
+      "id": "15703",
+      "name": "Matthijs de Ligt",
+      "full_name": "Matthijs de Ligt",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown",
+      "name_ar": "ماتياس دي ليخت"
+     },
+     {
+      "id": "18924",
+      "name": "Matheus Cunha",
+      "full_name": "Matheus Cunha",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December",
+      "name_ar": "ماتيوس كونيا"
+     },
      {
       "id": "21214",
       "name": "Manuel Ugarte",
@@ -369,18 +548,6 @@
       "name_ar": "بنيامين سيسكو"
      },
      {
-      "id": "27777",
-      "name": "Marcus Rashford",
-      "full_name": "Marcus Rashford",
-      "shirt": 9,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "reason": "Hip injury",
-      "return_label": "Back in training",
-      "name_ar": "ماركوس راشفورد"
-     },
-     {
       "id": "2113",
       "name": "Leny Yoro",
       "full_name": "Leny Yoro",
@@ -391,18 +558,6 @@
       "reason": "Hamstring strain",
       "return_label": "Late December",
       "name_ar": "ليني يورو"
-     },
-     {
-      "id": "57303",
-      "name": "Kobbie Mainoo",
-      "full_name": "Kobbie Mainoo",
-      "shirt": 37,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "reason": "Unknown",
-      "return_label": "Mid-December",
-      "name_ar": "كوبي ماينو"
      },
      {
       "id": "20088",
@@ -422,8 +577,125 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 14,
+   "extra": null,
+   "side": "home",
+   "sort": 3009362165,
+   "type": "yellow",
+   "player": {
+    "id": "18526",
+    "name": "Yéremy Pino",
+    "full_name": "Yéremy Pino",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 3,
+     "Ths": 5,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 2,
+     "Pss": 53,
+     "Cos": 0,
+     "Shon": 2,
+     "Xg": 0.36
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 3,
+     "Ths": 4,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 2,
+     "Pss": 47,
+     "Cos": 1,
+     "Shon": 2,
+     "Xg": 0.73
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 3,
+     "Ths": 5,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 2,
+     "Pss": 53,
+     "Cos": 0,
+     "Shon": 2,
+     "Xg": 0.36
+    },
+    "second": {}
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 3,
+     "Ths": 4,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 2,
+     "Pss": 47,
+     "Cos": 1,
+     "Shon": 2,
+     "Xg": 0.73
+    },
+    "second": {}
+   }
+  ]
+ },
  "info": {
   "venue": "Selhurst Park",
   "city": "London",

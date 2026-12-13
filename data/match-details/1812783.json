@@ -1,6 +1,6 @@
 {
  "id": "1812783",
- "fetched_at": "2026-12-13T18:56:48.399Z",
+ "fetched_at": "2026-12-13T19:28:26.438Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -580,7 +580,24 @@
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 31,
+    "side": "home",
+    "player_in": "S. Lynen",
+    "player_in_id": "34078",
+    "player_out": "Youri Regeer",
+    "player_out_id": "20100"
+   },
+   {
+    "minute": 31,
+    "side": "home",
+    "player_in": "Y. Regeer",
+    "player_in_id": "20100",
+    "player_out": "Senne Lynen",
+    "player_out_id": "34078"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -604,6 +621,58 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 1,
+   "minute": 26,
+   "extra": null,
+   "side": "away",
+   "sort": 3009352309,
+   "type": "goal",
+   "player": {
+    "id": "98596",
+    "name": "C. Kofane",
+    "full_name": "Christian Michel Kofane",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "9533",
+    "name": "M. Diaby",
+    "full_name": "Moussa Diaby",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 44,
+   "extra": null,
+   "side": "home",
+   "sort": 3009362425,
+   "type": "yellow",
+   "player": {
+    "id": "13964",
+    "name": "M. Friedl",
+    "full_name": "Marco Friedl",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -611,45 +680,45 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 1,
-     "Ths": 3,
+     "Fls": 3,
+     "Ths": 6,
      "Ofs": 0,
-     "Crs": 1,
-     "Ycs": 0,
+     "Crs": 2,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 5,
-     "Pss": 35,
-     "Cos": 0,
-     "Shon": 0,
-     "Xg": 0.07
+     "Gks": 1,
+     "Goa": 7,
+     "Pss": 41,
+     "Cos": 1,
+     "Shon": 2,
+     "Xg": 0.28
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 2,
-     "Ths": 3,
+     "Fls": 3,
+     "Ths": 8,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 3,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 2,
-     "Pss": 65,
-     "Cos": 2,
-     "Shon": 0,
-     "Xg": 0.13
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 59,
+     "Cos": 3,
+     "Shon": 2,
+     "Xg": 1.5
     }
    }
   ],
@@ -657,46 +726,46 @@
    {
     "side": "home",
     "first": {
-     "Fls": 1,
-     "Ths": 3,
+     "Fls": 3,
+     "Ths": 6,
      "Ofs": 0,
-     "Crs": 1,
-     "Ycs": 0,
+     "Crs": 2,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 5,
-     "Pss": 35,
-     "Cos": 0,
-     "Shon": 0,
-     "Xg": 0.07
+     "Gks": 1,
+     "Goa": 7,
+     "Pss": 41,
+     "Cos": 1,
+     "Shon": 2,
+     "Xg": 0.28
     },
     "second": {}
    },
    {
     "side": "away",
     "first": {
-     "Fls": 2,
-     "Ths": 3,
+     "Fls": 3,
+     "Ths": 8,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 3,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 2,
-     "Pss": 65,
-     "Cos": 2,
-     "Shon": 0,
-     "Xg": 0.13
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 59,
+     "Cos": 3,
+     "Shon": 2,
+     "Xg": 1.5
     },
     "second": {}
    }
