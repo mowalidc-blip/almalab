@@ -1,6 +1,6 @@
 {
  "id": "1810774",
- "fetched_at": "2026-12-13T16:44:23.259Z",
+ "fetched_at": "2026-12-13T16:52:41.721Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -15,7 +15,7 @@
       "shirt": 13,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": 7.9,
+      "rate": 8.2,
       "name_ar": "ليوناردو رومان ريكيلمي"
      },
      {
@@ -45,7 +45,7 @@
       "shirt": 15,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 7.9,
+      "rate": 7.8,
       "name_ar": "وريرو"
      },
      {
@@ -74,7 +74,7 @@
       "shirt": 16,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.5,
+      "rate": 6.4,
       "name_ar": "لورنزو أماتوتشي"
      },
      {
@@ -94,7 +94,7 @@
       "shirt": 11,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.2
+      "rate": 6.1
      },
      {
       "id": "113445",
@@ -103,7 +103,7 @@
       "shirt": 32,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 9.1
+      "rate": 9.2
      },
      {
       "id": "18434",
@@ -209,7 +209,7 @@
       "shirt": 10,
       "pos": null,
       "pos_name": "Forward",
-      "rate": null
+      "rate": 6.4
      },
      {
       "id": "18896",
@@ -307,7 +307,7 @@
       "shirt": 14,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.4,
+      "rate": 6.5,
       "name_ar": "آيميريك لايبورتي"
      },
      {
@@ -317,7 +317,7 @@
       "shirt": 17,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 8.2,
+      "rate": 8.3,
       "name_ar": "يوري برشيش"
      },
      {
@@ -327,7 +327,7 @@
       "shirt": 16,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 7.9,
+      "rate": 8.6,
       "name_ar": "انيجو رويز ديجالاريتا"
      },
      {
@@ -347,7 +347,7 @@
       "shirt": 7,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.3,
+      "rate": 7,
       "name_ar": "اليكس بيرينغوير"
      },
      {
@@ -357,7 +357,7 @@
       "shirt": 8,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6,
+      "rate": 5.6,
       "name_ar": "أوهيان سانسيت"
      },
      {
@@ -367,7 +367,7 @@
       "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.8,
+      "rate": 6.1,
       "name_ar": "نيكو ويليامز"
      },
      {
@@ -448,7 +448,7 @@
       "shirt": 20,
       "pos": null,
       "pos_name": "Midfielder",
-      "rate": 6.1,
+      "rate": 6.5,
       "name_ar": "أليخاندرو ريغو مورا"
      },
      {
@@ -458,7 +458,7 @@
       "shirt": 23,
       "pos": null,
       "pos_name": "Midfielder",
-      "rate": 6.2,
+      "rate": 6.3,
       "name_ar": "روبرت نافارو"
      },
      {
@@ -468,7 +468,7 @@
       "shirt": 28,
       "pos": null,
       "pos_name": "Midfielder",
-      "rate": 6.6,
+      "rate": 7,
       "name_ar": "بيو كاناليس"
      },
      {
@@ -613,6 +613,38 @@
     "player_in_id": "53177",
     "player_out": "Luismi Cruz",
     "player_out_id": "18896"
+   },
+   {
+    "minute": 72,
+    "side": "home",
+    "player_in": "Diego Villares",
+    "player_in_id": "89805",
+    "player_out": null,
+    "player_out_id": "50645"
+   },
+   {
+    "minute": 72,
+    "side": "home",
+    "player_in": "Mario Soriano",
+    "player_in_id": "50645",
+    "player_out": null,
+    "player_out_id": "89805"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "Yeremay Hernández",
+    "player_in_id": "89800",
+    "player_out": "Bil Nsongo",
+    "player_out_id": "113445"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "B. Nsongo",
+    "player_in_id": "113445",
+    "player_out": "Yeremay Hernandez Cubas",
+    "player_out_id": "89800"
    }
   ],
   "names_locale": "ar"
@@ -711,9 +743,9 @@
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 3,
-     "Goa": 10,
-     "Pss": 33,
+     "Gks": 4,
+     "Goa": 12,
+     "Pss": 30,
      "Cos": 2,
      "Shon": 1,
      "Xg": 0.6
@@ -723,22 +755,22 @@
     "side": "away",
     "stats": {
      "Fls": 10,
-     "Ths": 20,
+     "Ths": 22,
      "Ofs": 1,
-     "Crs": 4,
+     "Crs": 7,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 8,
+     "Shof": 10,
      "Shwd": 0,
-     "Shbl": 6,
+     "Shbl": 7,
      "Att": 0,
      "Gks": 0,
      "Goa": 3,
-     "Pss": 67,
-     "Cos": 4,
-     "Shon": 3,
-     "Xg": 0.9
+     "Pss": 70,
+     "Cos": 5,
+     "Shon": 4,
+     "Xg": 1.06
     }
    }
   ],
@@ -776,9 +808,9 @@
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 6,
-     "Pss": 30,
+     "Gks": 1,
+     "Goa": 8,
+     "Pss": 25,
      "Cos": 1,
      "Shon": 0,
      "Xg": 0.03
@@ -807,22 +839,22 @@
     },
     "second": {
      "Fls": 4,
-     "Ths": 6,
+     "Ths": 8,
      "Ofs": 0,
-     "Crs": 1,
+     "Crs": 4,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 4,
+     "Shof": 6,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 0,
      "Goa": 1,
-     "Pss": 70,
-     "Cos": 1,
-     "Shon": 0,
-     "Xg": 0.33
+     "Pss": 75,
+     "Cos": 2,
+     "Shon": 1,
+     "Xg": 0.49
     }
    }
   ]
@@ -830,7 +862,7 @@
  "info": {
   "venue": "Abanca-Riazor",
   "city": "A Coruña (La Coruña)",
-  "spectators": null,
+  "spectators": 29450,
   "neutral": false,
   "referee": "Muñiz Muñoz",
   "referee_country": "Spain"

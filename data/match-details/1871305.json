@@ -1,6 +1,6 @@
 {
  "id": "1871305",
- "fetched_at": "2026-12-13T16:44:28.979Z",
+ "fetched_at": "2026-12-13T16:52:46.959Z",
  "lineups": null,
  "incidents": [
   {
@@ -9,7 +9,7 @@
    "extra": null,
    "side": "home",
    "sort": 0,
-   "type": "penalty_goal",
+   "type": "goal",
    "player": {
     "id": "11343",
     "name": "Ibrahim Bayesh",
@@ -24,6 +24,51 @@
    "reason": null,
    "score": {
     "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 53,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "red",
+   "player": {
+    "id": "",
+    "name": "Karar Salim",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 56,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "",
+    "name": "Ismail Mihrab",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
     "away": 0
    }
   }

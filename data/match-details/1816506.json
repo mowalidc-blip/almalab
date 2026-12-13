@@ -1,6 +1,6 @@
 {
  "id": "1816506",
- "fetched_at": "2026-12-13T16:44:25.193Z",
+ "fetched_at": "2026-12-13T16:52:43.534Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -444,7 +444,56 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "B. Pauwels",
+    "player_in_id": "89279",
+    "player_out": "Mohamed Salah",
+    "player_out_id": "5oe0z2pxkgmdt2y3e69u8kb9w"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "M. Salah",
+    "player_in_id": null,
+    "player_out": "Benjamin Pauwels",
+    "player_out_id": "89279"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "A. Obando",
+    "player_in_id": null,
+    "player_out": "Abdel Njoya",
+    "player_out_id": "qibxb6oz6z207hqe2c4npzbo"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "A. Njoya",
+    "player_in_id": null,
+    "player_out": "Allen Obando",
+    "player_out_id": "476ihmqlbiybhclhh83snv5sk"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "Liziero",
+    "player_in_id": null,
+    "player_out": "Miguel Baeza",
+    "player_out_id": "39210"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "Miguel Baeza",
+    "player_in_id": "39210",
+    "player_out": "Igor Matheus Liziero Pereira",
+    "player_out_id": "9umchhzzczfkymvx52hhni7d"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -548,8 +597,8 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 5,
-     "Ths": 19,
+     "Fls": 6,
+     "Ths": 21,
      "Ofs": 3,
      "Crs": 0,
      "Ycs": 2,
@@ -561,16 +610,16 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 3,
-     "Pss": 55,
-     "Cos": 2,
+     "Pss": 56,
+     "Cos": 3,
      "Shon": 2
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 11,
-     "Ths": 16,
+     "Fls": 12,
+     "Ths": 18,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 1,
@@ -581,8 +630,8 @@
      "Shbl": 3,
      "Att": 0,
      "Gks": 2,
-     "Goa": 1,
-     "Pss": 45,
+     "Goa": 2,
+     "Pss": 44,
      "Cos": 5,
      "Shon": 2
     }
@@ -610,8 +659,8 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 1,
-     "Ths": 11,
+     "Fls": 2,
+     "Ths": 13,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -623,8 +672,8 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 1,
-     "Pss": 58,
-     "Cos": 2,
+     "Pss": 60,
+     "Cos": 3,
      "Shon": 1
     }
    },
@@ -649,8 +698,8 @@
      "Shon": 2
     },
     "second": {
-     "Fls": 1,
-     "Ths": 2,
+     "Fls": 2,
+     "Ths": 4,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -661,8 +710,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 1,
-     "Goa": 0,
-     "Pss": 42,
+     "Goa": 1,
+     "Pss": 40,
      "Cos": 0,
      "Shon": 0
     }

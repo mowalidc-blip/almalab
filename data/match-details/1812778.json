@@ -1,6 +1,6 @@
 {
  "id": "1812778",
- "fetched_at": "2026-12-13T16:44:46.328Z",
+ "fetched_at": "2026-12-13T16:53:03.194Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -595,14 +595,39 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": [],
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 19,
+   "extra": null,
+   "side": "home",
+   "sort": 3009224181,
+   "type": "penalty_goal",
+   "player": {
+    "id": "8541",
+    "name": "A. Hložek",
+    "full_name": "Adam Hložek",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ ],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
      "Fls": 0,
-     "Ths": 1,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -613,18 +638,18 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 1,
-     "Pss": 32,
+     "Goa": 2,
+     "Pss": 36,
      "Cos": 0,
-     "Shon": 0,
-     "Xg": 0.24
+     "Shon": 2,
+     "Xg": 1.16
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 3,
-     "Ths": 6,
+     "Fls": 4,
+     "Ths": 7,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -636,10 +661,10 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 1,
-     "Pss": 68,
+     "Pss": 64,
      "Cos": 0,
      "Shon": 0,
-     "Xg": 0.35
+     "Xg": 0.38
     }
    }
   ],
@@ -648,7 +673,7 @@
     "side": "home",
     "first": {
      "Fls": 0,
-     "Ths": 1,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -659,19 +684,19 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 1,
-     "Pss": 32,
+     "Goa": 2,
+     "Pss": 36,
      "Cos": 0,
-     "Shon": 0,
-     "Xg": 0.24
+     "Shon": 2,
+     "Xg": 1.16
     },
     "second": {}
    },
    {
     "side": "away",
     "first": {
-     "Fls": 3,
-     "Ths": 6,
+     "Fls": 4,
+     "Ths": 7,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -683,10 +708,10 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 1,
-     "Pss": 68,
+     "Pss": 64,
      "Cos": 0,
      "Shon": 0,
-     "Xg": 0.35
+     "Xg": 0.38
     },
     "second": {}
    }
