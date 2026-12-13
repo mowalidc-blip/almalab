@@ -1,6 +1,6 @@
 {
  "id": "1810774",
- "fetched_at": "2026-12-13T17:04:10.044Z",
+ "fetched_at": "2026-12-13T17:10:10.937Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -35,7 +35,7 @@
       "shirt": 20,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 7.5,
+      "rate": 7.6,
       "name_ar": "خوسي خيمينيز"
      },
      {
@@ -45,7 +45,7 @@
       "shirt": 15,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 7.8,
+      "rate": 7.9,
       "name_ar": "وريرو"
      },
      {
@@ -94,7 +94,7 @@
       "shirt": 11,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.1
+      "rate": 6.2
      },
      {
       "id": "113445",
@@ -209,7 +209,7 @@
       "shirt": 10,
       "pos": null,
       "pos_name": "Forward",
-      "rate": 6.5
+      "rate": 6.4
      },
      {
       "id": "18896",
@@ -218,7 +218,7 @@
       "shirt": 19,
       "pos": null,
       "pos_name": "Forward",
-      "rate": 6.4,
+      "rate": 6.3,
       "name_ar": "لويزمي كروز"
      },
      {
@@ -228,7 +228,7 @@
       "shirt": 24,
       "pos": null,
       "pos_name": "Forward",
-      "rate": null,
+      "rate": 6.7,
       "name_ar": "أداما تراوري"
      }
     ],
@@ -277,7 +277,7 @@
       "shirt": 1,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": 5.1,
+      "rate": 5.2,
       "name_ar": "أوناي سيمون"
      },
      {
@@ -297,7 +297,7 @@
       "shirt": 4,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.7,
+      "rate": 6.8,
       "name_ar": "آيتور باريديس"
      },
      {
@@ -307,7 +307,7 @@
       "shirt": 14,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.7,
+      "rate": 6.9,
       "name_ar": "آيميريك لايبورتي"
      },
      {
@@ -317,7 +317,7 @@
       "shirt": 17,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 8.5,
+      "rate": 8.6,
       "name_ar": "يوري برشيش"
      },
      {
@@ -347,7 +347,7 @@
       "shirt": 7,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 7.2,
+      "rate": 7,
       "name_ar": "اليكس بيرينغوير"
      },
      {
@@ -357,7 +357,7 @@
       "shirt": 8,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.1,
+      "rate": 5.2,
       "name_ar": "أوهيان سانسيت"
      },
      {
@@ -367,7 +367,7 @@
       "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.9,
+      "rate": 6.2,
       "name_ar": "نيكو ويليامز"
      },
      {
@@ -448,7 +448,7 @@
       "shirt": 20,
       "pos": null,
       "pos_name": "Midfielder",
-      "rate": 6.6,
+      "rate": 6.5,
       "name_ar": "أليخاندرو ريغو مورا"
      },
      {
@@ -458,7 +458,7 @@
       "shirt": 23,
       "pos": null,
       "pos_name": "Midfielder",
-      "rate": 6.8,
+      "rate": 6.7,
       "name_ar": "روبرت نافارو"
      },
      {
@@ -468,7 +468,7 @@
       "shirt": 28,
       "pos": null,
       "pos_name": "Midfielder",
-      "rate": 7.5,
+      "rate": 7.8,
       "name_ar": "بيو كاناليس"
      },
      {
@@ -478,7 +478,7 @@
       "shirt": 21,
       "pos": null,
       "pos_name": "Forward",
-      "rate": 6.9
+      "rate": 6.8
      },
      {
       "id": "18680",
@@ -661,6 +661,38 @@
     "player_in_id": "18666",
     "player_out": "Maroan Sannadi",
     "player_out_id": "90916"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "Adama Traoré",
+    "player_in_id": "18442",
+    "player_out": "David Mella Boullon",
+    "player_out_id": "9154"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "David Mella",
+    "player_in_id": "9154",
+    "player_out": "Adama Traoré",
+    "player_out_id": "18442"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "Riki Rodríguez",
+    "player_in_id": null,
+    "player_out": "Lorenzo Amatucci",
+    "player_out_id": "60260"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "L. Amatucci",
+    "player_in_id": "60260",
+    "player_out": null,
+    "player_out_id": "azllpabmlznayktgymd6ytjl6"
    }
   ],
   "names_locale": "ar"
@@ -836,8 +868,8 @@
     "side": "home",
     "stats": {
      "Fls": 6,
-     "Ths": 9,
-     "Ofs": 2,
+     "Ths": 10,
+     "Ofs": 3,
      "Crs": 0,
      "Ycs": 2,
      "Rcs": 0,
@@ -847,8 +879,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 4,
-     "Goa": 13,
-     "Pss": 29,
+     "Goa": 15,
+     "Pss": 30,
      "Cos": 2,
      "Shon": 1,
      "Xg": 0.6
@@ -857,8 +889,8 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 13,
-     "Ths": 24,
+     "Fls": 14,
+     "Ths": 25,
      "Ofs": 1,
      "Crs": 9,
      "Ycs": 1,
@@ -869,11 +901,11 @@
      "Shbl": 8,
      "Att": 0,
      "Gks": 0,
-     "Goa": 4,
-     "Pss": 71,
-     "Cos": 6,
+     "Goa": 5,
+     "Pss": 70,
+     "Cos": 7,
      "Shon": 4,
-     "Xg": 1.33
+     "Xg": 1.44
     }
    }
   ],
@@ -901,8 +933,8 @@
     },
     "second": {
      "Fls": 4,
-     "Ths": 1,
-     "Ofs": 0,
+     "Ths": 2,
+     "Ofs": 1,
      "Crs": 0,
      "Ycs": 2,
      "Rcs": 0,
@@ -912,8 +944,8 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 1,
-     "Goa": 9,
-     "Pss": 23,
+     "Goa": 11,
+     "Pss": 25,
      "Cos": 1,
      "Shon": 0,
      "Xg": 0.03
@@ -941,8 +973,8 @@
      "Xg": 0.57
     },
     "second": {
-     "Fls": 7,
-     "Ths": 10,
+     "Fls": 8,
+     "Ths": 11,
      "Ofs": 0,
      "Crs": 6,
      "Ycs": 1,
@@ -953,11 +985,11 @@
      "Shbl": 2,
      "Att": 0,
      "Gks": 0,
-     "Goa": 2,
-     "Pss": 77,
-     "Cos": 3,
+     "Goa": 3,
+     "Pss": 75,
+     "Cos": 4,
      "Shon": 1,
-     "Xg": 0.75
+     "Xg": 0.87
     }
    }
   ]

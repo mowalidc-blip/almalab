@@ -1,6 +1,6 @@
 {
  "id": "1821098",
- "fetched_at": "2026-12-13T17:04:23.409Z",
+ "fetched_at": "2026-12-13T17:10:25.398Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -539,6 +539,37 @@
     "home": 1,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 46,
+   "extra": null,
+   "side": "home",
+   "sort": 4,
+   "type": "goal",
+   "player": {
+    "id": "1822",
+    "name": "V. Muriqi",
+    "full_name": "Vedat Muriqi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "12467",
+    "name": "A. Brown",
+    "full_name": "Archie Brown",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
   }
  ],
  "statistics": {
@@ -549,7 +580,7 @@
      "Fls": 5,
      "Ths": 9,
      "Ofs": 1,
-     "Crs": 6,
+     "Crs": 7,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
@@ -559,9 +590,9 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 3,
-     "Pss": 61,
+     "Pss": 60,
      "Cos": 3,
-     "Shon": 5
+     "Shon": 6
     }
    },
    {
@@ -580,7 +611,7 @@
      "Att": 0,
      "Gks": 4,
      "Goa": 6,
-     "Pss": 39,
+     "Pss": 40,
      "Cos": 3,
      "Shon": 2
     }
@@ -607,7 +638,24 @@
      "Cos": 3,
      "Shon": 5
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 1,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 46,
+     "Cos": 0,
+     "Shon": 1
+    }
    },
    {
     "side": "away",
@@ -629,7 +677,24 @@
      "Cos": 3,
      "Shon": 2
     },
-    "second": {}
+    "second": {
+     "Fls": 0,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 54,
+     "Cos": 0,
+     "Shon": 0
+    }
    }
   ]
  },

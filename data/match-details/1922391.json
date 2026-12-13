@@ -1,8 +1,33 @@
 {
  "id": "1922391",
- "fetched_at": "2026-12-13T17:04:25.037Z",
+ "fetched_at": "2026-12-13T17:10:27.494Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 50,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "0",
+    "name": "",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": "Tangier Grand Stadium",

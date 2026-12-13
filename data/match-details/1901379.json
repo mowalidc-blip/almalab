@@ -1,6 +1,6 @@
 {
  "id": "1901379",
- "fetched_at": "2026-12-13T17:04:17.395Z",
+ "fetched_at": "2026-12-13T17:10:19.049Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -543,6 +543,22 @@
     "player_in_id": null,
     "player_out": "Mohammed Ibrahim Mohammed Al Hammadi",
     "player_out_id": "1xeirfl3qwp8vdx6j78w2hnca"
+   },
+   {
+    "minute": 77,
+    "side": "away",
+    "player_in": "Mubarak Zamah",
+    "player_in_id": null,
+    "player_out": "João Moreira Sanmartin Souza",
+    "player_out_id": "86uckf3cqkiujxeygqnf7dst0"
+   },
+   {
+    "minute": 77,
+    "side": "away",
+    "player_in": "João Moreira",
+    "player_in_id": null,
+    "player_out": "Mubarak Ahmed Mubarak Saeed Salem Beni Zamah",
+    "player_out_id": "40o7nbn4y3wwa38htoe026iok"
    }
   ],
   "names_locale": "ar"
@@ -641,6 +657,69 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 73,
+   "extra": null,
+   "side": "home",
+   "sort": 1005,
+   "type": "yellow",
+   "player": {
+    "id": "",
+    "name": "",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 74,
+   "extra": null,
+   "side": "away",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "86uckf3cqkiujxeygqnf7dst0",
+    "name": "João Moreira",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 75,
+   "extra": null,
+   "side": "away",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "700ogpygnrsrvxuswk5xxvey2",
+    "name": "Hussain Mahdi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -648,19 +727,19 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 5,
-     "Ths": 15,
+     "Fls": 6,
+     "Ths": 16,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 12,
+     "Gks": 2,
+     "Goa": 13,
      "Pss": 36,
      "Cos": 1,
      "Shon": 2
@@ -669,22 +748,22 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 12,
+     "Fls": 16,
      "Ths": 14,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 3,
+     "Ycs": 5,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 10,
+     "Shof": 11,
      "Shwd": 0,
-     "Shbl": 4,
+     "Shbl": 5,
      "Att": 0,
      "Gks": 2,
-     "Goa": 6,
+     "Goa": 8,
      "Pss": 64,
-     "Cos": 8,
-     "Shon": 1
+     "Cos": 9,
+     "Shon": 2
     }
    }
   ],
@@ -710,20 +789,20 @@
      "Shon": 2
     },
     "second": {
-     "Fls": 2,
-     "Ths": 1,
+     "Fls": 3,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 4,
-     "Pss": 31,
+     "Gks": 1,
+     "Goa": 5,
+     "Pss": 30,
      "Cos": 0,
      "Shon": 0
     }
@@ -749,22 +828,22 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 4,
+     "Fls": 8,
      "Ths": 7,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 1,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 5,
+     "Shof": 6,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 3,
      "Att": 0,
      "Gks": 1,
-     "Goa": 3,
-     "Pss": 69,
-     "Cos": 4,
-     "Shon": 0
+     "Goa": 5,
+     "Pss": 70,
+     "Cos": 5,
+     "Shon": 1
     }
    }
   ]

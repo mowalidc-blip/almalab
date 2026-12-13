@@ -1,6 +1,6 @@
 {
  "id": "1793639",
- "fetched_at": "2026-12-13T17:04:29.403Z",
+ "fetched_at": "2026-12-13T17:10:31.960Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -593,8 +593,8 @@
    "minute": 31,
    "extra": null,
    "side": "away",
-   "sort": 3009238263,
-   "type": "goal",
+   "sort": 3009240013000,
+   "type": "shot_missed",
    "player": {
     "id": "93341",
     "name": "I. Mbaye",
@@ -606,10 +606,10 @@
    },
    "assist": null,
    "sub": false,
-   "reason": null,
+   "reason": "no_goal",
    "score": {
     "home": 0,
-    "away": 3
+    "away": 2
    }
   }
  ],
@@ -618,20 +618,20 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 2,
-     "Ths": 6,
+     "Fls": 4,
+     "Ths": 8,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 3,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 1,
      "Goa": 1,
-     "Pss": 47,
+     "Pss": 51,
      "Cos": 0,
      "Shon": 0,
      "Xg": 0.21
@@ -641,22 +641,22 @@
     "side": "away",
     "stats": {
      "Fls": 4,
-     "Ths": 3,
-     "Ofs": 0,
+     "Ths": 4,
+     "Ofs": 2,
      "Crs": 2,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 3,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 5,
+     "Shbl": 6,
      "Att": 0,
      "Gks": 0,
-     "Goa": 4,
-     "Pss": 53,
+     "Goa": 5,
+     "Pss": 49,
      "Cos": 4,
-     "Shon": 4,
-     "Xg": 1.03
+     "Shon": 3,
+     "Xg": 1.15
     }
    }
   ],
@@ -664,20 +664,20 @@
    {
     "side": "home",
     "first": {
-     "Fls": 2,
-     "Ths": 6,
+     "Fls": 4,
+     "Ths": 8,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 3,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 1,
      "Goa": 1,
-     "Pss": 47,
+     "Pss": 51,
      "Cos": 0,
      "Shon": 0,
      "Xg": 0.21
@@ -688,22 +688,22 @@
     "side": "away",
     "first": {
      "Fls": 4,
-     "Ths": 3,
-     "Ofs": 0,
+     "Ths": 4,
+     "Ofs": 2,
      "Crs": 2,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 3,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 5,
+     "Shbl": 6,
      "Att": 0,
      "Gks": 0,
-     "Goa": 4,
-     "Pss": 53,
+     "Goa": 5,
+     "Pss": 49,
      "Cos": 4,
-     "Shon": 4,
-     "Xg": 1.03
+     "Shon": 3,
+     "Xg": 1.15
     },
     "second": {}
    }
