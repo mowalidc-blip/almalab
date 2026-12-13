@@ -1,0 +1,453 @@
+{
+ "id": "1812783",
+ "fetched_at": "2026-12-13T15:34:09.361Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "31029",
+      "name": "Karl Hein",
+      "full_name": "Karl Hein",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "كارل هاين"
+     },
+     {
+      "id": "78348",
+      "name": "Mick Schmetgens",
+      "full_name": "Mick Schmetgens",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "14127",
+      "name": "Amos Pieper",
+      "full_name": "Amos Pieper",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "عاموس بيبير"
+     },
+     {
+      "id": "13964",
+      "name": "Marco Friedl",
+      "full_name": "Marco Friedl",
+      "shirt": 32,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماركو فريدل"
+     },
+     {
+      "id": "1097210285",
+      "name": "Oskar Wójcik",
+      "full_name": "Oskar Wójcik",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15510",
+      "name": "Ludovit Reis",
+      "full_name": "Ludovit Reis",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "لودوفيت ريس"
+     },
+     {
+      "id": "20100",
+      "name": "Youri Regeer",
+      "full_name": "Youri Regeer",
+      "shirt": 44,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "يوري ريجير"
+     },
+     {
+      "id": "13976",
+      "name": "Eren Dinkçi",
+      "full_name": "Eren Dinkçi",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إرين دينكسي"
+     },
+     {
+      "id": "76475",
+      "name": "Chuki",
+      "full_name": "Chuki",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6630",
+      "name": "Marco Grüll",
+      "full_name": "Marco Grüll",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماركو جرول"
+     },
+     {
+      "id": "13954",
+      "name": "Niclas Füllkrug",
+      "full_name": "Niclas Füllkrug",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "نيكلاس فولكورغ"
+     }
+    ],
+    "bench": [],
+    "coach": {
+     "id": "15017",
+     "name": "Daniel Thioune",
+     "full_name": "Daniel Thioune",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "13916",
+      "name": "Keke Topp",
+      "full_name": "Keke Topp",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January",
+      "name_ar": "كيكي توب"
+     },
+     {
+      "id": "1034",
+      "name": "Jens Stage",
+      "full_name": "Jens Stage",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late January",
+      "name_ar": "ينس المرحلة"
+     },
+     {
+      "id": "14008",
+      "name": "Justin Njinmah",
+      "full_name": "Justin Njinmah",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January",
+      "name_ar": "جاستن نجينماه"
+     },
+     {
+      "id": "58210",
+      "name": "Moussa N’Diaye",
+      "full_name": "Moussa N’Diaye",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": "Late January",
+      "name_ar": "موسى ندائي"
+     },
+     {
+      "id": "108863",
+      "name": "Salim Musah",
+      "full_name": "Salim Musah",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late January",
+      "name_ar": "سليم موسى"
+     },
+     {
+      "id": "13968",
+      "name": "Felix Agu",
+      "full_name": "Felix Agu",
+      "shirt": 27,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late December",
+      "name_ar": "فيليكس آجو"
+     },
+     {
+      "id": "13857",
+      "name": "Niklas Stark",
+      "full_name": "Niklas Stark",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Mid-December",
+      "name_ar": "نيكلاس شتارك"
+     },
+     {
+      "id": "5783",
+      "name": "Arthur",
+      "full_name": "Arthur",
+      "shirt": 13,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "آرثر"
+     },
+     {
+      "id": "19728",
+      "name": "Olivier Deman",
+      "full_name": "Olivier Deman",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late January",
+      "name_ar": "أوليفييه ديمان"
+     },
+     {
+      "id": "13955",
+      "name": "Mitchell Weiser",
+      "full_name": "Mitchell Weiser",
+      "shirt": 8,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January",
+      "name_ar": "ميتشل ڢايزر"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "14053",
+      "name": "Mark Flekken",
+      "full_name": "Mark Flekken",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "مارك فليكن"
+     },
+     {
+      "id": "31510",
+      "name": "Jarell Quansah",
+      "full_name": "Jarell Quansah",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جاريل كوانسا"
+     },
+     {
+      "id": "2582",
+      "name": "Loïc Badé",
+      "full_name": "Loïc Badé",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لويك بايد"
+     },
+     {
+      "id": "15603",
+      "name": "Edmond Tapsoba",
+      "full_name": "Edmond Tapsoba",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إدموند تابسوبا"
+     },
+     {
+      "id": "9409",
+      "name": "Miguel Gutiérrez",
+      "full_name": "Miguel Gutiérrez",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ميغيل جوتيريز"
+     },
+     {
+      "id": "1096751351",
+      "name": "Equi Fernández",
+      "full_name": "Equi Fernández",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "12105",
+      "name": "Aleix García",
+      "full_name": "Aleix García",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أليكس جارسيا"
+     },
+     {
+      "id": "9533",
+      "name": "Moussa Diaby",
+      "full_name": "Moussa Diaby",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "موسى ديابي"
+     },
+     {
+      "id": "64617",
+      "name": "Ibrahim Maza",
+      "full_name": "Ibrahim Maza",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ابراهيم مازا"
+     },
+     {
+      "id": "64556",
+      "name": "Afonso Moreira",
+      "full_name": "Afonso Moreira",
+      "shirt": 9,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أفونسو موريرا"
+     },
+     {
+      "id": "98596",
+      "name": "Christian Michel Kofane",
+      "full_name": "Christian Michel Kofane",
+      "shirt": 35,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "كريستيان ميشيل كوفاني"
+     }
+    ],
+    "bench": [],
+    "coach": {
+     "id": "70708",
+     "name": "Carles Martinez",
+     "full_name": "Carles Martinez",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "كارليس مارتينيز"
+    },
+    "unavailable": [
+     {
+      "id": "2572",
+      "name": "Martin Terrier",
+      "full_name": "Martin Terrier",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December",
+      "name_ar": "مارتن تيريه"
+     },
+     {
+      "id": "107144",
+      "name": "Kennet Eichhorn",
+      "full_name": "Kennet Eichhorn",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Virus",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "15594",
+      "name": "Robert Andrich",
+      "full_name": "Robert Andrich",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late January",
+      "name_ar": "روبرت اندريش"
+     },
+     {
+      "id": "39808",
+      "name": "Victor Boniface",
+      "full_name": "Victor Boniface",
+      "shirt": 22,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Mid-December",
+      "name_ar": "فيكتور بونيفاس"
+     },
+     {
+      "id": "2271",
+      "name": "Facundo Medina",
+      "full_name": "Facundo Medina",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Straight red card",
+      "return_label": null,
+      "name_ar": "فاسوندو المدينة"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Wohninvest WESERSTADION",
+  "city": "Bremen",
+  "spectators": null,
+  "neutral": false,
+  "referee": "Sören Storks",
+  "referee_country": "Germany"
+ }
+}

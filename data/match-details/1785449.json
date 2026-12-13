@@ -1,0 +1,434 @@
+{
+ "id": "1785449",
+ "fetched_at": "2026-12-13T15:34:14.493Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "15983",
+      "name": "Vanja Milinković-Savić",
+      "full_name": "Vanja Milinković-Savić",
+      "shirt": 32,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "فانجا ميلينكوفيتش-سافيتش"
+     },
+     {
+      "id": "16573",
+      "name": "Giovanni Di Lorenzo",
+      "full_name": "Giovanni Di Lorenzo",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جيانلوي"
+     },
+     {
+      "id": "19995",
+      "name": "Sam Beukema",
+      "full_name": "Sam Beukema",
+      "shirt": 31,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "سام الزان إيما"
+     },
+     {
+      "id": "2416",
+      "name": "Benoît Badiashile",
+      "full_name": "Benoît Badiashile",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "بينوا باديشيلي"
+     },
+     {
+      "id": "19232",
+      "name": "Mathías Olivera",
+      "full_name": "Mathías Olivera",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماتياس اوليفيرا"
+     },
+     {
+      "id": "3239",
+      "name": "Kevin De Bruyne",
+      "full_name": "Kevin De Bruyne",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كيفين دي بروين"
+     },
+     {
+      "id": "15329",
+      "name": "Billy Gilmour",
+      "full_name": "Billy Gilmour",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "بيلي جيلمور"
+     },
+     {
+      "id": "27778",
+      "name": "Scott McTominay",
+      "full_name": "Scott McTominay",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "سكوت مكتوميناي"
+     },
+     {
+      "id": "16574",
+      "name": "Matteo Politano",
+      "full_name": "Matteo Politano",
+      "shirt": 21,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ماتيو پوليتانو"
+     },
+     {
+      "id": "6574",
+      "name": "Rasmus Højlund",
+      "full_name": "Rasmus Højlund",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "راسموس هوجلوند"
+     },
+     {
+      "id": "19336",
+      "name": "Noa Lang",
+      "full_name": "Noa Lang",
+      "shirt": 70,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "نوا لانج"
+     }
+    ],
+    "bench": [],
+    "coach": {
+     "id": "15686",
+     "name": "Massimiliano Allegri",
+     "full_name": "Massimiliano Allegri",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ماسيمليانو الليجري"
+    },
+    "unavailable": [
+     {
+      "id": "16576",
+      "name": "Alex Meret",
+      "full_name": "Alex Meret",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Back injury",
+      "return_label": "Unknown",
+      "name_ar": "اليكس ميريت"
+     },
+     {
+      "id": "16593",
+      "name": "Antonio Vergara",
+      "full_name": "Antonio Vergara",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Mid-December",
+      "name_ar": "أنطونيو فيرغارا"
+     },
+     {
+      "id": "9540",
+      "name": "Alessandro Buongiorno",
+      "full_name": "Alessandro Buongiorno",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January",
+      "name_ar": "اليساندرو بونجيورنو"
+     },
+     {
+      "id": "1214861558",
+      "name": "Alisson de Almeida Santos",
+      "full_name": "Alisson de Almeida Santos",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "16572",
+      "name": "Stanislav Lobotka",
+      "full_name": "Stanislav Lobotka",
+      "shirt": 68,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Back in training",
+      "name_ar": "ستانيسلاف لوبتكا"
+     },
+     {
+      "id": "26333",
+      "name": "David Neres",
+      "full_name": "David Neres",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "دافيد ناريس"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "id": "15873",
+      "name": "Mike Maignan",
+      "full_name": "Mike Maignan",
+      "shirt": 16,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "مايك مانان"
+     },
+     {
+      "id": "15877",
+      "name": "Fikayo Tomori",
+      "full_name": "Fikayo Tomori",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فيكايو توموري"
+     },
+     {
+      "id": "15716",
+      "name": "Koni De Winter",
+      "full_name": "Koni De Winter",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كوني دي وينتر"
+     },
+     {
+      "id": "13291",
+      "name": "Strahinja Pavlović",
+      "full_name": "Strahinja Pavlović",
+      "shirt": 31,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ستراهينيا بافلوفيتش"
+     },
+     {
+      "id": "31038",
+      "name": "Omari Hutchinson",
+      "full_name": "Omari Hutchinson",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "عمري هاتشينسون"
+     },
+     {
+      "id": "18740",
+      "name": "Yunus Musah",
+      "full_name": "Yunus Musah",
+      "shirt": 80,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "يونس موسى"
+     },
+     {
+      "id": "12761",
+      "name": "Ardon Jashari",
+      "full_name": "Ardon Jashari",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أردون جاشاري"
+     },
+     {
+      "id": "21397",
+      "name": "Diego Moreira",
+      "full_name": "Diego Moreira",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "دييغو دا سيلفا موريرا"
+     },
+     {
+      "id": "29935",
+      "name": "Christian Pulisic",
+      "full_name": "Christian Pulisic",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كريستيان بوليسيتش"
+     },
+     {
+      "id": "63152",
+      "name": "Alphadjo Cisse",
+      "full_name": "Alphadjo Cisse",
+      "shirt": 70,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ألفادجو سيسي"
+     },
+     {
+      "id": "9356",
+      "name": "Gonçalo Ramos",
+      "full_name": "Gonçalo Ramos",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "غونسالو راموس"
+     }
+    ],
+    "bench": [],
+    "coach": {
+     "id": "21198",
+     "name": "Rúben Amorim",
+     "full_name": "Rúben Amorim",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "روبن اموريم"
+    },
+    "unavailable": [
+     {
+      "id": "18779",
+      "name": "Mario Gila",
+      "full_name": "Mario Gila",
+      "shirt": 34,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Unknown",
+      "name_ar": "ماريو جيلا"
+     },
+     {
+      "id": "15881",
+      "name": "Matteo Gabbia",
+      "full_name": "Matteo Gabbia",
+      "shirt": 46,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December",
+      "name_ar": "ماتيو جابيا"
+     },
+     {
+      "id": "18518",
+      "name": "Samuel Chukwueze",
+      "full_name": "Samuel Chukwueze",
+      "shirt": 21,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Mid-February",
+      "name_ar": "سامويل شوكويزي"
+     },
+     {
+      "id": "15883",
+      "name": "Alexis Saelemaekers",
+      "full_name": "Alexis Saelemaekers",
+      "shirt": 56,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late December",
+      "name_ar": "الكسيس سايلميكرز"
+     },
+     {
+      "id": "15905",
+      "name": "Pietro Terracciano",
+      "full_name": "Pietro Terracciano",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown",
+      "name_ar": "پيترو تيراتشيانو"
+     },
+     {
+      "id": "29932",
+      "name": "Ruben Loftus-Cheek",
+      "full_name": "Ruben Loftus-Cheek",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December",
+      "name_ar": "روبن لوفتوس شيك"
+     },
+     {
+      "id": "15698",
+      "name": "Adrien Rabiot",
+      "full_name": "Adrien Rabiot",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December",
+      "name_ar": "أدريان رابيو"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Diego Armando Maradona",
+  "city": "Napoli",
+  "spectators": null,
+  "neutral": false,
+  "referee": "M. Marcenaro",
+  "referee_country": "Italy"
+ }
+}

@@ -1,0 +1,409 @@
+{
+ "id": "1810770",
+ "fetched_at": "2026-12-13T15:36:09.152Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "3-5-2",
+    "starters": [
+     {
+      "id": "54599",
+      "name": "Angel Fortuno",
+      "full_name": "Angel Fortuno",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "الملاك فورتونو"
+     },
+     {
+      "id": "14919",
+      "name": "Clemens Riedel",
+      "full_name": "Clemens Riedel",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كليمنس ريدل"
+     },
+     {
+      "id": "18332",
+      "name": "Leandro Cabrera",
+      "full_name": "Leandro Cabrera",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لياندرو كابريرا"
+     },
+     {
+      "id": "54247",
+      "name": "Quilindschy Hartman",
+      "full_name": "Quilindschy Hartman",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كويلندشي هارتمان"
+     },
+     {
+      "id": "1221838221",
+      "name": "Alejandro Santiago Vargas",
+      "full_name": "Alejandro Santiago Vargas",
+      "shirt": 36,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "74225",
+      "name": "Javier Hernandez",
+      "full_name": "Javier Hernandez",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "خافيير هيرنانديز"
+     },
+     {
+      "id": "12107",
+      "name": "Pol Lozano",
+      "full_name": "Pol Lozano",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "بول لوزانو"
+     },
+     {
+      "id": "18961",
+      "name": "Edu Exposito",
+      "full_name": "Edu Exposito",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إيدو إكسبوزيتو"
+     },
+     {
+      "id": "32065",
+      "name": "Tyrhys Dolan",
+      "full_name": "Tyrhys Dolan",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "تيريس دولان"
+     },
+     {
+      "id": "18350",
+      "name": "Javi Puado",
+      "full_name": "Javi Puado",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "خافي بوادو"
+     },
+     {
+      "id": "19020",
+      "name": "Pere Milla",
+      "full_name": "Pere Milla",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "بيري ميلا"
+     }
+    ],
+    "bench": [],
+    "coach": {
+     "id": "90251",
+     "name": "Eder Sarabia",
+     "full_name": "Eder Sarabia",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "إيدر سارابيا"
+    },
+    "unavailable": [
+     {
+      "id": "12291",
+      "name": "Urko González",
+      "full_name": "Urko González",
+      "shirt": 4,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "أوركو جونزاليس"
+     },
+     {
+      "id": "1216597997",
+      "name": "Álex Calatrava Torrado",
+      "full_name": "Álex Calatrava Torrado",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season"
+     },
+     {
+      "id": "18538",
+      "name": "Kike García",
+      "full_name": "Kike García",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "كيكي"
+     },
+     {
+      "id": "70522",
+      "name": "Gabriel Moscardo",
+      "full_name": "Gabriel Moscardo",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season",
+      "name_ar": "غابرييل سيلفا موسكاردو دي ساليس"
+     },
+     {
+      "id": "18818",
+      "name": "Roberto Fernandez",
+      "full_name": "Roberto Fernandez",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December",
+      "name_ar": "روبيرتو فرنانديز"
+     },
+     {
+      "id": "101601",
+      "name": "Roger Hinojo",
+      "full_name": "Roger Hinojo",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December",
+      "name_ar": "روجر هينوجو"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": "3-4-3",
+    "starters": [
+     {
+      "id": "16024",
+      "name": "Ionut Radu",
+      "full_name": "Ionut Radu",
+      "shirt": 13,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ايونوت رادو"
+     },
+     {
+      "id": "78784",
+      "name": "Javi Rodríguez",
+      "full_name": "Javi Rodríguez",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "خافيير رودريغيز جاليانو"
+     },
+     {
+      "id": "88208",
+      "name": "Yoel Lago",
+      "full_name": "Yoel Lago",
+      "shirt": 18,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "يويل لاجو"
+     },
+     {
+      "id": "29919",
+      "name": "Marcos Alonso",
+      "full_name": "Marcos Alonso",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماركوس ألونسو"
+     },
+     {
+      "id": "88207",
+      "name": "Javi Rueda",
+      "full_name": "Javi Rueda",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "خافي رويدا"
+     },
+     {
+      "id": "9145",
+      "name": "Ilaix Moriba",
+      "full_name": "Ilaix Moriba",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إليكس موريبا"
+     },
+     {
+      "id": "18794",
+      "name": "Aleix Febas",
+      "full_name": "Aleix Febas",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أليكس فيباس"
+     },
+     {
+      "id": "18593",
+      "name": "Hugo Álvarez",
+      "full_name": "Hugo Álvarez",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "هوغو ألفاريز أنتونيز"
+     },
+     {
+      "id": "20552",
+      "name": "Couhaib Driouech",
+      "full_name": "Couhaib Driouech",
+      "shirt": 24,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "سحايب درويش"
+     },
+     {
+      "id": "18456",
+      "name": "Ferran Jutglà",
+      "full_name": "Ferran Jutglà",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "فيران جوتغلا"
+     },
+     {
+      "id": "3700",
+      "name": "Williot Swedberg",
+      "full_name": "Williot Swedberg",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ويليوت سويدبرغ"
+     }
+    ],
+    "bench": [],
+    "coach": {
+     "id": "84040",
+     "name": "Claudio Giraldez",
+     "full_name": "Claudio Giraldez",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "كلاوديو جيرالديز"
+    },
+    "unavailable": [
+     {
+      "id": "18739",
+      "name": "Hugo González",
+      "full_name": "Hugo González",
+      "shirt": 16,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "هوغو جونزاليس"
+     },
+     {
+      "id": "96695",
+      "name": "Miguel Roman Gonzalez",
+      "full_name": "Miguel Roman Gonzalez",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December",
+      "name_ar": "ميغيل رومان"
+     },
+     {
+      "id": "71911",
+      "name": "Alvaro Nunez",
+      "full_name": "Alvaro Nunez",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Mid-December",
+      "name_ar": "ألفارو نونيز"
+     },
+     {
+      "id": "18564",
+      "name": "Iago Aspas",
+      "full_name": "Iago Aspas",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "ياغو أسباس"
+     },
+     {
+      "id": "5051",
+      "name": "Sebastián Cáceres",
+      "full_name": "Sebastián Cáceres",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Mid-January",
+      "name_ar": "سيباستيان كاسيريس"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "RCDE Stadium",
+  "city": "Cornella de Llobregat",
+  "spectators": null,
+  "neutral": false,
+  "referee": "Soto Grado",
+  "referee_country": "Spain"
+ }
+}
