@@ -1,0 +1,462 @@
+{
+ "id": "1810800",
+ "fetched_at": "2026-12-13T17:55:57.216Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "32343",
+     "name": "Hansi Flick",
+     "full_name": "Hansi Flick",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "هانز ديتر فليك"
+    },
+    "unavailable": [
+     {
+      "id": "1050",
+      "name": "Roony Bardghji",
+      "full_name": "Roony Bardghji",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late April",
+      "name_ar": "روني بردجي"
+     },
+     {
+      "id": "18461",
+      "name": "Pedri",
+      "full_name": "Pedri",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": "Late December",
+      "name_ar": "بيدري"
+     },
+     {
+      "id": "112125",
+      "name": "Xavi Espart Font",
+      "full_name": "Xavi Espart Font",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "18445",
+      "name": "Frenkie De Jong",
+      "full_name": "Frenkie De Jong",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late January",
+      "name_ar": "فرينكي دي يونج"
+     },
+     {
+      "id": "66212",
+      "name": "Lamine Yamal",
+      "full_name": "Lamine Yamal",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Mid-January",
+      "name_ar": "لامين يامال"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "15519",
+     "name": "Pellegrino Matarazzo",
+     "full_name": "Pellegrino Matarazzo",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "18651",
+      "name": "Ander Barrenetxea",
+      "full_name": "Ander Barrenetxea",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "أندر بارنيتكسيا"
+     },
+     {
+      "id": "15908",
+      "name": "Álvaro Odriozola",
+      "full_name": "Álvaro Odriozola",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late December",
+      "name_ar": "ألفارو أودريوزولا"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Spotify Camp Nou",
+  "city": "Barcelona",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "9412",
+      "name": "Joan Garcia",
+      "full_name": "Joan Garcia",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 7.5
+     },
+     {
+      "id": "18884",
+      "name": "Jules Koundé",
+      "full_name": "Jules Koundé",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 8.6
+     },
+     {
+      "id": "67424",
+      "name": "Pau Cubarsí",
+      "full_name": "Pau Cubarsí",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.5
+     },
+     {
+      "id": "18452",
+      "name": "Eric García",
+      "full_name": "Eric García",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.7
+     },
+     {
+      "id": "92316",
+      "name": "Gerard Martín",
+      "full_name": "Gerard Martín",
+      "shirt": 18,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 8.5
+     },
+     {
+      "id": "73699",
+      "name": "Fermín López",
+      "full_name": "Fermín López",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8.8
+     },
+     {
+      "id": "3254",
+      "name": "Rodri",
+      "full_name": "Rodri",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8.1
+     },
+     {
+      "id": "28460",
+      "name": "Dani Olmo",
+      "full_name": "Dani Olmo",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 9.1
+     },
+     {
+      "id": "6481",
+      "name": "Karim Adeyemi",
+      "full_name": "Karim Adeyemi",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 9.2
+     },
+     {
+      "id": "27029",
+      "name": "Raphinha",
+      "full_name": "Raphinha",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 6.5
+     },
+     {
+      "id": "33655",
+      "name": "Anthony Gordon",
+      "full_name": "Anthony Gordon",
+      "shirt": 17,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.1
+     }
+    ],
+    "coach": {
+     "id": "32343",
+     "name": "Hansi Flick",
+     "full_name": "Hansi Flick",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "1050",
+      "name": "Roony Bardghji",
+      "full_name": "Roony Bardghji",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late April"
+     },
+     {
+      "id": "18461",
+      "name": "Pedri",
+      "full_name": "Pedri",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "112125",
+      "name": "Xavi Espart Font",
+      "full_name": "Xavi Espart Font",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "18445",
+      "name": "Frenkie De Jong",
+      "full_name": "Frenkie De Jong",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "66212",
+      "name": "Lamine Yamal",
+      "full_name": "Lamine Yamal",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Mid-January"
+     }
+    ],
+    "from": {
+     "match_id": "1810771",
+     "kickoff_utc": "2026-12-12T17:30:00.000Z",
+     "opponent": "Malaga"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "12293",
+      "name": "Unai Marrero",
+      "full_name": "Unai Marrero",
+      "shirt": 13,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 5.5
+     },
+     {
+      "id": "67422",
+      "name": "Hector Fort",
+      "full_name": "Hector Fort",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.5
+     },
+     {
+      "id": "18648",
+      "name": "Igor Zubeldia",
+      "full_name": "Igor Zubeldia",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 5.9
+     },
+     {
+      "id": "9086",
+      "name": "Mamadou Sarr",
+      "full_name": "Mamadou Sarr",
+      "shirt": 19,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.2
+     },
+     {
+      "id": "19550",
+      "name": "Sergio Gómez",
+      "full_name": "Sergio Gómez",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.7
+     },
+     {
+      "id": "76471",
+      "name": "Jon Gorrotxategi",
+      "full_name": "Jon Gorrotxategi",
+      "shirt": 4,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8
+     },
+     {
+      "id": "12285",
+      "name": "Beñat Turrientes",
+      "full_name": "Beñat Turrientes",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.6
+     },
+     {
+      "id": "18701",
+      "name": "Takefusa Kubo",
+      "full_name": "Takefusa Kubo",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 9.5
+     },
+     {
+      "id": "9849",
+      "name": "Arsen Zakharyan",
+      "full_name": "Arsen Zakharyan",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.3
+     },
+     {
+      "id": "18724",
+      "name": "Gonçalo Guedes",
+      "full_name": "Gonçalo Guedes",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8
+     },
+     {
+      "id": "18646",
+      "name": "Mikel Oyarzabal",
+      "full_name": "Mikel Oyarzabal",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 6.4
+     }
+    ],
+    "coach": {
+     "id": "15519",
+     "name": "Pellegrino Matarazzo",
+     "full_name": "Pellegrino Matarazzo",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "18651",
+      "name": "Ander Barrenetxea",
+      "full_name": "Ander Barrenetxea",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "15908",
+      "name": "Álvaro Odriozola",
+      "full_name": "Álvaro Odriozola",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1883494",
+     "kickoff_utc": "2026-12-10T20:00:00.000Z",
+     "opponent": "Torreense"
+    }
+   }
+  ]
+ }
+}

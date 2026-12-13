@@ -1,6 +1,6 @@
 {
  "id": "1793639",
- "fetched_at": "2026-12-13T17:41:42.118Z",
+ "fetched_at": "2026-12-13T17:46:55.485Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -663,6 +663,48 @@
     "home": 0,
     "away": 3
    }
+  },
+  {
+   "period": 2,
+   "minute": 51,
+   "extra": null,
+   "side": "away",
+   "sort": 3009288677,
+   "type": "yellow",
+   "player": {
+    "id": "71029",
+    "name": "J. Manzambi",
+    "full_name": "Johan Manzambi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 52,
+   "extra": null,
+   "side": "away",
+   "sort": 3009289765,
+   "type": "yellow",
+   "player": {
+    "id": "27767",
+    "name": "V. Lindelöf",
+    "full_name": "Victor Lindelöf",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -670,33 +712,33 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 6,
-     "Ths": 15,
+     "Fls": 7,
+     "Ths": 16,
      "Ofs": 1,
      "Crs": 2,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 6,
+     "Shof": 7,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 3,
      "Att": 0,
-     "Gks": 1,
+     "Gks": 2,
      "Goa": 2,
-     "Pss": 52,
+     "Pss": 54,
      "Cos": 3,
      "Shon": 0,
-     "Xg": 0.51
+     "Xg": 0.63
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 4,
+     "Fls": 6,
      "Ths": 6,
      "Ofs": 2,
      "Crs": 2,
-     "Ycs": 0,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 2,
@@ -704,11 +746,11 @@
      "Shbl": 6,
      "Att": 0,
      "Gks": 0,
-     "Goa": 7,
-     "Pss": 48,
+     "Goa": 8,
+     "Pss": 46,
      "Cos": 4,
-     "Shon": 4,
-     "Xg": 1.1
+     "Shon": 5,
+     "Xg": 2.05
     }
    }
   ],
@@ -735,23 +777,23 @@
      "Xg": 0.51
     },
     "second": {
-     "Fls": 2,
-     "Ths": 1,
+     "Fls": 3,
+     "Ths": 2,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 2,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 0,
-     "Pss": 30,
+     "Pss": 54,
      "Cos": 0,
      "Shon": 0,
-     "Xg": 0
+     "Xg": 0.13
     }
    },
    {
@@ -776,11 +818,11 @@
      "Xg": 1.1
     },
     "second": {
-     "Fls": 0,
+     "Fls": 2,
      "Ths": 0,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -788,11 +830,11 @@
      "Shbl": 0,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 70,
+     "Goa": 1,
+     "Pss": 46,
      "Cos": 0,
-     "Shon": 1,
-     "Xg": 0.69
+     "Shon": 2,
+     "Xg": 0.95
     }
    }
   ]

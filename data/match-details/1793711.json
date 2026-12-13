@@ -1,0 +1,418 @@
+{
+ "id": "1793711",
+ "fetched_at": "2026-12-13T17:59:42.453Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "34921",
+     "name": "Thomas Frank",
+     "full_name": "Thomas Frank",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "توماس فرانك"
+    },
+    "unavailable": [
+     {
+      "id": "29934",
+      "name": "Ben Chilwell",
+      "full_name": "Ben Chilwell",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Illness",
+      "return_label": null,
+      "name_ar": "بن شيلويل"
+     },
+     {
+      "id": "53173",
+      "name": "Chadi Riad",
+      "full_name": "Chadi Riad",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "شادي رياض"
+     },
+     {
+      "id": "11608",
+      "name": "Ismaila Sarr",
+      "full_name": "Ismaila Sarr",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": null,
+      "name_ar": "إسماعيلا سار"
+     },
+     {
+      "id": "32357",
+      "name": "Tyrick Mitchell",
+      "full_name": "Tyrick Mitchell",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "تيريك ميتشيل"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "31010",
+     "name": "Mikel Arteta",
+     "full_name": "Mikel Arteta",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ميكيل أرتيتا"
+    },
+    "unavailable": [
+     {
+      "id": "31030",
+      "name": "Bukayo Saka",
+      "full_name": "Bukayo Saka",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": null,
+      "name_ar": "بوكايو ساكا"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Selhurst Park",
+  "city": "London",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "3-4-3",
+    "starters": [
+     {
+      "id": "27774",
+      "name": "Dean Henderson",
+      "full_name": "Dean Henderson",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 4.8
+     },
+     {
+      "id": "31020",
+      "name": "Takehiro Tomiyasu",
+      "full_name": "Takehiro Tomiyasu",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7
+     },
+     {
+      "id": "2410",
+      "name": "Axel Disasi",
+      "full_name": "Axel Disasi",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7
+     },
+     {
+      "id": "92737",
+      "name": "Honest Ahanor",
+      "full_name": "Honest Ahanor",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.9
+     },
+     {
+      "id": "67184",
+      "name": "Anan Khalaili",
+      "full_name": "Anan Khalaili",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 4.5
+     },
+     {
+      "id": "40909",
+      "name": "Will Hughes",
+      "full_name": "Will Hughes",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.7
+     },
+     {
+      "id": "19922",
+      "name": "Quinten Timber",
+      "full_name": "Quinten Timber",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.9
+     },
+     {
+      "id": "38083",
+      "name": "Dwight McNeil",
+      "full_name": "Dwight McNeil",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 4.8
+     },
+     {
+      "id": "87580",
+      "name": "Darío Osorio",
+      "full_name": "Darío Osorio",
+      "shirt": 24,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.9
+     },
+     {
+      "id": "9320",
+      "name": "Jørgen Strand Larsen",
+      "full_name": "Jørgen Strand Larsen",
+      "shirt": 22,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 8.5
+     },
+     {
+      "id": "31022",
+      "name": "Eddie Nketiah",
+      "full_name": "Eddie Nketiah",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 6.8
+     }
+    ],
+    "coach": {
+     "id": "34921",
+     "name": "Thomas Frank",
+     "full_name": "Thomas Frank",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "29934",
+      "name": "Ben Chilwell",
+      "full_name": "Ben Chilwell",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Illness",
+      "return_label": null
+     },
+     {
+      "id": "53173",
+      "name": "Chadi Riad",
+      "full_name": "Chadi Riad",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "11608",
+      "name": "Ismaila Sarr",
+      "full_name": "Ismaila Sarr",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": null
+     },
+     {
+      "id": "32357",
+      "name": "Tyrick Mitchell",
+      "full_name": "Tyrick Mitchell",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1883559",
+     "kickoff_utc": "2026-12-10T17:45:00.000Z",
+     "opponent": "Jagiellonia Bialystok"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "32247",
+      "name": "David Raya",
+      "full_name": "David Raya",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "31025",
+      "name": "Ben White",
+      "full_name": "Ben White",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2032",
+      "name": "William Saliba",
+      "full_name": "William Saliba",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "31028",
+      "name": "Gabriel Magalhães",
+      "full_name": "Gabriel Magalhães",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "16553",
+      "name": "Riccardo Calafiori",
+      "full_name": "Riccardo Calafiori",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "29269",
+      "name": "Declan Rice",
+      "full_name": "Declan Rice",
+      "shirt": 41,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "30279",
+      "name": "Bruno Guimarães",
+      "full_name": "Bruno Guimarães",
+      "shirt": 39,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20058",
+      "name": "Noni Madueke",
+      "full_name": "Noni Madueke",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "31018",
+      "name": "Martin Ødegaard",
+      "full_name": "Martin Ødegaard",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15331",
+      "name": "Christos Tzolis",
+      "full_name": "Christos Tzolis",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "29939",
+      "name": "Kai Havertz",
+      "full_name": "Kai Havertz",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "31010",
+     "name": "Mikel Arteta",
+     "full_name": "Mikel Arteta",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "31030",
+      "name": "Bukayo Saka",
+      "full_name": "Bukayo Saka",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793632",
+     "kickoff_utc": "2026-12-13T14:00:00.000Z",
+     "opponent": "AFC Bournemouth"
+    }
+   }
+  ]
+ }
+}

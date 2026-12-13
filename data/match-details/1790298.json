@@ -1,0 +1,415 @@
+{
+ "id": "1790298",
+ "fetched_at": "2026-12-13T17:55:55.187Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "107632",
+     "name": "Mark Otten",
+     "full_name": "Mark Otten",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "مارك أوتن"
+    },
+    "unavailable": [
+     {
+      "id": "469",
+      "name": "Victor Jensen",
+      "full_name": "Victor Jensen",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Mid-December",
+      "name_ar": "فيكتور جينسين"
+     },
+     {
+      "id": "20253",
+      "name": "Miliano Jonathans",
+      "full_name": "Miliano Jonathans",
+      "shirt": 26,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December",
+      "name_ar": "ميليانو جوناثان"
+     },
+     {
+      "id": "6962",
+      "name": "Noah Ohio",
+      "full_name": "Noah Ohio",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late December"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "57856",
+     "name": "Robin Veldman",
+     "full_name": "Robin Veldman",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "20350",
+      "name": "Ringo Meerveld",
+      "full_name": "Ringo Meerveld",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Mid-January",
+      "name_ar": "رينغو ميرفلد"
+     },
+     {
+      "id": "19971",
+      "name": "Maas Willemsen",
+      "full_name": "Maas Willemsen",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Unknown"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Stadion Galgenwaard",
+  "city": "Utrecht",
+  "spectators": null,
+  "neutral": false,
+  "referee": "Erwin Blank",
+  "referee_country": "Netherlands"
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "10700",
+      "name": "Vasilis Barkas",
+      "full_name": "Vasilis Barkas",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "20537",
+      "name": "Siebe Horemans",
+      "full_name": "Siebe Horemans",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "13808",
+      "name": "Jakov Medic",
+      "full_name": "Jakov Medic",
+      "shirt": 18,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "26894",
+      "name": "Nikolas Panagiotou",
+      "full_name": "Nikolas Panagiotou",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9278",
+      "name": "Arthur Zagre",
+      "full_name": "Arthur Zagre",
+      "shirt": 92,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19910",
+      "name": "Joris Overeem",
+      "full_name": "Joris Overeem",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "54036",
+      "name": "Davy van den Berg",
+      "full_name": "Davy van den Berg",
+      "shirt": 34,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "25556",
+      "name": "Nordin Amrabat",
+      "full_name": "Nordin Amrabat",
+      "shirt": 39,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "19990",
+      "name": "Dani De Wit",
+      "full_name": "Dani De Wit",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2457",
+      "name": "Yoann Cathline",
+      "full_name": "Yoann Cathline",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "93188",
+      "name": "Sem Van Duijn",
+      "full_name": "Sem Van Duijn",
+      "shirt": 17,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "107632",
+     "name": "Mark Otten",
+     "full_name": "Mark Otten",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "469",
+      "name": "Victor Jensen",
+      "full_name": "Victor Jensen",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "20253",
+      "name": "Miliano Jonathans",
+      "full_name": "Miliano Jonathans",
+      "shirt": 26,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "6962",
+      "name": "Noah Ohio",
+      "full_name": "Noah Ohio",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1790274",
+     "kickoff_utc": "2026-12-12T15:30:00.000Z",
+     "opponent": "Fortuna Sittard"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "9134",
+      "name": "Bernt Klaverboer",
+      "full_name": "Bernt Klaverboer",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "73718",
+      "name": "Oliver Braude",
+      "full_name": "Oliver Braude",
+      "shirt": 45,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20651",
+      "name": "Sam Kersten",
+      "full_name": "Sam Kersten",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20159",
+      "name": "Mees Hilgers",
+      "full_name": "Mees Hilgers",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15821",
+      "name": "Vasilios Zagaritis",
+      "full_name": "Vasilios Zagaritis",
+      "shirt": 19,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9096",
+      "name": "Dirk Wanner Proper",
+      "full_name": "Dirk Wanner Proper",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1217299221",
+      "name": "Nolhan Courtens",
+      "full_name": "Nolhan Courtens",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "70532",
+      "name": "Jacob Trenskow",
+      "full_name": "Jacob Trenskow",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20939",
+      "name": "Levi Smans",
+      "full_name": "Levi Smans",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20350",
+      "name": "Ringo Meerveld",
+      "full_name": "Ringo Meerveld",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20118",
+      "name": "Dylan Vente",
+      "full_name": "Dylan Vente",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "57856",
+     "name": "Robin Veldman",
+     "full_name": "Robin Veldman",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "20350",
+      "name": "Ringo Meerveld",
+      "full_name": "Ringo Meerveld",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Mid-January"
+     },
+     {
+      "id": "19971",
+      "name": "Maas Willemsen",
+      "full_name": "Maas Willemsen",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Unknown"
+     }
+    ],
+    "from": {
+     "match_id": "1790288",
+     "kickoff_utc": "2026-12-12T17:45:00.000Z",
+     "opponent": "Go Ahead Eagles"
+    }
+   }
+  ]
+ }
+}

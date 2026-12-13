@@ -1,0 +1,440 @@
+{
+ "id": "1810798",
+ "fetched_at": "2026-12-13T17:56:58.951Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "87657",
+     "name": "Quique Sánchez Flores",
+     "full_name": "Quique Sánchez Flores",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "كيكه فلوريس"
+    },
+    "unavailable": [
+     {
+      "id": "24493",
+      "name": "Facundo Garces",
+      "full_name": "Facundo Garces",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "فاكوندو غارسيس"
+     },
+     {
+      "id": "28467",
+      "name": "Hugo Novoa",
+      "full_name": "Hugo Novoa",
+      "shirt": 12,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "هوغو نوفوا"
+     },
+     {
+      "id": "97191",
+      "name": "Mikel Rodriguez",
+      "full_name": "Mikel Rodriguez",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "33732",
+     "name": "Martin Anselmi",
+     "full_name": "Martin Anselmi",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "مارتن أنسيلمي"
+    },
+    "unavailable": [
+     {
+      "id": "78788",
+      "name": "Adam Boayar Benaisa",
+      "full_name": "Adam Boayar Benaisa",
+      "shirt": 32,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": null,
+      "name_ar": "آدم بويار بن عيسى"
+     },
+     {
+      "id": "18358",
+      "name": "Ruben Sanchez",
+      "full_name": "Ruben Sanchez",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": null,
+      "name_ar": "روبن سانشيز سايز"
+     },
+     {
+      "id": "67998",
+      "name": "Yago Santiago",
+      "full_name": "Yago Santiago",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null,
+      "name_ar": "ياغو دي سانتياغو ألونسو"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Estadio Mendizorroza",
+  "city": "Vitoria",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "id": "19264",
+      "name": "Antonio Sivera",
+      "full_name": "Antonio Sivera",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 4.3
+     },
+     {
+      "id": "19270",
+      "name": "Facundo Tenaglia",
+      "full_name": "Facundo Tenaglia",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 5
+     },
+     {
+      "id": "1097191999",
+      "name": "Ville Koski",
+      "full_name": "Ville Koski",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "28881",
+      "name": "Nicolas Valentini",
+      "full_name": "Nicolas Valentini",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 5.9
+     },
+     {
+      "id": "9161",
+      "name": "Youssef Enriquez",
+      "full_name": "Youssef Enriquez",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.1
+     },
+     {
+      "id": "1217289896",
+      "name": "Ángel Pérez",
+      "full_name": "Ángel Pérez",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "18649",
+      "name": "Ander Guevara",
+      "full_name": "Ander Guevara",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.4
+     },
+     {
+      "id": "18775",
+      "name": "Antonio Blanco",
+      "full_name": "Antonio Blanco",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.5
+     },
+     {
+      "id": "18568",
+      "name": "Denis Suárez",
+      "full_name": "Denis Suárez",
+      "shirt": 4,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.7
+     },
+     {
+      "id": "18765",
+      "name": "Mariano Díaz",
+      "full_name": "Mariano Díaz",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 6
+     },
+     {
+      "id": "21244",
+      "name": "Toni Martínez",
+      "full_name": "Toni Martínez",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 8.7
+     }
+    ],
+    "coach": {
+     "id": "87657",
+     "name": "Quique Sánchez Flores",
+     "full_name": "Quique Sánchez Flores",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "24493",
+      "name": "Facundo Garces",
+      "full_name": "Facundo Garces",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "28467",
+      "name": "Hugo Novoa",
+      "full_name": "Hugo Novoa",
+      "shirt": 12,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "97191",
+      "name": "Mikel Rodriguez",
+      "full_name": "Mikel Rodriguez",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1810778",
+     "kickoff_utc": "2026-12-12T13:00:00.000Z",
+     "opponent": "Levante"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "18572",
+      "name": "Matias Dituro",
+      "full_name": "Matias Dituro",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 8
+     },
+     {
+      "id": "79378",
+      "name": "Buba Sangaré",
+      "full_name": "Buba Sangaré",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.1
+     },
+     {
+      "id": "31818",
+      "name": "Víctor Chust",
+      "full_name": "Víctor Chust",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.3
+     },
+     {
+      "id": "19017",
+      "name": "Pedro Bigas",
+      "full_name": "Pedro Bigas",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.8
+     },
+     {
+      "id": "48488",
+      "name": "Roy Revivo",
+      "full_name": "Roy Revivo",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.1
+     },
+     {
+      "id": "21396",
+      "name": "Martim Neto",
+      "full_name": "Martim Neto",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.4
+     },
+     {
+      "id": "19233",
+      "name": "Gonzalo Villar",
+      "full_name": "Gonzalo Villar",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.2
+     },
+     {
+      "id": "49343",
+      "name": "Marc Aguado",
+      "full_name": "Marc Aguado",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.6
+     },
+     {
+      "id": "19031",
+      "name": "Tete Morente",
+      "full_name": "Tete Morente",
+      "shirt": 20,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.1
+     },
+     {
+      "id": "18706",
+      "name": "Fernando Nino",
+      "full_name": "Fernando Nino",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.7
+     },
+     {
+      "id": "12278",
+      "name": "German Valera",
+      "full_name": "German Valera",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 8
+     }
+    ],
+    "coach": {
+     "id": "33732",
+     "name": "Martin Anselmi",
+     "full_name": "Martin Anselmi",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "78788",
+      "name": "Adam Boayar Benaisa",
+      "full_name": "Adam Boayar Benaisa",
+      "shirt": 32,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": null
+     },
+     {
+      "id": "18358",
+      "name": "Ruben Sanchez",
+      "full_name": "Ruben Sanchez",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": null
+     },
+     {
+      "id": "67998",
+      "name": "Yago Santiago",
+      "full_name": "Yago Santiago",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1810769",
+     "kickoff_utc": "2026-12-11T20:00:00.000Z",
+     "opponent": "Sevilla"
+    }
+   }
+  ]
+ }
+}

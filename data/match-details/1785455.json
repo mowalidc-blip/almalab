@@ -1,6 +1,6 @@
 {
  "id": "1785455",
- "fetched_at": "2026-12-13T17:41:45.468Z",
+ "fetched_at": "2026-12-13T17:46:58.953Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -604,6 +604,48 @@
     "home": 1,
     "away": 0
    }
+  },
+  {
+   "period": 1,
+   "minute": 43,
+   "extra": null,
+   "side": "away",
+   "sort": 3009289597,
+   "type": "yellow",
+   "player": {
+    "id": "9352",
+    "name": "João Mário",
+    "full_name": "João Mário",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 44,
+   "extra": null,
+   "side": "home",
+   "sort": 3009291245,
+   "type": "yellow",
+   "player": {
+    "id": "19923",
+    "name": "P. Almqvist",
+    "full_name": "Pontus Almqvist",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -611,11 +653,11 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 6,
+     "Fls": 7,
      "Ths": 6,
      "Ofs": 1,
      "Crs": 4,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 4,
@@ -623,8 +665,8 @@
      "Shbl": 3,
      "Att": 0,
      "Gks": 0,
-     "Goa": 2,
-     "Pss": 52,
+     "Goa": 3,
+     "Pss": 53,
      "Cos": 3,
      "Shon": 1,
      "Xg": 0.36
@@ -633,11 +675,11 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 9,
-     "Ths": 2,
+     "Fls": 10,
+     "Ths": 4,
      "Ofs": 1,
      "Crs": 1,
-     "Ycs": 1,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 2,
@@ -646,7 +688,7 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 3,
-     "Pss": 48,
+     "Pss": 47,
      "Cos": 1,
      "Shon": 0,
      "Xg": 0.25
@@ -657,11 +699,11 @@
    {
     "side": "home",
     "first": {
-     "Fls": 6,
+     "Fls": 7,
      "Ths": 6,
      "Ofs": 1,
      "Crs": 4,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 4,
@@ -669,8 +711,8 @@
      "Shbl": 3,
      "Att": 0,
      "Gks": 0,
-     "Goa": 2,
-     "Pss": 52,
+     "Goa": 3,
+     "Pss": 53,
      "Cos": 3,
      "Shon": 1,
      "Xg": 0.36
@@ -680,11 +722,11 @@
    {
     "side": "away",
     "first": {
-     "Fls": 9,
-     "Ths": 2,
+     "Fls": 10,
+     "Ths": 4,
      "Ofs": 1,
      "Crs": 1,
-     "Ycs": 1,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 2,
@@ -693,7 +735,7 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 3,
-     "Pss": 48,
+     "Pss": 47,
      "Cos": 1,
      "Shon": 0,
      "Xg": 0.25

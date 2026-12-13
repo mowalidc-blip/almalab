@@ -1,0 +1,502 @@
+{
+ "id": "1812776",
+ "fetched_at": "2026-12-13T17:55:07.044Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "114920",
+     "name": "Manuel Baum",
+     "full_name": "Manuel Baum",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "3366",
+      "name": "Steve Mounie",
+      "full_name": "Steve Mounie",
+      "shirt": 15,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Lack of fitness",
+      "return_label": "Back in training",
+      "name_ar": "ستيف موني"
+     },
+     {
+      "id": "97424",
+      "name": "Faik Sakar",
+      "full_name": "Faik Sakar",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "15258",
+      "name": "Jeffrey Gouweleeuw",
+      "full_name": "Jeffrey Gouweleeuw",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Mid-December",
+      "name_ar": "جيفري جوفيلوف"
+     },
+     {
+      "id": "78415",
+      "name": "Noahkai Banks",
+      "full_name": "Noahkai Banks",
+      "shirt": 40,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late December"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "106307",
+     "name": "Ralf Kettemann",
+     "full_name": "Ralf Kettemann",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "2076810",
+      "name": "Timur Gayret",
+      "full_name": "Timur Gayret",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "14970",
+      "name": "Sebastian Klaas",
+      "full_name": "Sebastian Klaas",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": "Back in training",
+      "name_ar": "سيباستيان كلاس"
+     },
+     {
+      "id": "1219307652",
+      "name": "Lasse Eickel",
+      "full_name": "Lasse Eickel",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Back injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "1216521082",
+      "name": "Louis Nyamekye Awortwie-Grant",
+      "full_name": "Louis Nyamekye Awortwie-Grant",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Ligament injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "27479083",
+      "name": "Laurin Curda",
+      "full_name": "Laurin Curda",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late March"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "WWK Arena",
+  "city": "Augsburg",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "id": "14506",
+      "name": "Finn Dahmen",
+      "full_name": "Finn Dahmen",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "95000",
+      "name": "Abdulay Juma Bah",
+      "full_name": "Abdulay Juma Bah",
+      "shirt": 35,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2424",
+      "name": "Chrislain Matsima",
+      "full_name": "Chrislain Matsima",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "7250037",
+      "name": "Calvin Brackelmann",
+      "full_name": "Calvin Brackelmann",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15413",
+      "name": "Marius Wolf",
+      "full_name": "Marius Wolf",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "48840",
+      "name": "Robin Fellhauer",
+      "full_name": "Robin Fellhauer",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "12433",
+      "name": "Fabian Rieder",
+      "full_name": "Fabian Rieder",
+      "shirt": 32,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "99349",
+      "name": "Hennes Behrens",
+      "full_name": "Hennes Behrens",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1187259773",
+      "name": "Anton Kade",
+      "full_name": "Anton Kade",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "62429",
+      "name": "Mert Komur",
+      "full_name": "Mert Komur",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "21226",
+      "name": "Rodrigo Ribeiro",
+      "full_name": "Rodrigo Ribeiro",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "114920",
+     "name": "Manuel Baum",
+     "full_name": "Manuel Baum",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "3366",
+      "name": "Steve Mounie",
+      "full_name": "Steve Mounie",
+      "shirt": 15,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Lack of fitness",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "97424",
+      "name": "Faik Sakar",
+      "full_name": "Faik Sakar",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "15258",
+      "name": "Jeffrey Gouweleeuw",
+      "full_name": "Jeffrey Gouweleeuw",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "78415",
+      "name": "Noahkai Banks",
+      "full_name": "Noahkai Banks",
+      "shirt": 40,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1812777",
+     "kickoff_utc": "2026-12-12T14:30:00.000Z",
+     "opponent": "Borussia Dortmund"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "3-5-2",
+    "starters": [
+     {
+      "id": "14749",
+      "name": "Nahuel Noll",
+      "full_name": "Nahuel Noll",
+      "shirt": 15,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "15475",
+      "name": "Felix Götze",
+      "full_name": "Felix Götze",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "62328",
+      "name": "Tjark Lasse Scheller",
+      "full_name": "Tjark Lasse Scheller",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "72367",
+      "name": "Matt Hansen",
+      "full_name": "Matt Hansen",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "1216225541",
+      "name": "Jano ter Horst",
+      "full_name": "Jano ter Horst",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "106647",
+      "name": "Ruben Muller",
+      "full_name": "Ruben Muller",
+      "shirt": 2,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "72735",
+      "name": "Santiago Castaneda",
+      "full_name": "Santiago Castaneda",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1494588",
+      "name": "Tom Baack",
+      "full_name": "Tom Baack",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1216541494",
+      "name": "Clemens Lippmann",
+      "full_name": "Clemens Lippmann",
+      "shirt": 29,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "14426",
+      "name": "Stefano Marino",
+      "full_name": "Stefano Marino",
+      "shirt": 30,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "13989",
+      "name": "Steffen Tigges",
+      "full_name": "Steffen Tigges",
+      "shirt": 27,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "106307",
+     "name": "Ralf Kettemann",
+     "full_name": "Ralf Kettemann",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "2076810",
+      "name": "Timur Gayret",
+      "full_name": "Timur Gayret",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "14970",
+      "name": "Sebastian Klaas",
+      "full_name": "Sebastian Klaas",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "1219307652",
+      "name": "Lasse Eickel",
+      "full_name": "Lasse Eickel",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Back injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "1216521082",
+      "name": "Louis Nyamekye Awortwie-Grant",
+      "full_name": "Louis Nyamekye Awortwie-Grant",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Ligament injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "27479083",
+      "name": "Laurin Curda",
+      "full_name": "Laurin Curda",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late March"
+     }
+    ],
+    "from": {
+     "match_id": "1812786",
+     "kickoff_utc": "2026-12-12T14:30:00.000Z",
+     "opponent": "Elversberg"
+    }
+   }
+  ]
+ }
+}

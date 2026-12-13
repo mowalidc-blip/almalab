@@ -1,0 +1,577 @@
+{
+ "id": "1812787",
+ "fetched_at": "2026-12-13T17:56:54.697Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "25010",
+     "name": "Jess Thorup",
+     "full_name": "Jess Thorup",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "14241",
+      "name": "Rani Khedira",
+      "full_name": "Rani Khedira",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown",
+      "name_ar": "راني خضيرة"
+     },
+     {
+      "id": "10705",
+      "name": "Josip Juranović",
+      "full_name": "Josip Juranović",
+      "shirt": 18,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Back in training",
+      "name_ar": "جوزيب يورانوفيتش"
+     },
+     {
+      "id": "108239",
+      "name": "Andrik Markgraf",
+      "full_name": "Andrik Markgraf",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late February",
+      "name_ar": "أندريك ماركغراف"
+     },
+     {
+      "id": "14732",
+      "name": "Robert Skov",
+      "full_name": "Robert Skov",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Mid-December",
+      "name_ar": "روبرت سكوف"
+     },
+     {
+      "id": "15264",
+      "name": "Felix Uduokhai",
+      "full_name": "Felix Uduokhai",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December",
+      "name_ar": "فيليكس أودوكاي"
+     },
+     {
+      "id": "19335",
+      "name": "Stanley Nsoki",
+      "full_name": "Stanley Nsoki",
+      "shirt": 34,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late December",
+      "name_ar": "ستانلي نسوكي"
+     },
+     {
+      "id": "20342",
+      "name": "Derrick Kohn",
+      "full_name": "Derrick Kohn",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Indirect red card",
+      "return_label": null,
+      "name_ar": "ديريك كون"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "6550",
+     "name": "Christian Ilzer",
+     "full_name": "Christian Ilzer",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "كريستيان إيلزر"
+    },
+    "unavailable": [
+     {
+      "id": "15785",
+      "name": "Valentin Gendrey",
+      "full_name": "Valentin Gendrey",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Broken leg",
+      "return_label": "Late February",
+      "name_ar": "فالنتين جيندري"
+     },
+     {
+      "id": "13299",
+      "name": "Albian Hajdari",
+      "full_name": "Albian Hajdari",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late December",
+      "name_ar": "ألبين حاجداري"
+     },
+     {
+      "id": "92192",
+      "name": "Nathan De Cat",
+      "full_name": "Nathan De Cat",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Meniscus injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "6473",
+      "name": "Bernardo",
+      "full_name": "Bernardo",
+      "shirt": 13,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "برناردو"
+     },
+     {
+      "id": "15326",
+      "name": "Ozan Kabak",
+      "full_name": "Ozan Kabak",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Straight red card",
+      "return_label": null,
+      "name_ar": "اوزان كاباك"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Alte Foersterei",
+  "city": "Berlin",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "3-5-2",
+    "starters": [
+     {
+      "id": "14240",
+      "name": "Frederik Rønnow",
+      "full_name": "Frederik Rønnow",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "13827",
+      "name": "Marvin Friedrich",
+      "full_name": "Marvin Friedrich",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "6655",
+      "name": "Leopold Querfeld",
+      "full_name": "Leopold Querfeld",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15427",
+      "name": "Tom Rothe",
+      "full_name": "Tom Rothe",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "14052",
+      "name": "Janik Haberer",
+      "full_name": "Janik Haberer",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "12088",
+      "name": "Jeong Woo-yeong",
+      "full_name": "Jeong Woo-yeong",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15632",
+      "name": "Michel Aebischer",
+      "full_name": "Michel Aebischer",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "14254",
+      "name": "András Schäfer",
+      "full_name": "András Schäfer",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20342",
+      "name": "Derrick Kohn",
+      "full_name": "Derrick Kohn",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "47717",
+      "name": "Andrej Ilic",
+      "full_name": "Andrej Ilic",
+      "shirt": 23,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "312",
+      "name": "Emmanuel Latte Lath",
+      "full_name": "Emmanuel Latte Lath",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "25010",
+     "name": "Jess Thorup",
+     "full_name": "Jess Thorup",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "14241",
+      "name": "Rani Khedira",
+      "full_name": "Rani Khedira",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "10705",
+      "name": "Josip Juranović",
+      "full_name": "Josip Juranović",
+      "shirt": 18,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "108239",
+      "name": "Andrik Markgraf",
+      "full_name": "Andrik Markgraf",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late February"
+     },
+     {
+      "id": "14732",
+      "name": "Robert Skov",
+      "full_name": "Robert Skov",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "15264",
+      "name": "Felix Uduokhai",
+      "full_name": "Felix Uduokhai",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "19335",
+      "name": "Stanley Nsoki",
+      "full_name": "Stanley Nsoki",
+      "shirt": 34,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "20342",
+      "name": "Derrick Kohn",
+      "full_name": "Derrick Kohn",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Indirect red card",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1812795",
+     "kickoff_utc": "2026-12-12T14:30:00.000Z",
+     "opponent": "VfB Stuttgart"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-1-3-2",
+    "starters": [
+     {
+      "id": "14723",
+      "name": "Oliver Baumann",
+      "full_name": "Oliver Baumann",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 6.1
+     },
+     {
+      "id": "29258",
+      "name": "Vladimír Coufal",
+      "full_name": "Vladimír Coufal",
+      "shirt": 34,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6
+     },
+     {
+      "id": "15326",
+      "name": "Ozan Kabak",
+      "full_name": "Ozan Kabak",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.9
+     },
+     {
+      "id": "34075",
+      "name": "Koki Machida",
+      "full_name": "Koki Machida",
+      "shirt": 28,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.8
+     },
+     {
+      "id": "63474",
+      "name": "Mats Rots",
+      "full_name": "Mats Rots",
+      "shirt": 39,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.9
+     },
+     {
+      "id": "67115",
+      "name": "Leon Avdullahu",
+      "full_name": "Leon Avdullahu",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.5
+     },
+     {
+      "id": "14751",
+      "name": "Bambase Conte",
+      "full_name": "Bambase Conte",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7
+     },
+     {
+      "id": "6571",
+      "name": "Alexander Prass",
+      "full_name": "Alexander Prass",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.8
+     },
+     {
+      "id": "1228",
+      "name": "Adam Daghim",
+      "full_name": "Adam Daghim",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.4
+     },
+     {
+      "id": "14745",
+      "name": "Fisnik Asllani",
+      "full_name": "Fisnik Asllani",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 9.5
+     },
+     {
+      "id": "8541",
+      "name": "Adam Hložek",
+      "full_name": "Adam Hložek",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 8.9
+     }
+    ],
+    "coach": {
+     "id": "6550",
+     "name": "Christian Ilzer",
+     "full_name": "Christian Ilzer",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "15785",
+      "name": "Valentin Gendrey",
+      "full_name": "Valentin Gendrey",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Broken leg",
+      "return_label": "Late February"
+     },
+     {
+      "id": "13299",
+      "name": "Albian Hajdari",
+      "full_name": "Albian Hajdari",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "92192",
+      "name": "Nathan De Cat",
+      "full_name": "Nathan De Cat",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Meniscus injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "6473",
+      "name": "Bernardo",
+      "full_name": "Bernardo",
+      "shirt": 13,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "15326",
+      "name": "Ozan Kabak",
+      "full_name": "Ozan Kabak",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.9,
+      "reason": "Straight red card",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1883532",
+     "kickoff_utc": "2026-12-10T17:45:00.000Z",
+     "opponent": "Anderlecht"
+    }
+   }
+  ]
+ }
+}

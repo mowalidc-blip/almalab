@@ -1,0 +1,988 @@
+{
+ "id": "1882850",
+ "fetched_at": "2026-12-13T17:52:04.277Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "67124",
+      "name": "Dennis Seimen",
+      "full_name": "Dennis Seimen",
+      "shirt": 41,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "دينيس سيمين"
+     },
+     {
+      "id": "15508",
+      "name": "Josha Vagnoman",
+      "full_name": "Josha Vagnoman",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جوشا فاجنومان"
+     },
+     {
+      "id": "19460",
+      "name": "Ameen Al-Dakhil",
+      "full_name": "Ameen Al-Dakhil",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أمين الدخيل"
+     },
+     {
+      "id": "12765",
+      "name": "Luca Jaquez",
+      "full_name": "Luca Jaquez",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20273",
+      "name": "Ramon Hendriks",
+      "full_name": "Ramon Hendriks",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "رامون هندريكس"
+     },
+     {
+      "id": "15537",
+      "name": "Nikolas Nartey",
+      "full_name": "Nikolas Nartey",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نيكولاس نارتي"
+     },
+     {
+      "id": "14741",
+      "name": "Angelo Stiller",
+      "full_name": "Angelo Stiller",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أنجيلو ستيلر"
+     },
+     {
+      "id": "91002",
+      "name": "Bilal El Khannous",
+      "full_name": "Bilal El Khannous",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "بلال الخنوس"
+     },
+     {
+      "id": "34076",
+      "name": "Deniz Undav",
+      "full_name": "Deniz Undav",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "دينيز أون ديف"
+     },
+     {
+      "id": "15533",
+      "name": "Chris Führich",
+      "full_name": "Chris Führich",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كريس فوهريش"
+     },
+     {
+      "id": "14060",
+      "name": "Ermedin Demirović",
+      "full_name": "Ermedin Demirović",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "إرمين ديميروفيتش"
+     }
+    ],
+    "bench": [
+     {
+      "id": "15523",
+      "name": "Fabian Bredlow",
+      "full_name": "Fabian Bredlow",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "بريدلو فابيان"
+     },
+     {
+      "id": "14341",
+      "name": "Marius Funk",
+      "full_name": "Marius Funk",
+      "shirt": 33,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ماريوس فانك"
+     },
+     {
+      "id": "2583",
+      "name": "Lorenz Assignon",
+      "full_name": "Lorenz Assignon",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لورنز أسينيون"
+     },
+     {
+      "id": "76194",
+      "name": "Finn Jeltsch",
+      "full_name": "Finn Jeltsch",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فين يلتش"
+     },
+     {
+      "id": "15526",
+      "name": "Atakan Karazor",
+      "full_name": "Atakan Karazor",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أتاكان كرازور"
+     },
+     {
+      "id": "14247",
+      "name": "Grischa Prömel",
+      "full_name": "Grischa Prömel",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "غريشا بروميل"
+     },
+     {
+      "id": "15546",
+      "name": "Tiago Tomas",
+      "full_name": "Tiago Tomas",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "تياجو توماس"
+     },
+     {
+      "id": "53144",
+      "name": "Dzenan Pejcinovic",
+      "full_name": "Dzenan Pejcinovic",
+      "shirt": 17,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "دزينان بيجسينوفيتش"
+     },
+     {
+      "id": "14356",
+      "name": "Jamie Leweling",
+      "full_name": "Jamie Leweling",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جيمي ليويلنج"
+     },
+     {
+      "id": "66859",
+      "name": "Leo Sauer",
+      "full_name": "Leo Sauer",
+      "shirt": 44,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ليو سوير"
+     }
+    ],
+    "coach": {
+     "id": "45469",
+     "name": "Sebastian Hoeneß",
+     "full_name": "Sebastian Hoeneß",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "سيباستيان هونيس"
+    },
+    "unavailable": [
+     {
+      "id": "61449",
+      "name": "Justin Diehl",
+      "full_name": "Justin Diehl",
+      "shirt": 31,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Back in training",
+      "name_ar": "جوستين ديهل"
+     },
+     {
+      "id": "15356",
+      "name": "Julian Chabot",
+      "full_name": "Julian Chabot",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late January",
+      "name_ar": "جوليان شابوت"
+     },
+     {
+      "id": "76203",
+      "name": "Jarzinho Malanga",
+      "full_name": "Jarzinho Malanga",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Rib injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "1212573737",
+      "name": "Yanik Spalt",
+      "full_name": "Yanik Spalt",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "13862",
+      "name": "Maximilian Mittelstädt",
+      "full_name": "Maximilian Mittelstädt",
+      "shirt": 7,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "ميتيلستاد ماكسيميليان"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "22049",
+      "name": "Berke Ozer",
+      "full_name": "Berke Ozer",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "بيرك أوزر"
+     },
+     {
+      "id": "19592",
+      "name": "Nathan Ngoy",
+      "full_name": "Nathan Ngoy",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ناثان نجوي"
+     },
+     {
+      "id": "21778",
+      "name": "Alexsandro Ribeiro",
+      "full_name": "Alexsandro Ribeiro",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أليكساندرو ريبيرو"
+     },
+     {
+      "id": "95779",
+      "name": "Isaac Cossier",
+      "full_name": "Isaac Cossier",
+      "shirt": 26,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إسحاق كوزير"
+     },
+     {
+      "id": "31869",
+      "name": "Romain Perraud",
+      "full_name": "Romain Perraud",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "رومان بيرود"
+     },
+     {
+      "id": "52858",
+      "name": "Ngal'ayel Mukau",
+      "full_name": "Ngal'ayel Mukau",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3082",
+      "name": "Nabil Bentaleb",
+      "full_name": "Nabil Bentaleb",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نبيل بن طالب"
+     },
+     {
+      "id": "2092",
+      "name": "Benjamin Andre",
+      "full_name": "Benjamin Andre",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "اندريه بنيامين"
+     },
+     {
+      "id": "1039",
+      "name": "Hakon Arnar Haraldsson",
+      "full_name": "Hakon Arnar Haraldsson",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "هاكون أرنار هارالدسون"
+     },
+     {
+      "id": "23315",
+      "name": "Ayase Ueda",
+      "full_name": "Ayase Ueda",
+      "shirt": 18,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "أيأسه أويدا"
+     },
+     {
+      "id": "100668",
+      "name": "Soriba Diaoune",
+      "full_name": "Soriba Diaoune",
+      "shirt": 35,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "سوريبا ديون"
+     }
+    ],
+    "bench": [
+     {
+      "id": "81208",
+      "name": "Orlando Gill",
+      "full_name": "Orlando Gill",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "108806",
+      "name": "Thomas Sajous",
+      "full_name": "Thomas Sajous",
+      "shirt": 50,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "توماس سجوس"
+     },
+     {
+      "id": "93961",
+      "name": "Loun Srdanovic",
+      "full_name": "Loun Srdanovic",
+      "shirt": 2,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لون صردانوفيتش"
+     },
+     {
+      "id": "20364",
+      "name": "Calvin Verdonk",
+      "full_name": "Calvin Verdonk",
+      "shirt": 24,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كالفين فيردونك"
+     },
+     {
+      "id": "109555",
+      "name": "Maxima Adeagan Goffi",
+      "full_name": "Maxima Adeagan Goffi",
+      "shirt": 38,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماكسيما أديجان جوفي"
+     },
+     {
+      "id": "72638",
+      "name": "Ethan Mbappé",
+      "full_name": "Ethan Mbappé",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إيثان مبابي لوتين"
+     },
+     {
+      "id": "6487",
+      "name": "Maurits Kjærgaard",
+      "full_name": "Maurits Kjærgaard",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "موريتس كيايرغارد"
+     },
+     {
+      "id": "2179",
+      "name": "Dilane Bakwa",
+      "full_name": "Dilane Bakwa",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ديلان بكوا"
+     },
+     {
+      "id": "15866",
+      "name": "Olivier Giroud",
+      "full_name": "Olivier Giroud",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "أوليفييه جيرو"
+     },
+     {
+      "id": "647",
+      "name": "Osame Sahraoui",
+      "full_name": "Osame Sahraoui",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "اسامه صحراوي"
+     },
+     {
+      "id": "2207",
+      "name": "Gaetan Perrin",
+      "full_name": "Gaetan Perrin",
+      "shirt": 28,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "غايتان بيرين"
+     }
+    ],
+    "coach": {
+     "id": "106852",
+     "name": "Davide Ancelotti",
+     "full_name": "Davide Ancelotti",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "دافيد انشيلوتي"
+    },
+    "unavailable": [
+     {
+      "id": "90144",
+      "name": "Hamza Igamane",
+      "full_name": "Hamza Igamane",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late January",
+      "name_ar": "لاعب"
+     },
+     {
+      "id": "53589",
+      "name": "Tiago Santos",
+      "full_name": "Tiago Santos",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "After season",
+      "name_ar": "تياجو سانتوس"
+     },
+     {
+      "id": "15392",
+      "name": "Tanguy Nianzou",
+      "full_name": "Tanguy Nianzou",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Early January",
+      "name_ar": "نيانزو تانجوي كواسي"
+     }
+    ]
+   }
+  ],
+  "subs": [
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "D. Pejčinović",
+    "player_in_id": "53144",
+    "player_out": "Ermedin Demirović",
+    "player_out_id": "14060"
+   },
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "E. Demirović",
+    "player_in_id": "14060",
+    "player_out": "Dzenan Pejcinovic",
+    "player_out_id": "53144"
+   },
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "J. Leweling",
+    "player_in_id": "14356",
+    "player_out": "Josha Vagnoman",
+    "player_out_id": "15508"
+   },
+   {
+    "minute": 45,
+    "side": "home",
+    "player_in": "J. Vagnoman",
+    "player_in_id": "15508",
+    "player_out": "Jamie Leweling",
+    "player_out_id": "14356"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "F. Jeltsch",
+    "player_in_id": "76194",
+    "player_out": "Ameen Al-Dakhil",
+    "player_out_id": "19460"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "A. Al-Dakhil",
+    "player_in_id": "19460",
+    "player_out": "Finn Jeltsch",
+    "player_out_id": "76194"
+   },
+   {
+    "minute": 70,
+    "side": "home",
+    "player_in": "L. Sauer",
+    "player_in_id": "66859",
+    "player_out": "Chris Führich",
+    "player_out_id": "15533"
+   },
+   {
+    "minute": 70,
+    "side": "home",
+    "player_in": "C. Führich",
+    "player_in_id": "15533",
+    "player_out": "Leo Sauer",
+    "player_out_id": "66859"
+   },
+   {
+    "minute": 70,
+    "side": "home",
+    "player_in": "Tiago Tomás",
+    "player_in_id": "15546",
+    "player_out": "Deniz Undav",
+    "player_out_id": "34076"
+   },
+   {
+    "minute": 70,
+    "side": "home",
+    "player_in": "D. Undav",
+    "player_in_id": "34076",
+    "player_out": "Tiago Tomas",
+    "player_out_id": "15546"
+   },
+   {
+    "minute": 79,
+    "side": "away",
+    "player_in": "M. Kjærgaard",
+    "player_in_id": "6487",
+    "player_out": "Hakon Arnar Haraldsson",
+    "player_out_id": "1039"
+   },
+   {
+    "minute": 79,
+    "side": "away",
+    "player_in": "H. Haraldsson",
+    "player_in_id": "1039",
+    "player_out": "Maurits Kjærgaard",
+    "player_out_id": "6487"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "C. Verdonk",
+    "player_in_id": "20364",
+    "player_out": "Romain Perraud",
+    "player_out_id": "31869"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "R. Perraud",
+    "player_in_id": "31869",
+    "player_out": "Calvin Verdonk",
+    "player_out_id": "20364"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "G. Perrin",
+    "player_in_id": "2207",
+    "player_out": "Ayase Ueda",
+    "player_out_id": "23315"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "A. Ueda",
+    "player_in_id": "23315",
+    "player_out": "Gaetan Perrin",
+    "player_out_id": "2207"
+   },
+   {
+    "minute": 89,
+    "side": "away",
+    "player_in": "O. Giroud",
+    "player_in_id": "15866",
+    "player_out": "Soriba Diaoune",
+    "player_out_id": "100668"
+   },
+   {
+    "minute": 89,
+    "side": "away",
+    "player_in": "S. Diaoune",
+    "player_in_id": "100668",
+    "player_out": "Olivier Giroud",
+    "player_out_id": "15866"
+   }
+  ],
+  "names_locale": "ar"
+ },
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 3,
+   "extra": null,
+   "side": "away",
+   "sort": 3007465391,
+   "type": "goal",
+   "player": {
+    "id": "23315",
+    "name": "A. Ueda",
+    "full_name": "Ayase Ueda",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 41,
+   "extra": null,
+   "side": "home",
+   "sort": 3007492397,
+   "type": "yellow",
+   "player": {
+    "id": "15508",
+    "name": "J. Vagnoman",
+    "full_name": "Josha Vagnoman",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 44,
+   "extra": null,
+   "side": "home",
+   "sort": 3007494773,
+   "type": "yellow",
+   "player": {
+    "id": "15537",
+    "name": "N. Nartey",
+    "full_name": "Nikolas Nartey",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 72,
+   "extra": null,
+   "side": "away",
+   "sort": 3007512317,
+   "type": "yellow",
+   "player": {
+    "id": "19592",
+    "name": "N. Ngoy",
+    "full_name": "Nathan Ngoy",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 73,
+   "extra": null,
+   "side": "away",
+   "sort": 3007513283,
+   "type": "yellow",
+   "player": {
+    "id": "21778",
+    "name": "Alexsandro Ribeiro",
+    "full_name": "Alexsandro Ribeiro",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 75,
+   "extra": null,
+   "side": "away",
+   "sort": 3007513879,
+   "type": "yellow",
+   "player": {
+    "id": "31869",
+    "name": "R. Perraud",
+    "full_name": "Romain Perraud",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 17,
+     "Ths": 18,
+     "Ofs": 2,
+     "Crs": 5,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 10,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 4,
+     "Goa": 6,
+     "Pss": 56,
+     "Cos": 9,
+     "Shon": 0,
+     "Xg": 0.85
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 11,
+     "Ths": 17,
+     "Ofs": 0,
+     "Crs": 4,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 9,
+     "Pss": 44,
+     "Cos": 3,
+     "Shon": 5,
+     "Xg": 1.06
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 9,
+     "Ths": 7,
+     "Ofs": 2,
+     "Crs": 2,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 0,
+     "Pss": 52,
+     "Cos": 3,
+     "Shon": 0,
+     "Xg": 0.31
+    },
+    "second": {
+     "Fls": 8,
+     "Ths": 11,
+     "Ofs": 0,
+     "Crs": 3,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 7,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 6,
+     "Pss": 62,
+     "Cos": 6,
+     "Shon": 0,
+     "Xg": 0.54
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 3,
+     "Ths": 7,
+     "Ofs": 0,
+     "Crs": 2,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 1,
+     "Pss": 48,
+     "Cos": 1,
+     "Shon": 3,
+     "Xg": 0.34
+    },
+    "second": {
+     "Fls": 8,
+     "Ths": 10,
+     "Ofs": 0,
+     "Crs": 2,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 8,
+     "Pss": 38,
+     "Cos": 2,
+     "Shon": 2,
+     "Xg": 0.73
+    }
+   }
+  ]
+ },
+ "info": {
+  "venue": "MHPArena",
+  "city": "Stuttgart",
+  "spectators": 58500,
+  "neutral": false,
+  "referee": "D. Rumsas",
+  "referee_country": "Lithuania"
+ }
+}

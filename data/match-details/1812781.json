@@ -1,0 +1,486 @@
+{
+ "id": "1812781",
+ "fetched_at": "2026-12-13T17:55:09.315Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "70708",
+     "name": "Carles Martinez",
+     "full_name": "Carles Martinez",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "كارليس مارتينيز"
+    },
+    "unavailable": [
+     {
+      "id": "2572",
+      "name": "Martin Terrier",
+      "full_name": "Martin Terrier",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December",
+      "name_ar": "مارتن تيريه"
+     },
+     {
+      "id": "107144",
+      "name": "Kennet Eichhorn",
+      "full_name": "Kennet Eichhorn",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Virus",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "15594",
+      "name": "Robert Andrich",
+      "full_name": "Robert Andrich",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late January",
+      "name_ar": "روبرت اندريش"
+     },
+     {
+      "id": "39808",
+      "name": "Victor Boniface",
+      "full_name": "Victor Boniface",
+      "shirt": 22,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Mid-December",
+      "name_ar": "فيكتور بونيفاس"
+     },
+     {
+      "id": "2271",
+      "name": "Facundo Medina",
+      "full_name": "Facundo Medina",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Straight red card",
+      "return_label": null,
+      "name_ar": "فاسوندو المدينة"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "13816",
+     "name": "Adi Hutter",
+     "full_name": "Adi Hutter",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "أدولف"
+    },
+    "unavailable": [
+     {
+      "id": "14354",
+      "name": "Jessic Ngankam",
+      "full_name": "Jessic Ngankam",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December",
+      "name_ar": "جيسيك نجانكام"
+     },
+     {
+      "id": "27025",
+      "name": "Robin Koch",
+      "full_name": "Robin Koch",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late January",
+      "name_ar": "روبن كوخ"
+     },
+     {
+      "id": "64127",
+      "name": "Oscar Højlund",
+      "full_name": "Oscar Højlund",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late December",
+      "name_ar": "أوسكار وينتر هوجلوند"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "BayArena",
+  "city": "Leverkusen",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "14053",
+      "name": "Mark Flekken",
+      "full_name": "Mark Flekken",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 8.1
+     },
+     {
+      "id": "54517",
+      "name": "Guela Doué",
+      "full_name": "Guela Doué",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.3
+     },
+     {
+      "id": "2582",
+      "name": "Loïc Badé",
+      "full_name": "Loïc Badé",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.7
+     },
+     {
+      "id": "15603",
+      "name": "Edmond Tapsoba",
+      "full_name": "Edmond Tapsoba",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.6
+     },
+     {
+      "id": "2271",
+      "name": "Facundo Medina",
+      "full_name": "Facundo Medina",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.8
+     },
+     {
+      "id": "1096751351",
+      "name": "Equi Fernández",
+      "full_name": "Equi Fernández",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "12105",
+      "name": "Aleix García",
+      "full_name": "Aleix García",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 9.4
+     },
+     {
+      "id": "31875",
+      "name": "Nathan Tella",
+      "full_name": "Nathan Tella",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7
+     },
+     {
+      "id": "64617",
+      "name": "Ibrahim Maza",
+      "full_name": "Ibrahim Maza",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.7
+     },
+     {
+      "id": "64556",
+      "name": "Afonso Moreira",
+      "full_name": "Afonso Moreira",
+      "shirt": 9,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8.1
+     },
+     {
+      "id": "15597",
+      "name": "Patrik Schick",
+      "full_name": "Patrik Schick",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.4
+     }
+    ],
+    "coach": {
+     "id": "70708",
+     "name": "Carles Martinez",
+     "full_name": "Carles Martinez",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "2572",
+      "name": "Martin Terrier",
+      "full_name": "Martin Terrier",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December"
+     },
+     {
+      "id": "107144",
+      "name": "Kennet Eichhorn",
+      "full_name": "Kennet Eichhorn",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Virus",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "15594",
+      "name": "Robert Andrich",
+      "full_name": "Robert Andrich",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "39808",
+      "name": "Victor Boniface",
+      "full_name": "Victor Boniface",
+      "shirt": 22,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "2271",
+      "name": "Facundo Medina",
+      "full_name": "Facundo Medina",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.8,
+      "reason": "Straight red card",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1883467",
+     "kickoff_utc": "2026-12-10T20:00:00.000Z",
+     "opponent": "Beşiktaş"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "id": "14065",
+      "name": "Noah Atubolu",
+      "full_name": "Noah Atubolu",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "15454",
+      "name": "Ansgar Knauff",
+      "full_name": "Ansgar Knauff",
+      "shirt": 7,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "106651",
+      "name": "Jeremiaha Maluze",
+      "full_name": "Jeremiaha Maluze",
+      "shirt": 37,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "3379",
+      "name": "Lilian Brassier",
+      "full_name": "Lilian Brassier",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "77007",
+      "name": "Elias Baum",
+      "full_name": "Elias Baum",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "3033",
+      "name": "Fares Chaibi",
+      "full_name": "Fares Chaibi",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "80066",
+      "name": "Noël Aséko Nkili",
+      "full_name": "Noël Aséko Nkili",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1170",
+      "name": "Raphael Onyedika",
+      "full_name": "Raphael Onyedika",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "67120",
+      "name": "Can Uzun",
+      "full_name": "Can Uzun",
+      "shirt": 42,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "63675",
+      "name": "Younes Ebnoutalib",
+      "full_name": "Younes Ebnoutalib",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "14510",
+      "name": "Jonathan Burkardt",
+      "full_name": "Jonathan Burkardt",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "13816",
+     "name": "Adi Hutter",
+     "full_name": "Adi Hutter",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "14354",
+      "name": "Jessic Ngankam",
+      "full_name": "Jessic Ngankam",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "27025",
+      "name": "Robin Koch",
+      "full_name": "Robin Koch",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "64127",
+      "name": "Oscar Højlund",
+      "full_name": "Oscar Højlund",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1812793",
+     "kickoff_utc": "2026-12-12T17:30:00.000Z",
+     "opponent": "Borussia M'gladbach"
+    }
+   }
+  ]
+ }
+}

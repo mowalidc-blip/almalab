@@ -1,0 +1,460 @@
+{
+ "id": "1790297",
+ "fetched_at": "2026-12-13T17:56:20.481Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "99131",
+     "name": "Johan Plat",
+     "full_name": "Johan Plat",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "20505",
+      "name": "Jamal Amofa",
+      "full_name": "Jamal Amofa",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "جمال اموفا"
+     },
+     {
+      "id": "57859",
+      "name": "Jasper Meijster",
+      "full_name": "Jasper Meijster",
+      "shirt": 21,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Hand injury",
+      "return_label": "Mid-December",
+      "name_ar": "ياسبر ميستر"
+     },
+     {
+      "id": "1212699901",
+      "name": "Skye Vink",
+      "full_name": "Skye Vink",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December"
+     },
+     {
+      "id": "1221025144",
+      "name": "Damian Westerhof",
+      "full_name": "Damian Westerhof",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Shoulder injury",
+      "return_label": "Unknown"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "20451",
+     "name": "Dick Lukkien",
+     "full_name": "Dick Lukkien",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ديك لوكين"
+    },
+    "unavailable": [
+     {
+      "id": "64529",
+      "name": "Malcolm Jeng",
+      "full_name": "Malcolm Jeng",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "20319",
+      "name": "Rijk Janse",
+      "full_name": "Rijk Janse",
+      "shirt": 31,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Unknown",
+      "name_ar": "ريتش جانسي"
+     },
+     {
+      "id": "62377",
+      "name": "Travis Hernes",
+      "full_name": "Travis Hernes",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late December",
+      "name_ar": "ترافيس هيرنيس"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Kooi Stadium",
+  "city": "Leeuwarden",
+  "spectators": null,
+  "neutral": false,
+  "referee": "Joey Kooij",
+  "referee_country": "Netherlands"
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "20279",
+      "name": "Thijs Janssen",
+      "full_name": "Thijs Janssen",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "1102308780",
+      "name": "Devid Eugene Bouah",
+      "full_name": "Devid Eugene Bouah",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "109321",
+      "name": "Ismael Baouf",
+      "full_name": "Ismael Baouf",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20604",
+      "name": "Billy van Duijl",
+      "full_name": "Billy van Duijl",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "96393",
+      "name": "Morgan Costarelli",
+      "full_name": "Morgan Costarelli",
+      "shirt": 28,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20782",
+      "name": "Nicky Souren",
+      "full_name": "Nicky Souren",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1097179229",
+      "name": "Mathieu Maertens",
+      "full_name": "Mathieu Maertens",
+      "shirt": 33,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15073",
+      "name": "Jason Ceka",
+      "full_name": "Jason Ceka",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "36490",
+      "name": "Rafik El Arguioui",
+      "full_name": "Rafik El Arguioui",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "35139",
+      "name": "Ilyes Hamache",
+      "full_name": "Ilyes Hamache",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6646",
+      "name": "Nicolas Binder",
+      "full_name": "Nicolas Binder",
+      "shirt": 13,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "99131",
+     "name": "Johan Plat",
+     "full_name": "Johan Plat",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "20505",
+      "name": "Jamal Amofa",
+      "full_name": "Jamal Amofa",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "57859",
+      "name": "Jasper Meijster",
+      "full_name": "Jasper Meijster",
+      "shirt": 21,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Hand injury",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "1212699901",
+      "name": "Skye Vink",
+      "full_name": "Skye Vink",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December"
+     },
+     {
+      "id": "1221025144",
+      "name": "Damian Westerhof",
+      "full_name": "Damian Westerhof",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Shoulder injury",
+      "return_label": "Unknown"
+     }
+    ],
+    "from": {
+     "match_id": "1790278",
+     "kickoff_utc": "2026-12-06T11:15:00.000Z",
+     "opponent": "SC Heerenveen"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "20177",
+      "name": "Etienne Vaessen",
+      "full_name": "Etienne Vaessen",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "57858",
+      "name": "Jorg Schreuders",
+      "full_name": "Jorg Schreuders",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9120",
+      "name": "Thijmen Blokzijl",
+      "full_name": "Thijmen Blokzijl",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15669",
+      "name": "Hans Hateboer",
+      "full_name": "Hans Hateboer",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "76478",
+      "name": "Wouter Prins",
+      "full_name": "Wouter Prins",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "59521",
+      "name": "Tygo Land",
+      "full_name": "Tygo Land",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20032",
+      "name": "Tika De Jonge",
+      "full_name": "Tika De Jonge",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3811",
+      "name": "Jacob Ondrejka",
+      "full_name": "Jacob Ondrejka",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "56707",
+      "name": "Thom Van Bergen",
+      "full_name": "Thom Van Bergen",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20646",
+      "name": "Pelle Clement",
+      "full_name": "Pelle Clement",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "38190",
+      "name": "Brynjolfur Andersen Willumsson",
+      "full_name": "Brynjolfur Andersen Willumsson",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "20451",
+     "name": "Dick Lukkien",
+     "full_name": "Dick Lukkien",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "64529",
+      "name": "Malcolm Jeng",
+      "full_name": "Malcolm Jeng",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "20319",
+      "name": "Rijk Janse",
+      "full_name": "Rijk Janse",
+      "shirt": 31,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "62377",
+      "name": "Travis Hernes",
+      "full_name": "Travis Hernes",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1790292",
+     "kickoff_utc": "2026-12-13T13:30:00.000Z",
+     "opponent": "Feyenoord"
+    }
+   }
+  ]
+ }
+}

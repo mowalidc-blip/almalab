@@ -1,0 +1,464 @@
+{
+ "id": "1810805",
+ "fetched_at": "2026-12-13T17:57:27.449Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "45470",
+     "name": "Edin Terzić",
+     "full_name": "Edin Terzić",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "إدين ترزيتش"
+    },
+    "unavailable": [
+     {
+      "id": "36892",
+      "name": "Gorka Guruzeta",
+      "full_name": "Gorka Guruzeta",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "جوركا غوروزيت"
+     },
+     {
+      "id": "74228",
+      "name": "Unai Egiluz",
+      "full_name": "Unai Egiluz",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "هوغو رينكون لومبريراس"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "18395",
+     "name": "Manuel Pellegrini",
+     "full_name": "Manuel Pellegrini",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "مانويل بيلليجريني"
+    },
+    "unavailable": [
+     {
+      "id": "20095",
+      "name": "Antony",
+      "full_name": "Antony",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "أنتوني سانتوس"
+     },
+     {
+      "id": "18770",
+      "name": "Dani Ceballos",
+      "full_name": "Dani Ceballos",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null,
+      "name_ar": "داني سيبالوس"
+     },
+     {
+      "id": "18515",
+      "name": "Giovani Lo Celso",
+      "full_name": "Giovani Lo Celso",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "جيوفاني لو سيلسو"
+     },
+     {
+      "id": "6067",
+      "name": "Natan",
+      "full_name": "Natan",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null,
+      "name_ar": "ناتان"
+     },
+     {
+      "id": "29268",
+      "name": "Pablo Fornals",
+      "full_name": "Pablo Fornals",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null,
+      "name_ar": "بابلو فورنالس"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "San Mames",
+  "city": "Bilbao",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "18668",
+      "name": "Unai Simón",
+      "full_name": "Unai Simón",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 5.2
+     },
+     {
+      "id": "18554",
+      "name": "Jesús Areso",
+      "full_name": "Jesús Areso",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.9
+     },
+     {
+      "id": "9417",
+      "name": "Aitor Paredes",
+      "full_name": "Aitor Paredes",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.8
+     },
+     {
+      "id": "3244",
+      "name": "Aymeric Laporte",
+      "full_name": "Aymeric Laporte",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.9
+     },
+     {
+      "id": "18656",
+      "name": "Yuri Berchiche",
+      "full_name": "Yuri Berchiche",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 8.6
+     },
+     {
+      "id": "18688",
+      "name": "Iñigo Ruiz de Galarreta",
+      "full_name": "Iñigo Ruiz de Galarreta",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8.6
+     },
+     {
+      "id": "52421",
+      "name": "Beñat Prados",
+      "full_name": "Beñat Prados",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.4
+     },
+     {
+      "id": "18664",
+      "name": "Álex Berenguer",
+      "full_name": "Álex Berenguer",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.9
+     },
+     {
+      "id": "18673",
+      "name": "Oihan Sancet",
+      "full_name": "Oihan Sancet",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.1
+     },
+     {
+      "id": "18677",
+      "name": "Nico Williams",
+      "full_name": "Nico Williams",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.3
+     },
+     {
+      "id": "18666",
+      "name": "Iñaki Williams",
+      "full_name": "Iñaki Williams",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 6.5
+     }
+    ],
+    "coach": {
+     "id": "45470",
+     "name": "Edin Terzić",
+     "full_name": "Edin Terzić",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "36892",
+      "name": "Gorka Guruzeta",
+      "full_name": "Gorka Guruzeta",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "74228",
+      "name": "Unai Egiluz",
+      "full_name": "Unai Egiluz",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1810774",
+     "kickoff_utc": "2026-12-13T15:15:00.000Z",
+     "opponent": "Deportivo A Coruna"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "39873",
+      "name": "Álvaro Valles",
+      "full_name": "Álvaro Valles",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 7.4
+     },
+     {
+      "id": "96972",
+      "name": "Angel Ortiz",
+      "full_name": "Angel Ortiz",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.1
+     },
+     {
+      "id": "18404",
+      "name": "Marc Bartra",
+      "full_name": "Marc Bartra",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.5
+     },
+     {
+      "id": "27023",
+      "name": "Diego Llorente",
+      "full_name": "Diego Llorente",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7
+     },
+     {
+      "id": "18485",
+      "name": "Fran García",
+      "full_name": "Fran García",
+      "shirt": 11,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 8.2
+     },
+     {
+      "id": "24454",
+      "name": "Nelson Deossa",
+      "full_name": "Nelson Deossa",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.7
+     },
+     {
+      "id": "15388",
+      "name": "Marc Roca",
+      "full_name": "Marc Roca",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.9
+     },
+     {
+      "id": "27816",
+      "name": "Rodrigo Riquelme",
+      "full_name": "Rodrigo Riquelme",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8.3
+     },
+     {
+      "id": "18762",
+      "name": "Isco",
+      "full_name": "Isco",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 9.3
+     },
+     {
+      "id": "18463",
+      "name": "Abde Ezzalzouli",
+      "full_name": "Abde Ezzalzouli",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.3
+     },
+     {
+      "id": "11609",
+      "name": "Cucho Hernandez",
+      "full_name": "Cucho Hernandez",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 4.4
+     }
+    ],
+    "coach": {
+     "id": "18395",
+     "name": "Manuel Pellegrini",
+     "full_name": "Manuel Pellegrini",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "20095",
+      "name": "Antony",
+      "full_name": "Antony",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "18770",
+      "name": "Dani Ceballos",
+      "full_name": "Dani Ceballos",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null
+     },
+     {
+      "id": "18515",
+      "name": "Giovani Lo Celso",
+      "full_name": "Giovani Lo Celso",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "6067",
+      "name": "Natan",
+      "full_name": "Natan",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null
+     },
+     {
+      "id": "29268",
+      "name": "Pablo Fornals",
+      "full_name": "Pablo Fornals",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1810772",
+     "kickoff_utc": "2026-12-12T20:00:00.000Z",
+     "opponent": "Racing Santander"
+    }
+   }
+  ]
+ }
+}

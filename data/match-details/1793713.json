@@ -1,0 +1,645 @@
+{
+ "id": "1793713",
+ "fetched_at": "2026-12-13T17:59:05.466Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "37442",
+     "name": "Alvaro Arbeloa",
+     "full_name": "Alvaro Arbeloa",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "18909",
+      "name": "Benjamin Lecomte",
+      "full_name": "Benjamin Lecomte",
+      "shirt": 23,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": null,
+      "name_ar": "بانجامين لوكونت"
+     },
+     {
+      "id": "31023",
+      "name": "Emile Smith Rowe",
+      "full_name": "Emile Smith Rowe",
+      "shirt": 32,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": null,
+      "name_ar": "إميلي سميث رو"
+     },
+     {
+      "id": "4495",
+      "name": "Hugo Larsson",
+      "full_name": "Hugo Larsson",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null,
+      "name_ar": "هوغو لارسون"
+     },
+     {
+      "id": "31702",
+      "name": "Joachim Andersen",
+      "full_name": "Joachim Andersen",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "جواكيم أندرسن"
+     },
+     {
+      "id": "78310",
+      "name": "Joshua King",
+      "full_name": "Joshua King",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null,
+      "name_ar": "جوشوا كينج"
+     },
+     {
+      "id": "3259",
+      "name": "Oscar Bobb",
+      "full_name": "Oscar Bobb",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": null,
+      "name_ar": "أوسكار بوب"
+     },
+     {
+      "id": "26065",
+      "name": "Ryan Sessegnon",
+      "full_name": "Ryan Sessegnon",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "ريان سيسيغنون"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "59245",
+     "name": "Fabian Hürzeler",
+     "full_name": "Fabian Hürzeler",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "فابيان هارزلير"
+    },
+    "unavailable": [
+     {
+      "id": "2117",
+      "name": "Carlos Baleba",
+      "full_name": "Carlos Baleba",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "كارلوس بيليبا"
+     },
+     {
+      "id": "21193",
+      "name": "Evan Ferguson",
+      "full_name": "Evan Ferguson",
+      "shirt": 28,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null,
+      "name_ar": "إيفان فيرجسون"
+     },
+     {
+      "id": "33258",
+      "name": "Kaoru Mitoma",
+      "full_name": "Kaoru Mitoma",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "كاورو ميتوما"
+     },
+     {
+      "id": "21172",
+      "name": "Lewis Dunk",
+      "full_name": "Lewis Dunk",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": null,
+      "name_ar": "لويس دانك"
+     },
+     {
+      "id": "10718",
+      "name": "Matt O'Riley",
+      "full_name": "Matt O'Riley",
+      "shirt": 33,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null,
+      "name_ar": "مات أوريلي"
+     },
+     {
+      "id": "81301",
+      "name": "Malick Yalcouyé",
+      "full_name": "Malick Yalcouyé",
+      "shirt": 35,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "60780",
+      "name": "Stefanos Tzimas",
+      "full_name": "Stefanos Tzimas",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "ستيفانوس تيماس"
+     },
+     {
+      "id": "108134",
+      "name": "Zadok Yohanna",
+      "full_name": "Zadok Yohanna",
+      "shirt": 36,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Craven Cottage",
+  "city": "London",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "31013",
+      "name": "Bernd Leno",
+      "full_name": "Bernd Leno",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "31183",
+      "name": "Kenny Tete",
+      "full_name": "Kenny Tete",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "6573",
+      "name": "David Affengruber",
+      "full_name": "David Affengruber",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19236",
+      "name": "Jorge Cuenca",
+      "full_name": "Jorge Cuenca",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "31193",
+      "name": "Antonee Robinson",
+      "full_name": "Antonee Robinson",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "1694",
+      "name": "Sander Berge",
+      "full_name": "Sander Berge",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "47412",
+      "name": "Shea Charles",
+      "full_name": "Shea Charles",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "92378",
+      "name": "Cesar Palacios",
+      "full_name": "Cesar Palacios",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "33644",
+      "name": "Alex Iwobi",
+      "full_name": "Alex Iwobi",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "5587",
+      "name": "Kevin",
+      "full_name": "Kevin",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "31196",
+      "name": "Rodrigo Muniz",
+      "full_name": "Rodrigo Muniz",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "37442",
+     "name": "Alvaro Arbeloa",
+     "full_name": "Alvaro Arbeloa",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "18909",
+      "name": "Benjamin Lecomte",
+      "full_name": "Benjamin Lecomte",
+      "shirt": 23,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": null
+     },
+     {
+      "id": "31023",
+      "name": "Emile Smith Rowe",
+      "full_name": "Emile Smith Rowe",
+      "shirt": 32,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": null
+     },
+     {
+      "id": "4495",
+      "name": "Hugo Larsson",
+      "full_name": "Hugo Larsson",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null
+     },
+     {
+      "id": "31702",
+      "name": "Joachim Andersen",
+      "full_name": "Joachim Andersen",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "78310",
+      "name": "Joshua King",
+      "full_name": "Joshua King",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null
+     },
+     {
+      "id": "3259",
+      "name": "Oscar Bobb",
+      "full_name": "Oscar Bobb",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": null
+     },
+     {
+      "id": "26065",
+      "name": "Ryan Sessegnon",
+      "full_name": "Ryan Sessegnon",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793644",
+     "kickoff_utc": "2026-12-12T15:00:00.000Z",
+     "opponent": "Brentford"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "9102",
+      "name": "Bart Verbruggen",
+      "full_name": "Bart Verbruggen",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "64326",
+      "name": "Ferdi Kadıoğlu",
+      "full_name": "Ferdi Kadıoğlu",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "63253",
+      "name": "Luka Vuskovic",
+      "full_name": "Luka Vuskovic",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "27030",
+      "name": "Pascal Struijk",
+      "full_name": "Pascal Struijk",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20045",
+      "name": "Olivier Boscagli",
+      "full_name": "Olivier Boscagli",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20544",
+      "name": "Mats Wieffer",
+      "full_name": "Mats Wieffer",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "21170",
+      "name": "Pascal Groß",
+      "full_name": "Pascal Groß",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "45865",
+      "name": "Diego Gomez",
+      "full_name": "Diego Gomez",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "60269",
+      "name": "Jack Hinshelwood",
+      "full_name": "Jack Hinshelwood",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "19339",
+      "name": "Maxime De Cuyper",
+      "full_name": "Maxime De Cuyper",
+      "shirt": 29,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "90288",
+      "name": "Charalampos Kostoulas",
+      "full_name": "Charalampos Kostoulas",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "59245",
+     "name": "Fabian Hürzeler",
+     "full_name": "Fabian Hürzeler",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "2117",
+      "name": "Carlos Baleba",
+      "full_name": "Carlos Baleba",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "21193",
+      "name": "Evan Ferguson",
+      "full_name": "Evan Ferguson",
+      "shirt": 28,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null
+     },
+     {
+      "id": "33258",
+      "name": "Kaoru Mitoma",
+      "full_name": "Kaoru Mitoma",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "21172",
+      "name": "Lewis Dunk",
+      "full_name": "Lewis Dunk",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": null
+     },
+     {
+      "id": "10718",
+      "name": "Matt O'Riley",
+      "full_name": "Matt O'Riley",
+      "shirt": 33,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null
+     },
+     {
+      "id": "81301",
+      "name": "Malick Yalcouyé",
+      "full_name": "Malick Yalcouyé",
+      "shirt": 35,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "60780",
+      "name": "Stefanos Tzimas",
+      "full_name": "Stefanos Tzimas",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "108134",
+      "name": "Zadok Yohanna",
+      "full_name": "Zadok Yohanna",
+      "shirt": 36,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793634",
+     "kickoff_utc": "2026-12-13T14:00:00.000Z",
+     "opponent": "Everton"
+    }
+   }
+  ]
+ }
+}

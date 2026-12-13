@@ -1,6 +1,6 @@
 {
  "id": "1794766",
- "fetched_at": "2026-12-13T17:41:40.438Z",
+ "fetched_at": "2026-12-13T17:46:53.862Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -554,6 +554,22 @@
     "player_in_id": "65950",
     "player_out": "Stanis Idumbo-Muzambo",
     "player_out_id": "60627"
+   },
+   {
+    "minute": 68,
+    "side": "home",
+    "player_in": "A. Nordin",
+    "player_in_id": "2951",
+    "player_out": "Eliezer Mayenda",
+    "player_out_id": "2556"
+   },
+   {
+    "minute": 68,
+    "side": "home",
+    "player_in": "Eliezer Mayenda",
+    "player_in_id": "2556",
+    "player_out": "Arnaud Nordin",
+    "player_out_id": "2951"
    }
   ],
   "names_locale": "ar"
@@ -672,6 +688,75 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 66,
+   "extra": null,
+   "side": "home",
+   "sort": 3009287705,
+   "type": "yellow",
+   "player": {
+    "id": "2599",
+    "name": "A. Thomasson",
+    "full_name": "Adrien Thomasson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 67,
+   "extra": null,
+   "side": "away",
+   "sort": 3009289147,
+   "type": "penalty_missed",
+   "player": {
+    "id": "28226",
+    "name": "F. Balogun",
+    "full_name": "Folarin Balogun",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 67,
+   "extra": null,
+   "side": "away",
+   "sort": 3009289229,
+   "type": "goal",
+   "player": {
+    "id": "28226",
+    "name": "F. Balogun",
+    "full_name": "Folarin Balogun",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 2
+   }
   }
  ],
  "statistics": {
@@ -679,20 +764,20 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 8,
-     "Ths": 8,
+     "Fls": 9,
+     "Ths": 9,
      "Ofs": 0,
      "Crs": 5,
-     "Ycs": 1,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 7,
+     "Shof": 8,
      "Shwd": 0,
      "Shbl": 9,
      "Att": 0,
-     "Gks": 1,
+     "Gks": 2,
      "Goa": 1,
-     "Pss": 62,
+     "Pss": 61,
      "Cos": 13,
      "Shon": 6,
      "Xg": 1.03
@@ -704,20 +789,20 @@
      "Fls": 9,
      "Ths": 12,
      "Ofs": 0,
-     "Crs": 1,
+     "Crs": 2,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 4,
      "Goa": 6,
-     "Pss": 38,
-     "Cos": 1,
-     "Shon": 2,
-     "Xg": 0.43
+     "Pss": 39,
+     "Cos": 2,
+     "Shon": 4,
+     "Xg": 1.43
     }
    }
   ],
@@ -744,20 +829,20 @@
      "Xg": 0.66
     },
     "second": {
-     "Fls": 3,
-     "Ths": 2,
+     "Fls": 4,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 1,
-     "Ycs": 1,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 4,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 0,
-     "Pss": 60,
+     "Pss": 59,
      "Cos": 4,
      "Shon": 3,
      "Xg": 0.37
@@ -788,20 +873,20 @@
      "Fls": 3,
      "Ths": 4,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
      "Gks": 3,
      "Goa": 0,
-     "Pss": 40,
-     "Cos": 0,
-     "Shon": 0,
-     "Xg": 0.08
+     "Pss": 41,
+     "Cos": 1,
+     "Shon": 2,
+     "Xg": 0.99
     }
    }
   ]

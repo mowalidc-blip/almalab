@@ -1,6 +1,6 @@
 {
  "id": "1810773",
- "fetched_at": "2026-12-13T17:41:47.135Z",
+ "fetched_at": "2026-12-13T17:47:00.571Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -25,7 +25,7 @@
       "shirt": 2,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 9.2,
+      "rate": 8.7,
       "name_ar": "جون أرامبورو"
      },
      {
@@ -35,7 +35,7 @@
       "shirt": 19,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.6,
+      "rate": 6.7,
       "name_ar": "مامادو سار"
      },
      {
@@ -45,7 +45,7 @@
       "shirt": 6,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.7,
+      "rate": 8.8,
       "name_ar": "جون مارتن"
      },
      {
@@ -55,7 +55,7 @@
       "shirt": 3,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.5,
+      "rate": 6.4,
       "name_ar": "أيهن مونوز"
      },
      {
@@ -65,7 +65,7 @@
       "shirt": 14,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6,
+      "rate": 6.2,
       "name_ar": "تاكيفوسا كوبو"
      },
      {
@@ -75,7 +75,7 @@
       "shirt": 18,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.5,
+      "rate": 7.1,
       "name_ar": "كارلوس سولير"
      },
      {
@@ -85,7 +85,7 @@
       "shirt": 4,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6.5,
+      "rate": 6.9,
       "name_ar": "جون جوروتكساتيجي"
      },
      {
@@ -104,7 +104,7 @@
       "shirt": 10,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.4,
+      "rate": 6.9,
       "name_ar": "ميكيل أويارزابال"
      },
      {
@@ -114,7 +114,7 @@
       "shirt": 9,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": null,
+      "rate": 6.3,
       "name_ar": "أوري أوسكارسون"
      }
     ],
@@ -298,7 +298,7 @@
       "shirt": 13,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": 6.8,
+      "rate": 7.2,
       "name_ar": "دافيد سوريا"
      },
      {
@@ -308,7 +308,7 @@
       "shirt": 21,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null,
+      "rate": 6.7,
       "name_ar": "اندريه جارسيا"
      },
      {
@@ -318,7 +318,7 @@
       "shirt": 8,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.7,
+      "rate": 9.5,
       "name_ar": "نيمانيا غوديلي"
      },
      {
@@ -328,7 +328,7 @@
       "shirt": 24,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": 6.4,
+      "rate": 6.5,
       "name_ar": "زيد روميرو"
      },
      {
@@ -367,7 +367,7 @@
       "shirt": 6,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.6,
+      "rate": 5.8,
       "name_ar": "ماريو مارتن ريليفز"
      },
      {
@@ -377,7 +377,7 @@
       "shirt": 11,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 6,
+      "rate": 8.5,
       "name_ar": "رامون تيراتس"
      },
      {
@@ -387,7 +387,7 @@
       "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": 5.9,
+      "rate": 7.4,
       "name_ar": "مارتن ساتريانو"
      },
      {
@@ -397,7 +397,7 @@
       "shirt": 19,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": 6.2,
+      "rate": 6.4,
       "name_ar": "إينيس أونال"
      }
     ],
@@ -581,14 +581,14 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": null,
+ "incidents": [],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
      "Fls": 0,
-     "Ths": 2,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -600,9 +600,10 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 76,
-     "Cos": 0,
-     "Shon": 0
+     "Pss": 80,
+     "Cos": 2,
+     "Shon": 1,
+     "Xg": 0.17
     }
    },
    {
@@ -619,9 +620,9 @@
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 1,
-     "Pss": 24,
+     "Pss": 20,
      "Cos": 0,
      "Shon": 0
     }
@@ -632,7 +633,7 @@
     "side": "home",
     "first": {
      "Fls": 0,
-     "Ths": 2,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -644,9 +645,10 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 76,
-     "Cos": 0,
-     "Shon": 0
+     "Pss": 80,
+     "Cos": 2,
+     "Shon": 1,
+     "Xg": 0.17
     },
     "second": {}
    },
@@ -664,9 +666,9 @@
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 1,
-     "Pss": 24,
+     "Pss": 20,
      "Cos": 0,
      "Shon": 0
     },

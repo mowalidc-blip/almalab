@@ -1,0 +1,689 @@
+{
+ "id": "1812796",
+ "fetched_at": "2026-12-13T17:55:41.719Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "59573",
+     "name": "Martin Demichelis",
+     "full_name": "Martin Demichelis",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "مارتن ديميكليس"
+    },
+    "unavailable": [
+     {
+      "id": "93850",
+      "name": "Viggo Gebel",
+      "full_name": "Viggo Gebel",
+      "shirt": 47,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Back in training",
+      "name_ar": "فيغو غيبيل"
+     },
+     {
+      "id": "67423",
+      "name": "Marc Guiu",
+      "full_name": "Marc Guiu",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "مارك جويو"
+     },
+     {
+      "id": "72356",
+      "name": "Assan Ouedraogo",
+      "full_name": "Assan Ouedraogo",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Shoulder injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "2074",
+      "name": "Maxime Esteve",
+      "full_name": "Maxime Esteve",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Mid-December",
+      "name_ar": "ماكسيم إستيف"
+     },
+     {
+      "id": "6479",
+      "name": "Nicolas Seiwald",
+      "full_name": "Nicolas Seiwald",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late December",
+      "name_ar": "نيكولاس سيوالد"
+     },
+     {
+      "id": "2308",
+      "name": "Castello Lukeba",
+      "full_name": "Castello Lukeba",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "كاستيلو لوكيبا"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "45466",
+     "name": "Niko Kovac",
+     "full_name": "Niko Kovac",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "نيكو كوفاتش"
+    },
+    "unavailable": [
+     {
+      "id": "77703",
+      "name": "Giannis Konstantelias",
+      "full_name": "Giannis Konstantelias",
+      "shirt": 45,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late April"
+     },
+     {
+      "id": "1217689471",
+      "name": "Mussa Kaba",
+      "full_name": "Mussa Kaba",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "15374",
+      "name": "Marcel Sabitzer",
+      "full_name": "Marcel Sabitzer",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late December",
+      "name_ar": "مارسيل زابيتسر"
+     },
+     {
+      "id": "1217333474",
+      "name": "Justin Lerma",
+      "full_name": "Justin Lerma",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "15410",
+      "name": "Emre Can",
+      "full_name": "Emre Can",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late January",
+      "name_ar": "كان إيمري"
+     },
+     {
+      "id": "104655",
+      "name": "Samuele Inacio",
+      "full_name": "Samuele Inacio",
+      "shirt": 40,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Meniscus injury",
+      "return_label": "Late January",
+      "name_ar": "صامويل إيناسيو"
+     },
+     {
+      "id": "1248",
+      "name": "Daniel Svensson",
+      "full_name": "Daniel Svensson",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Mid-December",
+      "name_ar": "دانييل سفينسون"
+     },
+     {
+      "id": "15416",
+      "name": "Gregor Kobel",
+      "full_name": "Gregor Kobel",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Mid-January",
+      "name_ar": "جريجور كوبيل"
+     },
+     {
+      "id": "15529",
+      "name": "Waldemar Anton",
+      "full_name": "Waldemar Anton",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December",
+      "name_ar": "فالديمار أنطون"
+     },
+     {
+      "id": "1217689482",
+      "name": "Luca Reggiani",
+      "full_name": "Luca Reggiani",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Broken foot",
+      "return_label": "Late February"
+     },
+     {
+      "id": "13777",
+      "name": "Felix Nmecha",
+      "full_name": "Felix Nmecha",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Disciplinary points",
+      "return_label": null,
+      "name_ar": "فيليكس نيميشا"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Red Bull Arena Leipzig",
+  "city": "Leipzig",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "19427",
+      "name": "Maarten Vandevoordt",
+      "full_name": "Maarten Vandevoordt",
+      "shirt": 26,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "13773",
+      "name": "Ridle Baku",
+      "full_name": "Ridle Baku",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "28452",
+      "name": "Willi Orbán",
+      "full_name": "Willi Orbán",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "87607",
+      "name": "Abdoul Kone",
+      "full_name": "Abdoul Kone",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "14736",
+      "name": "David Raum",
+      "full_name": "David Raum",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9122",
+      "name": "Ezechiel Banzuzi",
+      "full_name": "Ezechiel Banzuzi",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2866",
+      "name": "Neil El Aynaoui",
+      "full_name": "Neil El Aynaoui",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "14739",
+      "name": "Christoph Baumgartner",
+      "full_name": "Christoph Baumgartner",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "61170",
+      "name": "Brajan Gruda",
+      "full_name": "Brajan Gruda",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "5693",
+      "name": "Romulo",
+      "full_name": "Romulo",
+      "shirt": 40,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "19349",
+      "name": "Antonio Nusa",
+      "full_name": "Antonio Nusa",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "59573",
+     "name": "Martin Demichelis",
+     "full_name": "Martin Demichelis",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "93850",
+      "name": "Viggo Gebel",
+      "full_name": "Viggo Gebel",
+      "shirt": 47,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "67423",
+      "name": "Marc Guiu",
+      "full_name": "Marc Guiu",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "72356",
+      "name": "Assan Ouedraogo",
+      "full_name": "Assan Ouedraogo",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Shoulder injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "2074",
+      "name": "Maxime Esteve",
+      "full_name": "Maxime Esteve",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "6479",
+      "name": "Nicolas Seiwald",
+      "full_name": "Nicolas Seiwald",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "2308",
+      "name": "Castello Lukeba",
+      "full_name": "Castello Lukeba",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1812770",
+     "kickoff_utc": "2026-12-12T14:30:00.000Z",
+     "opponent": "FC Cologne"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "3-5-2",
+    "starters": [
+     {
+      "id": "14694",
+      "name": "Alexander Meyer",
+      "full_name": "Alexander Meyer",
+      "shirt": 33,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "67060",
+      "name": "Kouakou Joane Gadou",
+      "full_name": "Kouakou Joane Gadou",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15529",
+      "name": "Waldemar Anton",
+      "full_name": "Waldemar Anton",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "14061",
+      "name": "Nico Schlotterbeck",
+      "full_name": "Nico Schlotterbeck",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "14251",
+      "name": "Julian Ryerson",
+      "full_name": "Julian Ryerson",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "44805",
+      "name": "Jobe Bellingham",
+      "full_name": "Jobe Bellingham",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20053",
+      "name": "Joey Veerman",
+      "full_name": "Joey Veerman",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "13777",
+      "name": "Felix Nmecha",
+      "full_name": "Felix Nmecha",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "14165",
+      "name": "Maximilian Beier",
+      "full_name": "Maximilian Beier",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2566",
+      "name": "Serhou Guirassy",
+      "full_name": "Serhou Guirassy",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "21155",
+      "name": "Fábio Silva",
+      "full_name": "Fábio Silva",
+      "shirt": 21,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "45466",
+     "name": "Niko Kovac",
+     "full_name": "Niko Kovac",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "77703",
+      "name": "Giannis Konstantelias",
+      "full_name": "Giannis Konstantelias",
+      "shirt": 45,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late April"
+     },
+     {
+      "id": "1217689471",
+      "name": "Mussa Kaba",
+      "full_name": "Mussa Kaba",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "15374",
+      "name": "Marcel Sabitzer",
+      "full_name": "Marcel Sabitzer",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "1217333474",
+      "name": "Justin Lerma",
+      "full_name": "Justin Lerma",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "15410",
+      "name": "Emre Can",
+      "full_name": "Emre Can",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "104655",
+      "name": "Samuele Inacio",
+      "full_name": "Samuele Inacio",
+      "shirt": 40,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Meniscus injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "1248",
+      "name": "Daniel Svensson",
+      "full_name": "Daniel Svensson",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "15416",
+      "name": "Gregor Kobel",
+      "full_name": "Gregor Kobel",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Mid-January"
+     },
+     {
+      "id": "15529",
+      "name": "Waldemar Anton",
+      "full_name": "Waldemar Anton",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "1217689482",
+      "name": "Luca Reggiani",
+      "full_name": "Luca Reggiani",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Broken foot",
+      "return_label": "Late February"
+     },
+     {
+      "id": "13777",
+      "name": "Felix Nmecha",
+      "full_name": "Felix Nmecha",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Disciplinary points",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1812777",
+     "kickoff_utc": "2026-12-12T14:30:00.000Z",
+     "opponent": "Augsburg"
+    }
+   }
+  ]
+ }
+}

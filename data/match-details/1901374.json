@@ -1,0 +1,968 @@
+{
+ "id": "1901374",
+ "fetched_at": "2026-12-13T17:49:10.032Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "id": "21978",
+      "name": "Ersin Destanoğlu",
+      "full_name": "Ersin Destanoğlu",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "109513",
+      "name": "Ruben Amaral",
+      "full_name": "Ruben Amaral",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9kywhmzih4xhuz5d1rrxjcpd6",
+      "name": "Ravil Tagir",
+      "full_name": "Ravil Tagir",
+      "shirt": 28,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "7sedwtw16nm2tr4496xu6qvop",
+      "name": "Willyan da Silva Rocha",
+      "full_name": "Willyan da Silva Rocha",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "86204",
+      "name": "Igor Eduardo Schlemper",
+      "full_name": "Igor Eduardo Schlemper",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "5m675i375n4vcbdq73u0g5gfe",
+      "name": "Bruno Conceição de Oliveira",
+      "full_name": "Bruno Conceição de Oliveira",
+      "shirt": 80,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "27273",
+      "name": "Marcus Vinicius Barbosa Meloni",
+      "full_name": "Marcus Vinicius Barbosa Meloni",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماركوس ميلوني"
+     },
+     {
+      "id": "2hrcabu7qohw5d1vy51bynx90",
+      "name": "Mamadou Coulibaly",
+      "full_name": "Mamadou Coulibaly",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1suirj8ah6sofwe8gt1ckzk5x",
+      "name": "Malcom Filipe Silva de Oliveira",
+      "full_name": "Malcom Filipe Silva de Oliveira",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6hjvb1mzws55dw0ajtu9mpclw",
+      "name": "Vinicius Silveira de Mello",
+      "full_name": "Vinicius Silveira de Mello",
+      "shirt": 99,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "73654",
+      "name": "Talisca",
+      "full_name": "Talisca",
+      "shirt": 94,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "تاليسكا"
+     }
+    ],
+    "bench": [
+     {
+      "id": "d9q8xm6j0avktshbuw82x5yc4",
+      "name": "Ali Mohamed Saeed Mohamed Abdulla Al Memari",
+      "full_name": "Ali Mohamed Saeed Mohamed Abdulla Al Memari",
+      "shirt": 81,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "3ymdc1rcofjemmsdhbusauymt",
+      "name": "Ali Khaseif Humaid Khaseif Al Hosani",
+      "full_name": "Ali Khaseif Humaid Khaseif Al Hosani",
+      "shirt": 55,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "16280",
+      "name": "Kristjan Asllani",
+      "full_name": "Kristjan Asllani",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كريستيان أصلاني"
+     },
+     {
+      "id": "3oummuyf5sv2iygeyfeofcu3u",
+      "name": "Abdalla Ramadan Bekheet Soliman Bekheet Al Ameri",
+      "full_name": "Abdalla Ramadan Bekheet Soliman Bekheet Al Ameri",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "64632",
+      "name": "Anthony Dennis",
+      "full_name": "Anthony Dennis",
+      "shirt": 30,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أنتوني دينيس"
+     },
+     {
+      "id": "eh9b1y6kzj4z1p7p7inh5nbe2",
+      "name": "Khalifa Mubarak Khalfan Khairi Al Hammadi",
+      "full_name": "Khalifa Mubarak Khalfan Khairi Al Hammadi",
+      "shirt": 5,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "7105",
+      "name": "Milson",
+      "full_name": "Milson",
+      "shirt": 77,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ميلسون"
+     },
+     {
+      "id": "eqczq54vfcs7i3p8myoyp4lck",
+      "name": "Nermin Mujkic",
+      "full_name": "Nermin Mujkic",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "ckmq0zr90dhoz0iku2kf3aaga",
+      "name": "M'Hammed Rabii",
+      "full_name": "M'Hammed Rabii",
+      "shirt": 15,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "4f67fs5dnaszy93p8q41xkjro",
+      "name": "Nikola Vukic",
+      "full_name": "Nikola Vukic",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3el8eqmgsjmw72u75c68l8ell",
+      "name": "Mohammed Omar Zain Mohsen Zain Al Attas",
+      "full_name": "Mohammed Omar Zain Mohsen Zain Al Attas",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "25292",
+      "name": "Juan Cruz De los Santos",
+      "full_name": "Juan Cruz De los Santos",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "27248",
+     "name": "Cosmin Olaroiu",
+     "full_name": "Cosmin Olaroiu",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "كوزمين أولارويو"
+    },
+    "unavailable": []
+   },
+   {
+    "side": "away",
+    "formation": "5-3-2",
+    "starters": [
+     {
+      "id": "9x2p9h8zzonnfnjq7psh0xpsl",
+      "name": "Khalid Eissa Mohammed Bilal Saeed Al Mesmari",
+      "full_name": "Khalid Eissa Mohammed Bilal Saeed Al Mesmari",
+      "shirt": 17,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "11917",
+      "name": "Marcel Ratnik",
+      "full_name": "Marcel Ratnik",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "مارسيل راتنيك"
+     },
+     {
+      "id": "77955",
+      "name": "Marcos Andre Paulino Maia",
+      "full_name": "Marcos Andre Paulino Maia",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "33045",
+      "name": "Rami Rabia",
+      "full_name": "Rami Rabia",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "رامي ربيعة"
+     },
+     {
+      "id": "42103",
+      "name": "Rafael Rodrigues",
+      "full_name": "Rafael Rodrigues",
+      "shirt": 2,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "رافائيل رودريجيز"
+     },
+     {
+      "id": "21372",
+      "name": "Valentino Lazaro",
+      "full_name": "Valentino Lazaro",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ڢالينتينو لازارو"
+     },
+     {
+      "id": "13295",
+      "name": "Matias Palacios",
+      "full_name": "Matias Palacios",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماتياس بالاسيوس"
+     },
+     {
+      "id": "76610",
+      "name": "Abdoul Karim Traoure",
+      "full_name": "Abdoul Karim Traoure",
+      "shirt": 70,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "عبد الكريم تراوري"
+     },
+     {
+      "id": "112196",
+      "name": "Alejandro Romero",
+      "full_name": "Alejandro Romero",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "74392",
+      "name": "Jonatas Santos",
+      "full_name": "Jonatas Santos",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جوناتاس سانتوس"
+     },
+     {
+      "id": "112195",
+      "name": "El Houssien Rahmi",
+      "full_name": "El Houssien Rahmi",
+      "shirt": 13,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "حسين رحيمي"
+     }
+    ],
+    "bench": [
+     {
+      "id": "4jt411y6chijqtxcvlkl7ww7o",
+      "name": "Mohammed Abbas Ahmed Abdulla Hasan Al Blooshi",
+      "full_name": "Mohammed Abbas Ahmed Abdulla Hasan Al Blooshi",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "66505",
+      "name": "Teun Gijselhart",
+      "full_name": "Teun Gijselhart",
+      "shirt": 5,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "تون جيسلهارت"
+     },
+     {
+      "id": "49itrb8lp33ctu4829jve0xzo",
+      "name": "Baba Ilou",
+      "full_name": "Baba Ilou",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "6839",
+      "name": "Adis Jasic",
+      "full_name": "Adis Jasic",
+      "shirt": 97,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أديس جاسيك"
+     },
+     {
+      "id": "et5rbk26qq1abg5bpp95m9gq",
+      "name": "Erik Jorgens de Menezes",
+      "full_name": "Erik Jorgens de Menezes",
+      "shirt": 15,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "dqsgnmw7enehsylqcdyder28k",
+      "name": "Ibrahima Junior",
+      "full_name": "Ibrahima Junior",
+      "shirt": 38,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "5wbnoqmmtg3act3cqvvtm3r4k",
+      "name": "Hamid Mohammed",
+      "full_name": "Hamid Mohammed",
+      "shirt": 88,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "76606",
+      "name": "Hassan Sani Muhammed",
+      "full_name": "Hassan Sani Muhammed",
+      "shirt": 35,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "حسن ساني محمد"
+     },
+     {
+      "id": "102215",
+      "name": "Amadu Niang",
+      "full_name": "Amadu Niang",
+      "shirt": 56,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أمادو نيانغ"
+     },
+     {
+      "id": "6rzla0eai3493tsld0bnlh250",
+      "name": "Mame Niang",
+      "full_name": "Mame Niang",
+      "shirt": 57,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9iy30skns6rakwuuztsqrfn6c",
+      "name": "Djordje Skoko",
+      "full_name": "Djordje Skoko",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "7wmlbapoycg32svev46yko3px",
+      "name": "Mohammed Saeed Bu Sanda Ahmed Theyab Al Falahi",
+      "full_name": "Mohammed Saeed Bu Sanda Ahmed Theyab Al Falahi",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "60377",
+     "name": "Vladimir Ivic",
+     "full_name": "Vladimir Ivic",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "فلاديمير إيفيك"
+    },
+    "unavailable": []
+   }
+  ],
+  "subs": [
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Đ. Skoko",
+    "player_in_id": null,
+    "player_out": "Rami Rabia",
+    "player_out_id": "33045"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Ramy Rabia",
+    "player_in_id": "33045",
+    "player_out": "Djordje Skoko",
+    "player_out_id": "9iy30skns6rakwuuztsqrfn6c"
+   },
+   {
+    "minute": 62,
+    "side": "away",
+    "player_in": "Mohammed Abbas",
+    "player_in_id": null,
+    "player_out": "Alejandro Romero",
+    "player_out_id": "112196"
+   },
+   {
+    "minute": 62,
+    "side": "away",
+    "player_in": "A. Romero",
+    "player_in_id": "112196",
+    "player_out": "Mohammed Abbas Ahmed Abdulla Hasan Al Blooshi",
+    "player_out_id": "4jt411y6chijqtxcvlkl7ww7o"
+   },
+   {
+    "minute": 62,
+    "side": "away",
+    "player_in": "B. Ilou",
+    "player_in_id": null,
+    "player_out": "Jonatas Santos",
+    "player_out_id": "74392"
+   },
+   {
+    "minute": 62,
+    "side": "away",
+    "player_in": "Jonatas Santos",
+    "player_in_id": "74392",
+    "player_out": "Baba Ilou",
+    "player_out_id": "49itrb8lp33ctu4829jve0xzo"
+   },
+   {
+    "minute": 70,
+    "side": "away",
+    "player_in": "Erik",
+    "player_in_id": null,
+    "player_out": "Rafael Rodrigues",
+    "player_out_id": "42103"
+   },
+   {
+    "minute": 70,
+    "side": "away",
+    "player_in": "Rafael Rodrigues",
+    "player_in_id": "42103",
+    "player_out": "Erik Jorgens de Menezes",
+    "player_out_id": "et5rbk26qq1abg5bpp95m9gq"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "A. Dennis",
+    "player_in_id": "64632",
+    "player_out": "Ruben Amaral",
+    "player_out_id": "109513"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "Rúben Canedo",
+    "player_in_id": "109513",
+    "player_out": "Anthony Dennis",
+    "player_out_id": "64632"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "Abdalla Ramadan",
+    "player_in_id": null,
+    "player_out": "Bruno Conceição de Oliveira",
+    "player_out_id": "5m675i375n4vcbdq73u0g5gfe"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "Bruno Conceição",
+    "player_in_id": null,
+    "player_out": "Abdalla Ramadan Bekheet Soliman Bekheet Al Ameri",
+    "player_out_id": "3oummuyf5sv2iygeyfeofcu3u"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "Milson",
+    "player_in_id": "7105",
+    "player_out": "Talisca",
+    "player_out_id": "73654"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "Talisca",
+    "player_in_id": "73654",
+    "player_out": "Milson",
+    "player_out_id": "7105"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "K. Asllani",
+    "player_in_id": "16280",
+    "player_out": "Mamadou Coulibaly",
+    "player_out_id": "2hrcabu7qohw5d1vy51bynx90"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "Mamadou Coulibaly",
+    "player_in_id": null,
+    "player_out": "Kristjan Asllani",
+    "player_out_id": "16280"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "Khalifa Al Hammadi",
+    "player_in_id": null,
+    "player_out": "Vinicius Silveira de Mello",
+    "player_out_id": "6hjvb1mzws55dw0ajtu9mpclw"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "Vinicius Mello",
+    "player_in_id": null,
+    "player_out": "Khalifa Mubarak Khalfan Khairi Al Hammadi",
+    "player_out_id": "eh9b1y6kzj4z1p7p7inh5nbe2"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "Mame Niang",
+    "player_in_id": null,
+    "player_out": "Valentino Lazaro",
+    "player_out_id": "21372"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "V. Lazaro",
+    "player_in_id": "21372",
+    "player_out": "Mame Niang",
+    "player_out_id": "6rzla0eai3493tsld0bnlh250"
+   }
+  ],
+  "names_locale": "ar"
+ },
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 7,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "109513",
+    "name": "Rúben Canedo",
+    "full_name": "Ruben Amaral",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 15,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "73654",
+    "name": "Talisca",
+    "full_name": "Talisca",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 28,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "73654",
+    "name": "Talisca",
+    "full_name": "Talisca",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "1suirj8ah6sofwe8gt1ckzk5x",
+    "name": "Malcom",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 72,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "7sedwtw16nm2tr4496xu6qvop",
+    "name": "Willyan Rocha",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 78,
+   "extra": null,
+   "side": "home",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "6hjvb1mzws55dw0ajtu9mpclw",
+    "name": "Vinicius Mello",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 81,
+   "extra": null,
+   "side": "away",
+   "sort": 3,
+   "type": "goal",
+   "player": {
+    "id": "49itrb8lp33ctu4829jve0xzo",
+    "name": "B. Ilou",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "13295",
+    "name": "M. Palacios",
+    "full_name": "Matias Palacios",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 89,
+   "extra": null,
+   "side": "home",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "3oummuyf5sv2iygeyfeofcu3u",
+    "name": "Abdalla Ramadan",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 1,
+   "side": "home",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "",
+    "name": "",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 14,
+     "Ths": 14,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 4,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 5,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 12,
+     "Pss": 33,
+     "Cos": 2,
+     "Shon": 3
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 14,
+     "Ths": 28,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 13,
+     "Shwd": 0,
+     "Shbl": 6,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 67,
+     "Cos": 8,
+     "Shon": 3
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 8,
+     "Ths": 6,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 5,
+     "Pss": 32,
+     "Cos": 1,
+     "Shon": 2
+    },
+    "second": {
+     "Fls": 6,
+     "Ths": 8,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 7,
+     "Pss": 34,
+     "Cos": 1,
+     "Shon": 1
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 4,
+     "Ths": 14,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 68,
+     "Cos": 4,
+     "Shon": 1
+    },
+    "second": {
+     "Fls": 10,
+     "Ths": 14,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 8,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 66,
+     "Cos": 4,
+     "Shon": 2
+    }
+   }
+  ]
+ },
+ "info": {
+  "venue": null,
+  "city": null,
+  "spectators": null,
+  "neutral": false,
+  "referee": "F. Tello",
+  "referee_country": "Argentina"
+ }
+}

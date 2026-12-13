@@ -1,0 +1,578 @@
+{
+ "id": "1793725",
+ "fetched_at": "2026-12-13T17:54:50.464Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "106077",
+     "name": "Keith Andrews",
+     "full_name": "Keith Andrews",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "كيث أندروز"
+    },
+    "unavailable": [
+     {
+      "id": "78204",
+      "name": "Jannik Schuster",
+      "full_name": "Jannik Schuster",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown",
+      "name_ar": "يانيك شستر"
+     },
+     {
+      "id": "15640",
+      "name": "Aaron Hickey",
+      "full_name": "Aaron Hickey",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "آرون هيكي"
+     },
+     {
+      "id": "96448",
+      "name": "Kaye Iyowuna Furo",
+      "full_name": "Kaye Iyowuna Furo",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December",
+      "name_ar": "كاي إيووونا فورو"
+     },
+     {
+      "id": "9370",
+      "name": "Nathan Collins",
+      "full_name": "Nathan Collins",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December",
+      "name_ar": "ناثان كولينز"
+     },
+     {
+      "id": "34929",
+      "name": "Rico Henry",
+      "full_name": "Rico Henry",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Late December",
+      "name_ar": "ريكو هنري"
+     },
+     {
+      "id": "30261",
+      "name": "Callum Wilson",
+      "full_name": "Callum Wilson",
+      "shirt": 13,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late December",
+      "name_ar": "كالوم ويلسون"
+     },
+     {
+      "id": "31697",
+      "name": "Kristoffer Ajer",
+      "full_name": "Kristoffer Ajer",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Late December",
+      "name_ar": "كريستوفر أيير"
+     },
+     {
+      "id": "27803",
+      "name": "Yehor Yarmoliuk",
+      "full_name": "Yehor Yarmoliuk",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Head injury",
+      "return_label": "Unknown",
+      "name_ar": "يهور يارمولوك"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "6461",
+     "name": "Matthias Jaissle",
+     "full_name": "Matthias Jaissle",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "66651",
+      "name": "Ewen Jaouen",
+      "full_name": "Ewen Jaouen",
+      "shirt": 24,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "اوين جاوين"
+     },
+     {
+      "id": "31879",
+      "name": "Tino Livramento",
+      "full_name": "Tino Livramento",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late January",
+      "name_ar": "فالنتينو ليفرامينتو"
+     },
+     {
+      "id": "27783",
+      "name": "Anthony Elanga",
+      "full_name": "Anthony Elanga",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Late December",
+      "name_ar": "أنتوني إلانجا"
+     },
+     {
+      "id": "30275",
+      "name": "Joe Willock",
+      "full_name": "Joe Willock",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Late December",
+      "name_ar": "جو ويلوك"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Gtech Community Stadium",
+  "city": "Brentford, Middlesex",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "31494",
+      "name": "Caoimhin Kelleher",
+      "full_name": "Caoimhin Kelleher",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "60259",
+      "name": "Michael Kayode",
+      "full_name": "Michael Kayode",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "6609",
+      "name": "Mamadou Sangare",
+      "full_name": "Mamadou Sangare",
+      "shirt": 18,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "6920",
+      "name": "Sepp van den Berg",
+      "full_name": "Sepp van den Berg",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "38163",
+      "name": "Keane Lewis-Potter",
+      "full_name": "Keane Lewis-Potter",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "27803",
+      "name": "Yehor Yarmoliuk",
+      "full_name": "Yehor Yarmoliuk",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "34210",
+      "name": "Vitaly Janelt",
+      "full_name": "Vitaly Janelt",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2526",
+      "name": "Dango Ouattara",
+      "full_name": "Dango Ouattara",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "16488",
+      "name": "Mikkel Damsgaard",
+      "full_name": "Mikkel Damsgaard",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "38117",
+      "name": "Jaidon Anthony",
+      "full_name": "Jaidon Anthony",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "31368",
+      "name": "Igor Thiago",
+      "full_name": "Igor Thiago",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "106077",
+     "name": "Keith Andrews",
+     "full_name": "Keith Andrews",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "78204",
+      "name": "Jannik Schuster",
+      "full_name": "Jannik Schuster",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "15640",
+      "name": "Aaron Hickey",
+      "full_name": "Aaron Hickey",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "96448",
+      "name": "Kaye Iyowuna Furo",
+      "full_name": "Kaye Iyowuna Furo",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December"
+     },
+     {
+      "id": "9370",
+      "name": "Nathan Collins",
+      "full_name": "Nathan Collins",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "34929",
+      "name": "Rico Henry",
+      "full_name": "Rico Henry",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "30261",
+      "name": "Callum Wilson",
+      "full_name": "Callum Wilson",
+      "shirt": 13,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "31697",
+      "name": "Kristoffer Ajer",
+      "full_name": "Kristoffer Ajer",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Late December"
+     },
+     {
+      "id": "27803",
+      "name": "Yehor Yarmoliuk",
+      "full_name": "Yehor Yarmoliuk",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Head injury",
+      "return_label": "Unknown"
+     }
+    ],
+    "from": {
+     "match_id": "1793644",
+     "kickoff_utc": "2026-12-12T15:00:00.000Z",
+     "opponent": "Fulham"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "21115",
+      "name": "Lukas Hornicek",
+      "full_name": "Lukas Hornicek",
+      "shirt": 21,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "62490",
+      "name": "Lewis Miley",
+      "full_name": "Lewis Miley",
+      "shirt": 67,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "13907",
+      "name": "Malick Thiaw",
+      "full_name": "Malick Thiaw",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "30258",
+      "name": "Dan Burn",
+      "full_name": "Dan Burn",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "29951",
+      "name": "Lewis Hall",
+      "full_name": "Lewis Hall",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "30274",
+      "name": "Joelinton",
+      "full_name": "Joelinton",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "18457",
+      "name": "Nico González",
+      "full_name": "Nico González",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "30512",
+      "name": "Jacob Ramsey",
+      "full_name": "Jacob Ramsey",
+      "shirt": 41,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "30273",
+      "name": "Jacob Murphy",
+      "full_name": "Jacob Murphy",
+      "shirt": 23,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "63139",
+      "name": "Matias Fernandez-Pardo",
+      "full_name": "Matias Fernandez-Pardo",
+      "shirt": 20,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "22677",
+      "name": "Harvey Barnes",
+      "full_name": "Harvey Barnes",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "6461",
+     "name": "Matthias Jaissle",
+     "full_name": "Matthias Jaissle",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "66651",
+      "name": "Ewen Jaouen",
+      "full_name": "Ewen Jaouen",
+      "shirt": 24,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "31879",
+      "name": "Tino Livramento",
+      "full_name": "Tino Livramento",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late January"
+     },
+     {
+      "id": "27783",
+      "name": "Anthony Elanga",
+      "full_name": "Anthony Elanga",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Late December"
+     },
+     {
+      "id": "30275",
+      "name": "Joe Willock",
+      "full_name": "Joe Willock",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1793648",
+     "kickoff_utc": "2026-12-12T15:00:00.000Z",
+     "opponent": "Ipswich Town"
+    }
+   }
+  ]
+ }
+}

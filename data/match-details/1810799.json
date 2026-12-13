@@ -1,0 +1,391 @@
+{
+ "id": "1810799",
+ "fetched_at": "2026-12-13T17:57:13.487Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "33832",
+     "name": "Antonio Hidalgo",
+     "full_name": "Antonio Hidalgo",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "98717",
+      "name": "Bright Ede",
+      "full_name": "Bright Ede",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "115205",
+      "name": "Noe Carrillo",
+      "full_name": "Noe Carrillo",
+      "shirt": 37,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": null
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "16190",
+     "name": "José Mourinho",
+     "full_name": "José Mourinho",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "جوزيه مورينيو"
+    },
+    "unavailable": [
+     {
+      "id": "92377",
+      "name": "Raul Asencio",
+      "full_name": "Raul Asencio",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Leg injury",
+      "return_label": null
+     },
+     {
+      "id": "18778",
+      "name": "Rodrygo",
+      "full_name": "Rodrygo",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "رودريغو"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Abanca-Riazor",
+  "city": "A Coruña (La Coruña)",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "id": "18708",
+      "name": "Leo Román",
+      "full_name": "Leo Román",
+      "shirt": 13,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 8.2
+     },
+     {
+      "id": "49334",
+      "name": "Adrià Altimira",
+      "full_name": "Adrià Altimira",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.4
+     },
+     {
+      "id": "18916",
+      "name": "José María Giménez",
+      "full_name": "José María Giménez",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.6
+     },
+     {
+      "id": "54172",
+      "name": "Miguel Loureiro Ameijenda",
+      "full_name": "Miguel Loureiro Ameijenda",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.9
+     },
+     {
+      "id": "20844",
+      "name": "Giacomo Quagliata",
+      "full_name": "Giacomo Quagliata",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.2
+     },
+     {
+      "id": "1216551500",
+      "name": "Mario Soriano",
+      "full_name": "Mario Soriano",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "60260",
+      "name": "Lorenzo Amatucci",
+      "full_name": "Lorenzo Amatucci",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.5
+     },
+     {
+      "id": "53177",
+      "name": "Marc Casado",
+      "full_name": "Marc Casado",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.3
+     },
+     {
+      "id": "9154",
+      "name": "David Mella Boullon",
+      "full_name": "David Mella Boullon",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.2
+     },
+     {
+      "id": "113445",
+      "name": "Bil Nsongo",
+      "full_name": "Bil Nsongo",
+      "shirt": 32,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 9.2
+     },
+     {
+      "id": "18434",
+      "name": "Pierre-Emerick Aubameyang",
+      "full_name": "Pierre-Emerick Aubameyang",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 4.7
+     }
+    ],
+    "coach": {
+     "id": "33832",
+     "name": "Antonio Hidalgo",
+     "full_name": "Antonio Hidalgo",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "98717",
+      "name": "Bright Ede",
+      "full_name": "Bright Ede",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "115205",
+      "name": "Noe Carrillo",
+      "full_name": "Noe Carrillo",
+      "shirt": 37,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1810774",
+     "kickoff_utc": "2026-12-13T15:15:00.000Z",
+     "opponent": "Athletic Club"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "18761",
+      "name": "Thibaut Courtois",
+      "full_name": "Thibaut Courtois",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "18774",
+      "name": "Federico Valverde",
+      "full_name": "Federico Valverde",
+      "shirt": 8,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "31496",
+      "name": "Ibrahima Konaté",
+      "full_name": "Ibrahima Konaté",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9130",
+      "name": "Dean Huijsen",
+      "full_name": "Dean Huijsen",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "21178",
+      "name": "Marc Cucurella",
+      "full_name": "Marc Cucurella",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2414",
+      "name": "Aurélien Tchouaméni",
+      "full_name": "Aurélien Tchouaméni",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "18780",
+      "name": "Eduardo Camavinga",
+      "full_name": "Eduardo Camavinga",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "22056",
+      "name": "Arda Güler",
+      "full_name": "Arda Güler",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15423",
+      "name": "Jude Bellingham",
+      "full_name": "Jude Bellingham",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "102183",
+      "name": "Yan Diomande",
+      "full_name": "Yan Diomande",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2140",
+      "name": "Kylian Mbappé",
+      "full_name": "Kylian Mbappé",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "16190",
+     "name": "José Mourinho",
+     "full_name": "José Mourinho",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "92377",
+      "name": "Raul Asencio",
+      "full_name": "Raul Asencio",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Leg injury",
+      "return_label": null
+     },
+     {
+      "id": "18778",
+      "name": "Rodrygo",
+      "full_name": "Rodrygo",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1882754",
+     "kickoff_utc": "2026-12-09T20:00:00.000Z",
+     "opponent": "Arsenal"
+    }
+   }
+  ]
+ }
+}

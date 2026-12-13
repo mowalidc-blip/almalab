@@ -1,0 +1,440 @@
+{
+ "id": "1785467",
+ "fetched_at": "2026-12-13T17:56:24.701Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "16422",
+     "name": "Davide Nicola",
+     "full_name": "Davide Nicola",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "دافيدي نقولا"
+    },
+    "unavailable": [
+     {
+      "id": "20014",
+      "name": "Marin Sverko",
+      "full_name": "Marin Sverko",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December",
+      "name_ar": "مارين سفيركو"
+     },
+     {
+      "id": "6332",
+      "name": "Bartol Franjic",
+      "full_name": "Bartol Franjic",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Shoulder injury",
+      "return_label": "Late December",
+      "name_ar": "بارتول فرانجيتش"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "15969",
+     "name": "Ivan Jurić",
+     "full_name": "Ivan Jurić",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "إيفان يوريتش"
+    },
+    "unavailable": [
+     {
+      "id": "17230",
+      "name": "Samuele Birindelli",
+      "full_name": "Samuele Birindelli",
+      "shirt": 19,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late December",
+      "name_ar": "صامويل بيرنديلي"
+     },
+     {
+      "id": "73085",
+      "name": "Lorenzo Lucchesi",
+      "full_name": "Lorenzo Lucchesi",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December",
+      "name_ar": "لورينزو لوكيزي"
+     },
+     {
+      "id": "1216919546",
+      "name": "Gustavo Miguel Pereira Sousa Varela",
+      "full_name": "Gustavo Miguel Pereira Sousa Varela",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "20017",
+      "name": "Cyril Ngonge",
+      "full_name": "Cyril Ngonge",
+      "shirt": 16,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "سيريل نجونج"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Stadio Pierluigi Penzo",
+  "city": "Venezia",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "3-5-2",
+    "starters": [
+     {
+      "id": "20581",
+      "name": "Filip Stankovic",
+      "full_name": "Filip Stankovic",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "2083",
+      "name": "Redouane Halhal",
+      "full_name": "Redouane Halhal",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "14198",
+      "name": "Armel Bella-Kotchap",
+      "full_name": "Armel Bella-Kotchap",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "16566",
+      "name": "Juan Jesus",
+      "full_name": "Juan Jesus",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "50573",
+      "name": "Antoine Hainaut",
+      "full_name": "Antoine Hainaut",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "16079",
+      "name": "Toma Bašić",
+      "full_name": "Toma Bašić",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15814",
+      "name": "Simon Sohm",
+      "full_name": "Simon Sohm",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15748",
+      "name": "Gianluca Busio",
+      "full_name": "Gianluca Busio",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "16444",
+      "name": "Pasquale Mazzocchi",
+      "full_name": "Pasquale Mazzocchi",
+      "shirt": 70,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "40074",
+      "name": "Akor Adams",
+      "full_name": "Akor Adams",
+      "shirt": 45,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "14221",
+      "name": "John Yeboah",
+      "full_name": "John Yeboah",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "16422",
+     "name": "Davide Nicola",
+     "full_name": "Davide Nicola",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "20014",
+      "name": "Marin Sverko",
+      "full_name": "Marin Sverko",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "6332",
+      "name": "Bartol Franjic",
+      "full_name": "Bartol Franjic",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Shoulder injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1785443",
+     "kickoff_utc": "2026-12-12T14:00:00.000Z",
+     "opponent": "Cagliari"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "id": "313",
+      "name": "Demba Thiam",
+      "full_name": "Demba Thiam",
+      "shirt": 20,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "94294",
+      "name": "Eddy Kouadio",
+      "full_name": "Eddy Kouadio",
+      "shirt": 60,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "71822",
+      "name": "Jan Ziolkowski",
+      "full_name": "Jan Ziolkowski",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "73085",
+      "name": "Lorenzo Lucchesi",
+      "full_name": "Lorenzo Lucchesi",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "17230",
+      "name": "Samuele Birindelli",
+      "full_name": "Samuele Birindelli",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15668",
+      "name": "Matteo Pessina",
+      "full_name": "Matteo Pessina",
+      "shirt": 32,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "57278",
+      "name": "Leonardo Colombo",
+      "full_name": "Leonardo Colombo",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2168",
+      "name": "Ricardo Mangas",
+      "full_name": "Ricardo Mangas",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "17005",
+      "name": "Dany Mota",
+      "full_name": "Dany Mota",
+      "shirt": 47,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "78319",
+      "name": "Jay Robinson",
+      "full_name": "Jay Robinson",
+      "shirt": 46,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1216919546",
+      "name": "Gustavo Miguel Pereira Sousa Varela",
+      "full_name": "Gustavo Miguel Pereira Sousa Varela",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "15969",
+     "name": "Ivan Jurić",
+     "full_name": "Ivan Jurić",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "17230",
+      "name": "Samuele Birindelli",
+      "full_name": "Samuele Birindelli",
+      "shirt": 19,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "73085",
+      "name": "Lorenzo Lucchesi",
+      "full_name": "Lorenzo Lucchesi",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "1216919546",
+      "name": "Gustavo Miguel Pereira Sousa Varela",
+      "full_name": "Gustavo Miguel Pereira Sousa Varela",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "20017",
+      "name": "Cyril Ngonge",
+      "full_name": "Cyril Ngonge",
+      "shirt": 16,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1785460",
+     "kickoff_utc": "2026-12-05T14:00:00.000Z",
+     "opponent": "Como 1907"
+    }
+   }
+  ]
+ }
+}

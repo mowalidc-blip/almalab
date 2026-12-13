@@ -1,0 +1,485 @@
+{
+ "id": "1793719",
+ "fetched_at": "2026-12-13T17:55:15.618Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "15400",
+     "name": "Marco Rose",
+     "full_name": "Marco Rose",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ماركو روز"
+    },
+    "unavailable": [
+     {
+      "id": "13601",
+      "name": "Julián Araujo",
+      "full_name": "Julián Araujo",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December",
+      "name_ar": "جوليان أراوجو"
+     },
+     {
+      "id": "83875",
+      "name": "Veljko Milosavljevic",
+      "full_name": "Veljko Milosavljevic",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Back in training",
+      "name_ar": "فيليكو ميلوسافلجيفيتش"
+     },
+     {
+      "id": "82434",
+      "name": "Alex Laszlo Toth",
+      "full_name": "Alex Laszlo Toth",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "18891",
+      "name": "Juanlu Sánchez",
+      "full_name": "Juanlu Sánchez",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late February",
+      "name_ar": "خوانلو"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "33632",
+     "name": "Frank Lampard",
+     "full_name": "Frank Lampard",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "فرانك لامبارد"
+    },
+    "unavailable": [
+     {
+      "id": "14249",
+      "name": "Taiwo Awoniyi",
+      "full_name": "Taiwo Awoniyi",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Mid-January",
+      "name_ar": "تايو أوونيي"
+     },
+     {
+      "id": "22200",
+      "name": "Haji Wright",
+      "full_name": "Haji Wright",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Back in training",
+      "name_ar": "حاجى رايت"
+     },
+     {
+      "id": "24251",
+      "name": "Luke Woolfenden",
+      "full_name": "Luke Woolfenden",
+      "shirt": 26,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December",
+      "name_ar": "لوك وولفيندين"
+     },
+     {
+      "id": "159",
+      "name": "Josh Eccles",
+      "full_name": "Josh Eccles",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late December"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Vitality Stadium",
+  "city": "Bournemouth, Dorset",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "13537",
+      "name": "Đorđe Petrović",
+      "full_name": "Đorđe Petrović",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "38094",
+      "name": "Adam Smith",
+      "full_name": "Adam Smith",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "38113",
+      "name": "James Hill",
+      "full_name": "James Hill",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "42110",
+      "name": "António Silva",
+      "full_name": "António Silva",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2578",
+      "name": "Adrien Truffert",
+      "full_name": "Adrien Truffert",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "28461",
+      "name": "Tyler Adams",
+      "full_name": "Tyler Adams",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "37406",
+      "name": "Alex Scott",
+      "full_name": "Alex Scott",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "66004",
+      "name": "Rayan",
+      "full_name": "Rayan",
+      "shirt": 37,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2663",
+      "name": "Justin Kluivert",
+      "full_name": "Justin Kluivert",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "28219",
+      "name": "Marcus Tavernier",
+      "full_name": "Marcus Tavernier",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "21252",
+      "name": "Evanilson",
+      "full_name": "Evanilson",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "15400",
+     "name": "Marco Rose",
+     "full_name": "Marco Rose",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "13601",
+      "name": "Julián Araujo",
+      "full_name": "Julián Araujo",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "83875",
+      "name": "Veljko Milosavljevic",
+      "full_name": "Veljko Milosavljevic",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "82434",
+      "name": "Alex Laszlo Toth",
+      "full_name": "Alex Laszlo Toth",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "18891",
+      "name": "Juanlu Sánchez",
+      "full_name": "Juanlu Sánchez",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late February"
+     }
+    ],
+    "from": {
+     "match_id": "1793632",
+     "kickoff_utc": "2026-12-13T14:00:00.000Z",
+     "opponent": "Arsenal"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "15244",
+      "name": "Carl Rushworth",
+      "full_name": "Carl Rushworth",
+      "shirt": 19,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "20438",
+      "name": "Milan van Ewijk",
+      "full_name": "Milan van Ewijk",
+      "shirt": 27,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "38088",
+      "name": "Bobby Thomas",
+      "full_name": "Bobby Thomas",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "33238",
+      "name": "Ethan Pinnock",
+      "full_name": "Ethan Pinnock",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "78326",
+      "name": "Stephen Mfuni",
+      "full_name": "Stephen Mfuni",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "34047",
+      "name": "Victor Torp",
+      "full_name": "Victor Torp",
+      "shirt": 29,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "41715",
+      "name": "Matt Grimes",
+      "full_name": "Matt Grimes",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "31846",
+      "name": "Tatsuhiro Sakamoto",
+      "full_name": "Tatsuhiro Sakamoto",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "11448",
+      "name": "Jack Rudoni",
+      "full_name": "Jack Rudoni",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20240",
+      "name": "Yann Gboho",
+      "full_name": "Yann Gboho",
+      "shirt": 34,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "29896",
+      "name": "Brandon Thomas-Asante",
+      "full_name": "Brandon Thomas-Asante",
+      "shirt": 23,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "33632",
+     "name": "Frank Lampard",
+     "full_name": "Frank Lampard",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "14249",
+      "name": "Taiwo Awoniyi",
+      "full_name": "Taiwo Awoniyi",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Mid-January"
+     },
+     {
+      "id": "22200",
+      "name": "Haji Wright",
+      "full_name": "Haji Wright",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "24251",
+      "name": "Luke Woolfenden",
+      "full_name": "Luke Woolfenden",
+      "shirt": 26,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "159",
+      "name": "Josh Eccles",
+      "full_name": "Josh Eccles",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1793645",
+     "kickoff_utc": "2026-12-05T16:35:00.000Z",
+     "opponent": "Manchester United"
+    }
+   }
+  ]
+ }
+}

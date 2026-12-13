@@ -1,0 +1,393 @@
+{
+ "id": "1790295",
+ "fetched_at": "2026-12-13T17:55:43.920Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "38979",
+     "name": "Danny Buijs",
+     "full_name": "Danny Buijs",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "20471",
+      "name": "Ole Romeny",
+      "full_name": "Ole Romeny",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Unknown",
+      "name_ar": "أولي روميني"
+     },
+     {
+      "id": "19970",
+      "name": "Philip Brittijn",
+      "full_name": "Philip Brittijn",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late December"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "20355",
+     "name": "Rogier Meijer",
+     "full_name": "Rogier Meijer",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "روجير ماير"
+    },
+    "unavailable": [
+     {
+      "id": "20457",
+      "name": "Michael Brouwer",
+      "full_name": "Michael Brouwer",
+      "shirt": null,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown",
+      "name_ar": "ميكايل برور"
+     },
+     {
+      "id": "56373",
+      "name": "Teo Quintero Leon",
+      "full_name": "Teo Quintero Leon",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Early January",
+      "name_ar": "ثيو كوينتيرو"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Fortuna Sittard Stadion",
+  "city": "Sittard",
+  "spectators": null,
+  "neutral": false,
+  "referee": "R. Martens",
+  "referee_country": "Netherlands"
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "5-3-2",
+    "starters": [
+     {
+      "id": "20491",
+      "name": "Luuk Koopmans",
+      "full_name": "Luuk Koopmans",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "20194",
+      "name": "Ivo Pinto",
+      "full_name": "Ivo Pinto",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20439",
+      "name": "Syb Van Ottele",
+      "full_name": "Syb Van Ottele",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20370",
+      "name": "Rodrigo Guth",
+      "full_name": "Rodrigo Guth",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20368",
+      "name": "Ivan Marquez",
+      "full_name": "Ivan Marquez",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "21019",
+      "name": "Jasper Dahlhaus",
+      "full_name": "Jasper Dahlhaus",
+      "shirt": 8,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "73731",
+      "name": "Shiloh 't Zand",
+      "full_name": "Shiloh 't Zand",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "108896",
+      "name": "Moussa Gbemou",
+      "full_name": "Moussa Gbemou",
+      "shirt": 38,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15034",
+      "name": "Kristoffer Peterson",
+      "full_name": "Kristoffer Peterson",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20094",
+      "name": "Mohammed Ihattaren",
+      "full_name": "Mohammed Ihattaren",
+      "shirt": 52,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "19493",
+      "name": "Anthony Descotte",
+      "full_name": "Anthony Descotte",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "38979",
+     "name": "Danny Buijs",
+     "full_name": "Danny Buijs",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "20471",
+      "name": "Ole Romeny",
+      "full_name": "Ole Romeny",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "19970",
+      "name": "Philip Brittijn",
+      "full_name": "Philip Brittijn",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1790274",
+     "kickoff_utc": "2026-12-12T15:30:00.000Z",
+     "opponent": "FC Utrecht"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "5-4-1",
+    "starters": [
+     {
+      "id": "23038",
+      "name": "Filip Bednarek",
+      "full_name": "Filip Bednarek",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "20752",
+      "name": "Boyd Reith",
+      "full_name": "Boyd Reith",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "93100",
+      "name": "Marvin Young",
+      "full_name": "Marvin Young",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "77326",
+      "name": "Nick Verschuren",
+      "full_name": "Nick Verschuren",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19981",
+      "name": "Bruno Martins Indi",
+      "full_name": "Bruno Martins Indi",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20885",
+      "name": "Bas Kuipers",
+      "full_name": "Bas Kuipers",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "3044",
+      "name": "Mitchell Van Bergen",
+      "full_name": "Mitchell Van Bergen",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20549",
+      "name": "Julian Baas",
+      "full_name": "Julian Baas",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "81705",
+      "name": "Cedric Hatenboer",
+      "full_name": "Cedric Hatenboer",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "46823",
+      "name": "Shunsuke Mito",
+      "full_name": "Shunsuke Mito",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20599",
+      "name": "Milan Zonneveld",
+      "full_name": "Milan Zonneveld",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "20355",
+     "name": "Rogier Meijer",
+     "full_name": "Rogier Meijer",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "20457",
+      "name": "Michael Brouwer",
+      "full_name": "Michael Brouwer",
+      "shirt": null,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "56373",
+      "name": "Teo Quintero Leon",
+      "full_name": "Teo Quintero Leon",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Early January"
+     }
+    ],
+    "from": {
+     "match_id": "1790290",
+     "kickoff_utc": "2026-12-05T17:45:00.000Z",
+     "opponent": "NEC Nijmegen"
+    }
+   }
+  ]
+ }
+}

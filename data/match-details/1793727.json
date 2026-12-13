@@ -1,0 +1,441 @@
+{
+ "id": "1793727",
+ "fetched_at": "2026-12-13T17:56:30.924Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "15428",
+     "name": "Oliver Glasner",
+     "full_name": "Oliver Glasner",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "أوليفر جلانسر"
+    },
+    "unavailable": [
+     {
+      "id": "58723",
+      "name": "Nicolo Savona",
+      "full_name": "Nicolo Savona",
+      "shirt": 37,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Back in training",
+      "name_ar": "نيكولو سافونا"
+     },
+     {
+      "id": "15634",
+      "name": "Nicolás Domínguez",
+      "full_name": "Nicolás Domínguez",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Mid-January",
+      "name_ar": "نيكولاس دومينغيز"
+     },
+     {
+      "id": "3264",
+      "name": "James McAtee",
+      "full_name": "James McAtee",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "جيمس ماكاتي"
+     },
+     {
+      "id": "56344",
+      "name": "Igor Jesus",
+      "full_name": "Igor Jesus",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Fever",
+      "return_label": "Unknown",
+      "name_ar": "إيغور فورميغا"
+     },
+     {
+      "id": "49122",
+      "name": "Murillo",
+      "full_name": "Murillo",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Disciplinary points",
+      "return_label": null,
+      "name_ar": "موريللو"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "29246",
+     "name": "David Moyes",
+     "full_name": "David Moyes",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ديفيد مويس"
+    },
+    "unavailable": [
+     {
+      "id": "31700",
+      "name": "Christian Nørgaard",
+      "full_name": "Christian Nørgaard",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": "Late April",
+      "name_ar": "كريستيان نورجارد"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "City Ground, Nottingham",
+  "city": "Nottingham, Nottinghamshire",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "id": "2595",
+      "name": "Matz Sels",
+      "full_name": "Matz Sels",
+      "shirt": 26,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "53619",
+      "name": "Jair Cunha",
+      "full_name": "Jair Cunha",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "51397",
+      "name": "Ousmane Diomande",
+      "full_name": "Ousmane Diomande",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "49122",
+      "name": "Murillo",
+      "full_name": "Murillo",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19422",
+      "name": "Daniel Muñoz",
+      "full_name": "Daniel Muñoz",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1612",
+      "name": "Ryan Yates",
+      "full_name": "Ryan Yates",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "13768",
+      "name": "Xaver Schlager",
+      "full_name": "Xaver Schlager",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "31194",
+      "name": "Neco Williams",
+      "full_name": "Neco Williams",
+      "shirt": 3,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "13294",
+      "name": "Dan Ndoye",
+      "full_name": "Dan Ndoye",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1697",
+      "name": "Morgan Gibbs-White",
+      "full_name": "Morgan Gibbs-White",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3258",
+      "name": "Liam Delap",
+      "full_name": "Liam Delap",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "15428",
+     "name": "Oliver Glasner",
+     "full_name": "Oliver Glasner",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "58723",
+      "name": "Nicolo Savona",
+      "full_name": "Nicolo Savona",
+      "shirt": 37,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "15634",
+      "name": "Nicolás Domínguez",
+      "full_name": "Nicolás Domínguez",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Mid-January"
+     },
+     {
+      "id": "3264",
+      "name": "James McAtee",
+      "full_name": "James McAtee",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "56344",
+      "name": "Igor Jesus",
+      "full_name": "Igor Jesus",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Fever",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "49122",
+      "name": "Murillo",
+      "full_name": "Murillo",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Disciplinary points",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793656",
+     "kickoff_utc": "2026-12-13T14:00:00.000Z",
+     "opponent": "Sunderland"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "32353",
+      "name": "Jordan Pickford",
+      "full_name": "Jordan Pickford",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "37480",
+      "name": "Merlin Rohl",
+      "full_name": "Merlin Rohl",
+      "shirt": 34,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "38079",
+      "name": "James Tarkowski",
+      "full_name": "James Tarkowski",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "33656",
+      "name": "Jarrad Branthwaite",
+      "full_name": "Jarrad Branthwaite",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "32290",
+      "name": "Vitaliy Mykolenko",
+      "full_name": "Vitaliy Mykolenko",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "1615",
+      "name": "James Garner",
+      "full_name": "James Garner",
+      "shirt": 37,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "44531",
+      "name": "Hayden Hackney",
+      "full_name": "Hayden Hackney",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "31883",
+      "name": "Tyler Dibling",
+      "full_name": "Tyler Dibling",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "22676",
+      "name": "Kiernan Dewsbury-Hall",
+      "full_name": "Kiernan Dewsbury-Hall",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3247",
+      "name": "Jack Grealish",
+      "full_name": "Jack Grealish",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "18625",
+      "name": "Thierno Barry",
+      "full_name": "Thierno Barry",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "29246",
+     "name": "David Moyes",
+     "full_name": "David Moyes",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "31700",
+      "name": "Christian Nørgaard",
+      "full_name": "Christian Nørgaard",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": "Late April"
+     }
+    ],
+    "from": {
+     "match_id": "1793634",
+     "kickoff_utc": "2026-12-13T14:00:00.000Z",
+     "opponent": "Brighton"
+    }
+   }
+  ]
+ }
+}

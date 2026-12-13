@@ -1,0 +1,441 @@
+{
+ "id": "1793718",
+ "fetched_at": "2026-12-13T17:59:09.606Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "26320",
+     "name": "Roberto De Zerbi",
+     "full_name": "Roberto De Zerbi",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "روبرتو دي زيربي"
+    },
+    "unavailable": [
+     {
+      "id": "26339",
+      "name": "Mykhailo Mudryk",
+      "full_name": "Mykhailo Mudryk",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null,
+      "name_ar": "ميخايلو مودريك"
+     },
+     {
+      "id": "5869",
+      "name": "Savinho",
+      "full_name": "Savinho",
+      "shirt": 17,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "سافيو"
+     },
+     {
+      "id": "53612",
+      "name": "Wilson Odobert",
+      "full_name": "Wilson Odobert",
+      "shirt": 28,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "ويلسون أودوبيرت"
+     },
+     {
+      "id": "2145",
+      "name": "Xavi Simons",
+      "full_name": "Xavi Simons",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "تشافي سيمونز"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "15400",
+     "name": "Marco Rose",
+     "full_name": "Marco Rose",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ماركو روز"
+    },
+    "unavailable": [
+     {
+      "id": "63929",
+      "name": "Alex Toth",
+      "full_name": "Alex Toth",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "اليكس توث"
+     },
+     {
+      "id": "18891",
+      "name": "Juanlu Sánchez",
+      "full_name": "Juanlu Sánchez",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null,
+      "name_ar": "خوانلو"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Tottenham Hotspur Stadium",
+  "city": "London",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "49676",
+      "name": "Antonin Kinsky",
+      "full_name": "Antonin Kinsky",
+      "shirt": 31,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "21218",
+      "name": "Pedro Porro",
+      "full_name": "Pedro Porro",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "32061",
+      "name": "Jan Paul van Hecke",
+      "full_name": "Jan Paul van Hecke",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "13782",
+      "name": "Micky van de Ven",
+      "full_name": "Micky van de Ven",
+      "shirt": 37,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "31489",
+      "name": "Andy Robertson",
+      "full_name": "Andy Robertson",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15884",
+      "name": "Sandro Tonali",
+      "full_name": "Sandro Tonali",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "26061",
+      "name": "Rodrigo Bentancur",
+      "full_name": "Rodrigo Bentancur",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20090",
+      "name": "Mohammed Kudus",
+      "full_name": "Mohammed Kudus",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "22667",
+      "name": "James Maddison",
+      "full_name": "James Maddison",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "96993",
+      "name": "Luca Williams-Barnett",
+      "full_name": "Luca Williams-Barnett",
+      "shirt": 68,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "38101",
+      "name": "Dominic Solanke",
+      "full_name": "Dominic Solanke",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "26320",
+     "name": "Roberto De Zerbi",
+     "full_name": "Roberto De Zerbi",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "26339",
+      "name": "Mykhailo Mudryk",
+      "full_name": "Mykhailo Mudryk",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null
+     },
+     {
+      "id": "5869",
+      "name": "Savinho",
+      "full_name": "Savinho",
+      "shirt": 17,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "53612",
+      "name": "Wilson Odobert",
+      "full_name": "Wilson Odobert",
+      "shirt": 28,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "2145",
+      "name": "Xavi Simons",
+      "full_name": "Xavi Simons",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793658",
+     "kickoff_utc": "2026-12-06T16:30:00.000Z",
+     "opponent": "Arsenal"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "13537",
+      "name": "Đorđe Petrović",
+      "full_name": "Đorđe Petrović",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "38094",
+      "name": "Adam Smith",
+      "full_name": "Adam Smith",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "38113",
+      "name": "James Hill",
+      "full_name": "James Hill",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "42110",
+      "name": "António Silva",
+      "full_name": "António Silva",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2578",
+      "name": "Adrien Truffert",
+      "full_name": "Adrien Truffert",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "28461",
+      "name": "Tyler Adams",
+      "full_name": "Tyler Adams",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "37406",
+      "name": "Alex Scott",
+      "full_name": "Alex Scott",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "66004",
+      "name": "Rayan",
+      "full_name": "Rayan",
+      "shirt": 37,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2663",
+      "name": "Justin Kluivert",
+      "full_name": "Justin Kluivert",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "28219",
+      "name": "Marcus Tavernier",
+      "full_name": "Marcus Tavernier",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "21252",
+      "name": "Evanilson",
+      "full_name": "Evanilson",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "15400",
+     "name": "Marco Rose",
+     "full_name": "Marco Rose",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "63929",
+      "name": "Alex Toth",
+      "full_name": "Alex Toth",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "18891",
+      "name": "Juanlu Sánchez",
+      "full_name": "Juanlu Sánchez",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793632",
+     "kickoff_utc": "2026-12-13T14:00:00.000Z",
+     "opponent": "Arsenal"
+    }
+   }
+  ]
+ }
+}

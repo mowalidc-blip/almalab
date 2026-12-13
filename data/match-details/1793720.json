@@ -1,0 +1,510 @@
+{
+ "id": "1793720",
+ "fetched_at": "2026-12-13T17:56:52.381Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "31010",
+     "name": "Mikel Arteta",
+     "full_name": "Mikel Arteta",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ميكيل أرتيتا"
+    },
+    "unavailable": [
+     {
+      "id": "31030",
+      "name": "Bukayo Saka",
+      "full_name": "Bukayo Saka",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December",
+      "name_ar": "بوكايو ساكا"
+     },
+     {
+      "id": "18652",
+      "name": "Martín Zubimendi",
+      "full_name": "Martín Zubimendi",
+      "shirt": 36,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Back in training",
+      "name_ar": "مارتن زوبيمندي"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "2118",
+     "name": "Mauricio Pochettino",
+     "full_name": "Mauricio Pochettino",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "موريسيو بوتشيتينو"
+    },
+    "unavailable": [
+     {
+      "id": "21214",
+      "name": "Manuel Ugarte",
+      "full_name": "Manuel Ugarte",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late March",
+      "name_ar": "مانويل أوجارت"
+     },
+     {
+      "id": "2117",
+      "name": "Carlos Baleba",
+      "full_name": "Carlos Baleba",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late February",
+      "name_ar": "كارلوس بيليبا"
+     },
+     {
+      "id": "6484",
+      "name": "Benjamin Šeško",
+      "full_name": "Benjamin Šeško",
+      "shirt": 30,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Leg injury",
+      "return_label": "Late January",
+      "name_ar": "بنيامين سيسكو"
+     },
+     {
+      "id": "27777",
+      "name": "Marcus Rashford",
+      "full_name": "Marcus Rashford",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Back in training",
+      "name_ar": "ماركوس راشفورد"
+     },
+     {
+      "id": "2113",
+      "name": "Leny Yoro",
+      "full_name": "Leny Yoro",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "ليني يورو"
+     },
+     {
+      "id": "57303",
+      "name": "Kobbie Mainoo",
+      "full_name": "Kobbie Mainoo",
+      "shirt": 37,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Mid-December",
+      "name_ar": "كوبي ماينو"
+     },
+     {
+      "id": "20088",
+      "name": "Lisandro Martínez",
+      "full_name": "Lisandro Martínez",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December",
+      "name_ar": "ليساندرو مارتينيز"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Emirates Stadium",
+  "city": "London",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "32247",
+      "name": "David Raya",
+      "full_name": "David Raya",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "31025",
+      "name": "Ben White",
+      "full_name": "Ben White",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2032",
+      "name": "William Saliba",
+      "full_name": "William Saliba",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "31028",
+      "name": "Gabriel Magalhães",
+      "full_name": "Gabriel Magalhães",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "16553",
+      "name": "Riccardo Calafiori",
+      "full_name": "Riccardo Calafiori",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "29269",
+      "name": "Declan Rice",
+      "full_name": "Declan Rice",
+      "shirt": 41,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "30279",
+      "name": "Bruno Guimarães",
+      "full_name": "Bruno Guimarães",
+      "shirt": 39,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20058",
+      "name": "Noni Madueke",
+      "full_name": "Noni Madueke",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "31018",
+      "name": "Martin Ødegaard",
+      "full_name": "Martin Ødegaard",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15331",
+      "name": "Christos Tzolis",
+      "full_name": "Christos Tzolis",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "29939",
+      "name": "Kai Havertz",
+      "full_name": "Kai Havertz",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "31010",
+     "name": "Mikel Arteta",
+     "full_name": "Mikel Arteta",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "31030",
+      "name": "Bukayo Saka",
+      "full_name": "Bukayo Saka",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "18652",
+      "name": "Martín Zubimendi",
+      "full_name": "Martín Zubimendi",
+      "shirt": 36,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Back in training"
+     }
+    ],
+    "from": {
+     "match_id": "1793632",
+     "kickoff_utc": "2026-12-13T14:00:00.000Z",
+     "opponent": "AFC Bournemouth"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "19341",
+      "name": "Senne Lammens",
+      "full_name": "Senne Lammens",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "20083",
+      "name": "Noussair Mazraoui",
+      "full_name": "Noussair Mazraoui",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15703",
+      "name": "Matthijs de Ligt",
+      "full_name": "Matthijs de Ligt",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "83179",
+      "name": "Ayden Heaven",
+      "full_name": "Ayden Heaven",
+      "shirt": 26,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "27769",
+      "name": "Luke Shaw",
+      "full_name": "Luke Shaw",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "29937",
+      "name": "Mason Mount",
+      "full_name": "Mason Mount",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "60796",
+      "name": "Andrey Santos",
+      "full_name": "Andrey Santos",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "34936",
+      "name": "Bryan Mbeumo",
+      "full_name": "Bryan Mbeumo",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "27772",
+      "name": "Bruno Fernandes",
+      "full_name": "Bruno Fernandes",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "18924",
+      "name": "Matheus Cunha",
+      "full_name": "Matheus Cunha",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "19557",
+      "name": "Joshua Zirkzee",
+      "full_name": "Joshua Zirkzee",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "2118",
+     "name": "Mauricio Pochettino",
+     "full_name": "Mauricio Pochettino",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "21214",
+      "name": "Manuel Ugarte",
+      "full_name": "Manuel Ugarte",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late March"
+     },
+     {
+      "id": "2117",
+      "name": "Carlos Baleba",
+      "full_name": "Carlos Baleba",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late February"
+     },
+     {
+      "id": "6484",
+      "name": "Benjamin Šeško",
+      "full_name": "Benjamin Šeško",
+      "shirt": 30,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Leg injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "27777",
+      "name": "Marcus Rashford",
+      "full_name": "Marcus Rashford",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "2113",
+      "name": "Leny Yoro",
+      "full_name": "Leny Yoro",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "57303",
+      "name": "Kobbie Mainoo",
+      "full_name": "Kobbie Mainoo",
+      "shirt": 37,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Mid-December"
+     },
+     {
+      "id": "20088",
+      "name": "Lisandro Martínez",
+      "full_name": "Lisandro Martínez",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1882791",
+     "kickoff_utc": "2026-12-08T20:00:00.000Z",
+     "opponent": "RB Leipzig"
+    }
+   }
+  ]
+ }
+}

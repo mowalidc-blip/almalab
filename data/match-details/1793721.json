@@ -1,0 +1,485 @@
+{
+ "id": "1793721",
+ "fetched_at": "2026-12-13T17:56:28.945Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "59245",
+     "name": "Fabian Hürzeler",
+     "full_name": "Fabian Hürzeler",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "فابيان هارزلير"
+    },
+    "unavailable": [
+     {
+      "id": "81301",
+      "name": "Malick Yalcouyé",
+      "full_name": "Malick Yalcouyé",
+      "shirt": 35,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "21193",
+      "name": "Evan Ferguson",
+      "full_name": "Evan Ferguson",
+      "shirt": 28,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late December",
+      "name_ar": "إيفان فيرجسون"
+     },
+     {
+      "id": "33258",
+      "name": "Kaoru Mitoma",
+      "full_name": "Kaoru Mitoma",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "كاورو ميتوما"
+     },
+     {
+      "id": "60780",
+      "name": "Stefanos Tzimas",
+      "full_name": "Stefanos Tzimas",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Back in training",
+      "name_ar": "ستيفانوس تيماس"
+     },
+     {
+      "id": "1218722584",
+      "name": "Zadok Yohanna",
+      "full_name": "Zadok Yohanna",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December"
+     },
+     {
+      "id": "21172",
+      "name": "Lewis Dunk",
+      "full_name": "Lewis Dunk",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Mid-December",
+      "name_ar": "لويس دانك"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "55581",
+     "name": "Gary O'Neil",
+     "full_name": "Gary O'Neil",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "غاري أونيل"
+    },
+    "unavailable": [
+     {
+      "id": "15600",
+      "name": "Exequiel Palacios",
+      "full_name": "Exequiel Palacios",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December",
+      "name_ar": "إكسيكويل بالاسيوس"
+     },
+     {
+      "id": "44120",
+      "name": "Darnell Furlong",
+      "full_name": "Darnell Furlong",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December",
+      "name_ar": "دارنيل فورلونغ"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "The American Express Community Stadium",
+  "city": "Falmer, East Sussex",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "9102",
+      "name": "Bart Verbruggen",
+      "full_name": "Bart Verbruggen",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "64326",
+      "name": "Ferdi Kadıoğlu",
+      "full_name": "Ferdi Kadıoğlu",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "63253",
+      "name": "Luka Vuskovic",
+      "full_name": "Luka Vuskovic",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "27030",
+      "name": "Pascal Struijk",
+      "full_name": "Pascal Struijk",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20045",
+      "name": "Olivier Boscagli",
+      "full_name": "Olivier Boscagli",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20544",
+      "name": "Mats Wieffer",
+      "full_name": "Mats Wieffer",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "21170",
+      "name": "Pascal Groß",
+      "full_name": "Pascal Groß",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "45865",
+      "name": "Diego Gomez",
+      "full_name": "Diego Gomez",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "60269",
+      "name": "Jack Hinshelwood",
+      "full_name": "Jack Hinshelwood",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "19339",
+      "name": "Maxime De Cuyper",
+      "full_name": "Maxime De Cuyper",
+      "shirt": 29,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "90288",
+      "name": "Charalampos Kostoulas",
+      "full_name": "Charalampos Kostoulas",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "59245",
+     "name": "Fabian Hürzeler",
+     "full_name": "Fabian Hürzeler",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "81301",
+      "name": "Malick Yalcouyé",
+      "full_name": "Malick Yalcouyé",
+      "shirt": 35,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "21193",
+      "name": "Evan Ferguson",
+      "full_name": "Evan Ferguson",
+      "shirt": 28,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late December"
+     },
+     {
+      "id": "33258",
+      "name": "Kaoru Mitoma",
+      "full_name": "Kaoru Mitoma",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "60780",
+      "name": "Stefanos Tzimas",
+      "full_name": "Stefanos Tzimas",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "1218722584",
+      "name": "Zadok Yohanna",
+      "full_name": "Zadok Yohanna",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Late December"
+     },
+     {
+      "id": "21172",
+      "name": "Lewis Dunk",
+      "full_name": "Lewis Dunk",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Mid-December"
+     }
+    ],
+    "from": {
+     "match_id": "1793634",
+     "kickoff_utc": "2026-12-13T14:00:00.000Z",
+     "opponent": "Everton"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "24235",
+      "name": "Christian Walton",
+      "full_name": "Christian Walton",
+      "shirt": 28,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "32236",
+      "name": "Dara O'Shea",
+      "full_name": "Dara O'Shea",
+      "shirt": 26,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "29265",
+      "name": "Issa Diop",
+      "full_name": "Issa Diop",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "45060",
+      "name": "Jacob Greaves",
+      "full_name": "Jacob Greaves",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "38112",
+      "name": "Leif Davis",
+      "full_name": "Leif Davis",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15980",
+      "name": "Saša Lukić",
+      "full_name": "Saša Lukić",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "19234",
+      "name": "Florentino Luis",
+      "full_name": "Florentino Luis",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "33126",
+      "name": "Abdul Fatawu",
+      "full_name": "Abdul Fatawu",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "33595",
+      "name": "Julio Enciso",
+      "full_name": "Julio Enciso",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2619",
+      "name": "Abdoul Ouattara",
+      "full_name": "Abdoul Ouattara",
+      "shirt": 42,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "47551",
+      "name": "Emersonn Da Silva",
+      "full_name": "Emersonn Da Silva",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "55581",
+     "name": "Gary O'Neil",
+     "full_name": "Gary O'Neil",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "15600",
+      "name": "Exequiel Palacios",
+      "full_name": "Exequiel Palacios",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late December"
+     },
+     {
+      "id": "44120",
+      "name": "Darnell Furlong",
+      "full_name": "Darnell Furlong",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late December"
+     }
+    ],
+    "from": {
+     "match_id": "1793648",
+     "kickoff_utc": "2026-12-12T15:00:00.000Z",
+     "opponent": "Newcastle United"
+    }
+   }
+  ]
+ }
+}

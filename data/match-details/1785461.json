@@ -1,0 +1,464 @@
+{
+ "id": "1785461",
+ "fetched_at": "2026-12-13T17:57:11.515Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "16060",
+     "name": "Maurizio Sarri",
+     "full_name": "Maurizio Sarri",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ماوريتسيو ساري"
+    },
+    "unavailable": [
+     {
+      "id": "18094",
+      "name": "Giacomo Raspadori",
+      "full_name": "Giacomo Raspadori",
+      "shirt": 18,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": null,
+      "name_ar": "جياكومو راسبادوري"
+     },
+     {
+      "id": "3719",
+      "name": "Isak Hien",
+      "full_name": "Isak Hien",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "إيزاك هين"
+     },
+     {
+      "id": "17650",
+      "name": "Marco Carnesecchi",
+      "full_name": "Marco Carnesecchi",
+      "shirt": 29,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "ماركو كارنيسكي"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "15686",
+     "name": "Massimiliano Allegri",
+     "full_name": "Massimiliano Allegri",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ماسيمليانو الليجري"
+    },
+    "unavailable": [
+     {
+      "id": "9540",
+      "name": "Alessandro Buongiorno",
+      "full_name": "Alessandro Buongiorno",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "اليساندرو بونجيورنو"
+     },
+     {
+      "id": "16576",
+      "name": "Alex Meret",
+      "full_name": "Alex Meret",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Back injury",
+      "return_label": null,
+      "name_ar": "اليكس ميريت"
+     },
+     {
+      "id": "16593",
+      "name": "Antonio Vergara",
+      "full_name": "Antonio Vergara",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "أنطونيو فيرغارا"
+     },
+     {
+      "id": "26333",
+      "name": "David Neres",
+      "full_name": "David Neres",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": null,
+      "name_ar": "دافيد ناريس"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Gewiss Stadium",
+  "city": "Bergamo",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "15663",
+      "name": "Marco Sportiello",
+      "full_name": "Marco Sportiello",
+      "shirt": 57,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "66070",
+      "name": "Lorenzo Bernasconi",
+      "full_name": "Lorenzo Bernasconi",
+      "shirt": 47,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2017",
+      "name": "Sead Kolašinac",
+      "full_name": "Sead Kolašinac",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9516",
+      "name": "Giorgio Scalvini",
+      "full_name": "Giorgio Scalvini",
+      "shirt": 42,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15661",
+      "name": "Davide Zappacosta",
+      "full_name": "Davide Zappacosta",
+      "shirt": 77,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "16454",
+      "name": "Éderson",
+      "full_name": "Éderson",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "17649",
+      "name": "Gianluca Gaetano",
+      "full_name": "Gianluca Gaetano",
+      "shirt": 70,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15334",
+      "name": "Jonathan Rowe",
+      "full_name": "Jonathan Rowe",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "19340",
+      "name": "Charles De Ketelaere",
+      "full_name": "Charles De Ketelaere",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "16581",
+      "name": "Eljif Elmas",
+      "full_name": "Eljif Elmas",
+      "shirt": 99,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "18089",
+      "name": "Gianluca Scamacca",
+      "full_name": "Gianluca Scamacca",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "16060",
+     "name": "Maurizio Sarri",
+     "full_name": "Maurizio Sarri",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "18094",
+      "name": "Giacomo Raspadori",
+      "full_name": "Giacomo Raspadori",
+      "shirt": 18,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": null
+     },
+     {
+      "id": "3719",
+      "name": "Isak Hien",
+      "full_name": "Isak Hien",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "17650",
+      "name": "Marco Carnesecchi",
+      "full_name": "Marco Carnesecchi",
+      "shirt": 29,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1883679",
+     "kickoff_utc": "2026-12-10T17:45:00.000Z",
+     "opponent": "Riga FC"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "15983",
+      "name": "Vanja Milinković-Savić",
+      "full_name": "Vanja Milinković-Savić",
+      "shirt": 32,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "16573",
+      "name": "Giovanni Di Lorenzo",
+      "full_name": "Giovanni Di Lorenzo",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19995",
+      "name": "Sam Beukema",
+      "full_name": "Sam Beukema",
+      "shirt": 31,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2416",
+      "name": "Benoît Badiashile",
+      "full_name": "Benoît Badiashile",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "16197",
+      "name": "Leonardo Spinazzola",
+      "full_name": "Leonardo Spinazzola",
+      "shirt": 37,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "3239",
+      "name": "Kevin De Bruyne",
+      "full_name": "Kevin De Bruyne",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15329",
+      "name": "Billy Gilmour",
+      "full_name": "Billy Gilmour",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "27778",
+      "name": "Scott McTominay",
+      "full_name": "Scott McTominay",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "16574",
+      "name": "Matteo Politano",
+      "full_name": "Matteo Politano",
+      "shirt": 21,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "6574",
+      "name": "Rasmus Højlund",
+      "full_name": "Rasmus Højlund",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "19336",
+      "name": "Noa Lang",
+      "full_name": "Noa Lang",
+      "shirt": 70,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "15686",
+     "name": "Massimiliano Allegri",
+     "full_name": "Massimiliano Allegri",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "9540",
+      "name": "Alessandro Buongiorno",
+      "full_name": "Alessandro Buongiorno",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "16576",
+      "name": "Alex Meret",
+      "full_name": "Alex Meret",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Back injury",
+      "return_label": null
+     },
+     {
+      "id": "16593",
+      "name": "Antonio Vergara",
+      "full_name": "Antonio Vergara",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "26333",
+      "name": "David Neres",
+      "full_name": "David Neres",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1882821",
+     "kickoff_utc": "2026-12-08T20:00:00.000Z",
+     "opponent": "Club Brugge"
+    }
+   }
+  ]
+ }
+}
