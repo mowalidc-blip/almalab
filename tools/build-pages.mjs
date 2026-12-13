@@ -133,6 +133,13 @@ function withSquadNames(detail, game) {
     const clubName = team?.name_en || team?.name;
     const entries = Object.hasOwn(eligibleNames, clubName) ? eligibleNames[clubName].names : null;
     const preferred = p && p.id && Object.hasOwn(officialArabic.players, String(p.id)) ? officialArabic.players[String(p.id)].ar : null;
+    // لو المزود رجّع الاسم عربي في الحدث نفسه، استخدمه قبل خريطة الفريق.
+    for (const raw of [p.full_name, p.name]) {
+      const v = String(raw || '').trim();
+      if (!v || !/[\p{Script=Arabic}]/u.test(v) || /[A-Za-z]/.test(v)) continue;
+      const parts = v.split(/[،,]/).map(s => s.trim()).filter(Boolean);
+      return {...p, name_ar: parts.length === 2 ? `${parts[1]} ${parts[0]}` : v};
+    }
     if (preferred) return {...p, name_ar: preferred};
     if (!entries) return p;
     for (const name of [p.full_name, p.name]) {
