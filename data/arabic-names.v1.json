@@ -1,0 +1,1696 @@
+{
+  "schema_version": 1,
+  "provider": "LiveScore",
+  "namespace": "livescore",
+  "id_fields": {
+    "players": "Aid or Pid (as opaque strings)",
+    "clubs": "fixture team ID",
+    "coaches": "Aid or Pid (as opaque strings)"
+  },
+  "players": {
+    "104829": {
+      "ar": "عمر الساعي",
+      "source": "https://ar.wikipedia.org/wiki/النادي_الأهلي_(مصر)"
+    },
+    "110275": {
+      "ar": "ياسر عبد الله السلطان",
+      "source": "https://www.bbc.co.uk/sport/football/live/ck1wr4xv4yjdt"
+    },
+    "13828": {
+      "ar": "نيكو إلفيدي",
+      "source": "https://ar.wikipedia.org/wiki/نيكو_إلفيدي"
+    },
+    "15605": {
+      "ar": "جيريمي فريمبونغ",
+      "source": "https://ar.wikipedia.org/wiki/نادي_ليفربول"
+    },
+    "15610": {
+      "ar": "فلوريان فيرتز",
+      "source": "https://ar.wikipedia.org/wiki/نادي_ليفربول"
+    },
+    "15708": {
+      "ar": "فيديريكو كييزا",
+      "source": "https://ar.wikipedia.org/wiki/نادي_ليفربول"
+    },
+    "18455": {
+      "ar": "رونالد أراوخو",
+      "source": "https://www.filgoal.com/players/134256"
+    },
+    "18734": {
+      "ar": "جيورجي مامارداشفيلي",
+      "source": "https://ar.wikipedia.org/wiki/نادي_ليفربول"
+    },
+    "1i0m1vull51mmql8kwygqny1g": {
+      "ar": "محمود صلاح",
+      "source": "https://ar.wikipedia.org/wiki/النادي_الأهلي_(مصر)"
+    },
+    "20002": {
+      "ar": "ميلوس كيركيز",
+      "source": "https://ar.wikipedia.org/wiki/نادي_ليفربول"
+    },
+    "20054": {
+      "ar": "كودي خاكبو",
+      "source": "https://ar.wikipedia.org/wiki/نادي_ليفربول"
+    },
+    "28464": {
+      "ar": "دومينيك سوبوسلاي",
+      "source": "https://ar.wikipedia.org/wiki/نادي_ليفربول"
+    },
+    "31490": {
+      "ar": "جو غوميز",
+      "source": "https://ar.wikipedia.org/wiki/نادي_ليفربول"
+    },
+    "31492": {
+      "ar": "كوستاس تسيميكاس",
+      "source": "https://ar.wikipedia.org/wiki/نادي_ليفربول"
+    },
+    "33054": {
+      "ar": "ياسر إبراهيم",
+      "source": "https://ar.wikipedia.org/wiki/النادي_الأهلي_(مصر)"
+    },
+    "33650": {
+      "ar": "دومينيك كالفرت لوين",
+      "source": "https://almaidan.com/player/2664d64d-9fde-4de2-a72c-6402ca4324b1"
+    },
+    "53546": {
+      "ar": "أشرف داري",
+      "source": "https://ar.wikipedia.org/wiki/النادي_الأهلي_(مصر)"
+    },
+    "54075": {
+      "ar": "أشرف بن شرقي",
+      "source": "https://ar.wikipedia.org/wiki/النادي_الأهلي_(مصر)"
+    },
+    "57ojr3fmmop6q5ink3ja0y162": {
+      "ar": "أكرم توفيق",
+      "source": "https://ar.wikipedia.org/wiki/أكرم_توفيق"
+    },
+    "5dm3sbp1w2p12m1umrnhwlvdg": {
+      "ar": "تشي بودني",
+      "source": "https://riyadaty.com/team/بترول-أسيوط-47/squad"
+    },
+    "5f8z25f71tqa6y50hflh44n4k": {
+      "ar": "أحمد مجدي",
+      "source": "https://www.filgoal.com/teams/610/players/بترول-أسيوط"
+    },
+    "66819": {
+      "ar": "جيريمي جاكيه",
+      "source": "https://www.filgoal.com/articles/532275"
+    },
+    "75u260hz3ymzfy922yasrkowk": {
+      "ar": "أحمد شكري",
+      "source": "https://asyutpetroleum.com/player-category/players/"
+    },
+    "79403": {
+      "ar": "محمد هاني",
+      "source": "https://ar.wikipedia.org/wiki/النادي_الأهلي_(مصر)"
+    },
+    "7reit71jwdjtm8p2b04u7mc5w": {
+      "ar": "أمجد يوسف",
+      "source": "https://asyutpetroleum.com/player-category/players/"
+    },
+    "88818": {
+      "ar": "مصطفى شوبير",
+      "source": "https://ar.wikipedia.org/wiki/النادي_الأهلي_(مصر)"
+    },
+    "97676": {
+      "ar": "حسين الشحات",
+      "source": "https://ar.wikipedia.org/wiki/حسين_الشحات"
+    },
+    "97677": {
+      "ar": "كريم فؤاد",
+      "source": "https://ar.wikipedia.org/wiki/النادي_الأهلي_(مصر)"
+    },
+    "a7zbp3ra9c3awoyt58tjtn8yc": {
+      "ar": "ألابي فلورين سلام",
+      "source": "https://www.filgoal.com/teams/610/players/بترول-أسيوط"
+    },
+    "an840k6sknr2vr5m27o8a76dw": {
+      "ar": "جوشوا إيجاجي",
+      "source": "https://asyutpetroleum.com/player/38-جوشوا-إيجاجي/"
+    },
+    "e076ildf3w2sk6smsbh262oes": {
+      "ar": "مصطفى أحمد عبد الحميد",
+      "source": "https://www.fotmob.com/ar/players/2146636/mostafa-sadafa"
+    },
+    "ef5xogguhlx03bsr6qp0oj4lw": {
+      "ar": "زياد طارق",
+      "source": "https://www.filgoal.com/teams/610/players/بترول-أسيوط"
+    },
+    "en1dhnwl34v3u61rxbftz0p3o": {
+      "ar": "عبد الرحمن مدحت",
+      "source": "https://www.filgoal.com/teams/610/players/بترول-أسيوط"
+    },
+    "eq897nru1x6u9ourtsgc9pvro": {
+      "ar": "إبراهيم عباس",
+      "source": "https://www.filgoal.com/teams/610/players/بترول-أسيوط"
+    },
+    "euoar9ufyv3mmjnsotgukgh04": {
+      "ar": "علي محمود",
+      "source": "https://ar.wikipedia.org/wiki/النادي_الأهلي_(مصر)"
+    },
+    "evxr03i5ah0euu8ybougaejv8": {
+      "ar": "أحمد يونس",
+      "source": "https://www.filgoal.com/teams/610/players/بترول-أسيوط"
+    }
+  },
+  "clubs": {
+    "100278": {
+      "ar": "سينغيدا بلاك ستارز",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "100980": {
+      "ar": "إستريلا دا أمادورا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "101589": {
+      "ar": "الصليبخات",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "101797": {
+      "ar": "البقعة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "101804": {
+      "ar": "الأهلي الأردني",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "102092": {
+      "ar": "أسكو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "102106": {
+      "ar": "اتحاد تواركة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "102107": {
+      "ar": "البنك الأهلي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "102108": {
+      "ar": "غزل المحلة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "102109": {
+      "ar": "سيراميكا كليوباترا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "102143": {
+      "ar": "الأهلي طرابلس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "102150": {
+      "ar": "نيفتشي فرغانة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "11": {
+      "ar": "شبيبة القبائل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "11680": {
+      "ar": "الوحدات",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12": {
+      "ar": "الرجاء",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12006": {
+      "ar": "القادسية",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12081": {
+      "ar": "الحسين إربد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12082": {
+      "ar": "السلط",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12085": {
+      "ar": "الفحيحيل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12086": {
+      "ar": "الجهراء",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12097": {
+      "ar": "الرمثا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12099": {
+      "ar": "شباب الأردن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12633": {
+      "ar": "مانشستر سيتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12634": {
+      "ar": "إشبيلية",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12635": {
+      "ar": "إسبانيول",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12636": {
+      "ar": "ديبورتيفو لاكورونيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "12639": {
+      "ar": "الفيصلي الأردني",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "137717": {
+      "ar": "مودرن سبورت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "137721": {
+      "ar": "القناة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "15": {
+      "ar": "باير ليفركوزن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "158132": {
+      "ar": "الشمال",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "178282": {
+      "ar": "كوبنهاغن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "185282": {
+      "ar": "إغناتيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "189": {
+      "ar": "غلطة سراي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "19": {
+      "ar": "سبارتا روتردام",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "190416": {
+      "ar": "نوروز",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "195": {
+      "ar": "لومان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "196": {
+      "ar": "أوكسير",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "201": {
+      "ar": "سانتا كلارا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "202": {
+      "ar": "ريو أفي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "204": {
+      "ar": "تروا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "205": {
+      "ar": "رين",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "206": {
+      "ar": "مارسيليا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "225147": {
+      "ar": "بلاك بولز مابوتو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "229696": {
+      "ar": "الرياض",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "230666": {
+      "ar": "ريال باماكو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "234402": {
+      "ar": "دهوك",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "236": {
+      "ar": "ألكمار",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "237": {
+      "ar": "ريزه سبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "237260": {
+      "ar": "كربلاء",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "237796": {
+      "ar": "بترول أسيوط",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "238515": {
+      "ar": "شبيبة عمران",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "241959": {
+      "ar": "أولمبي أقبو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "241963": {
+      "ar": "شبيبة الأبيار",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "247": {
+      "ar": "ألانيا سبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "248": {
+      "ar": "غوزتيبي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "261": {
+      "ar": "موريرينسي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "262": {
+      "ar": "بورتو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "264": {
+      "ar": "لوهافر",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "265": {
+      "ar": "هامبورغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "266": {
+      "ar": "شالكه",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "266865": {
+      "ar": "الخلود",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "267": {
+      "ar": "تيلستار",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "268683": {
+      "ar": "الكود المكناسي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "269706": {
+      "ar": "بن عكنون",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "270": {
+      "ar": "أكاديميكو فيزيو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2721": {
+      "ar": "قونية سبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "272547": {
+      "ar": "يونايتد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2729": {
+      "ar": "المغرب التطواني",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2730": {
+      "ar": "اتحاد طنجة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "274": {
+      "ar": "إكسلسيور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2754": {
+      "ar": "الاتفاق",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2772": {
+      "ar": "كريستال بالاس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2773": {
+      "ar": "أرسنال",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2776": {
+      "ar": "الكويت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2777": {
+      "ar": "الشباب الكويتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2786": {
+      "ar": "إبسويتش تاون",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2810": {
+      "ar": "مانشستر يونايتد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2828": {
+      "ar": "يونيون برلين",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "285": {
+      "ar": "كولن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2850": {
+      "ar": "فورتونا سيتارد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2851": {
+      "ar": "بادربورن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2856": {
+      "ar": "ثون",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2860": {
+      "ar": "الأهلي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2865": {
+      "ar": "برينتفورد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2871": {
+      "ar": "هال سيتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2872": {
+      "ar": "فولهام",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2881": {
+      "ar": "تشيلسي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2894": {
+      "ar": "بريميرو دي أغوستو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "291": {
+      "ar": "بشكتاش",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2911": {
+      "ar": "برشلونة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2912": {
+      "ar": "أتلتيكو مدريد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2917": {
+      "ar": "إيفرتون",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2918": {
+      "ar": "برايتون",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "293": {
+      "ar": "كامبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2940": {
+      "ar": "بايرن ميونخ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2949": {
+      "ar": "سندرلاند",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2963": {
+      "ar": "شتورم غراتس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "297": {
+      "ar": "كاظمة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2970": {
+      "ar": "غرونينغن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2972": {
+      "ar": "اتحاد الجزائر",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "298": {
+      "ar": "الساحل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2986": {
+      "ar": "نيوكاسل يونايتد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2987": {
+      "ar": "كالياري",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "2988": {
+      "ar": "ميلان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3039": {
+      "ar": "كوفنتري سيتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "304": {
+      "ar": "بنفيكا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3060": {
+      "ar": "نوتنغهام فورست",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3080": {
+      "ar": "إستوريل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3082": {
+      "ar": "مانييما يونيون",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3130": {
+      "ar": "كازا بيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3143": {
+      "ar": "ليدز يونايتد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "317": {
+      "ar": "باريس إف سي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3178": {
+      "ar": "تورينو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3179": {
+      "ar": "جنوى",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "318": {
+      "ar": "أوغسبورغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3268": {
+      "ar": "زد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3269": {
+      "ar": "المقاولون العرب",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3272": {
+      "ar": "السالمية",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3274": {
+      "ar": "مولودية الجزائر",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3275": {
+      "ar": "وفاق سطيف",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3285": {
+      "ar": "الترجي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3291": {
+      "ar": "بترو أتلتيكو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3292": {
+      "ar": "الوداد البيضاوي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "329495": {
+      "ar": "بودو غليمت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "330": {
+      "ar": "أوتريخت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3310": {
+      "ar": "ماينز",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3316": {
+      "ar": "هبوعيل بئر السبع",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "331851": {
+      "ar": "نيوم",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3324": {
+      "ar": "فاماليكاو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3333": {
+      "ar": "هوفنهايم",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3334": {
+      "ar": "أدو دن هاخ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3339": {
+      "ar": "توتنهام هوتسبير",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "334": {
+      "ar": "لوغانو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3340": {
+      "ar": "ليفربول",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3352": {
+      "ar": "ريال بيتيس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3365": {
+      "ar": "كلوب بروج",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "337": {
+      "ar": "النصر الكويتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3372": {
+      "ar": "الفيصلي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3379": {
+      "ar": "خيتافي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "338": {
+      "ar": "القادسية الكويتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3383": {
+      "ar": "ديربان سيتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "340619": {
+      "ar": "ديالى",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "340620": {
+      "ar": "الكرمة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3408": {
+      "ar": "أتلتيك بلباو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3410": {
+      "ar": "ستراسبورغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3415": {
+      "ar": "إنتر ميلان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3416": {
+      "ar": "أتالانتا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3420": {
+      "ar": "الفيحاء",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3442": {
+      "ar": "سبورتنغ لشبونة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3447": {
+      "ar": "الهلال",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3459": {
+      "ar": "لاتسيو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "346": {
+      "ar": "النصر",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3460": {
+      "ar": "نابولي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3467": {
+      "ar": "باشاك شهير",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3468": {
+      "ar": "سان جيلواز",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "347": {
+      "ar": "الاتحاد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3476": {
+      "ar": "أياكس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3489": {
+      "ar": "غازي عنتاب",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3497": {
+      "ar": "تولوز",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3498": {
+      "ar": "بريست",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3519": {
+      "ar": "تفينتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3525": {
+      "ar": "الهلال السوداني",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3526": {
+      "ar": "النجم الساحلي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3531": {
+      "ar": "أنجيه",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3532": {
+      "ar": "نيس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "356": {
+      "ar": "أومونيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "357": {
+      "ar": "بافوس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3578": {
+      "ar": "إرزوروم سبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "360": {
+      "ar": "هيرينفين",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3608": {
+      "ar": "فياريال",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3622": {
+      "ar": "إلتشي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3632": {
+      "ar": "آينتراخت فرانكفورت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "364": {
+      "ar": "بوروسيا مونشنغلادباخ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "365": {
+      "ar": "فرايبورغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3656": {
+      "ar": "ليون",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3700": {
+      "ar": "كوجالي سبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3707": {
+      "ar": "أميد سبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3710": {
+      "ar": "صامسون سبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "371853": {
+      "ar": "مولودية الرويسات",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3727": {
+      "ar": "فيردر بريمن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "373839": {
+      "ar": "ويليتي بنغيلا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3750": {
+      "ar": "غو أهيد إيغلز",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3762": {
+      "ar": "جوروم",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3768": {
+      "ar": "كولومب",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "376949": {
+      "ar": "الغراف",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "376950": {
+      "ar": "الموصل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "378": {
+      "ar": "طرابزون سبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "380": {
+      "ar": "فرينتسفاروش",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3826": {
+      "ar": "التضامن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3827": {
+      "ar": "العربي الكويتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3861": {
+      "ar": "أودينيزي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3862": {
+      "ar": "ساسولو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3863": {
+      "ar": "أستون فيلا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3867": {
+      "ar": "سموحة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3880": {
+      "ar": "ليل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "390": {
+      "ar": "خنت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3903": {
+      "ar": "بولونيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3910": {
+      "ar": "باريس سان جيرمان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3925": {
+      "ar": "أوفي كريت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3928": {
+      "ar": "بورنموث",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3948": {
+      "ar": "نهضة بركان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3951": {
+      "ar": "فيورنتينا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "3975": {
+      "ar": "جيل فيسنتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4008": {
+      "ar": "فالنسيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4009": {
+      "ar": "ريال مدريد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4014": {
+      "ar": "الفتح الرباطي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4047": {
+      "ar": "حسنية أكادير",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4057": {
+      "ar": "ألفيركا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "406": {
+      "ar": "فيليم الثاني",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4063": {
+      "ar": "ناسيونال ماديرا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "406852": {
+      "ar": "الدرعية",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "408394": {
+      "ar": "أمل تيزنيت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "408816": {
+      "ar": "لوسيل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4093": {
+      "ar": "توريينسي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "410805": {
+      "ar": "شباب تموشنت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "411872": {
+      "ar": "الجولان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "411873": {
+      "ar": "غاز الشمال",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "412433": {
+      "ar": "ساقية الدائر",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "413846": {
+      "ar": "دوقرة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4142": {
+      "ar": "إنبي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4155": {
+      "ar": "أروكا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4162": {
+      "ar": "سيلتا فيغو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4164": {
+      "ar": "ليفانتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4165": {
+      "ar": "الاتحاد السكندري",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4169": {
+      "ar": "ريال سوسييداد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4177": {
+      "ar": "نواذيبو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "418": {
+      "ar": "أيوب سبور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4186": {
+      "ar": "أولمبياكوس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4189": {
+      "ar": "باناثينايكوس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4192": {
+      "ar": "بيراميدز",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4193": {
+      "ar": "المصري البورسعيدي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4202": {
+      "ar": "نيميغن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4224": {
+      "ar": "مونزا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4227": {
+      "ar": "كومو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4237": {
+      "ar": "روما",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4238": {
+      "ar": "يوفنتوس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4253": {
+      "ar": "رايو فاييكانو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4270": {
+      "ar": "براغا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4274": {
+      "ar": "ماريتيمو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4275": {
+      "ar": "فيتوريا غيماريش",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4281": {
+      "ar": "أيك أثينا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4284": {
+      "ar": "وادي دجلة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4291": {
+      "ar": "الجيش الملكي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4304": {
+      "ar": "هورويا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4325": {
+      "ar": "طلائع الجيش",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4328": {
+      "ar": "موناكو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4363": {
+      "ar": "الدفاع الجديدي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4375": {
+      "ar": "أورلاندو بيراتس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4378": {
+      "ar": "شتوتغارت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4379": {
+      "ar": "الأهلي السعودي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4380": {
+      "ar": "أبها",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4387": {
+      "ar": "سينت ترويدن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4403": {
+      "ar": "لوريان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4410": {
+      "ar": "بارما",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4411": {
+      "ar": "ليتشي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4419": {
+      "ar": "الجونة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "444": {
+      "ar": "الحزم",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4442": {
+      "ar": "مالقا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4449": {
+      "ar": "العربي القطري",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "445": {
+      "ar": "الشباب",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4450": {
+      "ar": "السد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4452": {
+      "ar": "فنربخشة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4457": {
+      "ar": "قاسم باشا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4461": {
+      "ar": "نهضة الزمامرة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "448": {
+      "ar": "بوروسيا دورتموند",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4482": {
+      "ar": "ديبورتيفو ألافيس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4487": {
+      "ar": "ريد أروز",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "449": {
+      "ar": "فينورد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4508": {
+      "ar": "راسينج سانتاندرو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4513": {
+      "ar": "لينكولن ريد إيمبس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4524": {
+      "ar": "الدحيل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4525": {
+      "ar": "قطر",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4543": {
+      "ar": "وداد تمارة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4544": {
+      "ar": "المغرب الفاسي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4545": {
+      "ar": "سيمبا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4546": {
+      "ar": "يانغ أفريكانز",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4556": {
+      "ar": "النادي الإفريقي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "456": {
+      "ar": "الزمالك",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4564": {
+      "ar": "الكوكب المراكشي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4570": {
+      "ar": "السيلية",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4580": {
+      "ar": "ميتييلاند",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4583": {
+      "ar": "آرهوس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4592": {
+      "ar": "استقلال",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4600": {
+      "ar": "الريان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4609": {
+      "ar": "الشحانية",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4610": {
+      "ar": "الغرافة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4617": {
+      "ar": "فروزينوني",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "463": {
+      "ar": "أوساسونا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4652": {
+      "ar": "فينيسيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4661": {
+      "ar": "ريد بُل سالزبورغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4666": {
+      "ar": "عجمان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4669": {
+      "ar": "هارتس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4670": {
+      "ar": "العين",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4671": {
+      "ar": "شباب الأهلي دبي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4677": {
+      "ar": "الأهلي القطري",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4682": {
+      "ar": "الوصل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4683": {
+      "ar": "بني ياس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4691": {
+      "ar": "الوكرة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4700": {
+      "ar": "سلتيك",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4705": {
+      "ar": "حتا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4706": {
+      "ar": "الظفرة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4707": {
+      "ar": "لايبزيغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4715": {
+      "ar": "لانس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "472": {
+      "ar": "أندرلخت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4774": {
+      "ar": "الشارقة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4775": {
+      "ar": "الوحدة الإماراتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4776": {
+      "ar": "الجزيرة الإماراتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4777": {
+      "ar": "النصر الإماراتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4809": {
+      "ar": "الاتحاد كلباء",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4810": {
+      "ar": "خورفكان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4818": {
+      "ar": "أزام",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4831": {
+      "ar": "غنتشلربيرليغي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4836": {
+      "ar": "جمعية الشلف",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4880": {
+      "ar": "مولودية وهران",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4888": {
+      "ar": "لخ بوزنان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4895": {
+      "ar": "الزوراء",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4932": {
+      "ar": "نجم المتلوي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "4964": {
+      "ar": "الصفاقسي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "497": {
+      "ar": "بي إس في أيندهوفن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5020": {
+      "ar": "شباب قسنطينة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5024": {
+      "ar": "تراكتور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5027": {
+      "ar": "النادي البنزرتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5029": {
+      "ar": "اتحاد بن قردان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5030": {
+      "ar": "الاتحاد المنستيري",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5035": {
+      "ar": "الملعب التونسي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5036": {
+      "ar": "حمام الأنف",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5043": {
+      "ar": "نوردشيلاند",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5077": {
+      "ar": "كوبس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5268": {
+      "ar": "لاسك",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5269": {
+      "ar": "يونيفرسيتاتيا كرايوفا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5286": {
+      "ar": "الملعب الرياضي بحمام سوسة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5291": {
+      "ar": "أولمبيك باجة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "5298": {
+      "ar": "زرزيس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6078": {
+      "ar": "ياغيلونيا بياويستوك",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6083": {
+      "ar": "اتحاد بسكرة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6086": {
+      "ar": "شبيبة الساورة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6089": {
+      "ar": "شباب بلوزداد",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6096": {
+      "ar": "مستقبل المرسى",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6145": {
+      "ar": "سلافيا براغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6179": {
+      "ar": "دينامو زغرب",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6181": {
+      "ar": "صباح",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6272": {
+      "ar": "هايدوك سبليت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6292": {
+      "ar": "إنتر إسكالديس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6386": {
+      "ar": "نفط ميسان",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6387": {
+      "ar": "الميناء",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6389": {
+      "ar": "شاختار دونيتسك",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6391": {
+      "ar": "الكرخ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6412": {
+      "ar": "الكهرباء",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6418": {
+      "ar": "الشرطة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6421": {
+      "ar": "النفط",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6463": {
+      "ar": "الطلبة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6464": {
+      "ar": "أربيل",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6465": {
+      "ar": "القوة الجوية",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6471": {
+      "ar": "زاخو",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6476": {
+      "ar": "فيكتوريا بلزن",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6492": {
+      "ar": "النجم الأحمر",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6552": {
+      "ar": "ليفسكي صوفيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6613": {
+      "ar": "سبارتا براغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6663": {
+      "ar": "سسكا صوفيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6790": {
+      "ar": "يابلونتس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "6793": {
+      "ar": "سلوفان براتيسلافا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7": {
+      "ar": "التعاون",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7082": {
+      "ar": "ليلستروم",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7104": {
+      "ar": "باختاكور",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7153": {
+      "ar": "الجزيرة الأردني",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7221": {
+      "ar": "بوراتس بانيا لوكا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7281": {
+      "ar": "إلفرسبيرغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7299": {
+      "ar": "أيبيريا 1999",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7351": {
+      "ar": "فيكينغ",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7366": {
+      "ar": "كايرات ألماتي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7480": {
+      "ar": "بتروجت",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7742": {
+      "ar": "أبوقير للأسمدة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7877": {
+      "ar": "تسيليه",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7878": {
+      "ar": "الخليج",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "7916": {
+      "ar": "بران",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "8": {
+      "ar": "الفتح",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "8049": {
+      "ar": "أرارات أرمينيا",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "83294": {
+      "ar": "اتحاد خنشلة",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "8332": {
+      "ar": "ميالبي",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "8487": {
+      "ar": "كاونو جالغيريس",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "9": {
+      "ar": "بي إي سي زفوله",
+      "source": "almalab:data/teams-ar.json"
+    },
+    "9818": {
+      "ar": "ريغا",
+      "source": "almalab:data/teams-ar.json"
+    }
+  },
+  "coaches": {
+    "49560": {
+      "ar": "دانييل فاركه",
+      "source": "https://ar.wikipedia.org/wiki/دانييل_فاركه"
+    }
+  }
+}
