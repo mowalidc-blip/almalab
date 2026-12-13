@@ -86,6 +86,38 @@ if (existsSync(detailsDir)) {
     } catch {}
   }
 }
+// Wikipedia squad names only affect the club that clears the coverage gate.
+const squadNames = JSON.parse(await readFile(path.join(ROOT, 'data/names-ar.json'), 'utf8')).clubs || {};
+const squadKey = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  .replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+const eligibleNames = Object.fromEntries(Object.entries(squadNames).filter(([, c]) =>
+  c.players > 0 && c.mapped === Object.keys(c.names || {}).length && c.mapped * 5 >= c.players * 4));
+function withSquadNames(detail, game) {
+  if (!detail) return detail;
+  const usedSources = new Set();
+  const mapSide = (s) => {
+    const team = s.side === 'home' ? game.home : s.side === 'away' ? game.away : null;
+    const clubName = team?.name_en || team?.name;
+    const map = Object.hasOwn(eligibleNames, clubName) ? eligibleNames[clubName].names : null;
+    if (!map) return s;
+    const localize = (p) => {
+      for (const name of [p.full_name, p.name]) {
+        const key = squadKey(name);
+        if (Object.hasOwn(map, key) && /[\p{Script=Arabic}]/u.test(map[key].ar || '')) {
+          usedSources.add(eligibleNames[clubName].page);
+          return {...p, name_ar: map[key].ar};
+        }
+      }
+      return p;
+    };
+    return {...s, ...Object.fromEntries(['starters', 'bench', 'unavailable'].filter(k => Array.isArray(s[k])).map(k => [k, s[k].map(localize)]))};
+  };
+  const localized = { ...detail,
+    lineups: Array.isArray(detail.lineups?.teams) ? { ...detail.lineups, teams: detail.lineups.teams.map(mapSide) } : detail.lineups,
+    previous_lineups: Array.isArray(detail.previous_lineups?.sides) ? { ...detail.previous_lineups, sides: detail.previous_lineups.sides.map(mapSide) } : detail.previous_lineups
+  };
+  return { ...localized, squadNameSources: [...usedSources].filter(Boolean) };
+}
 const shareDir = path.join(ROOT, 'assets/share');
 const shareCard = (id) => (existsSync(path.join(shareDir, `${id}.png`)) ? `${BASE}/assets/share/${id}.png` : null);
 // كارت مشاركة واحد للSite كله، لأي صفحة ملهاش كارت خاص.
@@ -1093,7 +1125,7 @@ function previewParagraph(m) {
 
 for (const m of matches.filter(hasPage)) {
   const c = compBySlug.get(m.comp);
-  const detail = detailById.get(m.id) || null;
+  const detail = withSquadNames(detailById.get(m.id), m);
   const live = m.state === 'live';
   const done = m.state === 'finished';
   const hasScore = m.score && (live || done);
@@ -1154,13 +1186,15 @@ for (const m of matches.filter(hasPage)) {
   ${info.referee ? `<div><dt>الحكم</dt><dd><bdi>${esc(info.referee)}</bdi></dd></div>` : ''}
 </dl>`;
 
+  const nameSources = detail?.squadNameSources || [];
+  const namesCredit = nameSources.length ? `<p class="sec-note">أسماء عربية مختارة من ويكيبيديا العربية: ${nameSources.map(page => `<a href="https://ar.wikipedia.org/wiki/${encodeURIComponent(page.replaceAll(' ', '_'))}">${esc(page)}</a>`).join('، ')}. <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>` : '';
   const sections = detail
     ? renderSectionNav(detail, m, esc) +
       renderSummary(detail, m, esc, matches) +
       renderEvents(detail, m, esc) +
       renderStats(detail, m, esc, crest) +
       renderLineups(detail, m, esc, crest) +
-      renderRatings(detail, m, esc, crest)
+      renderRatings(detail, m, esc, crest) + namesCredit
     : '';
 
   // توقع النتيجة: القسم يُرسم هنا، والأرقام تجيبها الدالة /api/predict.
@@ -1695,5 +1729,4 @@ console.log(`built ${pages.length} pages`);
 console.log(`home date: ${homeDate} | window ${windowFrom} → ${windowTo}`);
 console.log(`match pages: ${matches.filter(hasPage).length} | day pages: ${byDate.size - 1}`);
 console.log(`competition marks: ${Object.keys(compMarks).length}/${comps.length} | contact form: ${CONTACT.form || 'off'}`);
-
 
