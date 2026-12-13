@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T19:40:06.741Z",
- "generated_at_cairo": "2026-12-13T21:40:06+02:00",
+ "generated_at": "2026-12-13T20:01:25.746Z",
+ "generated_at_cairo": "2026-12-13T22:01:25+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -15341,9 +15341,9 @@
    "kickoff_utc": "2026-12-13T18:00:00.000Z",
    "kickoff_cairo": "2026-12-13T20:00:00+02:00",
    "time_cairo": "20:00",
-   "state": "live",
-   "status_raw": "82'",
-   "minute": 82,
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "4275",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/7844.png",
@@ -15383,8 +15383,8 @@
    "kickoff_cairo": "2026-12-13T20:00:00+02:00",
    "time_cairo": "20:00",
    "state": "live",
-   "status_raw": "69'",
-   "minute": 69,
+   "status_raw": "90+1'",
+   "minute": "90+1",
    "home": {
     "id": "3292",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102050.png",
@@ -15424,8 +15424,8 @@
    "kickoff_cairo": "2026-12-13T20:30:00+02:00",
    "time_cairo": "20:30",
    "state": "live",
-   "status_raw": "49'",
-   "minute": 49,
+   "status_raw": "70'",
+   "minute": 70,
    "home": {
     "id": "3727",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8697.png",
@@ -15444,7 +15444,7 @@
    },
    "score": {
     "home": 0,
-    "away": 1
+    "away": 2
    },
    "ht": {
     "home": 0,
@@ -15465,8 +15465,8 @@
    "kickoff_cairo": "2026-12-13T21:00:00+02:00",
    "time_cairo": "21:00",
    "state": "live",
-   "status_raw": "39'",
-   "minute": 39,
+   "status_raw": "HT",
+   "minute": null,
    "home": {
     "id": "3476",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/ajax-2026.png",
@@ -15506,8 +15506,8 @@
    "kickoff_cairo": "2026-12-13T21:00:00+02:00",
    "time_cairo": "21:00",
    "state": "live",
-   "status_raw": "40'",
-   "minute": 40,
+   "status_raw": "HT",
+   "minute": null,
    "home": {
     "id": "2772",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9826.png",
@@ -15546,9 +15546,9 @@
    "kickoff_utc": "2026-12-13T19:45:00.000Z",
    "kickoff_cairo": "2026-12-13T21:45:00+02:00",
    "time_cairo": "21:45",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "16'",
+   "minute": 16,
    "home": {
     "id": "3460",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9875.png",
@@ -15565,8 +15565,14 @@
     "name_en": "AC Milan",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "STARZPLAY",
@@ -15581,9 +15587,9 @@
    "kickoff_utc": "2026-12-13T19:45:00.000Z",
    "kickoff_cairo": "2026-12-13T21:45:00+02:00",
    "time_cairo": "21:45",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "16'",
+   "minute": 16,
    "home": {
     "id": "3656",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9748.png",
@@ -15600,8 +15606,14 @@
     "name_en": "Marseille",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15651,9 +15663,9 @@
    "kickoff_utc": "2026-12-13T20:00:00.000Z",
    "kickoff_cairo": "2026-12-13T22:00:00+02:00",
    "time_cairo": "22:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "1'",
+   "minute": 1,
    "home": {
     "id": "102106",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/320835.png",
@@ -15670,8 +15682,14 @@
     "name_en": "FAR Rabat",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -22957,7 +22975,7 @@
   "teams_with_crest": 1142,
   "teams_without_crest": 16,
   "coverage_reduced": 15,
-  "details_fetched": 31,
+  "details_fetched": 34,
   "details_failed": 0,
   "details_stored": 579,
   "untranslated_team_names": []

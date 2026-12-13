@@ -1,6 +1,6 @@
 {
  "id": "1816512",
- "fetched_at": "2026-12-13T19:40:21.640Z",
+ "fetched_at": "2026-12-13T20:02:20.057Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -584,6 +584,22 @@
     "player_in_id": "69463",
     "player_out": "Arnel Jakupovic",
     "player_out_id": "11967"
+   },
+   {
+    "minute": 84,
+    "side": "away",
+    "player_in": "Vivaldo Semedo",
+    "player_in_id": "55802",
+    "player_out": "Chiquinho",
+    "player_out_id": "21161"
+   },
+   {
+    "minute": 84,
+    "side": "away",
+    "player_in": "Chiquinho",
+    "player_in_id": "21161",
+    "player_out": "Vivaldo Semedo",
+    "player_out_id": "55802"
    }
   ],
   "names_locale": "ar"
@@ -737,6 +753,69 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 4,
+   "side": "away",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "18335",
+    "name": "Sergi Gómez",
+    "full_name": "Sergi Gomez",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 6,
+   "side": "away",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "93692",
+    "name": "I. James",
+    "full_name": "Isaac James",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 7,
+   "side": "home",
+   "sort": 1005,
+   "type": "red",
+   "player": {
+    "id": "65882",
+    "name": "M. Mitrović",
+    "full_name": "Matija Mitrovic",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -744,43 +823,43 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 16,
-     "Ths": 10,
-     "Ofs": 1,
+     "Fls": 18,
+     "Ths": 14,
+     "Ofs": 2,
      "Crs": 0,
      "Ycs": 3,
-     "Rcs": 0,
+     "Rcs": 1,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 3,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 2,
      "Att": 0,
-     "Gks": 2,
-     "Goa": 6,
+     "Gks": 3,
+     "Goa": 7,
      "Pss": 44,
      "Cos": 5,
-     "Shon": 3
+     "Shon": 4
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 14,
-     "Ths": 24,
+     "Fls": 17,
+     "Ths": 31,
      "Ofs": 2,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 5,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 3,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 3,
+     "Gks": 2,
+     "Goa": 4,
      "Pss": 56,
-     "Cos": 2,
-     "Shon": 3
+     "Cos": 3,
+     "Shon": 4
     }
    }
   ],
@@ -806,22 +885,22 @@
      "Shon": 3
     },
     "second": {
-     "Fls": 9,
-     "Ths": 2,
-     "Ofs": 0,
+     "Fls": 11,
+     "Ths": 6,
+     "Ofs": 1,
      "Crs": 0,
      "Ycs": 3,
-     "Rcs": 0,
+     "Rcs": 1,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
-     "Gks": 2,
-     "Goa": 4,
-     "Pss": 45,
+     "Gks": 3,
+     "Goa": 5,
+     "Pss": 46,
      "Cos": 1,
-     "Shon": 0
+     "Shon": 1
     }
    },
    {
@@ -845,22 +924,22 @@
      "Shon": 0
     },
     "second": {
-     "Fls": 7,
-     "Ths": 6,
+     "Fls": 10,
+     "Ths": 13,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 3,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 2,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 0,
-     "Pss": 55,
-     "Cos": 1,
-     "Shon": 3
+     "Gks": 1,
+     "Goa": 1,
+     "Pss": 54,
+     "Cos": 2,
+     "Shon": 4
     }
    }
   ]

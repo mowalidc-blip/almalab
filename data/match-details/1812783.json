@@ -1,6 +1,6 @@
 {
  "id": "1812783",
- "fetched_at": "2026-12-13T19:40:25.853Z",
+ "fetched_at": "2026-12-13T20:01:42.317Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -596,6 +596,38 @@
     "player_in_id": "20100",
     "player_out": "Senne Lynen",
     "player_out_id": "34078"
+   },
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "C. Itten",
+    "player_in_id": "10661",
+    "player_out": "Arthur",
+    "player_out_id": "5783"
+   },
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "Arthur",
+    "player_in_id": "5783",
+    "player_out": "Cedric Itten",
+    "player_out_id": "10661"
+   },
+   {
+    "minute": 66,
+    "side": "away",
+    "player_in": "N. Tella",
+    "player_in_id": "31875",
+    "player_out": "Moussa Diaby",
+    "player_out_id": "9533"
+   },
+   {
+    "minute": 66,
+    "side": "away",
+    "player_in": "M. Diaby",
+    "player_in_id": "9533",
+    "player_out": "Nathan Tella",
+    "player_out_id": "31875"
    }
   ],
   "names_locale": "ar"
@@ -673,6 +705,37 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 51,
+   "extra": null,
+   "side": "away",
+   "sort": 3009375119,
+   "type": "goal",
+   "player": {
+    "id": "64556",
+    "name": "Afonso Moreira",
+    "full_name": "Afonso Moreira",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "64617",
+    "name": "I. Maza",
+    "full_name": "Ibrahim Maza",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 2
+   }
   }
  ],
  "statistics": {
@@ -680,45 +743,45 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 3,
-     "Ths": 7,
+     "Fls": 5,
+     "Ths": 10,
      "Ofs": 0,
-     "Crs": 2,
-     "Ycs": 1,
-     "Rcs": 0,
-     "YRcs": 0,
-     "Shof": 2,
-     "Shwd": 0,
-     "Shbl": 1,
-     "Att": 0,
-     "Gks": 1,
-     "Goa": 8,
-     "Pss": 42,
-     "Cos": 1,
-     "Shon": 2,
-     "Xg": 0.28
-    }
-   },
-   {
-    "side": "away",
-    "stats": {
-     "Fls": 3,
-     "Ths": 9,
-     "Ofs": 0,
-     "Crs": 1,
+     "Crs": 3,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 3,
      "Shwd": 0,
-     "Shbl": 3,
+     "Shbl": 2,
      "Att": 0,
-     "Gks": 2,
-     "Goa": 4,
-     "Pss": 58,
+     "Gks": 1,
+     "Goa": 12,
+     "Pss": 45,
      "Cos": 3,
-     "Shon": 2,
-     "Xg": 1.53
+     "Shon": 3,
+     "Xg": 0.5
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 6,
+     "Ths": 11,
+     "Ofs": 0,
+     "Crs": 4,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 8,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 5,
+     "Pss": 55,
+     "Cos": 5,
+     "Shon": 3,
+     "Xg": 2.04
     }
    }
   ],
@@ -745,23 +808,23 @@
      "Xg": 0.28
     },
     "second": {
-     "Fls": 0,
-     "Ths": 1,
+     "Fls": 2,
+     "Ths": 4,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 1,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
      "Gks": 0,
-     "Goa": 1,
-     "Pss": 59,
-     "Cos": 0,
-     "Shon": 0,
-     "Xg": 0
+     "Goa": 5,
+     "Pss": 51,
+     "Cos": 2,
+     "Shon": 1,
+     "Xg": 0.22
     }
    },
    {
@@ -786,23 +849,23 @@
      "Xg": 1.5
     },
     "second": {
-     "Fls": 0,
-     "Ths": 1,
+     "Fls": 3,
+     "Ths": 3,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 3,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 6,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 0,
-     "Pss": 41,
-     "Cos": 0,
-     "Shon": 0,
-     "Xg": 0.03
+     "Gks": 1,
+     "Goa": 1,
+     "Pss": 49,
+     "Cos": 2,
+     "Shon": 1,
+     "Xg": 0.54
     }
    }
   ]

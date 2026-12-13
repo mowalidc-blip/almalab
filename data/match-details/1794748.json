@@ -1,14 +1,213 @@
 {
  "id": "1794748",
- "fetched_at": "2026-12-13T18:17:20.068Z",
+ "fetched_at": "2026-12-13T20:01:49.491Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "id": "18699",
+      "name": "Dominik Greif",
+      "full_name": "Dominik Greif",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "دومينيك غريف"
+     },
+     {
+      "id": "5668",
+      "name": "Abner Vinícius",
+      "full_name": "Abner Vinícius",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أبنر فينيسيوس دا سيلفا سانتوس"
+     },
+     {
+      "id": "14505",
+      "name": "Moussa Niakhaté",
+      "full_name": "Moussa Niakhaté",
+      "shirt": 19,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "موسى نياخات"
+     },
+     {
+      "id": "36875",
+      "name": "Felix Bacher",
+      "full_name": "Felix Bacher",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فيليكس باتشر"
+     },
+     {
+      "id": "20081",
+      "name": "Nicolás Tagliafico",
+      "full_name": "Nicolás Tagliafico",
+      "shirt": 3,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نيكولا تاغليافيكو"
+     },
+     {
+      "id": "15382",
+      "name": "Corentin Tolisso",
+      "full_name": "Corentin Tolisso",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كورنتين توليسو"
+     },
+     {
+      "id": "15755",
+      "name": "Tanner Tessmann",
+      "full_name": "Tanner Tessmann",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "تانر تيسمان"
+     },
+     {
+      "id": "58198",
+      "name": "Zachary Athekame",
+      "full_name": "Zachary Athekame",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "زكريا أثكامي"
+     },
+     {
+      "id": "6664",
+      "name": "Keito Nakamura",
+      "full_name": "Keito Nakamura",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كيتو ناكامورا"
+     },
+     {
+      "id": "1263",
+      "name": "Ernest Nuamah",
+      "full_name": "Ernest Nuamah",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ايرنيست نواماه"
+     },
+     {
+      "id": "101508",
+      "name": "Khalis Merah",
+      "full_name": "Khalis Merah",
+      "shirt": 18,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "خالص ميرة"
+     }
+    ],
+    "bench": [
+     {
+      "id": "89wbevcfzkyq9qepocguaef4k",
+      "name": "Kaïl Boudache",
+      "full_name": "Kaïl Boudache",
+      "shirt": 26,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "19935",
+      "name": "Ruben Kluivert",
+      "full_name": "Ruben Kluivert",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "روبن كلويفيرت"
+     },
+     {
+      "id": "2234",
+      "name": "Remy Descamps",
+      "full_name": "Remy Descamps",
+      "shirt": 40,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ريمي ديسكامبس"
+     },
+     {
+      "id": "101506",
+      "name": "Tiago Goncalves",
+      "full_name": "Tiago Goncalves",
+      "shirt": 46,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "تياغو جونكالفيس"
+     },
+     {
+      "id": "113942",
+      "name": "Adil Hamdani",
+      "full_name": "Adil Hamdani",
+      "shirt": 44,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "حمداني عديل"
+     },
+     {
+      "id": "104082",
+      "name": "Remi Himbert",
+      "full_name": "Remi Himbert",
+      "shirt": 45,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ريمي هيمبرت"
+     },
+     {
+      "id": "103129",
+      "name": "Noham Kamara",
+      "full_name": "Noham Kamara",
+      "shirt": 85,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "نوهام كامارا"
+     },
+     {
+      "id": "9h8360hvhlnf1vs3grz3vg1ec",
+      "name": "Steeve Kango",
+      "full_name": "Steeve Kango",
+      "shirt": 37,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2xp7fbcl6a4nua9jpm7b4k1sk",
+      "name": "Noah Nartey",
+      "full_name": "Noah Nartey",
+      "shirt": 99,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "49994",
      "name": "Carlos Vicens",
@@ -119,9 +318,207 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "20148",
+      "name": "Jeffrey De Lange",
+      "full_name": "Jeffrey De Lange",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "جيفري لونغ"
+     },
+     {
+      "id": "12419",
+      "name": "Ulisses Garcia",
+      "full_name": "Ulisses Garcia",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "يوليسيس جارسيا"
+     },
+     {
+      "id": "2573",
+      "name": "Nayef Aguerd",
+      "full_name": "Nayef Aguerd",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "نايف اجويرد"
+     },
+     {
+      "id": "3260",
+      "name": "CJ Egan-Riley",
+      "full_name": "CJ Egan-Riley",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كونراد إيجان رايلي"
+     },
+     {
+      "id": "32473",
+      "name": "Timothy Weah",
+      "full_name": "Timothy Weah",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "تيم وياه"
+     },
+     {
+      "id": "36030",
+      "name": "Nnadi Tocukvu",
+      "full_name": "Nnadi Tocukvu",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "26054",
+      "name": "Pierre-Emile Højbjerg",
+      "full_name": "Pierre-Emile Højbjerg",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "بيير هويبيرغ"
+     },
+     {
+      "id": "5989",
+      "name": "Igor Paixão",
+      "full_name": "Igor Paixão",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إيغور فورميغا"
+     },
+     {
+      "id": "2695",
+      "name": "Himad Abdelli",
+      "full_name": "Himad Abdelli",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "حمد عبدلي"
+     },
+     {
+      "id": "2027",
+      "name": "Amine Harit",
+      "full_name": "Amine Harit",
+      "shirt": 77,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أمين حاريت"
+     },
+     {
+      "id": "2665",
+      "name": "Amine Gouiri",
+      "full_name": "Amine Gouiri",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "أمين جويري"
+     }
+    ],
+    "bench": [
+     {
+      "id": "2104",
+      "name": "Angel Gomes",
+      "full_name": "Angel Gomes",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أنخيل جوميز"
+     },
+     {
+      "id": "c4105m0vjb4q2sw4ci02ul8us",
+      "name": "Kelyann Bezahaf",
+      "full_name": "Kelyann Bezahaf",
+      "shirt": 74,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "86881",
+      "name": "Keyliane Abdallah",
+      "full_name": "Keyliane Abdallah",
+      "shirt": 48,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "كيليان عبد الله"
+     },
+     {
+      "id": "18908",
+      "name": "Geoffrey Kondogbia",
+      "full_name": "Geoffrey Kondogbia",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جيفري كوندوغبيا"
+     },
+     {
+      "id": "2524",
+      "name": "Bamo Meite",
+      "full_name": "Bamo Meite",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "بامو ميتي"
+     },
+     {
+      "id": "93680",
+      "name": "Alexi Koum",
+      "full_name": "Alexi Koum",
+      "shirt": 46,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "1bm5qirblnmi4axuz2upq2uqc",
+      "name": "Ugo Lamare El Kadmiri",
+      "full_name": "Ugo Lamare El Kadmiri",
+      "shirt": 84,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "21176",
+      "name": "Neal Maupay",
+      "full_name": "Neal Maupay",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "نيال موباي"
+     },
+     {
+      "id": "108805",
+      "name": "Theo Vermot",
+      "full_name": "Theo Vermot",
+      "shirt": 92,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ثيو فيرموت"
+     }
+    ],
     "coach": {
      "id": "2559",
      "name": "Bruno Genesio",
@@ -156,18 +553,6 @@
       "reason": "Knee injury",
       "return_label": null,
       "name_ar": "ايمرسون"
-     },
-     {
-      "id": "26054",
-      "name": "Pierre-Emile Højbjerg",
-      "full_name": "Pierre-Emile Højbjerg",
-      "shirt": 23,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "reason": "Unknown",
-      "return_label": null,
-      "name_ar": "بيير هويبيرغ"
      }
     ]
    }
@@ -175,8 +560,101 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 2,
+     "Ths": 4,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 61,
+     "Cos": 1,
+     "Shon": 1,
+     "Xg": 0.19
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 2,
+     "Ths": 2,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 39,
+     "Cos": 0,
+     "Shon": 0
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 2,
+     "Ths": 4,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 61,
+     "Cos": 1,
+     "Shon": 1,
+     "Xg": 0.19
+    },
+    "second": {}
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 2,
+     "Ths": 2,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 39,
+     "Cos": 0,
+     "Shon": 0
+    },
+    "second": {}
+   }
+  ]
+ },
  "info": {
   "venue": "Groupama Stadium",
   "city": "Lyon",

@@ -1,6 +1,6 @@
 {
  "id": "1790259",
- "fetched_at": "2026-12-13T19:40:27.539Z",
+ "fetched_at": "2026-12-13T20:01:43.954Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -622,6 +622,27 @@
     "home": 1,
     "away": 0
    }
+  },
+  {
+   "period": 1,
+   "minute": 42,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "9108",
+    "name": "Y. Baas",
+    "full_name": "Youri Baas",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -629,11 +650,11 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 4,
-     "Ths": 12,
+     "Fls": 5,
+     "Ths": 13,
      "Ofs": 0,
      "Crs": 5,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 3,
@@ -642,7 +663,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 4,
-     "Pss": 67,
+     "Pss": 64,
      "Cos": 2,
      "Shon": 2
     }
@@ -663,7 +684,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 2,
-     "Pss": 33,
+     "Pss": 36,
      "Cos": 1,
      "Shon": 1
     }
@@ -673,11 +694,11 @@
    {
     "side": "home",
     "first": {
-     "Fls": 4,
-     "Ths": 12,
+     "Fls": 5,
+     "Ths": 13,
      "Ofs": 0,
      "Crs": 5,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 3,
@@ -686,7 +707,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 4,
-     "Pss": 67,
+     "Pss": 64,
      "Cos": 2,
      "Shon": 2
     },
@@ -708,7 +729,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 2,
-     "Pss": 33,
+     "Pss": 36,
      "Cos": 1,
      "Shon": 1
     },
