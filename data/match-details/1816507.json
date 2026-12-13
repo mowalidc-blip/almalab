@@ -1,6 +1,6 @@
 {
  "id": "1816507",
- "fetched_at": "2026-12-13T16:52:45.246Z",
+ "fetched_at": "2026-12-13T17:00:43.763Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -499,6 +499,54 @@
     "player_in_id": "92261",
     "player_out": "Tamas Szucs",
     "player_out_id": "4635"
+   },
+   {
+    "minute": 66,
+    "side": "home",
+    "player_in": "João Veloso",
+    "player_in_id": "61556",
+    "player_out": "Manuel Mendonca",
+    "player_out_id": "100729"
+   },
+   {
+    "minute": 66,
+    "side": "home",
+    "player_in": "Manuel Mendonça",
+    "player_in_id": "100729",
+    "player_out": "Joao Veloso",
+    "player_out_id": "61556"
+   },
+   {
+    "minute": 70,
+    "side": "away",
+    "player_in": "Sorriso",
+    "player_in_id": null,
+    "player_out": "Gil Dias",
+    "player_out_id": "21381"
+   },
+   {
+    "minute": 70,
+    "side": "away",
+    "player_in": "Gil Dias",
+    "player_in_id": "21381",
+    "player_out": "Marcos Vinicios Lopes Moura",
+    "player_out_id": "482oia33ewkfi8iwtz6m3nevo"
+   },
+   {
+    "minute": 70,
+    "side": "away",
+    "player_in": "R. Beney",
+    "player_in_id": "67558",
+    "player_out": "Oscar Aranda",
+    "player_out_id": "54229"
+   },
+   {
+    "minute": 70,
+    "side": "away",
+    "player_in": "Óscar Aranda",
+    "player_in_id": "54229",
+    "player_out": "Romeo Beney",
+    "player_out_id": "67558"
    }
   ],
   "names_locale": "ar"
@@ -746,7 +794,7 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 10,
+     "Fls": 13,
      "Ths": 15,
      "Ofs": 1,
      "Crs": 0,
@@ -757,9 +805,9 @@
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 5,
-     "Pss": 45,
+     "Gks": 1,
+     "Goa": 7,
+     "Pss": 47,
      "Cos": 5,
      "Shon": 2
     }
@@ -767,8 +815,8 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 8,
-     "Ths": 10,
+     "Fls": 9,
+     "Ths": 13,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 2,
@@ -780,9 +828,9 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 4,
-     "Pss": 55,
+     "Pss": 53,
      "Cos": 6,
-     "Shon": 2
+     "Shon": 3
     }
    }
   ],
@@ -808,7 +856,7 @@
      "Shon": 2
     },
     "second": {
-     "Fls": 3,
+     "Fls": 6,
      "Ths": 6,
      "Ofs": 0,
      "Crs": 0,
@@ -819,9 +867,9 @@
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 1,
-     "Pss": 35,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 45,
      "Cos": 1,
      "Shon": 0
     }
@@ -847,8 +895,8 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 3,
-     "Ths": 0,
+     "Fls": 4,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 2,
@@ -860,9 +908,9 @@
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 65,
+     "Pss": 55,
      "Cos": 3,
-     "Shon": 1
+     "Shon": 2
     }
    }
   ]

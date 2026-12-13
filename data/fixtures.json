@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T16:52:27.202Z",
- "generated_at_cairo": "2026-12-13T18:52:27+02:00",
+ "generated_at": "2026-12-13T17:00:25.042Z",
+ "generated_at_cairo": "2026-12-13T19:00:25+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -14685,8 +14685,8 @@
    "kickoff_utc": "2026-12-13T15:00:00.000Z",
    "kickoff_cairo": "2026-12-13T17:00:00+02:00",
    "time_cairo": "17:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "413846",
@@ -14704,8 +14704,14 @@
     "name_en": "Al-Faisaly",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 3
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 2,
    "broadcaster_ar": null,
@@ -14721,8 +14727,8 @@
    "kickoff_cairo": "2026-12-13T17:15:00+02:00",
    "time_cairo": "17:15",
    "state": "live",
-   "status_raw": "77'",
-   "minute": 77,
+   "status_raw": "85'",
+   "minute": 85,
    "home": {
     "id": "12636",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9783.png",
@@ -14762,8 +14768,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "66'",
-   "minute": 66,
+   "status_raw": "74'",
+   "minute": 74,
    "home": {
     "id": "3130",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/212821.png",
@@ -14803,8 +14809,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "64'",
-   "minute": 64,
+   "status_raw": "72'",
+   "minute": 72,
    "home": {
     "id": "261",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8348.png",
@@ -14844,8 +14850,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "59'",
-   "minute": 59,
+   "status_raw": "67'",
+   "minute": 67,
    "home": {
     "id": "6464",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101649.png",
@@ -14885,8 +14891,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "60'",
-   "minute": 60,
+   "status_raw": "68'",
+   "minute": 68,
    "home": {
     "id": "4706",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102118.png",
@@ -14926,8 +14932,8 @@
    "kickoff_cairo": "2026-12-13T17:30:00+02:00",
    "time_cairo": "17:30",
    "state": "live",
-   "status_raw": "65'",
-   "minute": 65,
+   "status_raw": "73'",
+   "minute": 73,
    "home": {
     "id": "272547",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1552577.png",
@@ -14967,8 +14973,8 @@
    "kickoff_cairo": "2026-12-13T17:45:00+02:00",
    "time_cairo": "17:45",
    "state": "live",
-   "status_raw": "50'",
-   "minute": 50,
+   "status_raw": "58'",
+   "minute": 58,
    "home": {
     "id": "236",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10229.png",
@@ -15090,8 +15096,8 @@
    "kickoff_cairo": "2026-12-13T18:15:00+02:00",
    "time_cairo": "18:15",
    "state": "live",
-   "status_raw": "38'",
-   "minute": 38,
+   "status_raw": "45+1'",
+   "minute": "45+1",
    "home": {
     "id": "205",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9851.png",
@@ -15131,8 +15137,8 @@
    "kickoff_cairo": "2026-12-13T18:30:00+02:00",
    "time_cairo": "18:30",
    "state": "live",
-   "status_raw": "22'",
-   "minute": 22,
+   "status_raw": "30'",
+   "minute": 30,
    "home": {
     "id": "3039",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8669.png",
@@ -15172,8 +15178,8 @@
    "kickoff_cairo": "2026-12-13T18:30:00+02:00",
    "time_cairo": "18:30",
    "state": "live",
-   "status_raw": "23'",
-   "minute": 23,
+   "status_raw": "31'",
+   "minute": 31,
    "home": {
     "id": "3333",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8226.png",
@@ -15192,11 +15198,11 @@
    },
    "score": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "ht": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "pen": null,
    "coverage": 0,
@@ -15247,9 +15253,9 @@
    "kickoff_utc": "2026-12-13T17:00:00.000Z",
    "kickoff_cairo": "2026-12-13T19:00:00+02:00",
    "time_cairo": "19:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "1'",
+   "minute": 1,
    "home": {
     "id": "4410",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10167.png",
@@ -15266,8 +15272,14 @@
     "name_en": "Fiorentina",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "STARZPLAY",
@@ -22903,7 +22915,7 @@
   "teams_with_crest": 1142,
   "teams_without_crest": 16,
   "coverage_reduced": 15,
-  "details_fetched": 28,
+  "details_fetched": 31,
   "details_failed": 0,
   "details_stored": 236,
   "untranslated_team_names": []
