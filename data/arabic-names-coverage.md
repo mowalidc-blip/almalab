@@ -1,5 +1,7 @@
 # Arabic name coverage: clubs
 
+> Status, tiers and what is permanently capped: see `data/arabic-names-status.md`.
+
 Status on 13 December 2026. This note exists so the same search is not repeated next month.
 
 ## Where the gap came from
