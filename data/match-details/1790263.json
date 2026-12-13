@@ -1,6 +1,6 @@
 {
  "id": "1790263",
- "fetched_at": "2026-12-13T17:18:50.789Z",
+ "fetched_at": "2026-12-13T17:25:17.917Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -828,6 +828,27 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 77,
+   "extra": null,
+   "side": "away",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "76989",
+    "name": "C. Bischoff",
+    "full_name": "Clement Bischoff",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -835,8 +856,8 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 9,
-     "Ths": 16,
+     "Fls": 11,
+     "Ths": 17,
      "Ofs": 1,
      "Crs": 1,
      "Ycs": 1,
@@ -856,11 +877,11 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 10,
-     "Ths": 14,
+     "Fls": 11,
+     "Ths": 17,
      "Ofs": 1,
-     "Crs": 6,
-     "Ycs": 3,
+     "Crs": 7,
+     "Ycs": 4,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 3,
@@ -870,7 +891,7 @@
      "Gks": 3,
      "Goa": 3,
      "Pss": 53,
-     "Cos": 6,
+     "Cos": 8,
      "Shon": 2
     }
    }
@@ -897,8 +918,8 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 5,
-     "Ths": 7,
+     "Fls": 7,
+     "Ths": 8,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -910,7 +931,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 2,
-     "Pss": 55,
+     "Pss": 53,
      "Cos": 2,
      "Shon": 3
     }
@@ -936,11 +957,11 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 3,
-     "Ths": 4,
+     "Fls": 4,
+     "Ths": 7,
      "Ofs": 0,
-     "Crs": 2,
-     "Ycs": 2,
+     "Crs": 3,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -949,8 +970,8 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 1,
-     "Pss": 45,
-     "Cos": 1,
+     "Pss": 47,
+     "Cos": 3,
      "Shon": 1
     }
    }

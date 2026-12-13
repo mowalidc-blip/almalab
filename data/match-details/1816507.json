@@ -1,6 +1,6 @@
 {
  "id": "1816507",
- "fetched_at": "2026-12-13T17:18:42.320Z",
+ "fetched_at": "2026-12-13T17:25:43.955Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -800,7 +800,7 @@
    "minute": 52,
    "extra": null,
    "side": "home",
-   "sort": 1006,
+   "sort": 1007,
    "type": "yellow",
    "player": {
     "id": "",
@@ -888,6 +888,27 @@
    "sub": true,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 3,
+   "side": "home",
+   "sort": 1006,
+   "type": "yellow",
+   "player": {
+    "id": "86077",
+    "name": "Kevyn Monteiro",
+    "full_name": "Kevyn Monteiro",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -895,11 +916,11 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 14,
-     "Ths": 21,
+     "Fls": 16,
+     "Ths": 23,
      "Ofs": 1,
      "Crs": 0,
-     "Ycs": 3,
+     "Ycs": 5,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -908,7 +929,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 10,
-     "Pss": 47,
+     "Pss": 45,
      "Cos": 5,
      "Shon": 2
     }
@@ -916,20 +937,20 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 11,
-     "Ths": 20,
+     "Fls": 12,
+     "Ths": 23,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 3,
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
      "Gks": 0,
      "Goa": 4,
-     "Pss": 53,
+     "Pss": 55,
      "Cos": 6,
      "Shon": 3
     }
@@ -957,11 +978,11 @@
      "Shon": 2
     },
     "second": {
-     "Fls": 7,
-     "Ths": 12,
+     "Fls": 9,
+     "Ths": 14,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 1,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
@@ -970,7 +991,7 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 6,
-     "Pss": 44,
+     "Pss": 42,
      "Cos": 1,
      "Shon": 0
     }
@@ -996,20 +1017,20 @@
      "Shon": 1
     },
     "second": {
-     "Fls": 6,
-     "Ths": 10,
+     "Fls": 7,
+     "Ths": 13,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 3,
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
      "Gks": 0,
      "Goa": 0,
-     "Pss": 56,
+     "Pss": 58,
      "Cos": 3,
      "Shon": 2
     }

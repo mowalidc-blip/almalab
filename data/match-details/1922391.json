@@ -1,6 +1,6 @@
 {
  "id": "1922391",
- "fetched_at": "2026-12-13T17:18:54.238Z",
+ "fetched_at": "2026-12-13T17:25:21.225Z",
  "lineups": null,
  "incidents": [
   {
@@ -49,6 +49,54 @@
    "score": {
     "home": 0,
     "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 60,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "32977",
+    "name": "Ryan Mendes",
+    "full_name": "Ryan Mendes",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 3
+   }
+  },
+  {
+   "period": 2,
+   "minute": 62,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "2288512",
+    "name": "Ibrahima Dieng",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 3
    }
   }
  ],
