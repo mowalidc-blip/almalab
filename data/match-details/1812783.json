@@ -1,6 +1,6 @@
 {
  "id": "1812783",
- "fetched_at": "2026-12-13T20:17:37.799Z",
+ "fetched_at": "2026-12-13T20:29:34.218Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -692,6 +692,22 @@
     "player_in_id": "64617",
     "player_out": "Malik Tillman",
     "player_out_id": "15393"
+   },
+   {
+    "minute": 89,
+    "side": "away",
+    "player_in": "M. Culbreath",
+    "player_in_id": "78340",
+    "player_out": "Afonso Moreira",
+    "player_out_id": "64556"
+   },
+   {
+    "minute": 89,
+    "side": "away",
+    "player_in": "Afonso Moreira",
+    "player_in_id": "64556",
+    "player_out": "Montrell Culbreath",
+    "player_out_id": "78340"
    }
   ],
   "names_locale": "ar"
@@ -863,6 +879,37 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 88,
+   "extra": null,
+   "side": "away",
+   "sort": 3009391803,
+   "type": "goal",
+   "player": {
+    "id": "15393",
+    "name": "M. Tillman",
+    "full_name": "Malik Tillman",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "12105",
+    "name": "Aleix García",
+    "full_name": "Aleix García",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": true,
+   "score": {
+    "home": 0,
+    "away": 3
+   }
   }
  ],
  "statistics": {
@@ -870,30 +917,30 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 8,
-     "Ths": 12,
+     "Fls": 9,
+     "Ths": 13,
      "Ofs": 0,
-     "Crs": 4,
+     "Crs": 5,
      "Ycs": 1,
      "Rcs": 1,
      "YRcs": 0,
-     "Shof": 4,
+     "Shof": 5,
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
      "Gks": 2,
      "Goa": 12,
-     "Pss": 41,
+     "Pss": 40,
      "Cos": 3,
      "Shon": 3,
-     "Xg": 0.68
+     "Xg": 0.77
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 7,
-     "Ths": 13,
+     "Fls": 8,
+     "Ths": 14,
      "Ofs": 1,
      "Crs": 4,
      "Ycs": 2,
@@ -904,11 +951,11 @@
      "Shbl": 5,
      "Att": 0,
      "Gks": 3,
-     "Goa": 6,
-     "Pss": 59,
-     "Cos": 5,
-     "Shon": 4,
-     "Xg": 2.25
+     "Goa": 7,
+     "Pss": 60,
+     "Cos": 6,
+     "Shon": 5,
+     "Xg": 2.31
     }
    }
   ],
@@ -935,23 +982,23 @@
      "Xg": 0.28
     },
     "second": {
-     "Fls": 5,
-     "Ths": 6,
+     "Fls": 6,
+     "Ths": 7,
      "Ofs": 0,
-     "Crs": 2,
+     "Crs": 3,
      "Ycs": 0,
      "Rcs": 1,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 3,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 1,
      "Goa": 5,
-     "Pss": 39,
+     "Pss": 38,
      "Cos": 2,
      "Shon": 1,
-     "Xg": 0.4
+     "Xg": 0.49
     }
    },
    {
@@ -976,8 +1023,8 @@
      "Xg": 1.5
     },
     "second": {
-     "Fls": 4,
-     "Ths": 5,
+     "Fls": 5,
+     "Ths": 6,
      "Ofs": 1,
      "Crs": 3,
      "Ycs": 1,
@@ -988,11 +1035,11 @@
      "Shbl": 2,
      "Att": 0,
      "Gks": 1,
-     "Goa": 2,
-     "Pss": 61,
-     "Cos": 2,
-     "Shon": 2,
-     "Xg": 0.75
+     "Goa": 3,
+     "Pss": 62,
+     "Cos": 3,
+     "Shon": 3,
+     "Xg": 0.8
     }
    }
   ]
