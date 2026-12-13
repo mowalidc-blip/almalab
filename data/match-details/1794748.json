@@ -1,6 +1,6 @@
 {
  "id": "1794748",
- "fetched_at": "2026-12-13T20:01:49.491Z",
+ "fetched_at": "2026-12-13T20:13:59.805Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -560,36 +560,85 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": [],
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 18,
+   "extra": null,
+   "side": "away",
+   "sort": 3009384103,
+   "type": "goal",
+   "player": {
+    "id": "2665",
+    "name": "A. Gouiri",
+    "full_name": "Amine Gouiri",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 27,
+   "extra": null,
+   "side": "home",
+   "sort": 3009388543,
+   "type": "goal",
+   "player": {
+    "id": "58198",
+    "name": "Z. Athekame",
+    "full_name": "Zachary Athekame",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ ],
  "statistics": {
   "teams": [
    {
     "side": "home",
     "stats": {
      "Fls": 2,
-     "Ths": 4,
+     "Ths": 8,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 1,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 6,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 0,
-     "Pss": 61,
-     "Cos": 1,
-     "Shon": 1,
-     "Xg": 0.19
+     "Pss": 66,
+     "Cos": 3,
+     "Shon": 2,
+     "Xg": 0.4
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 2,
-     "Ths": 2,
+     "Fls": 6,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -601,9 +650,10 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 3,
-     "Pss": 39,
+     "Pss": 34,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 2,
+     "Xg": 0.14
     }
    }
   ],
@@ -612,30 +662,30 @@
     "side": "home",
     "first": {
      "Fls": 2,
-     "Ths": 4,
+     "Ths": 8,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 1,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 6,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 0,
-     "Pss": 61,
-     "Cos": 1,
-     "Shon": 1,
-     "Xg": 0.19
+     "Pss": 66,
+     "Cos": 3,
+     "Shon": 2,
+     "Xg": 0.4
     },
     "second": {}
    },
    {
     "side": "away",
     "first": {
-     "Fls": 2,
-     "Ths": 2,
+     "Fls": 6,
+     "Ths": 3,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
@@ -647,9 +697,10 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 3,
-     "Pss": 39,
+     "Pss": 34,
      "Cos": 0,
-     "Shon": 0
+     "Shon": 2,
+     "Xg": 0.14
     },
     "second": {}
    }

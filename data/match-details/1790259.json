@@ -1,6 +1,6 @@
 {
  "id": "1790259",
- "fetched_at": "2026-12-13T20:01:43.954Z",
+ "fetched_at": "2026-12-13T20:13:55.341Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -588,7 +588,24 @@
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "F. Kvam",
+    "player_in_id": "101731",
+    "player_out": "Iwan Henstra",
+    "player_out_id": "75986"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "I. Henstra",
+    "player_in_id": "75986",
+    "player_out": null,
+    "player_out_id": "101731"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -643,6 +660,30 @@
    "sub": false,
    "reason": null,
    "score": null
+  },
+  {
+   "period": 2,
+   "minute": 47,
+   "extra": null,
+   "side": "away",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "96393",
+    "name": "M. Costarelli",
+    "full_name": "Morgan Costarelli",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
   }
  ],
  "statistics": {
@@ -650,7 +691,7 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 5,
+     "Fls": 7,
      "Ths": 13,
      "Ofs": 0,
      "Crs": 5,
@@ -661,9 +702,9 @@
      "Shwd": 0,
      "Shbl": 4,
      "Att": 0,
-     "Gks": 1,
+     "Gks": 3,
      "Goa": 4,
-     "Pss": 64,
+     "Pss": 59,
      "Cos": 2,
      "Shon": 2
     }
@@ -671,22 +712,22 @@
    {
     "side": "away",
     "stats": {
-     "Fls": 5,
-     "Ths": 3,
+     "Fls": 6,
+     "Ths": 4,
      "Ofs": 0,
-     "Crs": 2,
+     "Crs": 3,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 3,
+     "Shof": 4,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
      "Gks": 1,
-     "Goa": 2,
-     "Pss": 36,
+     "Goa": 3,
+     "Pss": 41,
      "Cos": 1,
-     "Shon": 1
+     "Shon": 4
     }
    }
   ],
@@ -711,7 +752,24 @@
      "Cos": 2,
      "Shon": 2
     },
-    "second": {}
+    "second": {
+     "Fls": 2,
+     "Ths": 0,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 0,
+     "Pss": 38,
+     "Cos": 0,
+     "Shon": 0
+    }
    },
    {
     "side": "away",
@@ -733,7 +791,24 @@
      "Cos": 1,
      "Shon": 1
     },
-    "second": {}
+    "second": {
+     "Fls": 1,
+     "Ths": 1,
+     "Ofs": 0,
+     "Crs": 1,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 1,
+     "Pss": 62,
+     "Cos": 0,
+     "Shon": 3
+    }
    }
   ]
  },

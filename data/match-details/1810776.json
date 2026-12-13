@@ -1,6 +1,6 @@
 {
  "id": "1810776",
- "fetched_at": "2026-12-13T18:33:41.771Z",
+ "fetched_at": "2026-12-13T20:14:01.568Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -15,7 +15,7 @@
       "shirt": 1,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": null,
+      "rate": 6.8,
       "name_ar": "تيبوت كورتوا"
      },
      {
@@ -25,18 +25,18 @@
       "shirt": 8,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null,
+      "rate": 6.2,
       "name_ar": "فيديريكو فالفيردي"
      },
      {
-      "id": "31496",
-      "name": "Ibrahima Konaté",
-      "full_name": "Ibrahima Konaté",
-      "shirt": 16,
+      "id": "29925",
+      "name": "Antonio Rüdiger",
+      "full_name": "Antonio Rüdiger",
+      "shirt": 22,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null,
-      "name_ar": "ابراهيما كوناتي"
+      "rate": 6.8,
+      "name_ar": "أنطونيو روديغر"
      },
      {
       "id": "9130",
@@ -45,28 +45,18 @@
       "shirt": 4,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null,
+      "rate": 8.9,
       "name_ar": "دين دوني هويسن"
      },
      {
-      "id": "21178",
-      "name": "Marc Cucurella",
-      "full_name": "Marc Cucurella",
-      "shirt": 17,
+      "id": "27786",
+      "name": "Álvaro Fernández Carreras",
+      "full_name": "Álvaro Fernández Carreras",
+      "shirt": 18,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null,
-      "name_ar": "مارك كوكوريلا"
-     },
-     {
-      "id": "18780",
-      "name": "Eduardo Camavinga",
-      "full_name": "Eduardo Camavinga",
-      "shirt": 6,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "إدواردو كامافينجا"
+      "rate": 6.9,
+      "name_ar": "ألفارو فرنانديز"
      },
      {
       "id": "3251",
@@ -75,8 +65,18 @@
       "shirt": 20,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null,
+      "rate": 6.4,
       "name_ar": "برناردو سيلفا"
+     },
+     {
+      "id": "18780",
+      "name": "Eduardo Camavinga",
+      "full_name": "Eduardo Camavinga",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.9,
+      "name_ar": "إدواردو كامافينجا"
      },
      {
       "id": "22056",
@@ -85,7 +85,7 @@
       "shirt": 15,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null,
+      "rate": 7.3,
       "name_ar": "أردا غولر"
      },
      {
@@ -95,7 +95,7 @@
       "shirt": 5,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null,
+      "rate": 7,
       "name_ar": "جود بيلينغهام"
      },
      {
@@ -105,7 +105,7 @@
       "shirt": 7,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null,
+      "rate": 6.4,
       "name_ar": "فينيسيوس جونيور"
      },
      {
@@ -115,11 +115,131 @@
       "shirt": 10,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": null,
+      "rate": 6.3,
       "name_ar": "كيليان مباب"
      }
     ],
-    "bench": [],
+    "bench": [
+     {
+      "id": "18773",
+      "name": "Andriy Lunin",
+      "full_name": "Andriy Lunin",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "أندريه لونين"
+     },
+     {
+      "id": "18772",
+      "name": "Éder Militão",
+      "full_name": "Éder Militão",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إيدير ميليتو"
+     },
+     {
+      "id": "31495",
+      "name": "Trent Alexander-Arnold",
+      "full_name": "Trent Alexander-Arnold",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ترينت الكسندر-أرنولد"
+     },
+     {
+      "id": "31496",
+      "name": "Ibrahima Konaté",
+      "full_name": "Ibrahima Konaté",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ابراهيما كوناتي"
+     },
+     {
+      "id": "21178",
+      "name": "Marc Cucurella",
+      "full_name": "Marc Cucurella",
+      "shirt": 17,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "مارك كوكوريلا"
+     },
+     {
+      "id": "18771",
+      "name": "Ferland Mendy",
+      "full_name": "Ferland Mendy",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فيرلاند مندي"
+     },
+     {
+      "id": "16023",
+      "name": "Denzel Dumfries",
+      "full_name": "Denzel Dumfries",
+      "shirt": 24,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "دينزل دومفريز"
+     },
+     {
+      "id": "108883",
+      "name": "Thiago Pitarch Pinar",
+      "full_name": "Thiago Pitarch Pinar",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "تياغو بيتارش بينار"
+     },
+     {
+      "id": "56307",
+      "name": "Endrick",
+      "full_name": "Endrick",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "82891",
+      "name": "Carlos Espi",
+      "full_name": "Carlos Espi",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "كارلوس إسبي"
+     },
+     {
+      "id": "15882",
+      "name": "Brahim Díaz",
+      "full_name": "Brahim Díaz",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "إبراهيم دياز"
+     },
+     {
+      "id": "102183",
+      "name": "Yan Diomande",
+      "full_name": "Yan Diomande",
+      "shirt": 25,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "يان ديوماندي"
+     }
+    ],
     "coach": {
      "id": "16190",
      "name": "José Mourinho",
@@ -170,7 +290,7 @@
    },
    {
     "side": "away",
-    "formation": "3-5-2",
+    "formation": "5-3-2",
     "starters": [
      {
       "id": "18546",
@@ -179,8 +299,18 @@
       "shirt": 1,
       "pos": "GK",
       "pos_name": "Goalkeeper",
-      "rate": null,
+      "rate": 7.4,
       "name_ar": "سيرجيو هيريرا"
+     },
+     {
+      "id": "21974",
+      "name": "Valentin Rosier",
+      "full_name": "Valentin Rosier",
+      "shirt": 19,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 9.5,
+      "name_ar": "فالنتين روزير"
      },
      {
       "id": "49204",
@@ -189,17 +319,7 @@
       "shirt": 22,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null
-     },
-     {
-      "id": "50636",
-      "name": "Jorge Herrando",
-      "full_name": "Jorge Herrando",
-      "shirt": 5,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "name_ar": "جورج هيراندو"
+      "rate": 9.5
      },
      {
       "id": "18487",
@@ -208,28 +328,38 @@
       "shirt": 24,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null,
+      "rate": 9.5,
       "name_ar": "أليخاندرو كاتينا"
      },
      {
-      "id": "21974",
-      "name": "Valentin Rosier",
-      "full_name": "Valentin Rosier",
-      "shirt": 19,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "فالنتين روزير"
+      "id": "50636",
+      "name": "Jorge Herrando",
+      "full_name": "Jorge Herrando",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 9.5,
+      "name_ar": "جورج هيراندو"
      },
      {
-      "id": "84915",
-      "name": "Asier Osambela",
-      "full_name": "Asier Osambela",
-      "shirt": 29,
+      "id": "18638",
+      "name": "Diego Rico",
+      "full_name": "Diego Rico",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.3,
+      "name_ar": "دييغو ريكو"
+     },
+     {
+      "id": "18558",
+      "name": "Jon Moncayola",
+      "full_name": "Jon Moncayola",
+      "shirt": 7,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "عسير أوسامبيلا"
+      "rate": 8.9,
+      "name_ar": "جون مونكايولا"
      },
      {
       "id": "18543",
@@ -238,7 +368,7 @@
       "shirt": 6,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null,
+      "rate": 6.5,
       "name_ar": "لوكاس تورو"
      },
      {
@@ -252,23 +382,13 @@
       "name_ar": "أيمار أوروز"
      },
      {
-      "id": "18638",
-      "name": "Diego Rico",
-      "full_name": "Diego Rico",
-      "shirt": 15,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "دييغو ريكو"
-     },
-     {
       "id": "18535",
       "name": "Ante Budimir",
       "full_name": "Ante Budimir",
       "shirt": 17,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": null,
+      "rate": 6.3,
       "name_ar": "أنتي بوديمير"
      },
      {
@@ -278,11 +398,129 @@
       "shirt": 18,
       "pos": "FW",
       "pos_name": "Forward",
-      "rate": null,
+      "rate": 6.5,
       "name_ar": "راؤول مورو"
      }
     ],
-    "bench": [],
+    "bench": [
+     {
+      "id": "1218624406",
+      "name": "Rafa Fernández",
+      "full_name": "Rafa Fernández",
+      "shirt": 31,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "83397",
+      "name": "Inigo Arguibide",
+      "full_name": "Inigo Arguibide",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إنيجو أرجويبيد"
+     },
+     {
+      "id": "1219491788",
+      "name": "Unai Santos",
+      "full_name": "Unai Santos",
+      "shirt": 35,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "73234",
+      "name": "Rockson Yeboah",
+      "full_name": "Rockson Yeboah",
+      "shirt": 48,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "روكسون نعم"
+     },
+     {
+      "id": "62492",
+      "name": "Iker Muñoz",
+      "full_name": "Iker Muñoz",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إيكر مونوز"
+     },
+     {
+      "id": "18545",
+      "name": "Rubén García",
+      "full_name": "Rubén García",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "روبن غارسيا"
+     },
+     {
+      "id": "109967",
+      "name": "Mauro Echegoyen",
+      "full_name": "Mauro Echegoyen",
+      "shirt": 26,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماورو إتشغوين"
+     },
+     {
+      "id": "84915",
+      "name": "Asier Osambela",
+      "full_name": "Asier Osambela",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "عسير أوسامبيلا"
+     },
+     {
+      "id": "18424",
+      "name": "Raúl García",
+      "full_name": "Raúl García",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "راؤول جارسيا"
+     },
+     {
+      "id": "18548",
+      "name": "Kike Barja",
+      "full_name": "Kike Barja",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "انريكي برجا"
+     },
+     {
+      "id": "3371",
+      "name": "Romain Del Castillo",
+      "full_name": "Romain Del Castillo",
+      "shirt": 20,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "رومان ديل كاستيلو"
+     },
+     {
+      "id": "1134049435",
+      "name": "Jonathan Dubasin",
+      "full_name": "Jonathan Dubasin",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "18533",
      "name": "Jagoba Arrasate",
@@ -346,8 +584,101 @@
   "subs": [],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 1,
+     "Ths": 1,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 1,
+     "Pss": 81,
+     "Cos": 3,
+     "Shon": 2,
+     "Xg": 0.04
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 2,
+     "Ths": 3,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 0,
+     "Pss": 19,
+     "Cos": 0,
+     "Shon": 0
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 1,
+     "Ths": 1,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 1,
+     "Pss": 81,
+     "Cos": 3,
+     "Shon": 2,
+     "Xg": 0.04
+    },
+    "second": {}
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 2,
+     "Ths": 3,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 0,
+     "Pss": 19,
+     "Cos": 0,
+     "Shon": 0
+    },
+    "second": {}
+   }
+  ]
+ },
  "info": {
   "venue": "Estadio Santiago Bernabeu",
   "city": "Madrid",

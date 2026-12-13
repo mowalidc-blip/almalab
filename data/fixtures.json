@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T20:01:25.746Z",
- "generated_at_cairo": "2026-12-13T22:01:25+02:00",
+ "generated_at": "2026-12-13T20:13:41.426Z",
+ "generated_at_cairo": "2026-12-13T22:13:41+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -15382,9 +15382,9 @@
    "kickoff_utc": "2026-12-13T18:00:00.000Z",
    "kickoff_cairo": "2026-12-13T20:00:00+02:00",
    "time_cairo": "20:00",
-   "state": "live",
-   "status_raw": "90+1'",
-   "minute": "90+1",
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
    "home": {
     "id": "3292",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102050.png",
@@ -15424,8 +15424,8 @@
    "kickoff_cairo": "2026-12-13T20:30:00+02:00",
    "time_cairo": "20:30",
    "state": "live",
-   "status_raw": "70'",
-   "minute": 70,
+   "status_raw": "82'",
+   "minute": 82,
    "home": {
     "id": "3727",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8697.png",
@@ -15465,8 +15465,8 @@
    "kickoff_cairo": "2026-12-13T21:00:00+02:00",
    "time_cairo": "21:00",
    "state": "live",
-   "status_raw": "HT",
-   "minute": null,
+   "status_raw": "56'",
+   "minute": 56,
    "home": {
     "id": "3476",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/ajax-2026.png",
@@ -15485,7 +15485,7 @@
    },
    "score": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "ht": {
     "home": 1,
@@ -15506,8 +15506,8 @@
    "kickoff_cairo": "2026-12-13T21:00:00+02:00",
    "time_cairo": "21:00",
    "state": "live",
-   "status_raw": "HT",
-   "minute": null,
+   "status_raw": "57'",
+   "minute": 57,
    "home": {
     "id": "2772",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9826.png",
@@ -15547,8 +15547,8 @@
    "kickoff_cairo": "2026-12-13T21:45:00+02:00",
    "time_cairo": "21:45",
    "state": "live",
-   "status_raw": "16'",
-   "minute": 16,
+   "status_raw": "28'",
+   "minute": 28,
    "home": {
     "id": "3460",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9875.png",
@@ -15588,8 +15588,8 @@
    "kickoff_cairo": "2026-12-13T21:45:00+02:00",
    "time_cairo": "21:45",
    "state": "live",
-   "status_raw": "16'",
-   "minute": 16,
+   "status_raw": "29'",
+   "minute": 29,
    "home": {
     "id": "3656",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9748.png",
@@ -15607,12 +15607,12 @@
     "translated": true
    },
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
    "ht": {
-    "home": 0,
-    "away": 0
+    "home": 1,
+    "away": 1
    },
    "pen": null,
    "coverage": 0,
@@ -15628,9 +15628,9 @@
    "kickoff_utc": "2026-12-13T20:00:00.000Z",
    "kickoff_cairo": "2026-12-13T22:00:00+02:00",
    "time_cairo": "22:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "12'",
+   "minute": 12,
    "home": {
     "id": "4009",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8633.png",
@@ -15647,8 +15647,14 @@
     "name_en": "Osasuna",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "beIN Sports",
@@ -15664,8 +15670,8 @@
    "kickoff_cairo": "2026-12-13T22:00:00+02:00",
    "time_cairo": "22:00",
    "state": "live",
-   "status_raw": "1'",
-   "minute": 1,
+   "status_raw": "13'",
+   "minute": 13,
    "home": {
     "id": "102106",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/320835.png",
