@@ -192,9 +192,24 @@ function normalizeLineups(raw) {
 }
 
 
-// الأسماء العربية: نفس نداء التشكيل بلغة ar يرجّع Ln عربي وSnm لاتيني لكل لاعب.
-// ندمجها بمفتاح معرّف اللاعب، ولو فشل النداء يبقى كل شيء كما هو بالإنجليزية.
-const AR_TEXT = /[\u0600-\u06FF]/;
+// Localized records sometimes contain separate fields, or a family-first
+// label with an explicit comma. Never guess the order of an unmarked label.
+function arabicPart(value) {
+  const text = String(value || '').trim().replace(/\s+/g, ' ');
+  return /[\p{Script=Arabic}]/u.test(text) && !/[\p{Script=Latin}\d]/u.test(text) ? text : '';
+}
+
+export function arabicLineupName(p) {
+  const first = arabicPart(p?.Fn);
+  const last = arabicPart(p?.Ln);
+  if (!last) return ''; // a given name alone is not a reliable replacement
+  if (/[,،]/.test(last)) {
+    const parts = last.split(/[,،]/).map(arabicPart);
+    return parts.length === 2 && parts.every(Boolean) ? `${parts[1]} ${parts[0]}` : '';
+  }
+  if (!first || last === first || last.startsWith(`${first} `)) return last;
+  return `${first} ${last}`;
+}
 
 function applyArabicNames(lineups, rawAr) {
   if (!lineups || !rawAr || !Array.isArray(rawAr.Lu)) return lineups;
@@ -202,8 +217,8 @@ function applyArabicNames(lineups, rawAr) {
   for (const t of rawAr.Lu) {
     for (const p of [...(t.Ps || []), ...(t.IS || [])]) {
       const pid = String(p.Aid || p.Pid || '');
-      const ar = String(p.Ln || '').trim();
-      if (pid && AR_TEXT.test(ar)) arById.set(pid, ar);
+      const ar = arabicLineupName(p);
+      if (pid && ar && !arById.has(pid)) arById.set(pid, ar);
     }
   }
   if (!arById.size) return lineups;
@@ -416,4 +431,3 @@ export function normalizeEvent(ev, stage) {
     round: /^\d+$/.test(String(ev.ErnInf || '')) && Number(ev.ErnInf) > 0 ? String(ev.ErnInf) : null
   };
 }
-
