@@ -1,6 +1,6 @@
 {
  "id": "1812778",
- "fetched_at": "2026-12-13T17:01:02.631Z",
+ "fetched_at": "2026-12-13T17:04:31.043Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -650,6 +650,30 @@
     "home": 1,
     "away": 1
    }
+  },
+  {
+   "period": 1,
+   "minute": 32,
+   "extra": null,
+   "side": "home",
+   "sort": 3009238571,
+   "type": "penalty_missed",
+   "player": {
+    "id": "14745",
+    "name": "F. Asllani",
+    "full_name": "Fisnik Asllani",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
   }
  ],
  "statistics": {
@@ -658,9 +682,9 @@
     "side": "home",
     "stats": {
      "Fls": 1,
-     "Ths": 2,
+     "Ths": 3,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
@@ -671,15 +695,15 @@
      "Gks": 1,
      "Goa": 3,
      "Pss": 36,
-     "Cos": 0,
-     "Shon": 2,
-     "Xg": 1.16
+     "Cos": 1,
+     "Shon": 3,
+     "Xg": 1.95
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 4,
+     "Fls": 5,
      "Ths": 8,
      "Ofs": 1,
      "Crs": 0,
@@ -690,7 +714,7 @@
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 1,
      "Pss": 64,
      "Cos": 2,
@@ -704,9 +728,9 @@
     "side": "home",
     "first": {
      "Fls": 1,
-     "Ths": 2,
+     "Ths": 3,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 1,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
@@ -717,16 +741,16 @@
      "Gks": 1,
      "Goa": 3,
      "Pss": 36,
-     "Cos": 0,
-     "Shon": 2,
-     "Xg": 1.16
+     "Cos": 1,
+     "Shon": 3,
+     "Xg": 1.95
     },
     "second": {}
    },
    {
     "side": "away",
     "first": {
-     "Fls": 4,
+     "Fls": 5,
      "Ths": 8,
      "Ofs": 1,
      "Crs": 0,
@@ -737,7 +761,7 @@
      "Shwd": 0,
      "Shbl": 2,
      "Att": 0,
-     "Gks": 0,
+     "Gks": 1,
      "Goa": 1,
      "Pss": 64,
      "Cos": 2,
