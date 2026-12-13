@@ -92,6 +92,8 @@ if (existsSync(detailsDir)) {
   }
 }
 // Wikipedia squad names only affect the club that clears the coverage gate.
+const REFS_AR = JSON.parse(await readFile(path.join(ROOT, 'data/referees-ar.json'), 'utf8')).referees || {};
+const refAr = (n) => (n && REFS_AR[n] && /[\p{Script=Arabic}]/u.test(REFS_AR[n].ar || '')) ? REFS_AR[n].ar : null;
 const squadNames = JSON.parse(await readFile(path.join(ROOT, 'data/names-ar.json'), 'utf8')).clubs || {};
 const squadKey = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
   .replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
@@ -148,7 +150,8 @@ function withSquadNames(detail, game) {
   const localized = { ...detail,
     lineups: Array.isArray(detail.lineups?.teams) ? { ...detail.lineups, teams: detail.lineups.teams.map(mapSide) } : detail.lineups,
     previous_lineups: Array.isArray(detail.previous_lineups?.sides) ? { ...detail.previous_lineups, sides: detail.previous_lineups.sides.map(mapSide) } : detail.previous_lineups,
-    incidents: localizeIncidents(detail.incidents)
+    incidents: localizeIncidents(detail.incidents),
+    info: detail.info ? {...detail.info, referee_ar: refAr(detail.info.referee)} : detail.info
   };
   return { ...localized, squadNameSources: [...usedSources].filter(Boolean) };
 }
