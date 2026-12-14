@@ -1,6 +1,6 @@
 {
  "id": "1794748",
- "fetched_at": "2026-12-13T20:57:38.956Z",
+ "fetched_at": "2026-12-14T04:48:41.704Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -557,7 +557,104 @@
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "N. Nartey",
+    "player_in_id": null,
+    "player_out": "Nicolás Tagliafico",
+    "player_out_id": "20081"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "N. Tagliafico",
+    "player_in_id": "20081",
+    "player_out": "Noah Nartey",
+    "player_out_id": "2xp7fbcl6a4nua9jpm7b4k1sk"
+   },
+   {
+    "minute": 65,
+    "side": "away",
+    "player_in": "A. Koum",
+    "player_in_id": "93680",
+    "player_out": "Ulisses Garcia",
+    "player_out_id": "12419"
+   },
+   {
+    "minute": 65,
+    "side": "away",
+    "player_in": "U. Garcia",
+    "player_in_id": "12419",
+    "player_out": "Alexi Koum",
+    "player_out_id": "93680"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "K. Boudache",
+    "player_in_id": null,
+    "player_out": "Ernest Nuamah",
+    "player_out_id": "1263"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "E. Nuamah",
+    "player_in_id": "1263",
+    "player_out": "Kaïl Boudache",
+    "player_out_id": "89wbevcfzkyq9qepocguaef4k"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "R. Kluivert",
+    "player_in_id": "19935",
+    "player_out": "Felix Bacher",
+    "player_out_id": "36875"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "F. Bacher",
+    "player_in_id": "36875",
+    "player_out": "Ruben Kluivert",
+    "player_out_id": "19935"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "R. Himbert",
+    "player_in_id": "104082",
+    "player_out": "Khalis Merah",
+    "player_out_id": "101508"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "K. Merah",
+    "player_in_id": "101508",
+    "player_out": "Remi Himbert",
+    "player_out_id": "104082"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "K. Bezahaf",
+    "player_in_id": null,
+    "player_out": "Amine Harit",
+    "player_out_id": "2027"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "A. Harit",
+    "player_in_id": "2027",
+    "player_out": "Kelyann Bezahaf",
+    "player_out_id": "c4105m0vjb4q2sw4ci02ul8us"
+   }
+  ],
   "names_locale": "ar"
  },
  "incidents": [
@@ -660,45 +757,45 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 7,
-     "Ths": 17,
+     "Fls": 11,
+     "Ths": 27,
      "Ofs": 0,
-     "Crs": 3,
+     "Crs": 9,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 4,
+     "Shof": 8,
      "Shwd": 0,
-     "Shbl": 8,
+     "Shbl": 11,
      "Att": 0,
      "Gks": 1,
-     "Goa": 1,
-     "Pss": 58,
-     "Cos": 4,
-     "Shon": 4,
-     "Xg": 0.71
+     "Goa": 4,
+     "Pss": 62,
+     "Cos": 11,
+     "Shon": 7,
+     "Xg": 1.35
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 10,
-     "Ths": 8,
-     "Ofs": 2,
+     "Fls": 13,
+     "Ths": 15,
+     "Ofs": 4,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
-     "Gks": 3,
-     "Goa": 6,
-     "Pss": 42,
-     "Cos": 0,
+     "Gks": 6,
+     "Goa": 13,
+     "Pss": 38,
+     "Cos": 2,
      "Shon": 3,
-     "Xg": 0.93
+     "Xg": 0.98
     }
    }
   ],
@@ -707,9 +804,9 @@
     "side": "home",
     "first": {
      "Fls": 6,
-     "Ths": 14,
+     "Ths": 16,
      "Ofs": 0,
-     "Crs": 3,
+     "Crs": 2,
      "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
@@ -719,29 +816,29 @@
      "Att": 0,
      "Gks": 1,
      "Goa": 1,
-     "Pss": 60,
+     "Pss": 61,
      "Cos": 4,
      "Shon": 4,
-     "Xg": 0.7
+     "Xg": 0.59
     },
     "second": {
-     "Fls": 1,
-     "Ths": 3,
+     "Fls": 5,
+     "Ths": 11,
      "Ofs": 0,
-     "Crs": 0,
+     "Crs": 7,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 1,
+     "Shof": 5,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 3,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 44,
-     "Cos": 0,
-     "Shon": 0,
-     "Xg": 0.01
+     "Goa": 3,
+     "Pss": 62,
+     "Cos": 7,
+     "Shon": 3,
+     "Xg": 0.76
     }
    },
    {
@@ -760,29 +857,29 @@
      "Att": 0,
      "Gks": 3,
      "Goa": 5,
-     "Pss": 40,
+     "Pss": 39,
      "Cos": 0,
      "Shon": 3,
-     "Xg": 0.93
+     "Xg": 0.94
     },
     "second": {
-     "Fls": 2,
-     "Ths": 2,
-     "Ofs": 1,
+     "Fls": 5,
+     "Ths": 9,
+     "Ofs": 3,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 1,
-     "Pss": 56,
-     "Cos": 0,
+     "Gks": 3,
+     "Goa": 8,
+     "Pss": 38,
+     "Cos": 2,
      "Shon": 0,
-     "Xg": 0
+     "Xg": 0.04
     }
    }
   ]

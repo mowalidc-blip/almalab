@@ -1,6 +1,6 @@
 {
  "id": "1785449",
- "fetched_at": "2026-12-13T20:57:37.395Z",
+ "fetched_at": "2026-12-14T04:48:40.204Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -641,6 +641,118 @@
     "player_in_id": null,
     "player_out": "Matteo Politano",
     "player_out_id": "16574"
+   },
+   {
+    "minute": 61,
+    "side": "home",
+    "player_in": "F. Anguissa",
+    "player_in_id": "16579",
+    "player_out": "Kevin De Bruyne",
+    "player_out_id": "3239"
+   },
+   {
+    "minute": 61,
+    "side": "home",
+    "player_in": "K. De Bruyne",
+    "player_in_id": "3239",
+    "player_out": "André-Frank Zambo Anguissa",
+    "player_out_id": "16579"
+   },
+   {
+    "minute": 66,
+    "side": "away",
+    "player_in": "A. Cisse",
+    "player_in_id": "63152",
+    "player_out": "Omari Hutchinson",
+    "player_out_id": "31038"
+   },
+   {
+    "minute": 66,
+    "side": "away",
+    "player_in": "O. Hutchinson",
+    "player_in_id": "31038",
+    "player_out": "Alphadjo Cisse",
+    "player_out_id": "63152"
+   },
+   {
+    "minute": 66,
+    "side": "away",
+    "player_in": "D. Bartesaghi",
+    "player_in_id": "56171",
+    "player_out": "Fikayo Tomori",
+    "player_out_id": "15877"
+   },
+   {
+    "minute": 66,
+    "side": "away",
+    "player_in": "F. Tomori",
+    "player_in_id": "15877",
+    "player_out": "Davide Bartesaghi",
+    "player_out_id": "56171"
+   },
+   {
+    "minute": 72,
+    "side": "home",
+    "player_in": "S. Lobotka",
+    "player_in_id": "16572",
+    "player_out": "Billy Gilmour",
+    "player_out_id": "15329"
+   },
+   {
+    "minute": 72,
+    "side": "home",
+    "player_in": "B. Gilmour",
+    "player_in_id": "15329",
+    "player_out": "Stanislav Lobotka",
+    "player_out_id": "16572"
+   },
+   {
+    "minute": 72,
+    "side": "home",
+    "player_in": "Alisson Santos",
+    "player_in_id": "65059",
+    "player_out": "Noa Lang",
+    "player_out_id": "19336"
+   },
+   {
+    "minute": 72,
+    "side": "home",
+    "player_in": "N. Lang",
+    "player_in_id": "19336",
+    "player_out": null,
+    "player_out_id": "65059"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "S. Diawara",
+    "player_in_id": "93688",
+    "player_out": "Mario Gila",
+    "player_out_id": "18779"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "Mario Gila",
+    "player_in_id": "18779",
+    "player_out": "Sankhoun Diawara",
+    "player_out_id": "93688"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "A. Jashari",
+    "player_in_id": "12761",
+    "player_out": "Yunus Musah",
+    "player_out_id": "18740"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "Y. Musah",
+    "player_in_id": "18740",
+    "player_out": "Ardon Jashari",
+    "player_out_id": "12761"
    }
   ],
   "names_locale": "ar"
@@ -700,6 +812,69 @@
     "home": 1,
     "away": 1
    }
+  },
+  {
+   "period": 2,
+   "minute": 73,
+   "extra": null,
+   "side": "home",
+   "sort": 3009412017,
+   "type": "yellow",
+   "player": {
+    "id": "19232",
+    "name": "M. Olivera",
+    "full_name": "Mathías Olivera",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 2,
+   "side": "away",
+   "sort": 3009418581,
+   "type": "yellow",
+   "player": {
+    "id": "18755",
+    "name": "L. Modrić",
+    "full_name": "Luka Modrić",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 4,
+   "side": "away",
+   "sort": 3009419481,
+   "type": "yellow",
+   "player": {
+    "id": "9356",
+    "name": "Gonçalo Ramos",
+    "full_name": "Gonçalo Ramos",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -707,45 +882,45 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 5,
-     "Ths": 6,
+     "Fls": 8,
+     "Ths": 13,
      "Ofs": 0,
      "Crs": 2,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 4,
      "Shwd": 0,
      "Shbl": 1,
      "Att": 0,
-     "Gks": 2,
-     "Goa": 1,
-     "Pss": 59,
+     "Gks": 6,
+     "Goa": 7,
+     "Pss": 52,
      "Cos": 3,
-     "Shon": 5,
-     "Xg": 1.25
+     "Shon": 8,
+     "Xg": 1.4
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 1,
-     "Ths": 12,
-     "Ofs": 0,
-     "Crs": 1,
-     "Ycs": 0,
+     "Fls": 6,
+     "Ths": 16,
+     "Ofs": 1,
+     "Crs": 2,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 5,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
-     "Gks": 4,
-     "Goa": 6,
-     "Pss": 41,
-     "Cos": 1,
-     "Shon": 3,
-     "Xg": 0.37
+     "Gks": 7,
+     "Goa": 7,
+     "Pss": 48,
+     "Cos": 5,
+     "Shon": 7,
+     "Xg": 0.69
     }
    }
   ],
@@ -769,26 +944,26 @@
      "Pss": 58,
      "Cos": 3,
      "Shon": 4,
-     "Xg": 1.11
+     "Xg": 0.95
     },
     "second": {
-     "Fls": 0,
-     "Ths": 0,
+     "Fls": 3,
+     "Ths": 7,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 1,
      "Rcs": 0,
      "YRcs": 0,
      "Shof": 0,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 0,
-     "Pss": 64,
+     "Gks": 4,
+     "Goa": 6,
+     "Pss": 46,
      "Cos": 0,
-     "Shon": 1,
-     "Xg": 0.14
+     "Shon": 4,
+     "Xg": 0.45
     }
    },
    {
@@ -813,23 +988,23 @@
      "Xg": 0.23
     },
     "second": {
-     "Fls": 0,
-     "Ths": 1,
-     "Ofs": 0,
-     "Crs": 0,
-     "Ycs": 0,
+     "Fls": 5,
+     "Ths": 5,
+     "Ofs": 1,
+     "Crs": 1,
+     "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 5,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 1,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 0,
-     "Pss": 36,
-     "Cos": 0,
-     "Shon": 1,
-     "Xg": 0.15
+     "Gks": 3,
+     "Goa": 1,
+     "Pss": 54,
+     "Cos": 4,
+     "Shon": 5,
+     "Xg": 0.46
     }
    }
   ]

@@ -1,8 +1,33 @@
 {
  "id": "1922392",
- "fetched_at": "2026-12-13T20:57:42.326Z",
+ "fetched_at": "2026-12-14T04:48:44.720Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 2,
+   "side": "away",
+   "sort": 0,
+   "type": "own_goal",
+   "player": {
+    "id": "0",
+    "name": "",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": "Al Medina Stadium",
