@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-14T09:58:48.590Z",
- "generated_at_cairo": "2026-12-14T11:58:48+02:00",
+ "generated_at": "2026-12-14T21:39:25.352Z",
+ "generated_at_cairo": "2026-12-14T23:39:25+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -15218,8 +15218,8 @@
    "kickoff_utc": "2026-12-14T14:00:00.000Z",
    "kickoff_cairo": "2026-12-14T16:00:00+02:00",
    "time_cairo": "16:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "269706",
@@ -15237,8 +15237,14 @@
     "name_en": "MC Alger",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15253,8 +15259,8 @@
    "kickoff_utc": "2026-12-14T14:20:00.000Z",
    "kickoff_cairo": "2026-12-14T16:20:00+02:00",
    "time_cairo": "16:20",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "2776",
@@ -15272,8 +15278,14 @@
     "name_en": "Al Fahaheel",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15283,13 +15295,13 @@
    "id": "1857565",
    "comp": "egyptian-premier-league",
    "stage_name": "Premier League",
-   "round": "11",
+   "round": null,
    "date": "2026-12-14",
    "kickoff_utc": "2026-12-14T15:00:00.000Z",
    "kickoff_cairo": "2026-12-14T17:00:00+02:00",
    "time_cairo": "17:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "3268",
@@ -15307,8 +15319,14 @@
     "name_en": "Petrojet",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 5,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 1
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "أون سبورت",
@@ -15323,8 +15341,8 @@
    "kickoff_utc": "2026-12-14T15:00:00.000Z",
    "kickoff_cairo": "2026-12-14T17:00:00+02:00",
    "time_cairo": "17:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "3867",
@@ -15342,8 +15360,14 @@
     "name_en": "El Zamalek",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "أون سبورت",
@@ -15358,8 +15382,8 @@
    "kickoff_utc": "2026-12-14T16:35:00.000Z",
    "kickoff_cairo": "2026-12-14T18:35:00+02:00",
    "time_cairo": "18:35",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "298",
@@ -15377,8 +15401,14 @@
     "name_en": "Al-Jahra",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15393,8 +15423,8 @@
    "kickoff_utc": "2026-12-14T17:00:00.000Z",
    "kickoff_cairo": "2026-12-14T19:00:00+02:00",
    "time_cairo": "19:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "3489",
@@ -15412,8 +15442,14 @@
     "name_en": "Beşiktaş",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 3
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15428,8 +15464,8 @@
    "kickoff_utc": "2026-12-14T17:30:00.000Z",
    "kickoff_cairo": "2026-12-14T19:30:00+02:00",
    "time_cairo": "19:30",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "3416",
@@ -15447,8 +15483,14 @@
     "name_en": "Genoa",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 3,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "STARZPLAY",
@@ -15463,8 +15505,8 @@
    "kickoff_utc": "2026-12-14T18:00:00.000Z",
    "kickoff_cairo": "2026-12-14T20:00:00+02:00",
    "time_cairo": "20:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "2860",
@@ -15482,8 +15524,14 @@
     "name_en": "Asyut Petroleum",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 4,
+    "away": 1
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "أون سبورت",
@@ -15498,8 +15546,8 @@
    "kickoff_utc": "2026-12-14T18:00:00.000Z",
    "kickoff_cairo": "2026-12-14T20:00:00+02:00",
    "time_cairo": "20:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "4192",
@@ -15517,8 +15565,14 @@
     "name_en": "National Bank",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "أون سبورت",
@@ -15533,8 +15587,8 @@
    "kickoff_utc": "2026-12-14T19:45:00.000Z",
    "kickoff_cairo": "2026-12-14T21:45:00+02:00",
    "time_cairo": "21:45",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "4238",
@@ -15552,8 +15606,14 @@
     "name_en": "Monza",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "STARZPLAY",
@@ -15568,9 +15628,9 @@
    "kickoff_utc": "2026-12-14T20:00:00.000Z",
    "kickoff_cairo": "2026-12-14T22:00:00+02:00",
    "time_cairo": "22:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "79'",
+   "minute": 79,
    "home": {
     "id": "2871",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8667.png",
@@ -15587,8 +15647,14 @@
     "name_en": "Tottenham Hotspur",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "beIN Sports",
@@ -15598,14 +15664,14 @@
    "id": "1810770",
    "comp": "laliga",
    "stage_name": "LaLiga",
-   "round": "16",
+   "round": null,
    "date": "2026-12-14",
    "kickoff_utc": "2026-12-14T20:00:00.000Z",
    "kickoff_cairo": "2026-12-14T22:00:00+02:00",
    "time_cairo": "22:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "80'",
+   "minute": 80,
    "home": {
     "id": "12635",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8558.png",
@@ -15622,8 +15688,14 @@
     "name_en": "Celta Vigo",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "beIN Sports",
@@ -15638,9 +15710,9 @@
    "kickoff_utc": "2026-12-14T20:15:00.000Z",
    "kickoff_cairo": "2026-12-14T22:15:00+02:00",
    "time_cairo": "22:15",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "65'",
+   "minute": 65,
    "home": {
     "id": "304",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9772.png",
@@ -15657,8 +15729,14 @@
     "name_en": "SC Braga",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -22979,7 +23057,7 @@
   "teams_with_crest": 1147,
   "teams_without_crest": 15,
   "coverage_reduced": 15,
-  "details_fetched": 14,
+  "details_fetched": 27,
   "details_failed": 0,
   "details_stored": 566,
   "untranslated_team_names": []
