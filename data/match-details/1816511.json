@@ -1,6 +1,6 @@
 {
  "id": "1816511",
- "fetched_at": "2026-12-14T21:39:44.686Z",
+ "fetched_at": "2026-12-15T04:48:22.605Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -542,6 +542,102 @@
     "player_in_id": "21139",
     "player_out": "Vitor Carvalho",
     "player_out_id": "21490"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "Rafa",
+    "player_in_id": "21374",
+    "player_out": "Claudio Echeverri",
+    "player_out_id": "67984"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "C. Echeverri",
+    "player_in_id": "67984",
+    "player_out": "Rafa Silva",
+    "player_out_id": "21374"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "D. Lukébakio",
+    "player_in_id": "13769",
+    "player_out": "Andreas Schjelderup",
+    "player_out_id": "1253"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "A. Schjelderup",
+    "player_in_id": "1253",
+    "player_out": "Dodi Lukébakio",
+    "player_out_id": "13769"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "H. Sudakov",
+    "player_in_id": "26342",
+    "player_out": "Fredrik Aursnes",
+    "player_out_id": "20261"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "F. Aursnes",
+    "player_in_id": "20261",
+    "player_out": "Georgiy Sudakov",
+    "player_out_id": "26342"
+   },
+   {
+    "minute": 83,
+    "side": "away",
+    "player_in": "Fran Navarro",
+    "player_in_id": "21486",
+    "player_out": "Pau Víctor",
+    "player_out_id": "54568"
+   },
+   {
+    "minute": 83,
+    "side": "away",
+    "player_in": "Pau Víctor",
+    "player_in_id": "54568",
+    "player_out": "Fran Navarro",
+    "player_out_id": "21486"
+   },
+   {
+    "minute": 83,
+    "side": "away",
+    "player_in": "Diego Rodrigues",
+    "player_in_id": "76486",
+    "player_out": "Jovan Milosevic",
+    "player_out_id": "acrwmucmu5zajj159f30of384"
+   },
+   {
+    "minute": 83,
+    "side": "away",
+    "player_in": "J. Milošević",
+    "player_in_id": null,
+    "player_out": "Diego Rodrigues",
+    "player_out_id": "76486"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "J. Kamiński",
+    "player_in_id": "23052",
+    "player_out": "Gianluca Prestianni",
+    "player_out_id": "24561"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "G. Prestianni",
+    "player_in_id": "24561",
+    "player_out": "Jakub Kaminski",
+    "player_out_id": "23052"
    }
   ],
   "names_locale": "ar"
@@ -778,6 +874,72 @@
     "home": 2,
     "away": 2
    }
+  },
+  {
+   "period": 2,
+   "minute": 68,
+   "extra": null,
+   "side": "away",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "54568",
+    "name": "Pau Víctor",
+    "full_name": "Pau Víctor",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 4,
+   "side": "away",
+   "sort": 1005,
+   "type": "yellow",
+   "player": {
+    "id": "21136",
+    "name": "Bernardo Fontes",
+    "full_name": "Bernardo Caltabiano Parise Fontes",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 5,
+   "side": "home",
+   "sort": 8,
+   "type": "goal",
+   "player": {
+    "id": "21209",
+    "name": "João Palhinha",
+    "full_name": "João Palhinha",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 3,
+    "away": 2
+   }
   }
  ],
  "statistics": {
@@ -785,43 +947,43 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 6,
-     "Ths": 19,
+     "Fls": 9,
+     "Ths": 26,
      "Ofs": 1,
      "Crs": 0,
      "Ycs": 2,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 6,
+     "Shof": 11,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 6,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 1,
-     "Pss": 59,
-     "Cos": 2,
-     "Shon": 5
+     "Gks": 3,
+     "Goa": 3,
+     "Pss": 61,
+     "Cos": 8,
+     "Shon": 10
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 7,
-     "Ths": 8,
+     "Fls": 12,
+     "Ths": 12,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 2,
+     "Ycs": 4,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 4,
+     "Shbl": 5,
      "Att": 0,
-     "Gks": 3,
-     "Goa": 9,
-     "Pss": 41,
-     "Cos": 3,
-     "Shon": 3
+     "Gks": 7,
+     "Goa": 13,
+     "Pss": 39,
+     "Cos": 4,
+     "Shon": 5
     }
    }
   ],
@@ -847,22 +1009,22 @@
      "Shon": 4
     },
     "second": {
-     "Fls": 1,
-     "Ths": 6,
+     "Fls": 4,
+     "Ths": 13,
      "Ofs": 0,
      "Crs": 0,
      "Ycs": 0,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 7,
      "Shwd": 0,
-     "Shbl": 1,
+     "Shbl": 6,
      "Att": 0,
-     "Gks": 1,
-     "Goa": 0,
-     "Pss": 55,
-     "Cos": 1,
-     "Shon": 1
+     "Gks": 3,
+     "Goa": 2,
+     "Pss": 62,
+     "Cos": 7,
+     "Shon": 6
     }
    },
    {
@@ -886,22 +1048,22 @@
      "Shon": 0
     },
     "second": {
-     "Fls": 3,
-     "Ths": 2,
+     "Fls": 8,
+     "Ths": 6,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 2,
+     "Ycs": 4,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
-     "Shbl": 3,
+     "Shbl": 4,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 3,
-     "Pss": 45,
-     "Cos": 2,
-     "Shon": 3
+     "Gks": 4,
+     "Goa": 7,
+     "Pss": 38,
+     "Cos": 3,
+     "Shon": 5
     }
    }
   ]
