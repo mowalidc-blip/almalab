@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T04:47:58.991Z",
- "generated_at_cairo": "2026-12-15T06:47:58+02:00",
+ "generated_at": "2026-12-15T16:00:01.972Z",
+ "generated_at_cairo": "2026-12-15T18:00:01+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -15505,9 +15505,9 @@
    "kickoff_utc": "2026-12-15T14:50:00.000Z",
    "kickoff_cairo": "2026-12-15T16:50:00+02:00",
    "time_cairo": "16:50",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "49'",
+   "minute": 49,
    "home": {
     "id": "444",
     "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/al-hazm-2024.png",
@@ -15524,8 +15524,14 @@
     "name_en": "Al Qadsiah",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 3
+   },
+   "ht": {
+    "home": 1,
+    "away": 3
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "ثمانية",
@@ -15540,8 +15546,8 @@
    "kickoff_utc": "2026-12-15T15:00:00.000Z",
    "kickoff_cairo": "2026-12-15T17:00:00+02:00",
    "time_cairo": "17:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "live",
+   "status_raw": "HT",
    "minute": null,
    "home": {
     "id": "4419",
@@ -15559,8 +15565,14 @@
     "name_en": "Abo Qir Semad",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": "أون سبورت",
@@ -21972,7 +21984,7 @@
    "broadcaster_en": "beIN Sports"
   },
   {
-   "id": "1857590",
+   "id": "1857588",
    "comp": "egyptian-premier-league",
    "stage_name": "Premier League",
    "round": "13",
@@ -21984,54 +21996,19 @@
    "status_raw": "NS",
    "minute": null,
    "home": {
-    "id": "4419",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/178268.png",
-    "abbr": "ELG",
-    "name": "الجونة",
-    "name_en": "El Gounah",
+    "id": "4142",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101754.png",
+    "abbr": "ENP",
+    "name": "إنبي",
+    "name_en": "ENPPI",
     "translated": true
    },
    "away": {
-    "id": "102108",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/ghazl-al-mehalla.png",
-    "abbr": "GHA",
-    "name": "غزل المحلة",
-    "name_en": "Ghazl Al Mehalla",
-    "translated": true
-   },
-   "score": null,
-   "ht": null,
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "أون سبورت",
-   "broadcaster_en": "ON Time Sports"
-  },
-  {
-   "id": "1857596",
-   "comp": "egyptian-premier-league",
-   "stage_name": "Premier League",
-   "round": "13",
-   "date": "2026-12-27",
-   "kickoff_utc": "2026-12-27T15:00:00.000Z",
-   "kickoff_cairo": "2026-12-27T17:00:00+02:00",
-   "time_cairo": "17:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
-   "home": {
-    "id": "3269",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101757.png",
-    "abbr": "ALM",
-    "name": "المقاولون العرب",
-    "name_en": "Al Mokawloon Al Arab",
-    "translated": true
-   },
-   "away": {
-    "id": "7742",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/316504.png",
-    "abbr": "ABO",
-    "name": "أبوقير للأسمدة",
-    "name_en": "Abo Qir Semad",
+    "id": "102107",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/687954.png",
+    "abbr": "NAT",
+    "name": "البنك الأهلي",
+    "name_en": "National Bank",
     "translated": true
    },
    "score": null,
@@ -22147,7 +22124,7 @@
    "broadcaster_en": "beIN Sports"
   },
   {
-   "id": "1857588",
+   "id": "1857599",
    "comp": "egyptian-premier-league",
    "stage_name": "Premier League",
    "round": "13",
@@ -22159,54 +22136,19 @@
    "status_raw": "NS",
    "minute": null,
    "home": {
-    "id": "4142",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101754.png",
-    "abbr": "ENP",
-    "name": "إنبي",
-    "name_en": "ENPPI",
+    "id": "4192",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/517894.png",
+    "abbr": "PYR",
+    "name": "بيراميدز",
+    "name_en": "Pyramids FC",
     "translated": true
    },
    "away": {
-    "id": "102107",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/687954.png",
-    "abbr": "NAT",
-    "name": "البنك الأهلي",
-    "name_en": "National Bank",
-    "translated": true
-   },
-   "score": null,
-   "ht": null,
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "أون سبورت",
-   "broadcaster_en": "ON Time Sports"
-  },
-  {
-   "id": "1857589",
-   "comp": "egyptian-premier-league",
-   "stage_name": "Premier League",
-   "round": "13",
-   "date": "2026-12-27",
-   "kickoff_utc": "2026-12-27T18:00:00.000Z",
-   "kickoff_cairo": "2026-12-27T20:00:00+02:00",
-   "time_cairo": "20:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
-   "home": {
-    "id": "137717",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/modern-sport-2024.png",
-    "abbr": "MOD",
-    "name": "مودرن سبورت",
-    "name_en": "Modern Sport FC",
-    "translated": true
-   },
-   "away": {
-    "id": "4193",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101762.png",
-    "abbr": "ALM",
-    "name": "المصري البورسعيدي",
-    "name_en": "Al Masry",
+    "id": "456",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/80591.png",
+    "abbr": "ELZ",
+    "name": "الزمالك",
+    "name_en": "El Zamalek",
     "translated": true
    },
    "score": null,
@@ -22252,7 +22194,7 @@
    "broadcaster_en": "beIN Sports"
   },
   {
-   "id": "1857597",
+   "id": "1857590",
    "comp": "egyptian-premier-league",
    "stage_name": "Premier League",
    "round": "13",
@@ -22264,19 +22206,54 @@
    "status_raw": "NS",
    "minute": null,
    "home": {
-    "id": "3268",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/585662.png",
-    "abbr": "ZED",
-    "name": "زد",
-    "name_en": "ZED FC",
+    "id": "4419",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/178268.png",
+    "abbr": "ELG",
+    "name": "الجونة",
+    "name_en": "El Gounah",
     "translated": true
    },
    "away": {
-    "id": "3867",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/205189.png",
-    "abbr": "SMO",
-    "name": "سموحة",
-    "name_en": "Smouha SC",
+    "id": "102108",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/ghazl-al-mehalla.png",
+    "abbr": "GHA",
+    "name": "غزل المحلة",
+    "name_en": "Ghazl Al Mehalla",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "أون سبورت",
+   "broadcaster_en": "ON Time Sports"
+  },
+  {
+   "id": "1857596",
+   "comp": "egyptian-premier-league",
+   "stage_name": "Premier League",
+   "round": "13",
+   "date": "2026-12-28",
+   "kickoff_utc": "2026-12-28T15:00:00.000Z",
+   "kickoff_cairo": "2026-12-28T17:00:00+02:00",
+   "time_cairo": "17:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3269",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101757.png",
+    "abbr": "ALM",
+    "name": "المقاولون العرب",
+    "name_en": "Al Mokawloon Al Arab",
+    "translated": true
+   },
+   "away": {
+    "id": "7742",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/316504.png",
+    "abbr": "ABO",
+    "name": "أبوقير للأسمدة",
+    "name_en": "Abo Qir Semad",
     "translated": true
    },
    "score": null,
@@ -22672,7 +22649,7 @@
    "broadcaster_en": null
   },
   {
-   "id": "1857599",
+   "id": "1857593",
    "comp": "egyptian-premier-league",
    "stage_name": "Premier League",
    "round": "13",
@@ -22684,19 +22661,54 @@
    "status_raw": "NS",
    "minute": null,
    "home": {
-    "id": "4192",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/517894.png",
-    "abbr": "PYR",
-    "name": "بيراميدز",
-    "name_en": "Pyramids FC",
+    "id": "137721",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/316488.png",
+    "abbr": "OLY",
+    "name": "القناة",
+    "name_en": "Olympic El Qanah FC",
     "translated": true
    },
    "away": {
-    "id": "456",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/80591.png",
-    "abbr": "ELZ",
-    "name": "الزمالك",
-    "name_en": "El Zamalek",
+    "id": "7480",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/petrojet.png",
+    "abbr": "PET",
+    "name": "بتروجت",
+    "name_en": "Petrojet",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "أون سبورت",
+   "broadcaster_en": "ON Time Sports"
+  },
+  {
+   "id": "1857598",
+   "comp": "egyptian-premier-league",
+   "stage_name": "Premier League",
+   "round": "13",
+   "date": "2026-12-28",
+   "kickoff_utc": "2026-12-28T18:00:00.000Z",
+   "kickoff_cairo": "2026-12-28T20:00:00+02:00",
+   "time_cairo": "20:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "2860",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101745.png",
+    "abbr": "AHL",
+    "name": "الأهلي",
+    "name_en": "Al Ahly",
+    "translated": true
+   },
+   "away": {
+    "id": "4165",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101766.png",
+    "abbr": "ALI",
+    "name": "الاتحاد السكندري",
+    "name_en": "Al-Ittihad Alexandria",
     "translated": true
    },
    "score": null,
@@ -22987,41 +22999,6 @@
    "broadcaster_en": null
   },
   {
-   "id": "1857593",
-   "comp": "egyptian-premier-league",
-   "stage_name": "Premier League",
-   "round": "13",
-   "date": "2026-12-29",
-   "kickoff_utc": "2026-12-29T15:00:00.000Z",
-   "kickoff_cairo": "2026-12-29T17:00:00+02:00",
-   "time_cairo": "17:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
-   "home": {
-    "id": "137721",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/316488.png",
-    "abbr": "OLY",
-    "name": "القناة",
-    "name_en": "Olympic El Qanah FC",
-    "translated": true
-   },
-   "away": {
-    "id": "7480",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/petrojet.png",
-    "abbr": "PET",
-    "name": "بتروجت",
-    "name_en": "Petrojet",
-    "translated": true
-   },
-   "score": null,
-   "ht": null,
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "أون سبورت",
-   "broadcaster_en": "ON Time Sports"
-  },
-  {
    "id": "1857594",
    "comp": "egyptian-premier-league",
    "stage_name": "Premier League",
@@ -23047,6 +23024,41 @@
     "abbr": "ASY",
     "name": "بترول أسيوط",
     "name_en": "Asyut Petroleum",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "أون سبورت",
+   "broadcaster_en": "ON Time Sports"
+  },
+  {
+   "id": "1857595",
+   "comp": "egyptian-premier-league",
+   "stage_name": "Premier League",
+   "round": "13",
+   "date": "2026-12-29",
+   "kickoff_utc": "2026-12-29T15:00:00.000Z",
+   "kickoff_cairo": "2026-12-29T17:00:00+02:00",
+   "time_cairo": "17:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4325",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101747.png",
+    "abbr": "ELG",
+    "name": "طلائع الجيش",
+    "name_en": "El Geish",
+    "translated": true
+   },
+   "away": {
+    "id": "102109",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/608449.png",
+    "abbr": "CER",
+    "name": "سيراميكا كليوباترا",
+    "name_en": "Ceramica Cleopatra",
     "translated": true
    },
    "score": null,
@@ -23162,7 +23174,7 @@
    "broadcaster_en": null
   },
   {
-   "id": "1857595",
+   "id": "1857589",
    "comp": "egyptian-premier-league",
    "stage_name": "Premier League",
    "round": "13",
@@ -23174,19 +23186,19 @@
    "status_raw": "NS",
    "minute": null,
    "home": {
-    "id": "4325",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101747.png",
-    "abbr": "ELG",
-    "name": "طلائع الجيش",
-    "name_en": "El Geish",
+    "id": "137717",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/modern-sport-2024.png",
+    "abbr": "MOD",
+    "name": "مودرن سبورت",
+    "name_en": "Modern Sport FC",
     "translated": true
    },
    "away": {
-    "id": "102109",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/608449.png",
-    "abbr": "CER",
-    "name": "سيراميكا كليوباترا",
-    "name_en": "Ceramica Cleopatra",
+    "id": "4193",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101762.png",
+    "abbr": "ALM",
+    "name": "المصري البورسعيدي",
+    "name_en": "Al Masry",
     "translated": true
    },
    "score": null,
@@ -23197,7 +23209,7 @@
    "broadcaster_en": "ON Time Sports"
   },
   {
-   "id": "1857598",
+   "id": "1857597",
    "comp": "egyptian-premier-league",
    "stage_name": "Premier League",
    "round": "13",
@@ -23209,19 +23221,19 @@
    "status_raw": "NS",
    "minute": null,
    "home": {
-    "id": "2860",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101745.png",
-    "abbr": "AHL",
-    "name": "الأهلي",
-    "name_en": "Al Ahly",
+    "id": "3268",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/585662.png",
+    "abbr": "ZED",
+    "name": "زد",
+    "name_en": "ZED FC",
     "translated": true
    },
    "away": {
-    "id": "4165",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101766.png",
-    "abbr": "ALI",
-    "name": "الاتحاد السكندري",
-    "name_en": "Al-Ittihad Alexandria",
+    "id": "3867",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/205189.png",
+    "abbr": "SMO",
+    "name": "سموحة",
+    "name_en": "Smouha SC",
     "translated": true
    },
    "score": null,
@@ -23476,7 +23488,7 @@
   "teams_with_crest": 1173,
   "teams_without_crest": 15,
   "coverage_reduced": 16,
-  "details_fetched": 7,
+  "details_fetched": 6,
   "details_failed": 0,
   "details_stored": 560,
   "untranslated_team_names": []
