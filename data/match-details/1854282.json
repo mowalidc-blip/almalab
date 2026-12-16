@@ -1,8 +1,105 @@
 {
  "id": "1854282",
- "fetched_at": "2026-12-13T17:48:24.261Z",
+ "fetched_at": "2026-12-16T00:46:13.387Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 20,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "3mutnrdw1bkfuch17b2zeepgq",
+    "name": "A. Khaldi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 59,
+   "extra": null,
+   "side": "away",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "5e34r45kn73z4f03sini6lj6y",
+    "name": "B. Brahimi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 78,
+   "extra": null,
+   "side": "away",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "2di1rj7y02llb6gk4p8i6auc4",
+    "name": "I. Larbi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 10,
+   "side": "home",
+   "sort": 3,
+   "type": "goal",
+   "player": {
+    "id": "3x9z9v3fgu8rcvipcqyo9xm2",
+    "name": "I. Azzi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 2
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,
