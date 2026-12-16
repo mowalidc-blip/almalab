@@ -299,39 +299,14 @@ function header(rel, activeNav) {
 // فما ينفعش نستخدم مفتاح موقع تاني هنا. الحاوية ثابتة 300x250 فوق الفوتر عشان
 // الصفحة ما تتحركش لما الإعلان يوصل، والسكربت inline لأن اللودر بيكتب الإطار
 // وقت التحميل نفسه.
-const AD_UNIT = { key: '99c6720825113d381a8da75f1d263248', width: 300, height: 250 };
 
-function adSlot() {
-  return `<aside class="ad-slot" aria-label="Advertisement">
-  <span class="ad-slot-label">Advertisement</span>
-  <div class="ad-slot-box">
-<script>atOptions={'key':'${AD_UNIT.key}','format':'iframe','height':${AD_UNIT.height},'width':${AD_UNIT.width},'params':{}};</script>
-<script data-cfasync="false" src="https://bauval.org/22/${AD_UNIT.key}"></script>
-  </div>
-</aside>`;
-}
+function adSlot() { return ''; } // Adsterra removed 2026-12-15 by owner decision
 
 // Native Banner (PID 32746176) - جوه المحتوى بعد أول سكشن.
-const NATIVE_UNIT = { id: '6dfc44421bd015306d8cd5a1c5152040' };
-function nativeAdSlot() {
-  return `<aside class="ad-native" aria-label="Advertisement">
-  <span class="ad-slot-label">Advertisement</span>
-<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/${NATIVE_UNIT.id}"></script>
-<div id="container-${NATIVE_UNIT.id}"></div>
-</aside>`;
-}
+function nativeAdSlot() { return ''; } // Adsterra removed 2026-12-15 by owner decision
 
 // 320x50 (PID 32746186) - شريط رفيع فوق الفوتر، أقل من 480px بس.
-const SLIM_UNIT = { key: 'f8ef6ea8bf7d4bf20330049d7c60a417', width: 320, height: 50 };
-function slimAdSlot() {
-  return `<aside class="ad-slim" aria-label="Advertisement">
-  <span class="ad-slot-label">Advertisement</span>
-  <div class="ad-slim-box">
-<script>atOptions={'key':'${SLIM_UNIT.key}','format':'iframe','height':${SLIM_UNIT.height},'width':${SLIM_UNIT.width},'params':{}};</script>
-<script data-cfasync="false" src="https://bauval.org/22/${SLIM_UNIT.key}"></script>
-  </div>
-</aside>`;
-}
+function slimAdSlot() { return ''; } // Adsterra removed 2026-12-15 by owner decision
 
 function footer(rel) {
   return `<footer class="ftr">
