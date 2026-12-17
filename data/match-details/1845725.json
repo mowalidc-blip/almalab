@@ -1,6 +1,6 @@
 {
  "id": "1845725",
- "fetched_at": "2026-12-16T15:39:03.380Z",
+ "fetched_at": "2026-12-17T02:20:16.174Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -28,15 +28,6 @@
       "rate": null
      },
      {
-      "id": "f5eje4do4lvjul2ban3ycraax",
-      "name": "Ziyad bin Abdulwahed bin Abdulhafeez Al Muwallad Al Sahafi",
-      "full_name": "Ziyad bin Abdulwahed bin Abdulhafeez Al Muwallad Al Sahafi",
-      "shirt": 21,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null
-     },
-     {
       "id": "16477",
       "name": "Omar Colley",
       "full_name": "Omar Colley",
@@ -45,6 +36,15 @@
       "pos_name": "Defender",
       "rate": null,
       "name_ar": "عمر كولاي"
+     },
+     {
+      "id": "f5eje4do4lvjul2ban3ycraax",
+      "name": "Ziyad bin Abdulwahed bin Abdulhafeez Al Muwallad Al Sahafi",
+      "full_name": "Ziyad bin Abdulwahed bin Abdulhafeez Al Muwallad Al Sahafi",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
      },
      {
       "id": "73581",
@@ -67,16 +67,6 @@
       "name_ar": "علي الحسين بولحرش"
      },
      {
-      "id": "21446",
-      "name": "Alfa Semedo",
-      "full_name": "Alfa Semedo",
-      "shirt": 30,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "ألفا سيميدو"
-     },
-     {
       "id": "5666",
       "name": "Hugo Moura",
       "full_name": "Hugo Moura",
@@ -85,6 +75,16 @@
       "pos_name": "Midfielder",
       "rate": null,
       "name_ar": "هوغو مورا"
+     },
+     {
+      "id": "21446",
+      "name": "Alfa Semedo",
+      "full_name": "Alfa Semedo",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ألفا سيميدو"
      },
      {
       "id": "79805",
@@ -427,11 +427,476 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 36,
+    "side": "away",
+    "player_in": "Aiman Yahya",
+    "player_in_id": "34514",
+    "player_out": "Nader Abdullah Al-Sharari",
+    "player_out_id": "27520"
+   },
+   {
+    "minute": 36,
+    "side": "away",
+    "player_in": "Nader Al Sharari",
+    "player_in_id": "27520",
+    "player_out": "Ayman Yahya",
+    "player_out_id": "34514"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "Abdullah Al Hamddan",
+    "player_in_id": "94801",
+    "player_out": "Ângelo Gabriel Borges Damaceno",
+    "player_out_id": "2cr72rw2acnnzj3oqd1hwvj10"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "Ângelo",
+    "player_in_id": null,
+    "player_out": "Abdullah Al-Hamddan",
+    "player_out_id": "94801"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "Nawaf Al Harthi",
+    "player_in_id": "73586",
+    "player_out": "Ali Al Hussain",
+    "player_out_id": "93954"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "Al Hussain Boulahrech",
+    "player_in_id": "93954",
+    "player_out": "Nawwaf Al Harthi",
+    "player_out_id": "73586"
+   },
+   {
+    "minute": 86,
+    "side": "away",
+    "player_in": "Sami Al Naji",
+    "player_in_id": "73658",
+    "player_out": "João Félix",
+    "player_out_id": "18922"
+   },
+   {
+    "minute": 86,
+    "side": "away",
+    "player_in": "João Félix",
+    "player_in_id": "18922",
+    "player_out": "Sami Al Naji",
+    "player_out_id": "73658"
+   },
+   {
+    "minute": 86,
+    "side": "away",
+    "player_in": "Abdullah Al Khaibari",
+    "player_in_id": "34498",
+    "player_out": "Samú Costa",
+    "player_out_id": "19205"
+   },
+   {
+    "minute": 86,
+    "side": "away",
+    "player_in": "Samú Costa",
+    "player_in_id": "19205",
+    "player_out": "Abdullah Al Khaibari",
+    "player_out_id": "34498"
+   },
+   {
+    "minute": 86,
+    "side": "away",
+    "player_in": "Abdulrahman Ghareeb",
+    "player_in_id": "33996",
+    "player_out": "Rakan Khalid Al-Ghamdi",
+    "player_out_id": "100523"
+   },
+   {
+    "minute": 86,
+    "side": "away",
+    "player_in": "Rakan Al Ghamdi",
+    "player_in_id": "100523",
+    "player_out": "Abdulrahman Ghareeb",
+    "player_out_id": "33996"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 8,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "28466",
+    "name": "M. Simakan",
+    "full_name": "Mohamed Simakan",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "2cr72rw2acnnzj3oqd1hwvj10",
+    "name": "Ângelo",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 35,
+   "extra": null,
+   "side": "away",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "19205",
+    "name": "Samú Costa",
+    "full_name": "Samú Costa",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "2cr72rw2acnnzj3oqd1hwvj10",
+    "name": "Ângelo",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  {
+   "period": 1,
+   "minute": 37,
+   "extra": null,
+   "side": "away",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "",
+    "name": "",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 1,
+   "side": "home",
+   "sort": 4,
+   "type": "goal",
+   "player": {
+    "id": "ec4coej1l0a7he2896hjbz04q",
+    "name": "Lázaro",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "10671",
+    "name": "F. Sakala",
+    "full_name": "Fashion Sakala",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 57,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "21446",
+    "name": "Alfa Semedo",
+    "full_name": "Alfa Semedo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 66,
+   "extra": null,
+   "side": "away",
+   "sort": 6,
+   "type": "goal",
+   "player": {
+    "id": "27757",
+    "name": "Cristiano Ronaldo",
+    "full_name": "Cristiano Ronaldo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "85oc68xls37jerkaimzc1lv8q",
+    "name": "Nawaf Bu Washl",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  {
+   "period": 2,
+   "minute": 73,
+   "extra": null,
+   "side": "home",
+   "sort": 8,
+   "type": "goal",
+   "player": {
+    "id": "21446",
+    "name": "Alfa Semedo",
+    "full_name": "Alfa Semedo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 3
+   }
+  },
+  {
+   "period": 2,
+   "minute": 78,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "73581",
+    "name": "Mohammed Al Baqawi",
+    "full_name": "Mohammed Al Baqawi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 82,
+   "extra": null,
+   "side": "away",
+   "sort": 9,
+   "type": "goal",
+   "player": {
+    "id": "27757",
+    "name": "Cristiano Ronaldo",
+    "full_name": "Cristiano Ronaldo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "19205",
+    "name": "Samú Costa",
+    "full_name": "Samú Costa",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 4
+   }
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 6,
+     "Ths": 14,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 8,
+     "Pss": 40,
+     "Cos": 2,
+     "Shon": 3
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 9,
+     "Ths": 17,
+     "Ofs": 5,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 8,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 6,
+     "Pss": 60,
+     "Cos": 17,
+     "Shon": 9
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 4,
+     "Ths": 10,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 3,
+     "Pss": 41,
+     "Cos": 1,
+     "Shon": 2
+    },
+    "second": {
+     "Fls": 2,
+     "Ths": 4,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 5,
+     "Pss": 40,
+     "Cos": 1,
+     "Shon": 1
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 7,
+     "Ths": 7,
+     "Ofs": 4,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 59,
+     "Cos": 9,
+     "Shon": 2
+    },
+    "second": {
+     "Fls": 2,
+     "Ths": 10,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 7,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 3,
+     "Pss": 60,
+     "Cos": 8,
+     "Shon": 7
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Majmaah Sports City",
   "city": "Al Majma'ah",

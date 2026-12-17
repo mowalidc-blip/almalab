@@ -1,6 +1,6 @@
 {
  "id": "1845723",
- "fetched_at": "2026-12-16T15:38:58.936Z",
+ "fetched_at": "2026-12-17T02:20:10.653Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -470,6 +470,70 @@
     "player_in_id": "111002",
     "player_out": "Abdulelah Mohammed Al Khaibari",
     "player_out_id": "a9vbwatljpwxj876f4kbnpatw"
+   },
+   {
+    "minute": 63,
+    "side": "home",
+    "player_in": "Mohammed Al Sahihi",
+    "player_in_id": "111001",
+    "player_out": "Hossam Essadak",
+    "player_out_id": "1w1jgait6g4wfxls381rcf9jo"
+   },
+   {
+    "minute": 63,
+    "side": "home",
+    "player_in": "H. Essadak",
+    "player_in_id": null,
+    "player_out": "Mohammed Hussain Al-Sahihi",
+    "player_out_id": "111001"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "Faisal Al Abdulwahed",
+    "player_in_id": null,
+    "player_out": "Lukáš Haraslin",
+    "player_out_id": "8527"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "L. Haraslín",
+    "player_in_id": "8527",
+    "player_out": "Faisal bin Abdullah bin Abdulwahed Al Abdulwahed",
+    "player_out_id": "bow0uobnlbkn9c1efjvuj43kk"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "J. Domingues",
+    "player_in_id": null,
+    "player_out": "Mohammed Sawaan",
+    "player_out_id": "93867"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "Muhammad Sawaan",
+    "player_in_id": "93867",
+    "player_out": "Julien Domingues",
+    "player_out_id": "8zieeo4qsbzwzx6et6h8hy5ex"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "Saad Al Sharfa",
+    "player_in_id": "80046",
+    "player_out": "Abdulaziz Anwar Abdulrahman Al Suwailem",
+    "player_out_id": "a1a7w2s3wxb8cv4kw4ahdml90"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "Abdulaziz Al Suwailem",
+    "player_in_id": null,
+    "player_out": "Saad bin Fahad Al-Sharfa",
+    "player_out_id": "80046"
    }
   ],
   "names_locale": "ar"
@@ -526,6 +590,194 @@
     "home": 1,
     "away": 0
    }
+  },
+  {
+   "period": 2,
+   "minute": 51,
+   "extra": null,
+   "side": "away",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "52463",
+    "name": "Coba da Costa",
+    "full_name": "Coba Gomes Da Costa",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 69,
+   "extra": null,
+   "side": "home",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "111001",
+    "name": "Mohammed Al Sahihi",
+    "full_name": "Mohammed Hussain Al-Sahihi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 71,
+   "extra": null,
+   "side": "away",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "y2bgjlm5k37jfvwnr45abms4",
+    "name": "Guga",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "2mypd48w3kwe3w3ssptps7578",
+    "name": "M. Camara",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 85,
+   "extra": null,
+   "side": "away",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "2mypd48w3kwe3w3ssptps7578",
+    "name": "M. Camara",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 86,
+   "extra": null,
+   "side": "home",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "bow0uobnlbkn9c1efjvuj43kk",
+    "name": "Faisal Al Abdulwahed",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 89,
+   "extra": null,
+   "side": "away",
+   "sort": 4,
+   "type": "goal",
+   "player": {
+    "id": "52463",
+    "name": "Coba da Costa",
+    "full_name": "Coba Gomes Da Costa",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "12306",
+    "name": "Iker Kortajarena",
+    "full_name": "Iker Kortajarena",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 5,
+   "side": "home",
+   "sort": 1005,
+   "type": "second_yellow",
+   "player": {
+    "id": "bow0uobnlbkn9c1efjvuj43kk",
+    "name": "Faisal Al Abdulwahed",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 6,
+   "side": "away",
+   "sort": 1006,
+   "type": "yellow",
+   "player": {
+    "id": "32062",
+    "name": "J. Buckley",
+    "full_name": "John Buckley",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
   }
  ],
  "statistics": {
@@ -533,43 +785,43 @@
    {
     "side": "home",
     "stats": {
-     "Fls": 8,
-     "Ths": 12,
+     "Fls": 20,
+     "Ths": 19,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
-     "Rcs": 0,
+     "Ycs": 1,
+     "Rcs": 1,
      "YRcs": 0,
-     "Shof": 2,
+     "Shof": 4,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 2,
-     "Goa": 4,
-     "Pss": 38,
-     "Cos": 4,
+     "Gks": 3,
+     "Goa": 8,
+     "Pss": 36,
+     "Cos": 6,
      "Shon": 3
     }
    },
    {
     "side": "away",
     "stats": {
-     "Fls": 3,
-     "Ths": 7,
+     "Fls": 11,
+     "Ths": 12,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 1,
+     "Ycs": 4,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 3,
+     "Shof": 7,
      "Shwd": 0,
-     "Shbl": 2,
+     "Shbl": 5,
      "Att": 0,
      "Gks": 2,
-     "Goa": 4,
-     "Pss": 62,
-     "Cos": 6,
-     "Shon": 1
+     "Goa": 7,
+     "Pss": 64,
+     "Cos": 9,
+     "Shon": 4
     }
    }
   ],
@@ -590,26 +842,26 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 4,
-     "Pss": 40,
+     "Pss": 39,
      "Cos": 4,
      "Shon": 3
     },
     "second": {
-     "Fls": 2,
-     "Ths": 0,
+     "Fls": 14,
+     "Ths": 7,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
-     "Rcs": 0,
+     "Ycs": 1,
+     "Rcs": 1,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 2,
      "Shwd": 0,
      "Shbl": 0,
      "Att": 0,
-     "Gks": 0,
-     "Goa": 0,
-     "Pss": 21,
-     "Cos": 0,
+     "Gks": 1,
+     "Goa": 4,
+     "Pss": 34,
+     "Cos": 2,
      "Shon": 0
     }
    },
@@ -629,27 +881,27 @@
      "Att": 0,
      "Gks": 2,
      "Goa": 4,
-     "Pss": 60,
+     "Pss": 61,
      "Cos": 6,
      "Shon": 1
     },
     "second": {
-     "Fls": 0,
-     "Ths": 2,
+     "Fls": 8,
+     "Ths": 7,
      "Ofs": 0,
      "Crs": 0,
-     "Ycs": 0,
+     "Ycs": 3,
      "Rcs": 0,
      "YRcs": 0,
-     "Shof": 0,
+     "Shof": 4,
      "Shwd": 0,
-     "Shbl": 0,
+     "Shbl": 3,
      "Att": 0,
      "Gks": 0,
-     "Goa": 0,
-     "Pss": 79,
-     "Cos": 0,
-     "Shon": 0
+     "Goa": 3,
+     "Pss": 66,
+     "Cos": 3,
+     "Shon": 3
     }
    }
   ]
