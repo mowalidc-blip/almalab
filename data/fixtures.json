@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T01:28:08.023Z",
- "generated_at_cairo": "2026-12-18T03:28:08+02:00",
+ "generated_at": "2026-12-18T10:48:13.922Z",
+ "generated_at_cairo": "2026-12-18T12:48:13+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -3730,41 +3730,6 @@
     "home": 2,
     "away": 1
    },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1790271",
-   "comp": "eredivisie",
-   "stage_name": "Eredivisie",
-   "round": "15",
-   "date": "2026-12-06",
-   "kickoff_utc": "2026-12-06T15:45:00.000Z",
-   "kickoff_cairo": "2026-12-06T17:45:00+02:00",
-   "time_cairo": "17:45",
-   "state": "postponed",
-   "status_raw": "Postp.",
-   "minute": null,
-   "home": {
-    "id": "3334",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10217.png",
-    "abbr": "ADO",
-    "name": "أدو دن هاخ",
-    "name_en": "ADO Den Haag",
-    "translated": true
-   },
-   "away": {
-    "id": "274",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10218.png",
-    "abbr": "EXC",
-    "name": "إكسلسيور",
-    "name_en": "Excelsior",
-    "translated": true
-   },
-   "score": null,
-   "ht": null,
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -24072,8 +24037,8 @@
  "stats": {
   "requests": 30,
   "utc_days_requested": 30,
-  "raw_events_scanned": 680,
-  "matches_kept": 615,
+  "raw_events_scanned": 679,
+  "matches_kept": 614,
   "per_competition": {
    "super-lig": 26,
    "iraq-stars-league": 44,
@@ -24088,7 +24053,7 @@
    "serie-a": 29,
    "kuwait-premier-league": 13,
    "bundesliga": 26,
-   "eredivisie": 25,
+   "eredivisie": 24,
    "primeira-liga": 33,
    "botola-pro": 33,
    "ligue-1": 17,
@@ -24100,12 +24065,12 @@
    "europa-league": 18,
    "jordan-pro-league": 15
   },
-  "teams_with_crest": 1214,
+  "teams_with_crest": 1212,
   "teams_without_crest": 16,
   "coverage_reduced": 15,
-  "details_fetched": 22,
+  "details_fetched": 5,
   "details_failed": 0,
-  "details_stored": 511,
+  "details_stored": 510,
   "untranslated_team_names": []
  }
 }
