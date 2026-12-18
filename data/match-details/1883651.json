@@ -1,14 +1,213 @@
 {
  "id": "1883651",
- "fetched_at": "2026-12-13T17:53:58.192Z",
+ "fetched_at": "2026-12-18T01:28:44.349Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "20047",
+      "name": "Joël Drommel",
+      "full_name": "Joël Drommel",
+      "shirt": 16,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "جويل درومل"
+     },
+     {
+      "id": "72396",
+      "name": "Krzysztof Kurowski",
+      "full_name": "Krzysztof Kurowski",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "20142",
+      "name": "Robin Pröpper",
+      "full_name": "Robin Pröpper",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "روبن نظيف"
+     },
+     {
+      "id": "48475",
+      "name": "Stav Lemkin",
+      "full_name": "Stav Lemkin",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ستاف ليمكين"
+     },
+     {
+      "id": "103198",
+      "name": "Michal Rosiak",
+      "full_name": "Michal Rosiak",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "49548",
+      "name": "Daouda Weidmann",
+      "full_name": "Daouda Weidmann",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "داودا فيدمان"
+     },
+     {
+      "id": "20154",
+      "name": "Ramiz Zerrouki",
+      "full_name": "Ramiz Zerrouki",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "رامز الزروقي"
+     },
+     {
+      "id": "40109",
+      "name": "Sondre Orjasaeter",
+      "full_name": "Sondre Orjasaeter",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20601",
+      "name": "Younes Taha",
+      "full_name": "Younes Taha",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15978",
+      "name": "Marko Pjaca",
+      "full_name": "Marko Pjaca",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماركو باكا"
+     },
+     {
+      "id": "82244",
+      "name": "Lucas Vennegoor of Hesselink",
+      "full_name": "Lucas Vennegoor of Hesselink",
+      "shirt": 25,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "bench": [
+     {
+      "id": "4i5i204kbg1we22h8cabtb1n8",
+      "name": "Jordy Bawuah",
+      "full_name": "Jordy Bawuah",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "63473",
+      "name": "Gijs Besselink",
+      "full_name": "Gijs Besselink",
+      "shirt": 41,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جيس بيسيلينك"
+     },
+     {
+      "id": "103168",
+      "name": "Yannick Gerritsen",
+      "full_name": "Yannick Gerritsen",
+      "shirt": 31,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "cxbmtzimrfxl6m972cn7bdyc4",
+      "name": "Nigel Groenewald",
+      "full_name": "Nigel Groenewald",
+      "shirt": 36,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20101",
+      "name": "Kristian Hlynsson",
+      "full_name": "Kristian Hlynsson",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "17fnfvb45ujct8oddecyw9ams",
+      "name": "Jip Meilink",
+      "full_name": "Jip Meilink",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "111285",
+      "name": "Benjamin Nagel",
+      "full_name": "Benjamin Nagel",
+      "shirt": 26,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20073",
+      "name": "Remko Pasveer",
+      "full_name": "Remko Pasveer",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ريمكو باسفير"
+     },
+     {
+      "id": "63163",
+      "name": "Filip Thorvaldsen",
+      "full_name": "Filip Thorvaldsen",
+      "shirt": 17,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "113976",
+      "name": "Bjorn Titulaer",
+      "full_name": "Bjorn Titulaer",
+      "shirt": 33,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "37213",
      "name": "John van den Brom",
@@ -23,11 +222,197 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "5-3-2",
+    "starters": [
+     {
+      "id": "35804",
+      "name": "Temirlan Anarbekov",
+      "full_name": "Temirlan Anarbekov",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "تيميرلان أنربكوف"
+     },
+     {
+      "id": "35793",
+      "name": "Damir Kassabulat",
+      "full_name": "Damir Kassabulat",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "دامير كاسابولات"
+     },
+     {
+      "id": "27524",
+      "name": "Aleksandr Martynovich",
+      "full_name": "Aleksandr Martynovich",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "35795",
+      "name": "Alexandr Shirobokov",
+      "full_name": "Alexandr Shirobokov",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ألكسندر شيروبوكوف"
+     },
+     {
+      "id": "23011",
+      "name": "Luis Mata",
+      "full_name": "Luis Mata",
+      "shirt": 3,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "لويس ماتا"
+     },
+     {
+      "id": "105414",
+      "name": "Aleksandr Mrynskiy",
+      "full_name": "Aleksandr Mrynskiy",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ألكسندر مرينسكي"
+     },
+     {
+      "id": "51571",
+      "name": "Jaakko Oksanen",
+      "full_name": "Jaakko Oksanen",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جاكو أوكسانين"
+     },
+     {
+      "id": "db4tif44awujo30rwmvshu7hm",
+      "name": "Gustavo Pinto Mendonça",
+      "full_name": "Gustavo Pinto Mendonça",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "110128",
+      "name": "Azamat Tuyakbaev",
+      "full_name": "Azamat Tuyakbaev",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أزامات تياكبايف"
+     },
+     {
+      "id": "8864",
+      "name": "Oiva Jukkola",
+      "full_name": "Oiva Jukkola",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "67852",
+      "name": "Edmilson Filho",
+      "full_name": "Edmilson Filho",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ادميلسون"
+     }
+    ],
+    "bench": [
+     {
+      "id": "105415",
+      "name": "Olzhas Baybek",
+      "full_name": "Olzhas Baybek",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أولزهاس بايبك"
+     },
+     {
+      "id": "110129",
+      "name": "Ismail Bekbolat",
+      "full_name": "Ismail Bekbolat",
+      "shirt": 81,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "إسماعيل بيكبولات"
+     },
+     {
+      "id": "apcxpcrps878t5t7jpyyk5o9g",
+      "name": "Mansur Birkurmanov",
+      "full_name": "Mansur Birkurmanov",
+      "shirt": 15,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "2vk48aogwhpuocqgu3ih72978",
+      "name": "Akezhan Kalikulov",
+      "full_name": "Akezhan Kalikulov",
+      "shirt": 73,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "106517",
+      "name": "Sherkhan Kalmurza",
+      "full_name": "Sherkhan Kalmurza",
+      "shirt": 82,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "شيركان كالمورزا"
+     },
+     {
+      "id": "105420",
+      "name": "Adlan Nurgaliev",
+      "full_name": "Adlan Nurgaliev",
+      "shirt": 32,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أدلان نورغاليف"
+     },
+     {
+      "id": "35808",
+      "name": "Adilet Sadybekov",
+      "full_name": "Adilet Sadybekov",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أديليت ساديبكوف"
+     },
+     {
+      "id": "bet66wy2n219304l6lturst90",
+      "name": "Daniyar Tashpulatov",
+      "full_name": "Daniyar Tashpulatov",
+      "shirt": 59,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     }
+    ],
     "coach": {
-     "id": "1823032",
+     "id": "cno63ebqftx3zwui5e7ojiz9w",
      "name": "Zhora Arutyunyan",
      "full_name": "Zhora Arutyunyan",
      "shirt": null,
@@ -38,18 +423,483 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 23,
+    "side": "away",
+    "player_in": "I. Bekbolat",
+    "player_in_id": "110129",
+    "player_out": "Oiva Jukkola",
+    "player_out_id": "8864"
+   },
+   {
+    "minute": 23,
+    "side": "away",
+    "player_in": "O. Jukkola",
+    "player_in_id": "8864",
+    "player_out": "Ismail Bekbolat",
+    "player_out_id": "110129"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "O. Baybek",
+    "player_in_id": "105415",
+    "player_out": "Jaakko Oksanen",
+    "player_out_id": "51571"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "J. Oksanen",
+    "player_in_id": "51571",
+    "player_out": "Olzhas Baybek",
+    "player_out_id": "105415"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "J. Meilink",
+    "player_in_id": null,
+    "player_out": "Stav Lemkin",
+    "player_out_id": "48475"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "S. Lemkin",
+    "player_in_id": "48475",
+    "player_out": "Jip Meilink",
+    "player_out_id": "17fnfvb45ujct8oddecyw9ams"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "F. Thorvaldsen",
+    "player_in_id": "63163",
+    "player_out": "Sondre Orjasaeter",
+    "player_out_id": "40109"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "S. Ørjasæter",
+    "player_in_id": "40109",
+    "player_out": "Filip Thorvaldsen",
+    "player_out_id": "63163"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "K. Hlynsson",
+    "player_in_id": "20101",
+    "player_out": "Marko Pjaca",
+    "player_out_id": "15978"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "M. Pjaca",
+    "player_in_id": "15978",
+    "player_out": "Kristian Hlynsson",
+    "player_out_id": "20101"
+   },
+   {
+    "minute": 75,
+    "side": "away",
+    "player_in": "M. Birkurmanov",
+    "player_in_id": null,
+    "player_out": "Azamat Tuyakbaev",
+    "player_out_id": "110128"
+   },
+   {
+    "minute": 75,
+    "side": "away",
+    "player_in": "A. Tuyakbaev",
+    "player_in_id": "110128",
+    "player_out": "Mansur Birkurmanov",
+    "player_out_id": "apcxpcrps878t5t7jpyyk5o9g"
+   },
+   {
+    "minute": 76,
+    "side": "away",
+    "player_in": "A. Sadybekov",
+    "player_in_id": "35808",
+    "player_out": "Alexandr Shirobokov",
+    "player_out_id": "35795"
+   },
+   {
+    "minute": 76,
+    "side": "away",
+    "player_in": "A. Shirobokov",
+    "player_in_id": "35795",
+    "player_out": "Adilet Sadybekov",
+    "player_out_id": "35808"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "J. Bawuah",
+    "player_in_id": null,
+    "player_out": "Daouda Weidmann",
+    "player_out_id": "49548"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "D. Weidmann",
+    "player_in_id": "49548",
+    "player_out": "Jordy Bawuah",
+    "player_out_id": "4i5i204kbg1we22h8cabtb1n8"
+   },
+   {
+    "minute": 83,
+    "side": "away",
+    "player_in": "A. Kalikulov",
+    "player_in_id": null,
+    "player_out": "Aleksandr Mrynskiy",
+    "player_out_id": "105414"
+   },
+   {
+    "minute": 83,
+    "side": "away",
+    "player_in": "A. Mrynskiy",
+    "player_in_id": "105414",
+    "player_out": "Akezhan Kalikulov",
+    "player_out_id": "2vk48aogwhpuocqgu3ih72978"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "B. Titulaer",
+    "player_in_id": "113976",
+    "player_out": "Krzysztof Kurowski",
+    "player_out_id": "72396"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "K. Kurowski",
+    "player_in_id": "72396",
+    "player_out": "Bjorn Titulaer",
+    "player_out_id": "113976"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 12,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "72396",
+    "name": "K. Kurowski",
+    "full_name": "Krzysztof Kurowski",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "20601",
+    "name": "Y. Taha",
+    "full_name": "Younes Taha",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 29,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "110128",
+    "name": "A. Tuyakbaev",
+    "full_name": "Azamat Tuyakbaev",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 33,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "72396",
+    "name": "K. Kurowski",
+    "full_name": "Krzysztof Kurowski",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 39,
+   "extra": null,
+   "side": "away",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "105414",
+    "name": "A. Mrynskiy",
+    "full_name": "Aleksandr Mrynskiy",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 60,
+   "extra": null,
+   "side": "away",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "110129",
+    "name": "I. Bekbolat",
+    "full_name": "Ismail Bekbolat",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 87,
+   "extra": null,
+   "side": "home",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "20601",
+    "name": "Y. Taha",
+    "full_name": "Younes Taha",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 89,
+   "extra": null,
+   "side": "home",
+   "sort": 1005,
+   "type": "yellow",
+   "player": {
+    "id": "20142",
+    "name": "R. Pröpper",
+    "full_name": "Robin Pröpper",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": null,
+   "side": "away",
+   "sort": 1006,
+   "type": "yellow",
+   "player": {
+    "id": "67852",
+    "name": "Edmilson",
+    "full_name": "Edmilson Filho",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 15,
+     "Ths": 18,
+     "Ofs": 3,
+     "Crs": 0,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 7,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 8,
+     "Pss": 68,
+     "Cos": 4,
+     "Shon": 6
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 10,
+     "Ths": 19,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 4,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 6,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 8,
+     "Pss": 32,
+     "Cos": 3,
+     "Shon": 2
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 8,
+     "Ths": 8,
+     "Ofs": 3,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 67,
+     "Cos": 1,
+     "Shon": 3
+    },
+    "second": {
+     "Fls": 7,
+     "Ths": 10,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 4,
+     "Pss": 68,
+     "Cos": 3,
+     "Shon": 3
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 3,
+     "Ths": 10,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 33,
+     "Cos": 3,
+     "Shon": 2
+    },
+    "second": {
+     "Fls": 7,
+     "Ths": 9,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 4,
+     "Pss": 32,
+     "Cos": 0,
+     "Shon": 0
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "De Grolsch Veste",
   "city": "Enschede",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "P. Kolaric",
+  "referee_country": "Croatia"
  },
  "previous_lineups": {
   "sides": [

@@ -1,14 +1,230 @@
 {
  "id": "1883629",
- "fetched_at": "2026-12-13T17:53:48.098Z",
+ "fetched_at": "2026-12-18T01:28:36.027Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "19608",
+      "name": "Davy Roef",
+      "full_name": "Davy Roef",
+      "shirt": 33,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "دايفي روف"
+     },
+     {
+      "id": "14949",
+      "name": "Tiago Araujo",
+      "full_name": "Tiago Araujo",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "32372",
+      "name": "Siebe Van der Heyden",
+      "full_name": "Siebe Van der Heyden",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "سيبي فان دير هايدن"
+     },
+     {
+      "id": "72ktbetrzo54vpcs518wcax62",
+      "name": "Maksim Paskotsi",
+      "full_name": "Maksim Paskotsi",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "113664",
+      "name": "Matties Volckaert",
+      "full_name": "Matties Volckaert",
+      "shirt": 57,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19715",
+      "name": "Leonardo Lopes",
+      "full_name": "Leonardo Lopes",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ليوناردو دا سيلفا لوبيز"
+     },
+     {
+      "id": "19467",
+      "name": "Mathias Delorge-Knieper",
+      "full_name": "Mathias Delorge-Knieper",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3758",
+      "name": "Momodou Lamin Sonko",
+      "full_name": "Momodou Lamin Sonko",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "مومودو لامين سونكو"
+     },
+     {
+      "id": "60687",
+      "name": "Aime Omgba",
+      "full_name": "Aime Omgba",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "100441",
+      "name": "Hyllarion Goore",
+      "full_name": "Hyllarion Goore",
+      "shirt": 45,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6ycq440aqn10ddfnasnlxtogk",
+      "name": "Ibrahima Cisse",
+      "full_name": "Ibrahima Cisse",
+      "shirt": 75,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "bench": [
+     {
+      "id": "81974",
+      "name": "Abdul Rachid Ayinde",
+      "full_name": "Abdul Rachid Ayinde",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "865znq723gfdwfn8dxce8ax3o",
+      "name": "Preben Blondeel",
+      "full_name": "Preben Blondeel",
+      "shirt": 71,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "13830",
+      "name": "László Bénes",
+      "full_name": "László Bénes",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "لاسزلو بينيس"
+     },
+     {
+      "id": "96760",
+      "name": "Gilles De Meyer",
+      "full_name": "Gilles De Meyer",
+      "shirt": 35,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "f1ddydnv64e9kym2ueuzkg0es",
+      "name": "Mamadou Diallo",
+      "full_name": "Mamadou Diallo",
+      "shirt": 56,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "103900",
+      "name": "Mohammed Jamel El Adfaoui",
+      "full_name": "Mohammed Jamel El Adfaoui",
+      "shirt": 28,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "34064",
+      "name": "Abdelkahar Kadri",
+      "full_name": "Abdelkahar Kadri",
+      "shirt": 37,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "عبد القهار قادري"
+     },
+     {
+      "id": "20070",
+      "name": "Kjell Peersman",
+      "full_name": "Kjell Peersman",
+      "shirt": 30,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "19628",
+      "name": "Matisse Samoise",
+      "full_name": "Matisse Samoise",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماتيس سامويس"
+     },
+     {
+      "id": "6zo1ykc0n2njq5xnx0tiuluz8",
+      "name": "El Hadji Seck",
+      "full_name": "El Hadji Seck",
+      "shirt": 59,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "wfnh772q3r95omx4rbkret5g",
+      "name": "Josué Vergara",
+      "full_name": "Josué Vergara",
+      "shirt": 47,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "79332",
+      "name": "Kyrell Wilson",
+      "full_name": "Kyrell Wilson",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "63914",
      "name": "Rik De Mil",
@@ -22,9 +238,223 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "44428",
+      "name": "Simen Vidtun Nilsen",
+      "full_name": "Simen Vidtun Nilsen",
+      "shirt": 12,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "40068",
+      "name": "Vetle Dragsnes",
+      "full_name": "Vetle Dragsnes",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فيتلي دراجنيس"
+     },
+     {
+      "id": "20023",
+      "name": "Neraysho Kasanwirjo",
+      "full_name": "Neraysho Kasanwirjo",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "نرايشو كاسانويرجو"
+     },
+     {
+      "id": "438",
+      "name": "Fredrik Knudsen",
+      "full_name": "Fredrik Knudsen",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فريدريك كنودسن"
+     },
+     {
+      "id": "3722",
+      "name": "Leo Cornic",
+      "full_name": "Leo Cornic",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "82428",
+      "name": "Eggert Aron Gudmundsson",
+      "full_name": "Eggert Aron Gudmundsson",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إيغيرت آرون جودموندسون"
+     },
+     {
+      "id": "451",
+      "name": "Niklas Jensen Wassberg",
+      "full_name": "Niklas Jensen Wassberg",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نيكلاس واسبيرج"
+     },
+     {
+      "id": "40099",
+      "name": "Ulrik Mathisen",
+      "full_name": "Ulrik Mathisen",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أولريك ماثيسن"
+     },
+     {
+      "id": "440",
+      "name": "Niklas Castro",
+      "full_name": "Niklas Castro",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "نيكلاس كاسترو"
+     },
+     {
+      "id": "474",
+      "name": "Noah Jean Holm",
+      "full_name": "Noah Jean Holm",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "نوح جان هولم"
+     },
+     {
+      "id": "38194",
+      "name": "Kristall Mani Ingason",
+      "full_name": "Kristall Mani Ingason",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "bench": [
+     {
+      "id": "9wlw784vpk78yc2x44kk2g36c",
+      "name": "Brage Haugen",
+      "full_name": "Brage Haugen",
+      "shirt": 43,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "387g5ct6oe4ygqo7zohw7t89g",
+      "name": "Sondre Vindenes",
+      "full_name": "Sondre Vindenes",
+      "shirt": 37,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "40150",
+      "name": "Kristian Eriksen",
+      "full_name": "Kristian Eriksen",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كريستيان إريكسن"
+     },
+     {
+      "id": "433",
+      "name": "Bård Finne",
+      "full_name": "Bård Finne",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "بارد فين"
+     },
+     {
+      "id": "111333",
+      "name": "Julian Laegreid",
+      "full_name": "Julian Laegreid",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "436",
+      "name": "Mathias Dyngeland",
+      "full_name": "Mathias Dyngeland",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ماثياس دينجيلاند"
+     },
+     {
+      "id": "38183",
+      "name": "Saevar Atli Magnusson",
+      "full_name": "Saevar Atli Magnusson",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "سايفار ماغنوسون"
+     },
+     {
+      "id": "59xpciqkh74ub5kml590f7ris",
+      "name": "Håkon Melås Hellesøy",
+      "full_name": "Håkon Melås Hellesøy",
+      "shirt": 36,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "44422",
+      "name": "Joachim Soltvedt",
+      "full_name": "Joachim Soltvedt",
+      "shirt": 17,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "يواخيم سولتفيدت"
+     },
+     {
+      "id": "54510",
+      "name": "Jonas Tviberg Torsvik",
+      "full_name": "Jonas Tviberg Torsvik",
+      "shirt": 15,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جوناس تفيبرغ تورسفيك"
+     },
+     {
+      "id": "8vnoikvuc2v2xszyhy6kbfor8",
+      "name": "Torjus Mellingen",
+      "full_name": "Torjus Mellingen",
+      "shirt": 48,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "427",
      "name": "Eirik Horneland",
@@ -37,17 +467,554 @@
     "unavailable": []
    }
   ],
-  "subs": []
+  "subs": [
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "M. Samoise",
+    "player_in_id": "19628",
+    "player_out": "Hyllarion Goore",
+    "player_out_id": "100441"
+   },
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "H. Goore",
+    "player_in_id": "100441",
+    "player_out": "Matisse Samoise",
+    "player_out_id": "19628"
+   },
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "J. Vergara",
+    "player_in_id": null,
+    "player_out": "Ibrahima Cisse",
+    "player_out_id": "6ycq440aqn10ddfnasnlxtogk"
+   },
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "I. Cisse",
+    "player_in_id": null,
+    "player_out": "Josué Vergara",
+    "player_out_id": "wfnh772q3r95omx4rbkret5g"
+   },
+   {
+    "minute": 72,
+    "side": "away",
+    "player_in": "J. Torsvik",
+    "player_in_id": "54510",
+    "player_out": "Fredrik Knudsen",
+    "player_out_id": "438"
+   },
+   {
+    "minute": 72,
+    "side": "away",
+    "player_in": "F. Knudsen",
+    "player_in_id": "438",
+    "player_out": "Jonas Tviberg Torsvik",
+    "player_out_id": "54510"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "A. Kadri",
+    "player_in_id": "34064",
+    "player_out": "Aime Omgba",
+    "player_out_id": "60687"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "A. Omgba",
+    "player_in_id": "60687",
+    "player_out": "Abdelkahar Kadri",
+    "player_out_id": "34064"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "E. Seck",
+    "player_in_id": null,
+    "player_out": "Momodou Lamin Sonko",
+    "player_out_id": "3758"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "M. Sonko",
+    "player_in_id": "3758",
+    "player_out": "El Hadji Seck",
+    "player_out_id": "6zo1ykc0n2njq5xnx0tiuluz8"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "K. Eriksen",
+    "player_in_id": "40150",
+    "player_out": "Ulrik Mathisen",
+    "player_out_id": "40099"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "U. Mathisen",
+    "player_in_id": "40099",
+    "player_out": "Kristian Eriksen",
+    "player_out_id": "40150"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "J. Lægreid",
+    "player_in_id": "111333",
+    "player_out": "Niklas Castro",
+    "player_out_id": "440"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "N. Castro",
+    "player_in_id": "440",
+    "player_out": "Julian Laegreid",
+    "player_out_id": "111333"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "M. El Âdfaoui",
+    "player_in_id": "103900",
+    "player_out": "Mathias Delorge-Knieper",
+    "player_out_id": "19467"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "M. Delorge",
+    "player_in_id": "19467",
+    "player_out": "Mohammed Jamel El Adfaoui",
+    "player_out_id": "103900"
+   }
+  ],
+  "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 7,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "438",
+    "name": "F. Knudsen",
+    "full_name": "Fredrik Knudsen",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 12,
+   "extra": null,
+   "side": "home",
+   "sort": 1000000,
+   "type": "penalty_missed",
+   "player": {
+    "id": "3758",
+    "name": "M. Sonko",
+    "full_name": "Momodou Lamin Sonko",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "VAR",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 13,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "3758",
+    "name": "M. Sonko",
+    "full_name": "Momodou Lamin Sonko",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "6ycq440aqn10ddfnasnlxtogk",
+    "name": "I. Cisse",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 37,
+   "extra": null,
+   "side": "away",
+   "sort": 104,
+   "type": "shot_missed",
+   "player": {
+    "id": "438",
+    "name": "F. Knudsen",
+    "full_name": "Fredrik Knudsen",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "no_goal",
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 2,
+   "side": "away",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "3722",
+    "name": "L. Cornic",
+    "full_name": "Leo Cornic",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 6,
+   "side": "home",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "19467",
+    "name": "M. Delorge",
+    "full_name": "Mathias Delorge-Knieper",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 48,
+   "extra": null,
+   "side": "home",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "6ycq440aqn10ddfnasnlxtogk",
+    "name": "I. Cisse",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "3758",
+    "name": "M. Sonko",
+    "full_name": "Momodou Lamin Sonko",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 50,
+   "extra": null,
+   "side": "home",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "60687",
+    "name": "A. Omgba",
+    "full_name": "Aime Omgba",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 59,
+   "extra": null,
+   "side": "away",
+   "sort": 1000001,
+   "type": "penalty_missed",
+   "player": {
+    "id": "440",
+    "name": "N. Castro",
+    "full_name": "Niklas Castro",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "VAR",
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 81,
+   "extra": null,
+   "side": "away",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "474",
+    "name": "N. Holm",
+    "full_name": "Noah Jean Holm",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 83,
+   "extra": null,
+   "side": "away",
+   "sort": 1005,
+   "type": "yellow",
+   "player": {
+    "id": "82428",
+    "name": "Eggert Gudmundsson",
+    "full_name": "Eggert Aron Gudmundsson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 1,
+   "side": "home",
+   "sort": 1006,
+   "type": "yellow",
+   "player": {
+    "id": "14949",
+    "name": "Tiago Araújo",
+    "full_name": "Tiago Araujo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 9,
+     "Ths": 17,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 9,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 4,
+     "Pss": 50,
+     "Cos": 6,
+     "Shon": 9
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 10,
+     "Ths": 17,
+     "Ofs": 4,
+     "Crs": 0,
+     "Ycs": 4,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 7,
+     "Goa": 9,
+     "Pss": 50,
+     "Cos": 6,
+     "Shon": 5
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 3,
+     "Ths": 10,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 1,
+     "Pss": 52,
+     "Cos": 3,
+     "Shon": 6
+    },
+    "second": {
+     "Fls": 6,
+     "Ths": 7,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 4,
+     "Goa": 3,
+     "Pss": 48,
+     "Cos": 3,
+     "Shon": 3
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 5,
+     "Ths": 7,
+     "Ofs": 4,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 3,
+     "Pss": 48,
+     "Cos": 0,
+     "Shon": 1
+    },
+    "second": {
+     "Fls": 5,
+     "Ths": 10,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 6,
+     "Pss": 52,
+     "Cos": 6,
+     "Shon": 4
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Ghelamco Arena",
   "city": "Gent",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "N. Dabanovic",
+  "referee_country": "Montenegro"
  },
  "previous_lineups": {
   "sides": [

@@ -1,14 +1,218 @@
 {
  "id": "1883688",
- "fetched_at": "2026-12-13T17:54:04.306Z",
+ "fetched_at": "2026-12-18T01:28:49.339Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "11974",
+      "name": "Klemen Mihelak",
+      "full_name": "Klemen Mihelak",
+      "shirt": 99,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "8308",
+      "name": "Jiri Slama",
+      "full_name": "Jiri Slama",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "28982",
+      "name": "Nemanja Tekijaski",
+      "full_name": "Nemanja Tekijaski",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "1jjin4rv03nnpbdgr7qr0gzys",
+      "name": "Dusan Pavlovic",
+      "full_name": "Dusan Pavlovic",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "8595",
+      "name": "Vakhtang Chanturishvili",
+      "full_name": "Vakhtang Chanturishvili",
+      "shirt": 7,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فاختانغ شانتوريشفيلي"
+     },
+     {
+      "id": "20922",
+      "name": "Richard Sedlacek",
+      "full_name": "Richard Sedlacek",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "blg56dgsdwg410mbybccbynf8",
+      "name": "Nelson Okeke",
+      "full_name": "Nelson Okeke",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "61787",
+      "name": "Saidou Alioum",
+      "full_name": "Saidou Alioum",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "11296",
+      "name": "Sebastian Nebyla",
+      "full_name": "Sebastian Nebyla",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "37643",
+      "name": "Garang Kuol",
+      "full_name": "Garang Kuol",
+      "shirt": 36,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "قرنق كول"
+     },
+     {
+      "id": "8306",
+      "name": "Antonin Rusek",
+      "full_name": "Antonin Rusek",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "bench": [
+     {
+      "id": "8604",
+      "name": "Martin Cedidla",
+      "full_name": "Martin Cedidla",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "38295",
+      "name": "Jan Chramosta",
+      "full_name": "Jan Chramosta",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "8265",
+      "name": "Jan Hanus",
+      "full_name": "Jan Hanus",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "11556",
+      "name": "Dominik Holly",
+      "full_name": "Dominik Holly",
+      "shirt": 24,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "دومينيك هولي"
+     },
+     {
+      "id": "8601",
+      "name": "Lamin Jawo",
+      "full_name": "Lamin Jawo",
+      "shirt": 44,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "22027",
+      "name": "Filip Novak",
+      "full_name": "Filip Novak",
+      "shirt": 57,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "8286",
+      "name": "David Nykrin",
+      "full_name": "David Nykrin",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "8536",
+      "name": "Matej Polidar",
+      "full_name": "Matej Polidar",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماتيج بوليدار"
+     },
+     {
+      "id": "55771",
+      "name": "Daniel Soucek",
+      "full_name": "Daniel Soucek",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "28241",
+      "name": "Jan Suchan",
+      "full_name": "Jan Suchan",
+      "shirt": 10,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "11405",
+      "name": "Filip Zorvan",
+      "full_name": "Filip Zorvan",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "8550",
      "name": "Lubos Kozel",
@@ -22,11 +226,218 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "19179",
+      "name": "Giorgi Makaridze",
+      "full_name": "Giorgi Makaridze",
+      "shirt": 31,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "155qepa0t9r0h2amq1wks9uy1",
+      "name": "Jemali-Giorgi Jinjolava",
+      "full_name": "Jemali-Giorgi Jinjolava",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "25346",
+      "name": "Vahid Selimovic",
+      "full_name": "Vahid Selimovic",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فاهيد سليموفيتش"
+     },
+     {
+      "id": "105285",
+      "name": "Aleksandre Amisulashvili",
+      "full_name": "Aleksandre Amisulashvili",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "عليكسندر أميسولاشفيلي"
+     },
+     {
+      "id": "63o8wr2a5pvepygpvh93ll045",
+      "name": "Giorgi Kobuladze",
+      "full_name": "Giorgi Kobuladze",
+      "shirt": 40,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "105281",
+      "name": "Nikoloz Dadiani",
+      "full_name": "Nikoloz Dadiani",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نيكولوز داديانى"
+     },
+     {
+      "id": "p7apgg2mliinul7ogb5knh1",
+      "name": "Bakar Kardava",
+      "full_name": "Bakar Kardava",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "5e032yaf5mhwg7s730joqt0mi",
+      "name": "Zviad Natchkebia",
+      "full_name": "Zviad Natchkebia",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "35756",
+      "name": "Giorgi Kutsia",
+      "full_name": "Giorgi Kutsia",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "ales756ei3kuztf85faf3ryfo",
+      "name": "Nika Sikharulashvili",
+      "full_name": "Nika Sikharulashvili",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "105278",
+      "name": "Amiran Dzagania",
+      "full_name": "Amiran Dzagania",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "أميران دزاغانيا"
+     }
+    ],
+    "bench": [
+     {
+      "id": "21585",
+      "name": "Ibrahim Alhassan",
+      "full_name": "Ibrahim Alhassan",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "8eds5e5xxxxwlgnfuxkekhzo",
+      "name": "Nikoloz Botchorishvili",
+      "full_name": "Nikoloz Botchorishvili",
+      "shirt": 30,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "41546",
+      "name": "Phillip Cancar",
+      "full_name": "Phillip Cancar",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فيليب كانكار"
+     },
+     {
+      "id": "89ytg2mwsx0qa4yr2ui6kq0ru",
+      "name": "Lado Chikhradze",
+      "full_name": "Lado Chikhradze",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "evqjs3wu6b5jljn8d6yk29xxw",
+      "name": "Giorgi Gogsadze",
+      "full_name": "Giorgi Gogsadze",
+      "shirt": 2,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "57e5b9pfwnh052dx6bwnh0u8k",
+      "name": "Eldar Kuliiev",
+      "full_name": "Eldar Kuliiev",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "111967",
+      "name": "Revaz Kurtanidze",
+      "full_name": "Revaz Kurtanidze",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "105280",
+      "name": "Daniel Kvartskhava",
+      "full_name": "Daniel Kvartskhava",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "دانيال كفارتسخافا"
+     },
+     {
+      "id": "64334",
+      "name": "Tornike Megrelishvili",
+      "full_name": "Tornike Megrelishvili",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "تورنيكي ميجريليشفيلي"
+     },
+     {
+      "id": "9zxqpddo15g5tt54ru0vrivbo",
+      "name": "Lucas Oliveira Brune",
+      "full_name": "Lucas Oliveira Brune",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "avy81g30wya3xcga1fv10u4gk",
+      "name": "Giorgi Tchanturia",
+      "full_name": "Giorgi Tchanturia",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     }
+    ],
     "coach": {
-     "id": "105269",
+     "id": "9c1u7bsw36epswzssu14swj4l",
      "name": "Levan Korghalidze",
      "full_name": "Levan Korghalidze",
      "shirt": null,
@@ -37,17 +448,521 @@
     "unavailable": []
    }
   ],
-  "subs": []
+  "subs": [
+   {
+    "minute": 46,
+    "side": "home",
+    "player_in": "M. Cedidla",
+    "player_in_id": "8604",
+    "player_out": "Nelson Okeke",
+    "player_out_id": "blg56dgsdwg410mbybccbynf8"
+   },
+   {
+    "minute": 46,
+    "side": "home",
+    "player_in": "N. Okeke",
+    "player_in_id": null,
+    "player_out": "Martin Cedidla",
+    "player_out_id": "8604"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "L. Jawo",
+    "player_in_id": "8601",
+    "player_out": "Antonin Rusek",
+    "player_out_id": "8306"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "A. Růsek",
+    "player_in_id": "8306",
+    "player_out": "Lamin Jawo",
+    "player_out_id": "8601"
+   },
+   {
+    "minute": 74,
+    "side": "away",
+    "player_in": "I. Alhassan",
+    "player_in_id": "21585",
+    "player_out": "Vahid Selimovic",
+    "player_out_id": "25346"
+   },
+   {
+    "minute": 74,
+    "side": "away",
+    "player_in": "V. Selimović",
+    "player_in_id": "25346",
+    "player_out": "Ibrahim Alhassan",
+    "player_out_id": "21585"
+   },
+   {
+    "minute": 74,
+    "side": "away",
+    "player_in": "Lucas Café",
+    "player_in_id": null,
+    "player_out": "Nika Sikharulashvili",
+    "player_out_id": "ales756ei3kuztf85faf3ryfo"
+   },
+   {
+    "minute": 74,
+    "side": "away",
+    "player_in": "N. Sikharulashvili",
+    "player_in_id": null,
+    "player_out": "Lucas Oliveira Brune",
+    "player_out_id": "9zxqpddo15g5tt54ru0vrivbo"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "J. Suchan",
+    "player_in_id": "28241",
+    "player_out": "Sebastian Nebyla",
+    "player_out_id": "11296"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "S. Nebyla",
+    "player_in_id": "11296",
+    "player_out": "Jan Suchan",
+    "player_out_id": "28241"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "D. Hollý",
+    "player_in_id": "11556",
+    "player_out": "Saidou Alioum",
+    "player_out_id": "61787"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "S. Alioum",
+    "player_in_id": "61787",
+    "player_out": "Dominik Holly",
+    "player_out_id": "11556"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "E. Kuliiev",
+    "player_in_id": null,
+    "player_out": "Zviad Natchkebia",
+    "player_out_id": "5e032yaf5mhwg7s730joqt0mi"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "Z. Natchkebia",
+    "player_in_id": null,
+    "player_out": "Eldar Kuliiev",
+    "player_out_id": "57e5b9pfwnh052dx6bwnh0u8k"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "G. Gogsadze",
+    "player_in_id": null,
+    "player_out": "Giorgi Kutsia",
+    "player_out_id": "35756"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "G. Kutsia",
+    "player_in_id": "35756",
+    "player_out": "Giorgi Gogsadze",
+    "player_out_id": "evqjs3wu6b5jljn8d6yk29xxw"
+   },
+   {
+    "minute": 89,
+    "side": "away",
+    "player_in": "D. Kvartskhava",
+    "player_in_id": "105280",
+    "player_out": "Bakar Kardava",
+    "player_out_id": "p7apgg2mliinul7ogb5knh1"
+   },
+   {
+    "minute": 89,
+    "side": "away",
+    "player_in": "B. Kardava",
+    "player_in_id": null,
+    "player_out": "Daniel Kvartskhava",
+    "player_out_id": "105280"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "D. Souček",
+    "player_in_id": "55771",
+    "player_out": "Richard Sedlacek",
+    "player_out_id": "20922"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "R. Sedláček",
+    "player_in_id": "20922",
+    "player_out": "Daniel Soucek",
+    "player_out_id": "55771"
+   }
+  ],
+  "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 15,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "105278",
+    "name": "A. Dzagania",
+    "full_name": "Amiran Dzagania",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 20,
+   "extra": null,
+   "side": "away",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "155qepa0t9r0h2amq1wks9uy1",
+    "name": "J. Jinjolava",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 40,
+   "extra": null,
+   "side": "away",
+   "sort": 1002,
+   "type": "second_yellow",
+   "player": {
+    "id": "155qepa0t9r0h2amq1wks9uy1",
+    "name": "J. Jinjolava",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 40,
+   "extra": null,
+   "side": "home",
+   "sort": 1003,
+   "type": "red",
+   "player": {
+    "id": "37643",
+    "name": "G. Kuol",
+    "full_name": "Garang Kuol",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 43,
+   "extra": null,
+   "side": "away",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "19179",
+    "name": "G. Makaridze",
+    "full_name": "Giorgi Makaridze",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 43,
+   "extra": null,
+   "side": "home",
+   "sort": 1005,
+   "type": "yellow",
+   "player": {
+    "id": "blg56dgsdwg410mbybccbynf8",
+    "name": "N. Okeke",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 71,
+   "extra": null,
+   "side": "home",
+   "sort": 1000000,
+   "type": "penalty_missed",
+   "player": {
+    "id": "11296",
+    "name": "S. Nebyla",
+    "full_name": "Sebastian Nebyla",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "VAR",
+   "score": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 80,
+   "extra": null,
+   "side": "away",
+   "sort": 1006,
+   "type": "yellow",
+   "player": {
+    "id": "9zxqpddo15g5tt54ru0vrivbo",
+    "name": "Lucas Café",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 81,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "20922",
+    "name": "R. Sedláček",
+    "full_name": "Richard Sedlacek",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 1,
+   "side": "away",
+   "sort": 1007,
+   "type": "yellow",
+   "player": {
+    "id": "105281",
+    "name": "N. Dadiani",
+    "full_name": "Nikoloz Dadiani",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 12,
+     "Ths": 22,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 5,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 4,
+     "Pss": 47,
+     "Cos": 9,
+     "Shon": 5
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 12,
+     "Ths": 14,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 4,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 6,
+     "Pss": 53,
+     "Cos": 3,
+     "Shon": 1
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 4,
+     "Ths": 10,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 0,
+     "Pss": 59,
+     "Cos": 4,
+     "Shon": 1
+    },
+    "second": {
+     "Fls": 8,
+     "Ths": 12,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 4,
+     "Pss": 36,
+     "Cos": 5,
+     "Shon": 4
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 7,
+     "Ths": 7,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 41,
+     "Cos": 0,
+     "Shon": 1
+    },
+    "second": {
+     "Fls": 5,
+     "Ths": 7,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 64,
+     "Cos": 3,
+     "Shon": 0
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Stadion Strelnice",
   "city": "Jablonec nad Nisou",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "S. Stegemann",
+  "referee_country": "Germany"
  },
  "previous_lineups": {
   "sides": [

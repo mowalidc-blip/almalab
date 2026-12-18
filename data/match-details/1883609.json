@@ -1,14 +1,242 @@
 {
  "id": "1883609",
- "fetched_at": "2026-12-13T17:53:38.052Z",
+ "fetched_at": "2026-12-18T01:28:27.677Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "15663",
+      "name": "Marco Sportiello",
+      "full_name": "Marco Sportiello",
+      "shirt": 57,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ماركو سپورتيلو"
+     },
+     {
+      "id": "66070",
+      "name": "Lorenzo Bernasconi",
+      "full_name": "Lorenzo Bernasconi",
+      "shirt": 47,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لورينزو بيرناسكوني"
+     },
+     {
+      "id": "2017",
+      "name": "Sead Kolašinac",
+      "full_name": "Sead Kolašinac",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "سياد كولاسيناك"
+     },
+     {
+      "id": "9516",
+      "name": "Giorgio Scalvini",
+      "full_name": "Giorgio Scalvini",
+      "shirt": 42,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جورجيو سكالفيني"
+     },
+     {
+      "id": "15661",
+      "name": "Davide Zappacosta",
+      "full_name": "Davide Zappacosta",
+      "shirt": 77,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "دافيدي زاباكوستا"
+     },
+     {
+      "id": "16454",
+      "name": "Éderson",
+      "full_name": "Éderson",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إيدرسون"
+     },
+     {
+      "id": "17649",
+      "name": "Gianluca Gaetano",
+      "full_name": "Gianluca Gaetano",
+      "shirt": 70,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جياكومو"
+     },
+     {
+      "id": "15334",
+      "name": "Jonathan Rowe",
+      "full_name": "Jonathan Rowe",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15957",
+      "name": "Lazar Samardžić",
+      "full_name": "Lazar Samardžić",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "لازار ساماردزيتش"
+     },
+     {
+      "id": "9552",
+      "name": "Nicola Zalewski",
+      "full_name": "Nicola Zalewski",
+      "shirt": 59,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نيكولا زاليوسكي"
+     },
+     {
+      "id": "18089",
+      "name": "Gianluca Scamacca",
+      "full_name": "Gianluca Scamacca",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جيانلوكا سكاماكا"
+     }
+    ],
+    "bench": [
+     {
+      "id": "16745",
+      "name": "Raoul Bellanova",
+      "full_name": "Raoul Bellanova",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "راؤول بيلانوفا"
+     },
+     {
+      "id": "19340",
+      "name": "Charles De Ketelaere",
+      "full_name": "Charles De Ketelaere",
+      "shirt": 17,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "تشارلز دي كاتيلايير"
+     },
+     {
+      "id": "16581",
+      "name": "Eljif Elmas",
+      "full_name": "Eljif Elmas",
+      "shirt": 99,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "الجيف الماس"
+     },
+     {
+      "id": "15876",
+      "name": "Franck Kessié",
+      "full_name": "Franck Kessié",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "فرانك"
+     },
+     {
+      "id": "15606",
+      "name": "Odilon Kossounou",
+      "full_name": "Odilon Kossounou",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أوديلون كوسونو"
+     },
+     {
+      "id": "11291",
+      "name": "Nikola Krstovic",
+      "full_name": "Nikola Krstovic",
+      "shirt": 90,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "نيكولا كريستوفيتش"
+     },
+     {
+      "id": "82399",
+      "name": "Relja Obric",
+      "full_name": "Relja Obric",
+      "shirt": 40,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "76251",
+      "name": "Piotr Pardel",
+      "full_name": "Piotr Pardel",
+      "shirt": 60,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "15664",
+      "name": "Mario Pašalić",
+      "full_name": "Mario Pašalić",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماريو بازاليتش"
+     },
+     {
+      "id": "a0yo78mocyk6dk5dml14nu3v8",
+      "name": "Mattia Sonzogni",
+      "full_name": "Mattia Sonzogni",
+      "shirt": 51,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "2584",
+      "name": "Kamaldeen Sulemana",
+      "full_name": "Kamaldeen Sulemana",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "كمال الدين سليمانا"
+     },
+     {
+      "id": "1220",
+      "name": "Thomas Kristensen",
+      "full_name": "Thomas Kristensen",
+      "shirt": 31,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "توماس كريستنسن"
+     }
+    ],
     "coach": {
      "id": "16060",
      "name": "Maurizio Sarri",
@@ -23,34 +251,667 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "5-3-2",
+    "starters": [
+     {
+      "id": "4132",
+      "name": "Alexander Lundin",
+      "full_name": "Alexander Lundin",
+      "shirt": 35,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "الكسندر لوندين"
+     },
+     {
+      "id": "40063",
+      "name": "Tom Pettersson",
+      "full_name": "Tom Pettersson",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "توم بترسون"
+     },
+     {
+      "id": "59201",
+      "name": "Axel Noren",
+      "full_name": "Axel Noren",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "77379",
+      "name": "Abdullah Iqbal",
+      "full_name": "Abdullah Iqbal",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "عبدالله إقبال"
+     },
+     {
+      "id": "55679",
+      "name": "Martin Agnarsson",
+      "full_name": "Martin Agnarsson",
+      "shirt": 3,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "atxo9oz3czimyk1t4xigfrkrt",
+      "name": "Villiam Granath",
+      "full_name": "Villiam Granath",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "4113",
+      "name": "Viktor Gustafson",
+      "full_name": "Viktor Gustafson",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "فيكتور جوستافسون"
+     },
+     {
+      "id": "4106",
+      "name": "Jesper Gustavsson",
+      "full_name": "Jesper Gustavsson",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جيسپر غوستاڢسون"
+     },
+     {
+      "id": "1371",
+      "name": "Mads Enggaard",
+      "full_name": "Mads Enggaard",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "4121",
+      "name": "Jacob Bergström",
+      "full_name": "Jacob Bergström",
+      "shirt": 18,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "يعقوب بيرجستروم"
+     },
+     {
+      "id": "32078",
+      "name": "Jeppe Kjaer Jensen",
+      "full_name": "Jeppe Kjaer Jensen",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جيبي كجاير"
+     }
+    ],
+    "bench": [
+     {
+      "id": "96923",
+      "name": "Romeo Arrhenius Leandersson",
+      "full_name": "Romeo Arrhenius Leandersson",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3748",
+      "name": "Ali Youssef",
+      "full_name": "Ali Youssef",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "علي يوسف"
+     },
+     {
+      "id": "35865",
+      "name": "Aki Samuelsen",
+      "full_name": "Aki Samuelsen",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "1eexrzv9w8xw9bzyfgvr6f4es",
+      "name": "Sebastian Hansen",
+      "full_name": "Sebastian Hansen",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "1su6q0dv81v8q5mjfhh9p5kwk",
+      "name": "Teo Helge",
+      "full_name": "Teo Helge",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "13448",
+      "name": "Ian Hoffmann",
+      "full_name": "Ian Hoffmann",
+      "shirt": 26,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إيان هوفمان"
+     },
+     {
+      "id": "71391",
+      "name": "Mans Isaksson",
+      "full_name": "Mans Isaksson",
+      "shirt": 20,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "8q8yol44e42o9hwttlopznvh0",
+      "name": "Max Nielsen",
+      "full_name": "Max Nielsen",
+      "shirt": 25,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "103375",
+      "name": "Olle Lindberg",
+      "full_name": "Olle Lindberg",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "63980",
+      "name": "Ludvig Svanberg",
+      "full_name": "Ludvig Svanberg",
+      "shirt": 2,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لودفيج سفانبرغ"
+     },
+     {
+      "id": "64241",
+      "name": "Ludvig Tidstrand",
+      "full_name": "Ludvig Tidstrand",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "aadwnc8p356rns7i7nyttyy5m",
+      "name": "Robin Wallinder",
+      "full_name": "Robin Wallinder",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     }
+    ],
     "coach": {
-     "id": "4101",
-     "name": "Andreas Brännström",
-     "full_name": "Andreas Brännström",
+     "id": "4ja6wvpew45tphwpdiiz0nnx1",
+     "name": "Andreas Brannstrom",
+     "full_name": "Andreas Brannstrom",
      "shirt": null,
      "pos": null,
      "pos_name": "COACH",
-     "rate": null,
-     "name_ar": "أندرياس برانستورم"
+     "rate": null
     },
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "Kamaldeen Sulemana",
+    "player_in_id": "2584",
+    "player_out": "Nicola Zalewski",
+    "player_out_id": "9552"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "N. Zalewski",
+    "player_in_id": "9552",
+    "player_out": "Kamaldeen Sulemana",
+    "player_out_id": "2584"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "R. Bellanova",
+    "player_in_id": "16745",
+    "player_out": "Davide Zappacosta",
+    "player_out_id": "15661"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "D. Zappacosta",
+    "player_in_id": "15661",
+    "player_out": "Raoul Bellanova",
+    "player_out_id": "16745"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "E. Elmas",
+    "player_in_id": "16581",
+    "player_out": "Jonathan Rowe",
+    "player_out_id": "15334"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "J. Rowe",
+    "player_in_id": "15334",
+    "player_out": "Eljif Elmas",
+    "player_out_id": "16581"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "O. Kossounou",
+    "player_in_id": "15606",
+    "player_out": "Giorgio Scalvini",
+    "player_out_id": "9516"
+   },
+   {
+    "minute": 71,
+    "side": "home",
+    "player_in": "G. Scalvini",
+    "player_in_id": "9516",
+    "player_out": "Odilon Kossounou",
+    "player_out_id": "15606"
+   },
+   {
+    "minute": 80,
+    "side": "home",
+    "player_in": "Mario Pasalic",
+    "player_in_id": "15664",
+    "player_out": "Lazar Samardžić",
+    "player_out_id": "15957"
+   },
+   {
+    "minute": 80,
+    "side": "home",
+    "player_in": "L. Samardžić",
+    "player_in_id": "15957",
+    "player_out": "Mario Pašalić",
+    "player_out_id": "15664"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "R. Leandersson",
+    "player_in_id": "96923",
+    "player_out": "Mads Enggaard",
+    "player_out_id": "1371"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "M. Enggård",
+    "player_in_id": "1371",
+    "player_out": "Romeo Arrhenius Leandersson",
+    "player_out_id": "96923"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "A. Youssef",
+    "player_in_id": "3748",
+    "player_out": "Viktor Gustafson",
+    "player_out_id": "4113"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "V. Gustafson",
+    "player_in_id": "4113",
+    "player_out": "Ali Youssef",
+    "player_out_id": "3748"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 7,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "18089",
+    "name": "G. Scamacca",
+    "full_name": "Gianluca Scamacca",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 24,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "15957",
+    "name": "L. Samardžić",
+    "full_name": "Lazar Samardžić",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "16454",
+    "name": "Éderson",
+    "full_name": "Éderson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 35,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "15334",
+    "name": "J. Rowe",
+    "full_name": "Jonathan Rowe",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 43,
+   "extra": null,
+   "side": "home",
+   "sort": 3,
+   "type": "penalty_goal",
+   "player": {
+    "id": "16454",
+    "name": "Éderson",
+    "full_name": "Éderson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 3,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 69,
+   "extra": null,
+   "side": "away",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "4106",
+    "name": "J. Gustavsson",
+    "full_name": "Jesper Gustavsson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 76,
+   "extra": null,
+   "side": "away",
+   "sort": 102,
+   "type": "shot_missed",
+   "player": {
+    "id": "4121",
+    "name": "J. Bergström",
+    "full_name": "Jacob Bergström",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "no_goal",
+   "score": {
+    "home": 3,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 87,
+   "extra": null,
+   "side": "home",
+   "sort": 4,
+   "type": "goal",
+   "player": {
+    "id": "18089",
+    "name": "G. Scamacca",
+    "full_name": "Gianluca Scamacca",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "15664",
+    "name": "Mario Pasalic",
+    "full_name": "Mario Pašalić",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 4,
+    "away": 0
+   }
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 11,
+     "Ths": 18,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 10,
+     "Shwd": 0,
+     "Shbl": 5,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 72,
+     "Cos": 8,
+     "Shon": 10
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 6,
+     "Ths": 15,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 9,
+     "Pss": 28,
+     "Cos": 3,
+     "Shon": 1
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 6,
+     "Ths": 12,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 7,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 0,
+     "Pss": 69,
+     "Cos": 6,
+     "Shon": 6
+    },
+    "second": {
+     "Fls": 5,
+     "Ths": 6,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 2,
+     "Pss": 74,
+     "Cos": 2,
+     "Shon": 4
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 3,
+     "Ths": 7,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 7,
+     "Pss": 31,
+     "Cos": 0,
+     "Shon": 1
+    },
+    "second": {
+     "Fls": 3,
+     "Ths": 8,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 2,
+     "Pss": 26,
+     "Cos": 3,
+     "Shon": 0
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Gewiss Stadium",
   "city": "Bergamo",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "Lukjancukas",
+  "referee_country": "Lithuania"
  },
  "previous_lineups": {
   "sides": [

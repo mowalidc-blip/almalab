@@ -1,14 +1,237 @@
 {
  "id": "1883632",
- "fetched_at": "2026-12-13T17:53:52.061Z",
+ "fetched_at": "2026-12-18T01:28:39.359Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "22310",
+      "name": "Iñaki Peña",
+      "full_name": "Iñaki Peña",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ايناكي بينا"
+     },
+     {
+      "id": "1045",
+      "name": "Victor Kristiansen",
+      "full_name": "Victor Kristiansen",
+      "shirt": 34,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فيكتور كريستيانسن"
+     },
+     {
+      "id": "2370",
+      "name": "Erik Palmer-Brown",
+      "full_name": "Erik Palmer-Brown",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إريك بالمر براون"
+     },
+     {
+      "id": "16012",
+      "name": "Stefan de Vrij",
+      "full_name": "Stefan de Vrij",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ستيفان دو فري"
+     },
+     {
+      "id": "15875",
+      "name": "Davide Calabria",
+      "full_name": "Davide Calabria",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "دافيدي كالابريا"
+     },
+     {
+      "id": "2d1s76x7u3ovp3zn947bi2hd6",
+      "name": "Kings Kangwa",
+      "full_name": "Kings Kangwa",
+      "shirt": 42,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "11611",
+      "name": "Imran Louza",
+      "full_name": "Imran Louza",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "عمران لوزا"
+     },
+     {
+      "id": "ec6t650c8by3282z1m9syptzo",
+      "name": "Vicente Taborda",
+      "full_name": "Vicente Taborda",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "72238",
+      "name": "Adriano Jagusic",
+      "full_name": "Adriano Jagusic",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "19276",
+      "name": "Facundo Pellistri",
+      "full_name": "Facundo Pellistri",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "فاكوندو بيليستري"
+     },
+     {
+      "id": "12575",
+      "name": "Elmin Rastoder",
+      "full_name": "Elmin Rastoder",
+      "shirt": 74,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "إيلمين راستودير"
+     }
+    ],
+    "bench": [
+     {
+      "id": "54323",
+      "name": "Etiene Camara",
+      "full_name": "Etiene Camara",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2231",
+      "name": "Pedro Chirivella",
+      "full_name": "Pedro Chirivella",
+      "shirt": 4,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "بيدرو شيريفيلا"
+     },
+     {
+      "id": "20263",
+      "name": "Cyriel Dessers",
+      "full_name": "Cyriel Dessers",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ديسييرز سايرييال"
+     },
+     {
+      "id": "25577",
+      "name": "Levi Garcia",
+      "full_name": "Levi Garcia",
+      "shirt": 99,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ليفي جارسيا"
+     },
+     {
+      "id": "114210",
+      "name": "Christos Geitonas",
+      "full_name": "Christos Geitonas",
+      "shirt": 71,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "83139",
+      "name": "Georgios Katris",
+      "full_name": "Georgios Katris",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جورجيوس ماريوس كاتريس"
+     },
+     {
+      "id": "74026",
+      "name": "Sotiris Kontouris",
+      "full_name": "Sotiris Kontouris",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "40883",
+      "name": "Konstantinos Kotsaris",
+      "full_name": "Konstantinos Kotsaris",
+      "shirt": 70,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "كونستانتينوس كوتساريس"
+     },
+     {
+      "id": "18088",
+      "name": "Giorgos Kyriakopoulos",
+      "full_name": "Giorgos Kyriakopoulos",
+      "shirt": 77,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جيورجوس كيرياكوبولوس"
+     },
+     {
+      "id": "4jypjmq7bt0vuf6idz2jvwmqc",
+      "name": "Iason Nempis",
+      "full_name": "Iason Nempis",
+      "shirt": 53,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "71988",
+      "name": "Andrews Tetteh",
+      "full_name": "Andrews Tetteh",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "52981",
+      "name": "Triantafyllos Tsapras",
+      "full_name": "Triantafyllos Tsapras",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "56300",
      "name": "Jacob Neestrup",
@@ -23,9 +246,228 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "9102",
+      "name": "Bart Verbruggen",
+      "full_name": "Bart Verbruggen",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "بارت فيربروجن"
+     },
+     {
+      "id": "38343",
+      "name": "Jaouen Hadjam",
+      "full_name": "Jaouen Hadjam",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جاوين حاجم"
+     },
+     {
+      "id": "20045",
+      "name": "Olivier Boscagli",
+      "full_name": "Olivier Boscagli",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أوليفير بوسكاجالي"
+     },
+     {
+      "id": "63253",
+      "name": "Luka Vuskovic",
+      "full_name": "Luka Vuskovic",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لوكا فوسكوفيتش"
+     },
+     {
+      "id": "9363",
+      "name": "Costinha",
+      "full_name": "Costinha",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كوستينها"
+     },
+     {
+      "id": "21170",
+      "name": "Pascal Groß",
+      "full_name": "Pascal Groß",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "باسكال جروس"
+     },
+     {
+      "id": "94731",
+      "name": "Chema Andres",
+      "full_name": "Chema Andres",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "63726",
+      "name": "Ibrahim Osman",
+      "full_name": "Ibrahim Osman",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إبراهيم أوسمان"
+     },
+     {
+      "id": "90288",
+      "name": "Charalampos Kostoulas",
+      "full_name": "Charalampos Kostoulas",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "شارالامبوس كوستولاس"
+     },
+     {
+      "id": "3862",
+      "name": "Yasin Ayari",
+      "full_name": "Yasin Ayari",
+      "shirt": 26,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ياسين عياري"
+     },
+     {
+      "id": "14743",
+      "name": "Georginio Rutter",
+      "full_name": "Georginio Rutter",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جورجينيو روتر"
+     }
+    ],
+    "bench": [
+     {
+      "id": "18207",
+      "name": "Femi Azeez",
+      "full_name": "Femi Azeez",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "62888",
+      "name": "Promise David",
+      "full_name": "Promise David",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "وعد داڤيد"
+     },
+     {
+      "id": "19339",
+      "name": "Maxime De Cuyper",
+      "full_name": "Maxime De Cuyper",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماكسيم دي كويبر"
+     },
+     {
+      "id": "dum00r3t5eeas8dvcft2e4e1g",
+      "name": "Tate Ferdinand",
+      "full_name": "Tate Ferdinand",
+      "shirt": 69,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "45865",
+      "name": "Diego Gomez",
+      "full_name": "Diego Gomez",
+      "shirt": 25,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "دييغو جوميز"
+     },
+     {
+      "id": "60269",
+      "name": "Jack Hinshelwood",
+      "full_name": "Jack Hinshelwood",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جاك هينشلوود"
+     },
+     {
+      "id": "64326",
+      "name": "Ferdi Kadıoğlu",
+      "full_name": "Ferdi Kadıoğlu",
+      "shirt": 24,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فردي كاديوغلو"
+     },
+     {
+      "id": "21182",
+      "name": "Tom McGill",
+      "full_name": "Tom McGill",
+      "shirt": 38,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "توم ماكجيل"
+     },
+     {
+      "id": "10718",
+      "name": "Matt O'Riley",
+      "full_name": "Matt O'Riley",
+      "shirt": 33,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "مات أوريلي"
+     },
+     {
+      "id": "21168",
+      "name": "Jason Steele",
+      "full_name": "Jason Steele",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "جيسون ستيل"
+     },
+     {
+      "id": "15747",
+      "name": "Michael Svoboda",
+      "full_name": "Michael Svoboda",
+      "shirt": 30,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ميكائيل سفوبودا"
+     }
+    ],
     "coach": {
      "id": "59245",
      "name": "Fabian Hürzeler",
@@ -39,18 +481,459 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 57,
+    "side": "away",
+    "player_in": "M. De Cuyper",
+    "player_in_id": "19339",
+    "player_out": "Ibrahim Osman",
+    "player_out_id": "63726"
+   },
+   {
+    "minute": 57,
+    "side": "away",
+    "player_in": "I. Osman",
+    "player_in_id": "63726",
+    "player_out": "Maxime De Cuyper",
+    "player_out_id": "19339"
+   },
+   {
+    "minute": 57,
+    "side": "away",
+    "player_in": "J. Hinshelwood",
+    "player_in_id": "60269",
+    "player_out": "Charalampos Kostoulas",
+    "player_out_id": "90288"
+   },
+   {
+    "minute": 57,
+    "side": "away",
+    "player_in": "C. Kostoulas",
+    "player_in_id": "90288",
+    "player_out": "Jack Hinshelwood",
+    "player_out_id": "60269"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "A. Tetteh",
+    "player_in_id": "71988",
+    "player_out": "Elmin Rastoder",
+    "player_out_id": "12575"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "E. Rastoder",
+    "player_in_id": "12575",
+    "player_out": "Andrews Tetteh",
+    "player_out_id": "71988"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "L. García",
+    "player_in_id": "25577",
+    "player_out": "Vicente Taborda",
+    "player_out_id": "ec6t650c8by3282z1m9syptzo"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "V. Taborda",
+    "player_in_id": null,
+    "player_out": "Levi Garcia",
+    "player_out_id": "25577"
+   },
+   {
+    "minute": 68,
+    "side": "away",
+    "player_in": "D. Gómez",
+    "player_in_id": "45865",
+    "player_out": "Georginio Rutter",
+    "player_out_id": "14743"
+   },
+   {
+    "minute": 68,
+    "side": "away",
+    "player_in": "G. Rutter",
+    "player_in_id": "14743",
+    "player_out": "Diego Gomez",
+    "player_out_id": "45865"
+   },
+   {
+    "minute": 68,
+    "side": "away",
+    "player_in": "M. Svoboda",
+    "player_in_id": "15747",
+    "player_out": "Olivier Boscagli",
+    "player_out_id": "20045"
+   },
+   {
+    "minute": 68,
+    "side": "away",
+    "player_in": "O. Boscagli",
+    "player_in_id": "20045",
+    "player_out": "Michael Svoboda",
+    "player_out_id": "15747"
+   },
+   {
+    "minute": 72,
+    "side": "home",
+    "player_in": "G. Kyriakopoulos",
+    "player_in_id": "18088",
+    "player_out": "Levi Garcia",
+    "player_out_id": "25577"
+   },
+   {
+    "minute": 72,
+    "side": "home",
+    "player_in": "L. García",
+    "player_in_id": "25577",
+    "player_out": "Giorgos Kyriakopoulos",
+    "player_out_id": "18088"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "C. Dessers",
+    "player_in_id": "20263",
+    "player_out": "Facundo Pellistri",
+    "player_out_id": "19276"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "F. Pellistri",
+    "player_in_id": "19276",
+    "player_out": "Cyriel Dessers",
+    "player_out_id": "20263"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "É. Camara",
+    "player_in_id": "54323",
+    "player_out": "Kings Kangwa",
+    "player_out_id": "2d1s76x7u3ovp3zn947bi2hd6"
+   },
+   {
+    "minute": 79,
+    "side": "home",
+    "player_in": "K. Kangwa",
+    "player_in_id": null,
+    "player_out": "Etiene Camara",
+    "player_out_id": "54323"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 32,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "90288",
+    "name": "C. Kostoulas",
+    "full_name": "Charalampos Kostoulas",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "21170",
+    "name": "P. Groß",
+    "full_name": "Pascal Groß",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 55,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "11611",
+    "name": "I. Louza",
+    "full_name": "Imran Louza",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 62,
+   "extra": null,
+   "side": "home",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "19276",
+    "name": "F. Pellistri",
+    "full_name": "Facundo Pellistri",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "71988",
+    "name": "A. Tetteh",
+    "full_name": "Andrews Tetteh",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 66,
+   "extra": null,
+   "side": "away",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "63253",
+    "name": "L. Vušković",
+    "full_name": "Luka Vuskovic",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 72,
+   "extra": null,
+   "side": "home",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "18088",
+    "name": "G. Kyriakopoulos",
+    "full_name": "Giorgos Kyriakopoulos",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 77,
+   "extra": null,
+   "side": "away",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "94731",
+    "name": "Chema Andrés",
+    "full_name": "Chema Andres",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 85,
+   "extra": null,
+   "side": "away",
+   "sort": 102,
+   "type": "shot_missed",
+   "player": {
+    "id": "3862",
+    "name": "Y. Ayari",
+    "full_name": "Yasin Ayari",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "no_goal",
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 11,
+     "Ths": 14,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 10,
+     "Shwd": 0,
+     "Shbl": 5,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 12,
+     "Pss": 44,
+     "Cos": 6,
+     "Shon": 4
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 21,
+     "Ths": 14,
+     "Ofs": 3,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 8,
+     "Shwd": 0,
+     "Shbl": 7,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 11,
+     "Pss": 56,
+     "Cos": 6,
+     "Shon": 4
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 5,
+     "Ths": 3,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 6,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 7,
+     "Pss": 39,
+     "Cos": 2,
+     "Shon": 0
+    },
+    "second": {
+     "Fls": 6,
+     "Ths": 11,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 5,
+     "Pss": 50,
+     "Cos": 4,
+     "Shon": 4
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 11,
+     "Ths": 8,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 8,
+     "Pss": 61,
+     "Cos": 3,
+     "Shon": 3
+    },
+    "second": {
+     "Fls": 10,
+     "Ths": 6,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 3,
+     "Pss": 50,
+     "Cos": 3,
+     "Shon": 1
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Athens Olympic Stadium",
   "city": "Athens",
   "spectators": null,
   "neutral": true,
-  "referee": null,
-  "referee_country": null
+  "referee": "M. Milanovic",
+  "referee_country": "Serbia"
  },
  "previous_lineups": {
   "sides": [
