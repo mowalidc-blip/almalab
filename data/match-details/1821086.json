@@ -1,14 +1,215 @@
 {
  "id": "1821086",
- "fetched_at": "2026-12-13T17:54:48.494Z",
+ "fetched_at": "2026-12-19T10:19:49.033Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "id": "22734",
+      "name": "Bahadir Han Gungordu",
+      "full_name": "Bahadir Han Gungordu",
+      "shirt": 13,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "29260",
+      "name": "Arthur Masuaku",
+      "full_name": "Arthur Masuaku",
+      "shirt": 26,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "آرثر ماسواكو"
+     },
+     {
+      "id": "22577",
+      "name": "Uğurcan Yazğılı",
+      "full_name": "Uğurcan Yazğılı",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "34811",
+      "name": "Rayyan Baniya",
+      "full_name": "Rayyan Baniya",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ريان بانيا"
+     },
+     {
+      "id": "22546",
+      "name": "Ahmet Oguz",
+      "full_name": "Ahmet Oguz",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أحمد أغوز"
+     },
+     {
+      "id": "73878",
+      "name": "Emir Bars",
+      "full_name": "Emir Bars",
+      "shirt": 45,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20845",
+      "name": "Melih Ibrahimoğlu",
+      "full_name": "Melih Ibrahimoğlu",
+      "shirt": 77,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "35608",
+      "name": "Marko Jevtovic",
+      "full_name": "Marko Jevtovic",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "22604",
+      "name": "Deniz Türüç",
+      "full_name": "Deniz Türüç",
+      "shirt": 9,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "دينيز توروك"
+     },
+     {
+      "id": "38281",
+      "name": "Jackson Muleka",
+      "full_name": "Jackson Muleka",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جاكسون موليكا"
+     },
+     {
+      "id": "22020",
+      "name": "Enis Destan",
+      "full_name": "Enis Destan",
+      "shirt": 94,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "إنيس ديستان"
+     }
+    ],
+    "bench": [
+     {
+      "id": "22315",
+      "name": "Mostafa Mohamed",
+      "full_name": "Mostafa Mohamed",
+      "shirt": 42,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "مصطفى محمد"
+     },
+     {
+      "id": "11286",
+      "name": "Yhoan Andzouana",
+      "full_name": "Yhoan Andzouana",
+      "shirt": 17,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19057",
+      "name": "Enis Bardhi",
+      "full_name": "Enis Bardhi",
+      "shirt": 10,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إينيس باردي"
+     },
+     {
+      "id": "21379",
+      "name": "Diogo Gonçalves",
+      "full_name": "Diogo Gonçalves",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ديوغو جونكالفيس"
+     },
+     {
+      "id": "59746",
+      "name": "Deniz Ertaş",
+      "full_name": "Deniz Ertaş",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "19750",
+      "name": "Jean-Luc Dompe",
+      "full_name": "Jean-Luc Dompe",
+      "shirt": 91,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جان لوك دومبي"
+     },
+     {
+      "id": "89440",
+      "name": "Toth Rajmund",
+      "full_name": "Toth Rajmund",
+      "shirt": 66,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "ayjbhbl3wq1s8mtrfdn5b5kic",
+      "name": "Ata Yanik",
+      "full_name": "Ata Yanik",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "d7irvjzrtf431bpr8spaxjqj8",
+      "name": "João Pedro do Nascimento da Mata",
+      "full_name": "João Pedro do Nascimento da Mata",
+      "shirt": 41,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "8bop92zbfn8go91l90rsiw2dw",
+      "name": "Mücahit Ibrahimoglu",
+      "full_name": "Mücahit Ibrahimoglu",
+      "shirt": 24,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "22555",
      "name": "Ilhan Palut",
@@ -23,9 +224,207 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "5-3-2",
+    "starters": [
+     {
+      "id": "21981",
+      "name": "Emre Bilgin",
+      "full_name": "Emre Bilgin",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "إمري بيلجين"
+     },
+     {
+      "id": "11474",
+      "name": "Zak Jules",
+      "full_name": "Zak Jules",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "زاك جول"
+     },
+     {
+      "id": "31641",
+      "name": "Anıl Yaşar",
+      "full_name": "Anıl Yaşar",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "6a96o2nrk3bbaxg4n83m3sxzo",
+      "name": "Yigit Demir",
+      "full_name": "Yigit Demir",
+      "shirt": 27,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "41068",
+      "name": "Mete Demir",
+      "full_name": "Mete Demir",
+      "shirt": 70,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "16147",
+      "name": "Simone Giordano",
+      "full_name": "Simone Giordano",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "سيمون جيوردانو"
+     },
+     {
+      "id": "22nxw2a3w3cmhh1mdyvi2q1w4",
+      "name": "Charles-André Raux Yao",
+      "full_name": "Charles-André Raux Yao",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "41062",
+      "name": "Taskin Ilter",
+      "full_name": "Taskin Ilter",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "73427",
+      "name": "David Costa",
+      "full_name": "David Costa",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "4av1s35ojfzg5vehl5dnw6tck",
+      "name": "Halil Balta",
+      "full_name": "Halil Balta",
+      "shirt": 56,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "111051",
+      "name": "Christ Sadia",
+      "full_name": "Christ Sadia",
+      "shirt": 84,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "bench": [
+     {
+      "id": "53710",
+      "name": "Hamza Akman",
+      "full_name": "Hamza Akman",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "حمزة أكمان"
+     },
+     {
+      "id": "20001",
+      "name": "Yusuf Barasi",
+      "full_name": "Yusuf Barasi",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "يوسوف بارازي"
+     },
+     {
+      "id": "115676",
+      "name": "Omer Ahmet Ceylan",
+      "full_name": "Omer Ahmet Ceylan",
+      "shirt": 44,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "84o1t55s66xxciq70s17b4nbo",
+      "name": "Musa Karakas",
+      "full_name": "Musa Karakas",
+      "shirt": 53,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "697kv9fznqf3fc3aoors96az8",
+      "name": "Umut Keseci",
+      "full_name": "Umut Keseci",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "69575",
+      "name": "Massanga Matondo",
+      "full_name": "Massanga Matondo",
+      "shirt": 88,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2305",
+      "name": "Lenny Pintor",
+      "full_name": "Lenny Pintor",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ليني بنتور"
+     },
+     {
+      "id": "79968",
+      "name": "Arda Yavuz",
+      "full_name": "Arda Yavuz",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "22102",
+      "name": "Talha Ulvan",
+      "full_name": "Talha Ulvan",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "طلحة أولفان"
+     },
+     {
+      "id": "115675",
+      "name": "Berhan Kutlay Satli",
+      "full_name": "Berhan Kutlay Satli",
+      "shirt": 42,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "22718",
      "name": "Mustafa Dalci",
@@ -48,8 +447,8 @@
   "city": "Konya",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "Yigit Arslan",
+  "referee_country": "Turkiye"
  },
  "previous_lineups": {
   "sides": [
