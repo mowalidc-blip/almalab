@@ -1,15 +1,757 @@
 {
  "id": "1924480",
- "fetched_at": "2026-12-13T17:54:42.881Z",
- "lineups": null,
- "incidents": null,
- "statistics": null,
+ "fetched_at": "2026-12-19T01:15:27.816Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "63cd6vi4t9t5qfm79gghidln9",
+      "name": "Farid Chaâl",
+      "full_name": "Farid Chaâl",
+      "shirt": 30,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "4xws8qmpzt2n4mmoyshzn44wl",
+      "name": "Youcef Laouafi",
+      "full_name": "Youcef Laouafi",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "df4bvlni369u7qps1fzbmwes5",
+      "name": "Mohamed Bouchar",
+      "full_name": "Mohamed Bouchar",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9euvv1mva3dzu2soodilyslm2",
+      "name": "Riyane Akacem",
+      "full_name": "Riyane Akacem",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "dqqks9wwzptqold6bz9r28gr9",
+      "name": "Houcine Benayada",
+      "full_name": "Houcine Benayada",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "3161",
+      "name": "Farid El Melali",
+      "full_name": "Farid El Melali",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "فريد الملالي"
+     },
+     {
+      "id": "3k7xi9cmh1swxzez5sd8881d5",
+      "name": "Mehdi Boudjemaa",
+      "full_name": "Mehdi Boudjemaa",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "11oia1z676l1t46mjsl3e6nf8",
+      "name": "Abdelmalek Kelaleche",
+      "full_name": "Abdelmalek Kelaleche",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "cyy4s0ht8gmxfh5kqx5l5n1wq",
+      "name": "Yousri Bouzok",
+      "full_name": "Yousri Bouzok",
+      "shirt": 26,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "b7u1e4n6w5jkv6yhr23sigbxm",
+      "name": "Mohamed Hamouda",
+      "full_name": "Mohamed Hamouda",
+      "shirt": 20,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "104936",
+      "name": "Kouceila Boualia",
+      "full_name": "Kouceila Boualia",
+      "shirt": 12,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "كوسيلة بوعليا"
+     }
+    ],
+    "bench": [
+     {
+      "id": "384p2iy0llhgjoqm8h0qmwcno",
+      "name": "Benahmed Bendahmane",
+      "full_name": "Benahmed Bendahmane",
+      "shirt": 15,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "7ovykk8toq49sxtjc7zkefrbo",
+      "name": "Bilal Boukerchaoui",
+      "full_name": "Bilal Boukerchaoui",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2ceadwjgqm148ltznl2iuthxw",
+      "name": "Tarek Bousseder",
+      "full_name": "Tarek Bousseder",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "ep93tjma22kaffznc872t2jv8",
+      "name": "Haythem Elkouacheur",
+      "full_name": "Haythem Elkouacheur",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "5rhtl92315gfsrq5u7mz1q4gk",
+      "name": "Djaber Kaassis",
+      "full_name": "Djaber Kaassis",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "d8wgwjt7ziojq6ibcw1hyvims",
+      "name": "Abdelaziz Kahia",
+      "full_name": "Abdelaziz Kahia",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "dj4lq8t22l1c9y9x68gv6fj6x",
+      "name": "Chouaïb Keddad",
+      "full_name": "Chouaïb Keddad",
+      "shirt": 2,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "c2y3pyim1u6d8mtbq7iw21lp0",
+      "name": "Franck Etouga",
+      "full_name": "Franck Etouga",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "5kkttl3nr3dsvsbvzotp872l1",
+     "name": "Nabil Maaloul",
+     "full_name": "Nabil Maaloul",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": []
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "99h7400qj69gt2p7yt6pvohnu",
+      "name": "Detan Ogundare",
+      "full_name": "Detan Ogundare",
+      "shirt": 30,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "7mi1tmmrz46a2qucgllzxbac4",
+      "name": "Exaucia Moanda",
+      "full_name": "Exaucia Moanda",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9ung6pk8raybpwxjd3belzcb8",
+      "name": "Jeancy Lita",
+      "full_name": "Jeancy Lita",
+      "shirt": 12,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "e1ip9rmtfto7t2vfnynk3juvo",
+      "name": "Steve Binene",
+      "full_name": "Steve Binene",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "d0x3qvj3km3b7e0qio53dzml0",
+      "name": "Edouard Apataki",
+      "full_name": "Edouard Apataki",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "9he2r1hptrdn6q8csmd6wss9g",
+      "name": "Onoya Sangana",
+      "full_name": "Onoya Sangana",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "cdhlou3b5kly8t70w2wozqj2s",
+      "name": "Mola Otinga",
+      "full_name": "Mola Otinga",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2qifqgp2hn4bkqbnubetjhq8k",
+      "name": "Obed Mbala",
+      "full_name": "Obed Mbala",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "67yomvak2ki6pdg4sn7fdayhg",
+      "name": "Clément Pitroipa",
+      "full_name": "Clément Pitroipa",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "f4qj2f0ajqkdcbr60i8p59afo",
+      "name": "Mudiayi Ekofo",
+      "full_name": "Mudiayi Ekofo",
+      "shirt": 9,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "9uea41xdotumj9egq21tz9atw",
+      "name": "Beni Namboka",
+      "full_name": "Beni Namboka",
+      "shirt": 36,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "bench": [
+     {
+      "id": "a4desj9nas6wcnzgnagoxjv9w",
+      "name": "Barclet Bakadi",
+      "full_name": "Barclet Bakadi",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6bxpittc7pgr29zhz7q8ercic",
+      "name": "Vandiya Mboma",
+      "full_name": "Vandiya Mboma",
+      "shirt": 33,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "26ouclamxvxij5wz4j62vcglw",
+      "name": "Abedi Bokomboli",
+      "full_name": "Abedi Bokomboli",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "6pq0kjlrqqilefsec821jgxsk",
+      "name": "Ahounga Djakalé",
+      "full_name": "Ahounga Djakalé",
+      "shirt": 40,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "5da5kjmef4tpvt7qz9y8wigwk",
+      "name": "Souleymane Kane",
+      "full_name": "Souleymane Kane",
+      "shirt": 32,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "5lkofm0hfpdsbvegtlsimn1n8",
+      "name": "Jean Kasimu",
+      "full_name": "Jean Kasimu",
+      "shirt": 5,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3dmrp5k605dg6dqwvfr64mfx0",
+      "name": "Eliel Mafulu",
+      "full_name": "Eliel Mafulu",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null
+     },
+     {
+      "id": "1wo4u7958npspnyf9ny4pr9m2",
+      "name": "Junior Magagula",
+      "full_name": "Junior Magagula",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "d943d0qskga15gwbfcpxvdg5w",
+      "name": "Uguy Nsakala",
+      "full_name": "Uguy Nsakala",
+      "shirt": 35,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "2x8fv5o69dfg0wj5z8i7m778q",
+     "name": "Mauril Njoya",
+     "full_name": "Mauril Njoya",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": []
+   }
+  ],
+  "subs": [
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "D. Kaassis",
+    "player_in_id": null,
+    "player_out": "Kouceila Boualia",
+    "player_out_id": "104936"
+   },
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "K. Boualia",
+    "player_in_id": "104936",
+    "player_out": "Djaber Kaassis",
+    "player_out_id": "5rhtl92315gfsrq5u7mz1q4gk"
+   },
+   {
+    "minute": 69,
+    "side": "away",
+    "player_in": "B. Bakadi",
+    "player_in_id": null,
+    "player_out": "Clément Pitroipa",
+    "player_out_id": "67yomvak2ki6pdg4sn7fdayhg"
+   },
+   {
+    "minute": 69,
+    "side": "away",
+    "player_in": "C. Pitroipa",
+    "player_in_id": null,
+    "player_out": "Barclet Bakadi",
+    "player_out_id": "a4desj9nas6wcnzgnagoxjv9w"
+   },
+   {
+    "minute": 69,
+    "side": "away",
+    "player_in": "S. Kane",
+    "player_in_id": null,
+    "player_out": "Obed Mbala",
+    "player_out_id": "2qifqgp2hn4bkqbnubetjhq8k"
+   },
+   {
+    "minute": 69,
+    "side": "away",
+    "player_in": "O. Mbala",
+    "player_in_id": null,
+    "player_out": "Souleymane Kane",
+    "player_out_id": "5da5kjmef4tpvt7qz9y8wigwk"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "B. Bendahmane",
+    "player_in_id": null,
+    "player_out": "Farid El Melali",
+    "player_out_id": "3161"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "F. El Melali",
+    "player_in_id": "3161",
+    "player_out": "Benahmed Bendahmane",
+    "player_out_id": "384p2iy0llhgjoqm8h0qmwcno"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "C. Keddad",
+    "player_in_id": null,
+    "player_out": "Mohamed Bouchar",
+    "player_out_id": "df4bvlni369u7qps1fzbmwes5"
+   },
+   {
+    "minute": 73,
+    "side": "home",
+    "player_in": "M. Bouchar",
+    "player_in_id": null,
+    "player_out": "Chouaïb Keddad",
+    "player_out_id": "dj4lq8t22l1c9y9x68gv6fj6x"
+   },
+   {
+    "minute": 83,
+    "side": "away",
+    "player_in": "A. Djakalé",
+    "player_in_id": null,
+    "player_out": "Exaucia Moanda",
+    "player_out_id": "7mi1tmmrz46a2qucgllzxbac4"
+   },
+   {
+    "minute": 83,
+    "side": "away",
+    "player_in": "E. Moanda",
+    "player_in_id": null,
+    "player_out": "Ahounga Djakalé",
+    "player_out_id": "6pq0kjlrqqilefsec821jgxsk"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "H. Elkouacheur",
+    "player_in_id": null,
+    "player_out": "Youcef Laouafi",
+    "player_out_id": "4xws8qmpzt2n4mmoyshzn44wl"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "Y. Laouafi",
+    "player_in_id": null,
+    "player_out": "Haythem Elkouacheur",
+    "player_out_id": "ep93tjma22kaffznc872t2jv8"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "B. Boukerchaoui",
+    "player_in_id": null,
+    "player_out": "Abdelmalek Kelaleche",
+    "player_out_id": "11oia1z676l1t46mjsl3e6nf8"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "A. Kelaleche",
+    "player_in_id": null,
+    "player_out": "Bilal Boukerchaoui",
+    "player_out_id": "7ovykk8toq49sxtjc7zkefrbo"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "J. Magagula",
+    "player_in_id": null,
+    "player_out": "Mudiayi Ekofo",
+    "player_out_id": "f4qj2f0ajqkdcbr60i8p59afo"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "M. Ekofo",
+    "player_in_id": null,
+    "player_out": "Junior Magagula",
+    "player_out_id": "1wo4u7958npspnyf9ny4pr9m2"
+   }
+  ],
+  "names_locale": "ar"
+ },
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 17,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "d0x3qvj3km3b7e0qio53dzml0",
+    "name": "E. Apakati",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 6,
+   "side": "home",
+   "sort": 0,
+   "type": "penalty_goal",
+   "player": {
+    "id": "cyy4s0ht8gmxfh5kqx5l5n1wq",
+    "name": "Y. Bouzok",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 68,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "b7u1e4n6w5jkv6yhr23sigbxm",
+    "name": "M.  Ben Hammouda",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "cyy4s0ht8gmxfh5kqx5l5n1wq",
+    "name": "Y. Bouzok",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 14,
+     "Ths": 15,
+     "Ofs": 4,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 8,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 2,
+     "Pss": 69,
+     "Cos": 6,
+     "Shon": 2
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 20,
+     "Ths": 17,
+     "Ofs": 3,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 11,
+     "Pss": 31,
+     "Cos": 0,
+     "Shon": 2
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 7,
+     "Ths": 10,
+     "Ofs": 3,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 7,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 0,
+     "Pss": 72,
+     "Cos": 2,
+     "Shon": 1
+    },
+    "second": {
+     "Fls": 7,
+     "Ths": 5,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 2,
+     "Pss": 66,
+     "Cos": 4,
+     "Shon": 1
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 14,
+     "Ths": 9,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 7,
+     "Pss": 28,
+     "Cos": 0,
+     "Shon": 0
+    },
+    "second": {
+     "Fls": 6,
+     "Ths": 8,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 4,
+     "Pss": 34,
+     "Cos": 0,
+     "Shon": 2
+    }
+   }
+  ]
+ },
  "info": {
   "venue": null,
   "city": null,
   "spectators": null,
   "neutral": false,
-  "referee": null,
+  "referee": "Antsino Twanyanyukwa",
   "referee_country": null
  },
  "previous_lineups": {

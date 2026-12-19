@@ -1,16 +1,215 @@
 {
  "id": "1821091",
- "fetched_at": "2026-12-13T17:54:32.028Z",
+ "fetched_at": "2026-12-19T01:15:20.794Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "35155",
+      "name": "Andreas Gianniotis",
+      "full_name": "Andreas Gianniotis",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "أندرياس جيانيوتيس"
+     },
+     {
+      "id": "74153",
+      "name": "Jakob Jessen",
+      "full_name": "Jakob Jessen",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "17270",
+      "name": "Matei Cristian Ilie",
+      "full_name": "Matei Cristian Ilie",
+      "shirt": 27,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "54545",
+      "name": "Ayberk Karapo",
+      "full_name": "Ayberk Karapo",
+      "shirt": 45,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "21402",
+      "name": "Cláudio Winck",
+      "full_name": "Cláudio Winck",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كلاوديو وينك"
+     },
+     {
+      "id": "114971",
+      "name": "Elson Mendes Da Silva",
+      "full_name": "Elson Mendes Da Silva",
+      "shirt": 51,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1035",
+      "name": "Andri Fannar Baldursson",
+      "full_name": "Andri Fannar Baldursson",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أندري فانار بالدورسون"
+     },
+     {
+      "id": "91260",
+      "name": "Thiemoko Diarra",
+      "full_name": "Thiemoko Diarra",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ثيموكو ديارا"
+     },
+     {
+      "id": "38273",
+      "name": "Haris Hajradinović",
+      "full_name": "Haris Hajradinović",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "70716",
+      "name": "Marcus Rafferty",
+      "full_name": "Marcus Rafferty",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "9550",
+      "name": "Adrian Benedyczak",
+      "full_name": "Adrian Benedyczak",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ادريان بنديزاك"
+     }
+    ],
+    "bench": [
+     {
+      "id": "b78754ir4x84n2axmjxi1ksgk",
+      "name": "Hüsnü Albayrak",
+      "full_name": "Hüsnü Albayrak",
+      "shirt": 32,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "115232",
+      "name": "Adam Arous",
+      "full_name": "Adam Arous",
+      "shirt": 4,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "آدم عروس"
+     },
+     {
+      "id": "22301",
+      "name": "Omer Bayram",
+      "full_name": "Omer Bayram",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "عمر بيرم"
+     },
+     {
+      "id": "70kqq7wd6a4qc2l0hbsyxvxuc",
+      "name": "Muhammed Emin Bektas",
+      "full_name": "Muhammed Emin Bektas",
+      "shirt": 99,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "6ceay1cq2nvfqc5i7jel2ka38",
+      "name": "Emirhan Boz",
+      "full_name": "Emirhan Boz",
+      "shirt": 66,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "anlodz9kbpei6f6nepjxrpl3o",
+      "name": "Ahmet Taha Dagbasi",
+      "full_name": "Ahmet Taha Dagbasi",
+      "shirt": 30,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "8d4rri04nhh32bczjytvxp2j8",
+      "name": "Sercan Deniz",
+      "full_name": "Sercan Deniz",
+      "shirt": 35,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "39560",
+      "name": "Ali Yavuz Kol",
+      "full_name": "Ali Yavuz Kol",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "21972",
+      "name": "Guven Yalcin",
+      "full_name": "Guven Yalcin",
+      "shirt": 50,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جوفين يالسين"
+     },
+     {
+      "id": "13061",
+      "name": "Ali Emre Yanar",
+      "full_name": "Ali Emre Yanar",
+      "shirt": 25,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     }
+    ],
     "coach": {
-     "id": "26448",
+     "id": "4s542os7k7aspb5417gf3rljp",
      "name": "Alfred Schreuder",
      "full_name": "Alfred Schreuder",
      "shirt": null,
@@ -22,9 +221,221 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "3248",
+      "name": "Ederson",
+      "full_name": "Ederson",
+      "shirt": 31,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ايدرسون"
+     },
+     {
+      "id": "12467",
+      "name": "Archie Brown",
+      "full_name": "Archie Brown",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ارشي براون"
+     },
+     {
+      "id": "3243",
+      "name": "Nathan Aké",
+      "full_name": "Nathan Aké",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ناثان أكي"
+     },
+     {
+      "id": "16017",
+      "name": "Milan Škriniar",
+      "full_name": "Milan Škriniar",
+      "shirt": 37,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "سكرينيار ميلان"
+     },
+     {
+      "id": "18093",
+      "name": "Mert Müldür",
+      "full_name": "Mert Müldür",
+      "shirt": 18,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ميرت مولدر"
+     },
+     {
+      "id": "29929",
+      "name": "N'Golo Kanté",
+      "full_name": "N'Golo Kanté",
+      "shirt": 91,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نغولو كانتي"
+     },
+     {
+      "id": "2029",
+      "name": "Matteo Guendouzi",
+      "full_name": "Matteo Guendouzi",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماتيو غندوزي"
+     },
+     {
+      "id": "39525",
+      "name": "Oguz Aydin",
+      "full_name": "Oguz Aydin",
+      "shirt": 70,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أوغوز أيدين"
+     },
+     {
+      "id": "60677",
+      "name": "Mason Greenwood",
+      "full_name": "Mason Greenwood",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماسون جرينوود"
+     },
+     {
+      "id": "22037",
+      "name": "İrfan Kahveci",
+      "full_name": "İrfan Kahveci",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "عرفان قهوجي"
+     },
+     {
+      "id": "1822",
+      "name": "Vedat Muriqi",
+      "full_name": "Vedat Muriqi",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "فيدات موريكي"
+     }
+    ],
+    "bench": [
+     {
+      "id": "22314",
+      "name": "Kerem Aktürkoğlu",
+      "full_name": "Kerem Aktürkoğlu",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "محمد كريم أكتورك أوغلو"
+     },
+     {
+      "id": "57026",
+      "name": "Yigit Efe Demir",
+      "full_name": "Yigit Efe Demir",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "يغيت إيفي ديمير"
+     },
+     {
+      "id": "22320",
+      "name": "Bartug Elmaz",
+      "full_name": "Bartug Elmaz",
+      "shirt": 28,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "بارتوغ إلماز"
+     },
+     {
+      "id": "21955",
+      "name": "Mert Günok",
+      "full_name": "Mert Günok",
+      "shirt": 34,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "فهمي ميرت غونو"
+     },
+     {
+      "id": "29920",
+      "name": "Romelu Lukaku",
+      "full_name": "Romelu Lukaku",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "روميلو لوكاكو"
+     },
+     {
+      "id": "34807",
+      "name": "Levent Mercan",
+      "full_name": "Levent Mercan",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "منير ليفنت ميركان"
+     },
+     {
+      "id": "6517",
+      "name": "Nene Dorgeles",
+      "full_name": "Nene Dorgeles",
+      "shirt": 45,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "نيني دورجيليس"
+     },
+     {
+      "id": "63198",
+      "name": "Kojo Peprah Oppong",
+      "full_name": "Kojo Peprah Oppong",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كوجو بيبرا أوبونج"
+     },
+     {
+      "id": "22045",
+      "name": "Mert Hakan Yandas",
+      "full_name": "Mert Hakan Yandas",
+      "shirt": 8,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "مرت هاكان ياندس"
+     },
+     {
+      "id": "22162",
+      "name": "İsmail Yüksek",
+      "full_name": "İsmail Yüksek",
+      "shirt": 5,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إسماعيل يوكسيك"
+     }
+    ],
     "coach": {
      "id": "22584",
      "name": "Emre Belozoglu",
@@ -38,18 +449,378 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 63,
+    "side": "home",
+    "player_in": "A. Arous",
+    "player_in_id": "115232",
+    "player_out": "Marcus Rafferty",
+    "player_out_id": "70716"
+   },
+   {
+    "minute": 63,
+    "side": "home",
+    "player_in": "M. Rafferty",
+    "player_in_id": "70716",
+    "player_out": "Adam Arous",
+    "player_out_id": "115232"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "K. Aktürkoğlu",
+    "player_in_id": "22314",
+    "player_out": "İrfan Kahveci",
+    "player_out_id": "22037"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "İ. Kahveci",
+    "player_in_id": "22037",
+    "player_out": "Kerem Aktürkoğlu",
+    "player_out_id": "22314"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "D. Nene",
+    "player_in_id": "6517",
+    "player_out": "Mert Müldür",
+    "player_out_id": "18093"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "M. Müldür",
+    "player_in_id": "18093",
+    "player_out": "Nene Dorgeles",
+    "player_out_id": "6517"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "A. Kol",
+    "player_in_id": "39560",
+    "player_out": "Thiemoko Diarra",
+    "player_out_id": "91260"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "T. Diarra",
+    "player_in_id": "91260",
+    "player_out": "Ali Yavuz Kol",
+    "player_out_id": "39560"
+   },
+   {
+    "minute": 77,
+    "side": "away",
+    "player_in": "İ. Yüksek",
+    "player_in_id": "22162",
+    "player_out": "N'Golo Kanté",
+    "player_out_id": "29929"
+   },
+   {
+    "minute": 77,
+    "side": "away",
+    "player_in": "N. Kanté",
+    "player_in_id": "29929",
+    "player_out": "İsmail Yüksek",
+    "player_out_id": "22162"
+   },
+   {
+    "minute": 77,
+    "side": "away",
+    "player_in": "R. Lukaku",
+    "player_in_id": "29920",
+    "player_out": "Matteo Guendouzi",
+    "player_out_id": "2029"
+   },
+   {
+    "minute": 77,
+    "side": "away",
+    "player_in": "M. Guendouzi",
+    "player_in_id": "2029",
+    "player_out": "Romelu Lukaku",
+    "player_out_id": "29920"
+   },
+   {
+    "minute": 77,
+    "side": "away",
+    "player_in": "K. Peprah Oppong",
+    "player_in_id": "63198",
+    "player_out": "Archie Brown",
+    "player_out_id": "12467"
+   },
+   {
+    "minute": 77,
+    "side": "away",
+    "player_in": "A. Brown",
+    "player_in_id": "12467",
+    "player_out": "Kojo Peprah Oppong",
+    "player_out_id": "63198"
+   },
+   {
+    "minute": 89,
+    "side": "home",
+    "player_in": "Ö. Bayram",
+    "player_in_id": "22301",
+    "player_out": "Jakob Jessen",
+    "player_out_id": "74153"
+   },
+   {
+    "minute": 89,
+    "side": "home",
+    "player_in": "J. Jessen",
+    "player_in_id": "74153",
+    "player_out": "Omer Bayram",
+    "player_out_id": "22301"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 27,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "60677",
+    "name": "M. Greenwood",
+    "full_name": "Mason Greenwood",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 62,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "38273",
+    "name": "H. Hajradinović",
+    "full_name": "Haris Hajradinović",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 68,
+   "extra": null,
+   "side": "home",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "9550",
+    "name": "A. Benedyczak",
+    "full_name": "Adrian Benedyczak",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 72,
+   "extra": null,
+   "side": "home",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "91260",
+    "name": "T. Diarra",
+    "full_name": "Thiemoko Diarra",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 2,
+   "side": "home",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "39560",
+    "name": "A. Kol",
+    "full_name": "Ali Yavuz Kol",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 11,
+     "Ths": 18,
+     "Ofs": 2,
+     "Crs": 3,
+     "Ycs": 4,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 12,
+     "Pss": 36,
+     "Cos": 5,
+     "Shon": 3
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 15,
+     "Ths": 19,
+     "Ofs": 2,
+     "Crs": 11,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 12,
+     "Shwd": 0,
+     "Shbl": 6,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 7,
+     "Pss": 64,
+     "Cos": 12,
+     "Shon": 3
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 4,
+     "Ths": 5,
+     "Ofs": 1,
+     "Crs": 2,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 5,
+     "Pss": 32,
+     "Cos": 1,
+     "Shon": 1
+    },
+    "second": {
+     "Fls": 7,
+     "Ths": 13,
+     "Ofs": 1,
+     "Crs": 1,
+     "Ycs": 4,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 7,
+     "Pss": 40,
+     "Cos": 4,
+     "Shon": 2
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 8,
+     "Ths": 10,
+     "Ofs": 1,
+     "Crs": 5,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 68,
+     "Cos": 5,
+     "Shon": 0
+    },
+    "second": {
+     "Fls": 7,
+     "Ths": 9,
+     "Ofs": 1,
+     "Crs": 6,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 8,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 5,
+     "Pss": 60,
+     "Cos": 7,
+     "Shon": 3
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Recep Tayyip Erdogan Stadi",
   "city": "İstanbul",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "Ozan Ergün",
+  "referee_country": "Turkiye"
  },
  "previous_lineups": {
   "sides": [
