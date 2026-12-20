@@ -1,6 +1,6 @@
 {
  "id": "1785466",
- "fetched_at": "2026-12-13T17:56:05.146Z",
+ "fetched_at": "2026-12-20T10:25:18.063Z",
  "lineups": {
   "status": "pending",
   "teams": [
@@ -20,18 +20,6 @@
     },
     "unavailable": [
      {
-      "id": "21217",
-      "name": "Pedro Gonçalves",
-      "full_name": "Pedro Gonçalves",
-      "shirt": 28,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "reason": "Muscle injury",
-      "return_label": "Late December",
-      "name_ar": "بيدرو غونسالفيس"
-     },
-     {
       "id": "16278",
       "name": "Fabiano Parisi",
       "full_name": "Fabiano Parisi",
@@ -40,7 +28,7 @@
       "pos_name": "Defender",
       "rate": null,
       "reason": "Knee injury",
-      "return_label": "Late December",
+      "return_label": null,
       "name_ar": "فابيانو باريسي"
      },
      {
@@ -51,8 +39,8 @@
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null,
-      "reason": "Thigh injury",
-      "return_label": "Late December",
+      "reason": "Hamstring strain",
+      "return_label": null,
       "name_ar": "مارين بونغراسيتش"
      },
      {
@@ -63,8 +51,8 @@
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null,
-      "reason": "Muscle injury",
-      "return_label": "Late December",
+      "reason": "Hamstring strain",
+      "return_label": null,
       "name_ar": "فيكتور فالديبيناس تالافيرا"
      }
     ]
@@ -86,17 +74,6 @@
     },
     "unavailable": [
      {
-      "id": "32088",
-      "name": "Jay Enem",
-      "full_name": "Jay Enem",
-      "shirt": 22,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "reason": "Achilles tendon injury",
-      "return_label": "Late December"
-     },
-     {
       "id": "1306",
       "name": "Emil Holm",
       "full_name": "Emil Holm",
@@ -104,9 +81,20 @@
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null,
-      "reason": "Thigh injury",
-      "return_label": "Late February",
+      "reason": "Hamstring strain",
+      "return_label": null,
       "name_ar": "اميل هولم"
+     },
+     {
+      "id": "96hvhj2ridutroyglbiwotxck",
+      "name": "Jay Ifeanyi-Junior Enem",
+      "full_name": "Jay Ifeanyi-Junior Enem",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": null
      },
      {
       "id": "10807",
@@ -116,21 +104,45 @@
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null,
-      "reason": "Muscle injury",
-      "return_label": "Late December",
+      "reason": "Thigh injury",
+      "return_label": null,
       "name_ar": "لويس فيرغسون"
      },
      {
-      "id": "8547",
-      "name": "Martin Vitík",
-      "full_name": "Martin Vitík",
-      "shirt": 41,
+      "id": "91701",
+      "name": "Abdel Rahim Alhassane Bonkano",
+      "full_name": "Abdel Rahim Alhassane Bonkano",
+      "shirt": 23,
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null,
-      "reason": "Achilles tendon injury",
-      "return_label": "Unknown",
-      "name_ar": "مارتن فيتيك"
+      "reason": "Illness",
+      "return_label": null,
+      "name_ar": "رحيم الحسان"
+     },
+     {
+      "id": "15629",
+      "name": "Riccardo Orsolini",
+      "full_name": "Riccardo Orsolini",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Chest injury",
+      "return_label": null,
+      "name_ar": "ريكاردو أورسوليني"
+     },
+     {
+      "id": "23808",
+      "name": "Thomas Gillier",
+      "full_name": "Thomas Gillier",
+      "shirt": null,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Shoulder injury",
+      "return_label": null,
+      "name_ar": "توماس جيلير"
      },
      {
       "id": "15994",
@@ -140,7 +152,7 @@
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null,
-      "reason": "Disciplinary points",
+      "reason": "Yellow card accumulation suspension",
       "return_label": null,
       "name_ar": "توماسو بوبيجا"
      }
@@ -157,8 +169,8 @@
   "city": "Firenze",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "D. Chiffi",
+  "referee_country": "Italy"
  },
  "previous_lineups": {
   "sides": [
@@ -185,6 +197,15 @@
       "rate": null
      },
      {
+      "id": "70099",
+      "name": "Viery Viery",
+      "full_name": "Viery Viery",
+      "shirt": 33,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
       "id": "16455",
       "name": "Radu Drăgușin",
       "full_name": "Radu Drăgușin",
@@ -194,37 +215,28 @@
       "rate": null
      },
      {
-      "id": "9541",
-      "name": "Luca Ranieri",
-      "full_name": "Luca Ranieri",
-      "shirt": 6,
+      "id": "26331",
+      "name": "Dodô",
+      "full_name": "Dodô",
+      "shirt": 2,
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null
      },
      {
-      "id": "101785",
-      "name": "Victor Valdepenas",
-      "full_name": "Victor Valdepenas",
-      "shirt": 21,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null
-     },
-     {
-      "id": "42113",
-      "name": "Cher Ndour",
-      "full_name": "Cher Ndour",
-      "shirt": 27,
+      "id": "59677",
+      "name": "Arthur Atta",
+      "full_name": "Arthur Atta",
+      "shirt": 14,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
      },
      {
-      "id": "92998",
-      "name": "Christ Ravynel Inao Oulai",
-      "full_name": "Christ Ravynel Inao Oulai",
-      "shirt": 42,
+      "id": "17653",
+      "name": "Nicolò Fagioli",
+      "full_name": "Nicolò Fagioli",
+      "shirt": 44,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -239,28 +251,28 @@
       "rate": null
      },
      {
-      "id": "78274",
-      "name": "Franco Mastantuono",
-      "full_name": "Franco Mastantuono",
-      "shirt": 30,
+      "id": "82224",
+      "name": "Alieu Eybi Njie",
+      "full_name": "Alieu Eybi Njie",
+      "shirt": 25,
       "pos": "FW",
       "pos_name": "Forward",
       "rate": null
      },
      {
-      "id": "24548",
-      "name": "Mateo Pellegrino",
-      "full_name": "Mateo Pellegrino",
-      "shirt": 32,
+      "id": "15956",
+      "name": "Beto",
+      "full_name": "Beto",
+      "shirt": 23,
       "pos": "FW",
       "pos_name": "Forward",
       "rate": null
      },
      {
-      "id": "21217",
-      "name": "Pedro Gonçalves",
-      "full_name": "Pedro Gonçalves",
-      "shirt": 28,
+      "id": "12604",
+      "name": "Wilfried Gnonto",
+      "full_name": "Wilfried Gnonto",
+      "shirt": 29,
       "pos": "FW",
       "pos_name": "Forward",
       "rate": null
@@ -277,17 +289,6 @@
     },
     "unavailable": [
      {
-      "id": "21217",
-      "name": "Pedro Gonçalves",
-      "full_name": "Pedro Gonçalves",
-      "shirt": 28,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "reason": "Muscle injury",
-      "return_label": "Late December"
-     },
-     {
       "id": "16278",
       "name": "Fabiano Parisi",
       "full_name": "Fabiano Parisi",
@@ -296,7 +297,7 @@
       "pos_name": "Defender",
       "rate": null,
       "reason": "Knee injury",
-      "return_label": "Late December"
+      "return_label": null
      },
      {
       "id": "15418",
@@ -306,8 +307,8 @@
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null,
-      "reason": "Thigh injury",
-      "return_label": "Late December"
+      "reason": "Hamstring strain",
+      "return_label": null
      },
      {
       "id": "101785",
@@ -317,19 +318,19 @@
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null,
-      "reason": "Muscle injury",
-      "return_label": "Late December"
+      "reason": "Hamstring strain",
+      "return_label": null
      }
     ],
     "from": {
-     "match_id": "1785464",
-     "kickoff_utc": "2026-12-07T19:45:00.000Z",
-     "opponent": "Cagliari"
+     "match_id": "1862508",
+     "kickoff_utc": "2026-12-16T20:00:00.000Z",
+     "opponent": "Napoli"
     }
    },
    {
     "side": "away",
-    "formation": "3-4-3",
+    "formation": "3-4-2-1",
     "starters": [
      {
       "id": "15618",
@@ -341,10 +342,10 @@
       "rate": null
      },
      {
-      "id": "16006",
-      "name": "Matteo Darmian",
-      "full_name": "Matteo Darmian",
-      "shirt": 36,
+      "id": "15639",
+      "name": "Arthur Theate",
+      "full_name": "Arthur Theate",
+      "shirt": 3,
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null
@@ -359,28 +360,19 @@
       "rate": null
      },
      {
-      "id": "15639",
-      "name": "Arthur Theate",
-      "full_name": "Arthur Theate",
-      "shirt": 3,
+      "id": "44935",
+      "name": "Torbjorn Lysaker Heggem",
+      "full_name": "Torbjorn Lysaker Heggem",
+      "shirt": 14,
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null
      },
      {
-      "id": "16456",
-      "name": "Nadir Zortea",
-      "full_name": "Nadir Zortea",
-      "shirt": 20,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null
-     },
-     {
-      "id": "10807",
-      "name": "Lewis Ferguson",
-      "full_name": "Lewis Ferguson",
-      "shirt": 19,
+      "id": "16006",
+      "name": "Matteo Darmian",
+      "full_name": "Matteo Darmian",
+      "shirt": 36,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -395,37 +387,46 @@
       "rate": null
      },
      {
-      "id": "18419",
-      "name": "Juan Miranda",
-      "full_name": "Juan Miranda",
-      "shirt": 33,
+      "id": "9839",
+      "name": "Nikola Moro",
+      "full_name": "Nikola Moro",
+      "shirt": 6,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
      },
      {
-      "id": "15629",
-      "name": "Riccardo Orsolini",
-      "full_name": "Riccardo Orsolini",
-      "shirt": 7,
-      "pos": "FW",
-      "pos_name": "Forward",
+      "id": "16456",
+      "name": "Nadir Zortea",
+      "full_name": "Nadir Zortea",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
       "rate": null
      },
      {
-      "id": "20178",
-      "name": "Jens Odgaard",
-      "full_name": "Jens Odgaard",
-      "shirt": 21,
-      "pos": "FW",
-      "pos_name": "Forward",
+      "id": "75197",
+      "name": "Samuel Mbangula",
+      "full_name": "Samuel Mbangula",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
       "rate": null
      },
      {
-      "id": "232",
-      "name": "Nicolo Cambiaghi",
-      "full_name": "Nicolo Cambiaghi",
-      "shirt": 28,
+      "id": "15700",
+      "name": "Federico Bernardeschi",
+      "full_name": "Federico Bernardeschi",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "9309",
+      "name": "Roberto Piccoli",
+      "full_name": "Roberto Piccoli",
+      "shirt": 91,
       "pos": "FW",
       "pos_name": "Forward",
       "rate": null
@@ -442,17 +443,6 @@
     },
     "unavailable": [
      {
-      "id": "32088",
-      "name": "Jay Enem",
-      "full_name": "Jay Enem",
-      "shirt": 22,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "reason": "Achilles tendon injury",
-      "return_label": "Late December"
-     },
-     {
       "id": "1306",
       "name": "Emil Holm",
       "full_name": "Emil Holm",
@@ -460,8 +450,19 @@
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null,
-      "reason": "Thigh injury",
-      "return_label": "Late February"
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "96hvhj2ridutroyglbiwotxck",
+      "name": "Jay Ifeanyi-Junior Enem",
+      "full_name": "Jay Ifeanyi-Junior Enem",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": null
      },
      {
       "id": "10807",
@@ -471,19 +472,41 @@
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null,
-      "reason": "Muscle injury",
-      "return_label": "Late December"
+      "reason": "Thigh injury",
+      "return_label": null
      },
      {
-      "id": "8547",
-      "name": "Martin Vitík",
-      "full_name": "Martin Vitík",
-      "shirt": 41,
+      "id": "91701",
+      "name": "Abdel Rahim Alhassane Bonkano",
+      "full_name": "Abdel Rahim Alhassane Bonkano",
+      "shirt": 23,
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null,
-      "reason": "Achilles tendon injury",
-      "return_label": "Unknown"
+      "reason": "Illness",
+      "return_label": null
+     },
+     {
+      "id": "15629",
+      "name": "Riccardo Orsolini",
+      "full_name": "Riccardo Orsolini",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Chest injury",
+      "return_label": null
+     },
+     {
+      "id": "23808",
+      "name": "Thomas Gillier",
+      "full_name": "Thomas Gillier",
+      "shirt": null,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Shoulder injury",
+      "return_label": null
      },
      {
       "id": "15994",
@@ -493,14 +516,14 @@
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null,
-      "reason": "Disciplinary points",
+      "reason": "Yellow card accumulation suspension",
       "return_label": null
      }
     ],
     "from": {
-     "match_id": "1785444",
-     "kickoff_utc": "2026-12-12T19:45:00.000Z",
-     "opponent": "Como 1907"
+     "match_id": "1862504",
+     "kickoff_utc": "2026-12-15T20:00:00.000Z",
+     "opponent": "Palermo"
     }
    }
   ]
