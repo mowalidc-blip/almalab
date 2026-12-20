@@ -1,14 +1,244 @@
 {
  "id": "1810807",
- "fetched_at": "2026-12-13T17:55:21.799Z",
+ "fetched_at": "2026-12-20T00:54:04.683Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "id": "18471",
+      "name": "Stole Dimitrievski",
+      "full_name": "Stole Dimitrievski",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 7.6,
+      "name_ar": "ستول ديميتريفسكي"
+     },
+     {
+      "id": "18722",
+      "name": "José Gayà",
+      "full_name": "José Gayà",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.5,
+      "name_ar": "خوسي لويس غايا"
+     },
+     {
+      "id": "39212",
+      "name": "José Copete",
+      "full_name": "José Copete",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 4.5,
+      "name_ar": "خوسيه كوبيتي"
+     },
+     {
+      "id": "18746",
+      "name": "Cesar Tarrega",
+      "full_name": "Cesar Tarrega",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 5.4,
+      "name_ar": "سيزار تاريجا"
+     },
+     {
+      "id": "18696",
+      "name": "Pablo Maffeo",
+      "full_name": "Pablo Maffeo",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.7,
+      "name_ar": "بابلو مافيو"
+     },
+     {
+      "id": "12754",
+      "name": "Filip Ugrinic",
+      "full_name": "Filip Ugrinic",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.3,
+      "name_ar": "فيليب أوجرينيك"
+     },
+     {
+      "id": "18749",
+      "name": "Javi Guerra",
+      "full_name": "Javi Guerra",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.5,
+      "name_ar": "خافيير جويرا مورينو"
+     },
+     {
+      "id": "18415",
+      "name": "Guido Rodríguez",
+      "full_name": "Guido Rodríguez",
+      "shirt": 2,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.4,
+      "name_ar": "غيدو رودريجيز"
+     },
+     {
+      "id": "19271",
+      "name": "Luis Rioja",
+      "full_name": "Luis Rioja",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.4,
+      "name_ar": "لويس ريوخا"
+     },
+     {
+      "id": "19191",
+      "name": "Umar Sadiq",
+      "full_name": "Umar Sadiq",
+      "shirt": 6,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.1,
+      "name_ar": "عمر صادق"
+     },
+     {
+      "id": "18517",
+      "name": "Arnaut Danjuma",
+      "full_name": "Arnaut Danjuma",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.4,
+      "name_ar": "أرنوت دانجوما"
+     }
+    ],
+    "bench": [
+     {
+      "id": "109660",
+      "name": "Aimar Blazquez",
+      "full_name": "Aimar Blazquez",
+      "shirt": 37,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "أيما بلازكيث"
+     },
+     {
+      "id": "18727",
+      "name": "Mouctar Diakhaby",
+      "full_name": "Mouctar Diakhaby",
+      "shirt": 4,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "مختار دياخابي"
+     },
+     {
+      "id": "31503",
+      "name": "Harvey Elliott",
+      "full_name": "Harvey Elliott",
+      "shirt": 10,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": 5.6,
+      "name_ar": "هارفي إليوت"
+     },
+     {
+      "id": "18720",
+      "name": "Dimitri Foulquier",
+      "full_name": "Dimitri Foulquier",
+      "shirt": 20,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ديميتري فولكييه"
+     },
+     {
+      "id": "19060",
+      "name": "Pepelu",
+      "full_name": "Pepelu",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": 6.1,
+      "name_ar": "بيبيلو"
+     },
+     {
+      "id": "12118",
+      "name": "Arnau Martínez",
+      "full_name": "Arnau Martínez",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": 7.2,
+      "name_ar": "مارتينيز أرناو"
+     },
+     {
+      "id": "7opmymnodcrwcort5muqwq5g4",
+      "name": "Aaron Mayol",
+      "full_name": "Aaron Mayol",
+      "shirt": 33,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "79951",
+      "name": "David Otorbi",
+      "full_name": "David Otorbi",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": 5.1,
+      "name_ar": "ديفيد أوتربي"
+     },
+     {
+      "id": "26756",
+      "name": "Daniel Raba",
+      "full_name": "Daniel Raba",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "دانييل رابا"
+     },
+     {
+      "id": "18738",
+      "name": "Jesús Vázquez",
+      "full_name": "Jesús Vázquez",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": 6.8,
+      "name_ar": "يسوع فاسكيز"
+     },
+     {
+      "id": "28361",
+      "name": "Justin De Haas",
+      "full_name": "Justin De Haas",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جاستين دي هاس"
+     },
+     {
+      "id": "7qzban9gm72aznhn11qyxwtg4",
+      "name": "Kayne van Oevelen",
+      "full_name": "Kayne van Oevelen",
+      "shirt": 25,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "18682",
      "name": "Javier Aguirre",
@@ -21,6 +251,30 @@
     },
     "unavailable": [
      {
+      "id": "33964",
+      "name": "Aliou Dieng",
+      "full_name": "Aliou Dieng",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "عليو ديينغ"
+     },
+     {
+      "id": "63465",
+      "name": "Alberto Marí",
+      "full_name": "Alberto Marí",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "ألبرتو ماري"
+     },
+     {
       "id": "18742",
       "name": "Diego López",
       "full_name": "Diego López",
@@ -29,51 +283,258 @@
       "pos_name": "Forward",
       "rate": null,
       "reason": "Knee injury",
-      "return_label": "Late January",
+      "return_label": null,
       "name_ar": "دييغو لوبيز نوجويرول"
      },
      {
-      "id": "18738",
-      "name": "Jesús Vázquez",
-      "full_name": "Jesús Vázquez",
-      "shirt": 21,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "reason": "Muscle injury",
-      "return_label": "Late December",
-      "name_ar": "يسوع فاسكيز"
-     },
-     {
-      "id": "34927",
-      "name": "Sergi Canós",
-      "full_name": "Sergi Canós",
-      "shirt": null,
+      "id": "18737",
+      "name": "Hugo Duro",
+      "full_name": "Hugo Duro",
+      "shirt": 9,
       "pos": "FW",
       "pos_name": "Forward",
       "rate": null,
-      "reason": "Cruciate ligament injury",
-      "return_label": "Late January",
-      "name_ar": "سيرجي كانيوس"
-     },
-     {
-      "id": "1096964288",
-      "name": "Aliou Dieng",
-      "full_name": "Aliou Dieng",
-      "shirt": null,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "reason": "Hamstring strain",
-      "return_label": "Late December"
+      "reason": "Red card suspension",
+      "return_label": null,
+      "name_ar": "هوغو دورو"
      }
     ]
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "id": "54599",
+      "name": "Angel Fortuno",
+      "full_name": "Angel Fortuno",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 7.9,
+      "name_ar": "الملاك فورتونو"
+     },
+     {
+      "id": "54247",
+      "name": "Quilindschy Hartman",
+      "full_name": "Quilindschy Hartman",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.9,
+      "name_ar": "كويلندشي هارتمان"
+     },
+     {
+      "id": "10130",
+      "name": "Vanja Drkušić",
+      "full_name": "Vanja Drkušić",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.8,
+      "name_ar": "فانجا دركوسيتش"
+     },
+     {
+      "id": "14919",
+      "name": "Clemens Riedel",
+      "full_name": "Clemens Riedel",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 6.1,
+      "name_ar": "كليمنس ريدل"
+     },
+     {
+      "id": "101601",
+      "name": "Roger Hinojo",
+      "full_name": "Roger Hinojo",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6,
+      "name_ar": "روجر هينوجو"
+     },
+     {
+      "id": "18961",
+      "name": "Edu Exposito",
+      "full_name": "Edu Exposito",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.9,
+      "name_ar": "إيدو إكسبوزيتو"
+     },
+     {
+      "id": "12107",
+      "name": "Pol Lozano",
+      "full_name": "Pol Lozano",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.2,
+      "name_ar": "بول لوزانو"
+     },
+     {
+      "id": "54600",
+      "name": "Omar El Hilali",
+      "full_name": "Omar El Hilali",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.2,
+      "name_ar": "عمر الهلالي"
+     },
+     {
+      "id": "26768",
+      "name": "Bryan Zaragoza",
+      "full_name": "Bryan Zaragoza",
+      "shirt": 15,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8.2,
+      "name_ar": "بريان سرقسطة مارتينيز"
+     },
+     {
+      "id": "74225",
+      "name": "Javier Hernandez",
+      "full_name": "Javier Hernandez",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.7,
+      "name_ar": "خافيير هيرنانديز"
+     },
+     {
+      "id": "18818",
+      "name": "Roberto Fernandez",
+      "full_name": "Roberto Fernandez",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 7,
+      "name_ar": "روبيرتو فرنانديز"
+     }
+    ],
+    "bench": [
+     {
+      "id": "86736",
+      "name": "Rafael Bauza",
+      "full_name": "Rafael Bauza",
+      "shirt": 26,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "رفائيل باوزا"
+     },
+     {
+      "id": "18332",
+      "name": "Leandro Cabrera",
+      "full_name": "Leandro Cabrera",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": 6.9,
+      "name_ar": "لياندرو كابريرا"
+     },
+     {
+      "id": "18355",
+      "name": "Jofre Carreras",
+      "full_name": "Jofre Carreras",
+      "shirt": 17,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جوفر كاريراس"
+     },
+     {
+      "id": "18867",
+      "name": "Marko Dmitrović",
+      "full_name": "Marko Dmitrović",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ماركو دميتروفيتش"
+     },
+     {
+      "id": "32065",
+      "name": "Tyrhys Dolan",
+      "full_name": "Tyrhys Dolan",
+      "shirt": 24,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "تيريس دولان"
+     },
+     {
+      "id": "103420",
+      "name": "Marcos Fernandez",
+      "full_name": "Marcos Fernandez",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": 6.9,
+      "name_ar": "ماركوس فرنانديز"
+     },
+     {
+      "id": "12291",
+      "name": "Urko González",
+      "full_name": "Urko González",
+      "shirt": 4,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": 6.5,
+      "name_ar": "أوركو جونزاليس"
+     },
+     {
+      "id": "f2jpjbk25woxfrdxu05lwnpqs",
+      "name": "Makar Kotovshchikov",
+      "full_name": "Makar Kotovshchikov",
+      "shirt": 34,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "19020",
+      "name": "Pere Milla",
+      "full_name": "Pere Milla",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": 6.9,
+      "name_ar": "بيري ميلا"
+     },
+     {
+      "id": "18665",
+      "name": "Unai Núñez",
+      "full_name": "Unai Núñez",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أوناي نونييز"
+     },
+     {
+      "id": "18350",
+      "name": "Javi Puado",
+      "full_name": "Javi Puado",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "خافي بوادو"
+     },
+     {
+      "id": "bx4le9yqtj8uecg467ofnoidw",
+      "name": "Alejandro Santiago Vargas",
+      "full_name": "Alejandro Santiago Vargas",
+      "shirt": 36,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "90251",
      "name": "Eder Sarabia",
@@ -86,39 +547,16 @@
     },
     "unavailable": [
      {
-      "id": "12291",
-      "name": "Urko González",
-      "full_name": "Urko González",
-      "shirt": 4,
+      "id": "76238",
+      "name": "Alex Calatrava",
+      "full_name": "Alex Calatrava",
+      "shirt": 22,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null,
-      "reason": "Muscle injury",
-      "return_label": "Late December",
-      "name_ar": "أوركو جونزاليس"
-     },
-     {
-      "id": "1216597997",
-      "name": "Álex Calatrava Torrado",
-      "full_name": "Álex Calatrava Torrado",
-      "shirt": null,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "reason": "Cruciate ligament injury",
-      "return_label": "After season"
-     },
-     {
-      "id": "18538",
-      "name": "Kike García",
-      "full_name": "Kike García",
-      "shirt": 19,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "reason": "Hamstring strain",
-      "return_label": "Late December",
-      "name_ar": "كيكي"
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "اليكس كالاترافا"
      },
      {
       "id": "70522",
@@ -128,49 +566,520 @@
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null,
-      "reason": "Cruciate ligament injury",
-      "return_label": "After season",
-      "name_ar": "غابرييل سيلفا موسكاردو دي ساليس"
-     },
-     {
-      "id": "18818",
-      "name": "Roberto Fernandez",
-      "full_name": "Roberto Fernandez",
-      "shirt": 9,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
       "reason": "Knee injury",
-      "return_label": "Late December",
-      "name_ar": "روبيرتو فرنانديز"
-     },
-     {
-      "id": "101601",
-      "name": "Roger Hinojo",
-      "full_name": "Roger Hinojo",
-      "shirt": 21,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "reason": "Knock",
-      "return_label": "Late December",
-      "name_ar": "روجر هينوجو"
+      "return_label": null,
+      "name_ar": "غابرييل سيلفا موسكاردو دي ساليس"
      }
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 57,
+    "side": "home",
+    "player_in": "David Otorbi",
+    "player_in_id": "79951",
+    "player_out": "Luis Rioja",
+    "player_out_id": "19271"
+   },
+   {
+    "minute": 57,
+    "side": "home",
+    "player_in": "Luis Rioja",
+    "player_in_id": "19271",
+    "player_out": "David Otorbi",
+    "player_out_id": "79951"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "Arnau Martínez",
+    "player_in_id": "12118",
+    "player_out": "Pablo Maffeo",
+    "player_out_id": "18696"
+   },
+   {
+    "minute": 58,
+    "side": "home",
+    "player_in": "Pablo Maffeo",
+    "player_in_id": "18696",
+    "player_out": "Arnau Martínez",
+    "player_out_id": "12118"
+   },
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "Pepelu",
+    "player_in_id": "19060",
+    "player_out": "José Copete",
+    "player_out_id": "39212"
+   },
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "Copete",
+    "player_in_id": "39212",
+    "player_out": "Pepelu",
+    "player_out_id": "19060"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "Urko González de Zárate",
+    "player_in_id": "12291",
+    "player_out": "Bryan Zaragoza",
+    "player_out_id": "26768"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "Bryan Zaragoza",
+    "player_in_id": "26768",
+    "player_out": "Urko González",
+    "player_out_id": "12291"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "Alejandro Santiago",
+    "player_in_id": null,
+    "player_out": "Edu Exposito",
+    "player_out_id": "18961"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "Edu Expósito",
+    "player_in_id": "18961",
+    "player_out": "Alejandro Santiago Vargas",
+    "player_out_id": "bx4le9yqtj8uecg467ofnoidw"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "H. Elliott",
+    "player_in_id": "31503",
+    "player_out": "José Gayà",
+    "player_out_id": "18722"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "José Gayà",
+    "player_in_id": "18722",
+    "player_out": "Harvey Elliott",
+    "player_out_id": "31503"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "Jesús Vázquez",
+    "player_in_id": "18738",
+    "player_out": "Guido Rodríguez",
+    "player_out_id": "18415"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "G. Rodríguez",
+    "player_in_id": "18415",
+    "player_out": "Jesús Vázquez",
+    "player_out_id": "18738"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "Marcos Fernández",
+    "player_in_id": "103420",
+    "player_out": "Roberto Fernandez",
+    "player_out_id": "18818"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "Roberto Fernández",
+    "player_in_id": "18818",
+    "player_out": "Marcos Fernandez",
+    "player_out_id": "103420"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "Pere Milla",
+    "player_in_id": "19020",
+    "player_out": "Javier Hernandez",
+    "player_out_id": "74225"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "Javi Hernández",
+    "player_in_id": "74225",
+    "player_out": "Pere Milla",
+    "player_out_id": "19020"
+   },
+   {
+    "minute": 84,
+    "side": "away",
+    "player_in": "L. Cabrera",
+    "player_in_id": "18332",
+    "player_out": "Vanja Drkušić",
+    "player_out_id": "10130"
+   },
+   {
+    "minute": 84,
+    "side": "away",
+    "player_in": "V. Drkušić",
+    "player_in_id": "10130",
+    "player_out": "Leandro Cabrera",
+    "player_out_id": "18332"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 9,
+   "extra": null,
+   "side": "away",
+   "sort": 3010878255,
+   "type": "goal",
+   "player": {
+    "id": "18818",
+    "name": "Roberto Fernández",
+    "full_name": "Roberto Fernandez",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "26768",
+    "name": "Bryan Zaragoza",
+    "full_name": "Bryan Zaragoza",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 32,
+   "extra": null,
+   "side": "home",
+   "sort": 3010923807,
+   "type": "yellow",
+   "player": {
+    "id": "18746",
+    "name": "César Tárrega",
+    "full_name": "Cesar Tarrega",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 37,
+   "extra": null,
+   "side": "home",
+   "sort": 3010927599,
+   "type": "yellow",
+   "player": {
+    "id": "19191",
+    "name": "U. Sadiq",
+    "full_name": "Umar Sadiq",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": null,
+   "side": "home",
+   "sort": 3010933577,
+   "type": "yellow",
+   "player": {
+    "id": "19271",
+    "name": "Luis Rioja",
+    "full_name": "Luis Rioja",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 1,
+   "side": "away",
+   "sort": 3010937675,
+   "type": "own_goal",
+   "player": {
+    "id": "39212",
+    "name": "Copete",
+    "full_name": "José Copete",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 47,
+   "extra": null,
+   "side": "away",
+   "sort": 3010975441,
+   "type": "yellow",
+   "player": {
+    "id": "10130",
+    "name": "V. Drkušić",
+    "full_name": "Vanja Drkušić",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 51,
+   "extra": null,
+   "side": "home",
+   "sort": 3010982919,
+   "type": "yellow",
+   "player": {
+    "id": "18749",
+    "name": "Javi Guerra",
+    "full_name": "Javi Guerra",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 66,
+   "extra": null,
+   "side": "home",
+   "sort": 3011011751,
+   "type": "yellow",
+   "player": {
+    "id": "12118",
+    "name": "Arnau Martínez",
+    "full_name": "Arnau Martínez",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 1,
+   "side": "away",
+   "sort": 3011120041,
+   "type": "yellow",
+   "player": {
+    "id": "103420",
+    "name": "Marcos Fernández",
+    "full_name": "Marcos Fernandez",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 19,
+     "Ths": 20,
+     "Ofs": 2,
+     "Crs": 6,
+     "Ycs": 5,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 6,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 6,
+     "Goa": 2,
+     "Pss": 51,
+     "Cos": 7,
+     "Shon": 4,
+     "Xg": 0.87
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 11,
+     "Ths": 14,
+     "Ofs": 5,
+     "Crs": 5,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 6,
+     "Pss": 49,
+     "Cos": 7,
+     "Shon": 6,
+     "Xg": 0.86
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 10,
+     "Ths": 10,
+     "Ofs": 0,
+     "Crs": 1,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 0,
+     "Pss": 48,
+     "Cos": 0,
+     "Shon": 2,
+     "Xg": 0.43
+    },
+    "second": {
+     "Fls": 9,
+     "Ths": 10,
+     "Ofs": 2,
+     "Crs": 5,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 2,
+     "Pss": 54,
+     "Cos": 7,
+     "Shon": 2,
+     "Xg": 0.45
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 7,
+     "Ths": 7,
+     "Ofs": 2,
+     "Crs": 2,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 52,
+     "Cos": 4,
+     "Shon": 3,
+     "Xg": 0.58
+    },
+    "second": {
+     "Fls": 4,
+     "Ths": 7,
+     "Ofs": 3,
+     "Crs": 3,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 2,
+     "Pss": 46,
+     "Cos": 3,
+     "Shon": 3,
+     "Xg": 0.28
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Estadio Mestalla",
   "city": "Valencia",
-  "spectators": null,
+  "spectators": 43723,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "Bengoetxea",
+  "referee_country": "Spain"
  },
  "previous_lineups": {
   "sides": [

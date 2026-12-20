@@ -1,14 +1,216 @@
 {
  "id": "1793719",
- "fetched_at": "2026-12-13T17:55:15.618Z",
+ "fetched_at": "2026-12-20T00:53:59.900Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "13537",
+      "name": "Đorđe Petrović",
+      "full_name": "Đorđe Petrović",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "دجوردجي بيتروفيتش"
+     },
+     {
+      "id": "2578",
+      "name": "Adrien Truffert",
+      "full_name": "Adrien Truffert",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ادريان تروفرت"
+     },
+     {
+      "id": "42110",
+      "name": "António Silva",
+      "full_name": "António Silva",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أنطونيو سيلفا"
+     },
+     {
+      "id": "38113",
+      "name": "James Hill",
+      "full_name": "James Hill",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جيمس هيل"
+     },
+     {
+      "id": "38094",
+      "name": "Adam Smith",
+      "full_name": "Adam Smith",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "آدم سميث"
+     },
+     {
+      "id": "37406",
+      "name": "Alex Scott",
+      "full_name": "Alex Scott",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "اليكس سكوت"
+     },
+     {
+      "id": "28461",
+      "name": "Tyler Adams",
+      "full_name": "Tyler Adams",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "تايلر ادامز"
+     },
+     {
+      "id": "28219",
+      "name": "Marcus Tavernier",
+      "full_name": "Marcus Tavernier",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ماركوس تافيرنير"
+     },
+     {
+      "id": "2663",
+      "name": "Justin Kluivert",
+      "full_name": "Justin Kluivert",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جاستن كلويفرت"
+     },
+     {
+      "id": "15607",
+      "name": "Amine Adli",
+      "full_name": "Amine Adli",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أمين عدلي"
+     },
+     {
+      "id": "21252",
+      "name": "Evanilson",
+      "full_name": "Evanilson",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "إيفانيلسون"
+     }
+    ],
+    "bench": [
+     {
+      "id": "38104",
+      "name": "David Brooks",
+      "full_name": "David Brooks",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ديفيد بروكس"
+     },
+     {
+      "id": "32241",
+      "name": "Ryan Christie",
+      "full_name": "Ryan Christie",
+      "shirt": 10,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ريان كريستي"
+     },
+     {
+      "id": "38102",
+      "name": "Lewis Cook",
+      "full_name": "Lewis Cook",
+      "shirt": 4,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "لويس كوك"
+     },
+     {
+      "id": "17006",
+      "name": "Michele Di Gregorio",
+      "full_name": "Michele Di Gregorio",
+      "shirt": 20,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ميشيل دي غريغوريو"
+     },
+     {
+      "id": "3023",
+      "name": "Bafode Diakite",
+      "full_name": "Bafode Diakite",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "بافودي دياكيت"
+     },
+     {
+      "id": "10726",
+      "name": "Ben Gannon Doak",
+      "full_name": "Ben Gannon Doak",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "بن دوك"
+     },
+     {
+      "id": "65951",
+      "name": "Eli Junior Kroupi",
+      "full_name": "Eli Junior Kroupi",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "إيلي كروبي جونيور"
+     },
+     {
+      "id": "66004",
+      "name": "Rayan",
+      "full_name": "Rayan",
+      "shirt": 37,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ريان روخا"
+     },
+     {
+      "id": "24912",
+      "name": "Julio Soler",
+      "full_name": "Julio Soler",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "خوليو سولير"
+     }
+    ],
     "coach": {
      "id": "15400",
      "name": "Marco Rose",
@@ -21,39 +223,16 @@
     },
     "unavailable": [
      {
-      "id": "13601",
-      "name": "Julián Araujo",
-      "full_name": "Julián Araujo",
-      "shirt": 2,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "reason": "Thigh injury",
-      "return_label": "Late December",
-      "name_ar": "جوليان أراوجو"
-     },
-     {
-      "id": "83875",
-      "name": "Veljko Milosavljevic",
-      "full_name": "Veljko Milosavljevic",
-      "shirt": 44,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "reason": "Knee injury",
-      "return_label": "Back in training",
-      "name_ar": "فيليكو ميلوسافلجيفيتش"
-     },
-     {
-      "id": "82434",
-      "name": "Alex Laszlo Toth",
-      "full_name": "Alex Laszlo Toth",
-      "shirt": null,
+      "id": "63929",
+      "name": "Alex Toth",
+      "full_name": "Alex Toth",
+      "shirt": 27,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null,
       "reason": "Hamstring strain",
-      "return_label": "Late December"
+      "return_label": null,
+      "name_ar": "اليكس توث"
      },
      {
       "id": "18891",
@@ -64,16 +243,214 @@
       "pos_name": "Midfielder",
       "rate": null,
       "reason": "Ankle injury",
-      "return_label": "Late February",
+      "return_label": null,
       "name_ar": "خوانلو"
      }
     ]
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "id": "15244",
+      "name": "Carl Rushworth",
+      "full_name": "Carl Rushworth",
+      "shirt": 19,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "كارل روشورث"
+     },
+     {
+      "id": "33238",
+      "name": "Ethan Pinnock",
+      "full_name": "Ethan Pinnock",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إيثان بينوك"
+     },
+     {
+      "id": "38088",
+      "name": "Bobby Thomas",
+      "full_name": "Bobby Thomas",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "12441",
+      "name": "Aurele Amenda",
+      "full_name": "Aurele Amenda",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أوريل أماندا"
+     },
+     {
+      "id": "78326",
+      "name": "Stephen Mfuni",
+      "full_name": "Stephen Mfuni",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ستيفن مفوني"
+     },
+     {
+      "id": "155",
+      "name": "Gustavo Hamer",
+      "full_name": "Gustavo Hamer",
+      "shirt": 38,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جوستافو هامر"
+     },
+     {
+      "id": "34047",
+      "name": "Victor Torp",
+      "full_name": "Victor Torp",
+      "shirt": 29,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "فيكتور تورب"
+     },
+     {
+      "id": "20438",
+      "name": "Milan van Ewijk",
+      "full_name": "Milan van Ewijk",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "11448",
+      "name": "Jack Rudoni",
+      "full_name": "Jack Rudoni",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "98130",
+      "name": "Caleb Yirenkyi",
+      "full_name": "Caleb Yirenkyi",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "29896",
+      "name": "Brandon Thomas-Asante",
+      "full_name": "Brandon Thomas-Asante",
+      "shirt": 23,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "براندون توماس اشانتي"
+     }
+    ],
+    "bench": [
+     {
+      "id": "37391",
+      "name": "Daniel Bentley",
+      "full_name": "Daniel Bentley",
+      "shirt": 25,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "دانيال بنتلي"
+     },
+     {
+      "id": "72644",
+      "name": "Sidiki Cherif",
+      "full_name": "Sidiki Cherif",
+      "shirt": 49,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "صديقي شريف"
+     },
+     {
+      "id": "37393",
+      "name": "Jay Dasilva",
+      "full_name": "Jay Dasilva",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جاي داسيلفا"
+     },
+     {
+      "id": "20240",
+      "name": "Yann Gboho",
+      "full_name": "Yann Gboho",
+      "shirt": 34,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "يان جبوه"
+     },
+     {
+      "id": "41715",
+      "name": "Matt Grimes",
+      "full_name": "Matt Grimes",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "مات غرايمز"
+     },
+     {
+      "id": "41718",
+      "name": "Joel Latibeaudiere",
+      "full_name": "Joel Latibeaudiere",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جويل لاتيبوديير"
+     },
+     {
+      "id": "55579",
+      "name": "Ephron Mason-Clark",
+      "full_name": "Ephron Mason-Clark",
+      "shirt": 10,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ايفرون ميسون كلارك"
+     },
+     {
+      "id": "33512",
+      "name": "Frank Onyeka",
+      "full_name": "Frank Onyeka",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "فرانك على ييكا"
+     },
+     {
+      "id": "31846",
+      "name": "Tatsuhiro Sakamoto",
+      "full_name": "Tatsuhiro Sakamoto",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "تاتسوهيرو ساكاموتو"
+     }
+    ],
     "coach": {
      "id": "33632",
      "name": "Frank Lampard",
@@ -86,18 +463,6 @@
     },
     "unavailable": [
      {
-      "id": "14249",
-      "name": "Taiwo Awoniyi",
-      "full_name": "Taiwo Awoniyi",
-      "shirt": 14,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "reason": "Ankle injury",
-      "return_label": "Mid-January",
-      "name_ar": "تايو أوونيي"
-     },
-     {
       "id": "22200",
       "name": "Haji Wright",
       "full_name": "Haji Wright",
@@ -106,20 +471,8 @@
       "pos_name": "Forward",
       "rate": null,
       "reason": "Thigh injury",
-      "return_label": "Back in training",
+      "return_label": null,
       "name_ar": "حاجى رايت"
-     },
-     {
-      "id": "24251",
-      "name": "Luke Woolfenden",
-      "full_name": "Luke Woolfenden",
-      "shirt": 26,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "reason": "Knee injury",
-      "return_label": "Late December",
-      "name_ar": "لوك وولفيندين"
      },
      {
       "id": "159",
@@ -130,23 +483,416 @@
       "pos_name": "Midfielder",
       "rate": null,
       "reason": "Ankle injury",
-      "return_label": "Late December"
+      "return_label": null
+     },
+     {
+      "id": "14249",
+      "name": "Taiwo Awoniyi",
+      "full_name": "Taiwo Awoniyi",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": null,
+      "name_ar": "تايو أوونيي"
      }
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 45,
+    "side": "away",
+    "player_in": "F. Onyeka",
+    "player_in_id": "33512",
+    "player_out": "Caleb Yirenkyi",
+    "player_out_id": "98130"
+   },
+   {
+    "minute": 45,
+    "side": "away",
+    "player_in": "C. Yirenkyi",
+    "player_in_id": "98130",
+    "player_out": "Frank Onyeka",
+    "player_out_id": "33512"
+   },
+   {
+    "minute": 57,
+    "side": "home",
+    "player_in": "L. Cook",
+    "player_in_id": "38102",
+    "player_out": "Alex Scott",
+    "player_out_id": "37406"
+   },
+   {
+    "minute": 57,
+    "side": "home",
+    "player_in": "A. Scott",
+    "player_in_id": "37406",
+    "player_out": "Lewis Cook",
+    "player_out_id": "38102"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "S. Cherif",
+    "player_in_id": "72644",
+    "player_out": "Jack Rudoni",
+    "player_out_id": "11448"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "J. Rudoni",
+    "player_in_id": "11448",
+    "player_out": "Sidiki Cherif",
+    "player_out_id": "72644"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "T. Sakamoto",
+    "player_in_id": "31846",
+    "player_out": "Aurele Amenda",
+    "player_out_id": "12441"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "A. Amenda",
+    "player_in_id": "12441",
+    "player_out": "Tatsuhiro Sakamoto",
+    "player_out_id": "31846"
+   },
+   {
+    "minute": 65,
+    "side": "home",
+    "player_in": "Rayan",
+    "player_in_id": "66004",
+    "player_out": "Evanilson",
+    "player_out_id": "21252"
+   },
+   {
+    "minute": 65,
+    "side": "home",
+    "player_in": "Evanilson",
+    "player_in_id": "21252",
+    "player_out": "Rayan",
+    "player_out_id": "66004"
+   },
+   {
+    "minute": 65,
+    "side": "home",
+    "player_in": "J. Kroupi",
+    "player_in_id": "65951",
+    "player_out": "Amine Adli",
+    "player_out_id": "15607"
+   },
+   {
+    "minute": 65,
+    "side": "home",
+    "player_in": "A. Adli",
+    "player_in_id": "15607",
+    "player_out": "Eli Junior Kroupi",
+    "player_out_id": "65951"
+   },
+   {
+    "minute": 66,
+    "side": "home",
+    "player_in": "B. Diakité",
+    "player_in_id": "3023",
+    "player_out": "Adam Smith",
+    "player_out_id": "38094"
+   },
+   {
+    "minute": 66,
+    "side": "home",
+    "player_in": "A. Smith",
+    "player_in_id": "38094",
+    "player_out": "Bafode Diakite",
+    "player_out_id": "3023"
+   },
+   {
+    "minute": 81,
+    "side": "away",
+    "player_in": "Y. Gboho",
+    "player_in_id": "20240",
+    "player_out": "Victor Torp",
+    "player_out_id": "34047"
+   },
+   {
+    "minute": 81,
+    "side": "away",
+    "player_in": "V. Torp",
+    "player_in_id": "34047",
+    "player_out": "Yann Gboho",
+    "player_out_id": "20240"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "D. Brooks",
+    "player_in_id": "38104",
+    "player_out": "Marcus Tavernier",
+    "player_out_id": "28219"
+   },
+   {
+    "minute": 81,
+    "side": "home",
+    "player_in": "M. Tavernier",
+    "player_in_id": "28219",
+    "player_out": "David Brooks",
+    "player_out_id": "38104"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 27,
+   "extra": null,
+   "side": "away",
+   "sort": 3010878915,
+   "type": "yellow",
+   "player": {
+    "id": "98130",
+    "name": "C. Yirenkyi",
+    "full_name": "Caleb Yirenkyi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 1,
+   "side": "home",
+   "sort": 3010917683,
+   "type": "goal",
+   "player": {
+    "id": "42110",
+    "name": "António Silva",
+    "full_name": "António Silva",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "38113",
+    "name": "J. Hill",
+    "full_name": "James Hill",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 89,
+   "extra": null,
+   "side": "away",
+   "sort": 3011018545,
+   "type": "goal",
+   "player": {
+    "id": "31846",
+    "name": "T. Sakamoto",
+    "full_name": "Tatsuhiro Sakamoto",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "155",
+    "name": "G. Hamer",
+    "full_name": "Gustavo Hamer",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": true,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 1,
+   "side": "home",
+   "sort": 3011023111,
+   "type": "yellow",
+   "player": {
+    "id": "38102",
+    "name": "L. Cook",
+    "full_name": "Lewis Cook",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 8,
+     "Ths": 24,
+     "Ofs": 0,
+     "Crs": 7,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 7,
+     "Shwd": 0,
+     "Shbl": 7,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 7,
+     "Pss": 71,
+     "Cos": 14,
+     "Shon": 8,
+     "Xg": 1.9
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 7,
+     "Ths": 20,
+     "Ofs": 0,
+     "Crs": 2,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 6,
+     "Goa": 9,
+     "Pss": 29,
+     "Cos": 3,
+     "Shon": 3,
+     "Xg": 1.25
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 4,
+     "Ths": 12,
+     "Ofs": 0,
+     "Crs": 3,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 79,
+     "Cos": 6,
+     "Shon": 4,
+     "Xg": 0.89
+    },
+    "second": {
+     "Fls": 4,
+     "Ths": 12,
+     "Ofs": 0,
+     "Crs": 4,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 5,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 5,
+     "Pss": 59,
+     "Cos": 8,
+     "Shon": 4,
+     "Xg": 1.01
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 2,
+     "Ths": 5,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 21,
+     "Cos": 0,
+     "Shon": 1,
+     "Xg": 0.01
+    },
+    "second": {
+     "Fls": 5,
+     "Ths": 15,
+     "Ofs": 0,
+     "Crs": 2,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 4,
+     "Goa": 5,
+     "Pss": 41,
+     "Cos": 3,
+     "Shon": 2,
+     "Xg": 1.23
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Vitality Stadium",
   "city": "Bournemouth, Dorset",
-  "spectators": null,
+  "spectators": 12124,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "Craig Pawson",
+  "referee_country": "England"
  },
  "previous_lineups": {
   "sides": [

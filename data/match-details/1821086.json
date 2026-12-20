@@ -1,6 +1,6 @@
 {
  "id": "1821086",
- "fetched_at": "2026-12-19T10:19:49.033Z",
+ "fetched_at": "2026-12-20T00:53:36.817Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -237,6 +237,15 @@
       "name_ar": "إمري بيلجين"
      },
      {
+      "id": "31641",
+      "name": "Anıl Yaşar",
+      "full_name": "Anıl Yaşar",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
       "id": "11474",
       "name": "Zak Jules",
       "full_name": "Zak Jules",
@@ -247,30 +256,12 @@
       "name_ar": "زاك جول"
      },
      {
-      "id": "31641",
-      "name": "Anıl Yaşar",
-      "full_name": "Anıl Yaşar",
-      "shirt": 4,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null
-     },
-     {
       "id": "6a96o2nrk3bbaxg4n83m3sxzo",
       "name": "Yigit Demir",
       "full_name": "Yigit Demir",
       "shirt": 27,
       "pos": "DF",
       "pos_name": "Defender",
-      "rate": null
-     },
-     {
-      "id": "41068",
-      "name": "Mete Demir",
-      "full_name": "Mete Demir",
-      "shirt": 70,
-      "pos": "MF",
-      "pos_name": "Midfielder",
       "rate": null
      },
      {
@@ -284,10 +275,19 @@
       "name_ar": "سيمون جيوردانو"
      },
      {
-      "id": "22nxw2a3w3cmhh1mdyvi2q1w4",
-      "name": "Charles-André Raux Yao",
-      "full_name": "Charles-André Raux Yao",
-      "shirt": 15,
+      "id": "73427",
+      "name": "David Costa",
+      "full_name": "David Costa",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "41068",
+      "name": "Mete Demir",
+      "full_name": "Mete Demir",
+      "shirt": 70,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -302,10 +302,10 @@
       "rate": null
      },
      {
-      "id": "73427",
-      "name": "David Costa",
-      "full_name": "David Costa",
-      "shirt": 8,
+      "id": "22nxw2a3w3cmhh1mdyvi2q1w4",
+      "name": "Charles-André Raux Yao",
+      "full_name": "Charles-André Raux Yao",
+      "shirt": 15,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -437,11 +437,371 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "L. Pintor",
+    "player_in_id": "2305",
+    "player_out": "Christ Sadia",
+    "player_out_id": "111051"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "C. Sadia",
+    "player_in_id": "111051",
+    "player_out": "Lenny Pintor",
+    "player_out_id": "2305"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "R. Tóth",
+    "player_in_id": "89440",
+    "player_out": "Marko Jevtovic",
+    "player_out_id": "35608"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "M. Jevtović",
+    "player_in_id": "35608",
+    "player_out": "Toth Rajmund",
+    "player_out_id": "89440"
+   },
+   {
+    "minute": 67,
+    "side": "away",
+    "player_in": "H. Akman",
+    "player_in_id": "53710",
+    "player_out": "Halil Balta",
+    "player_out_id": "4av1s35ojfzg5vehl5dnw6tck"
+   },
+   {
+    "minute": 67,
+    "side": "away",
+    "player_in": "H. Balta",
+    "player_in_id": null,
+    "player_out": "Hamza Akman",
+    "player_out_id": "53710"
+   },
+   {
+    "minute": 67,
+    "side": "away",
+    "player_in": "C. Massanga",
+    "player_in_id": "69575",
+    "player_out": "Mete Demir",
+    "player_out_id": "41068"
+   },
+   {
+    "minute": 67,
+    "side": "away",
+    "player_in": "Mete Demir",
+    "player_in_id": "41068",
+    "player_out": "Massanga Matondo",
+    "player_out_id": "69575"
+   },
+   {
+    "minute": 68,
+    "side": "away",
+    "player_in": "Y. Barası",
+    "player_in_id": "20001",
+    "player_out": "Taskin Ilter",
+    "player_out_id": "41062"
+   },
+   {
+    "minute": 68,
+    "side": "away",
+    "player_in": "T. İlter",
+    "player_in_id": "41062",
+    "player_out": "Yusuf Barasi",
+    "player_out_id": "20001"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "E. Bardhi",
+    "player_in_id": "19057",
+    "player_out": "Jackson Muleka",
+    "player_out_id": "38281"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "J. Muleka",
+    "player_in_id": "38281",
+    "player_out": "Enis Bardhi",
+    "player_out_id": "19057"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "Y. Andzouana",
+    "player_in_id": "11286",
+    "player_out": "Ahmet Oguz",
+    "player_out_id": "22546"
+   },
+   {
+    "minute": 76,
+    "side": "home",
+    "player_in": "A. Oğuz",
+    "player_in_id": "22546",
+    "player_out": "Yhoan Andzouana",
+    "player_out_id": "11286"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "T. Ülvan",
+    "player_in_id": "22102",
+    "player_out": "David Costa",
+    "player_out_id": "73427"
+   },
+   {
+    "minute": 85,
+    "side": "away",
+    "player_in": "David Costa",
+    "player_in_id": "73427",
+    "player_out": "Talha Ulvan",
+    "player_out_id": "22102"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "Diogo Gonçalves",
+    "player_in_id": "21379",
+    "player_out": "Emir Bars",
+    "player_out_id": "73878"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "E. Bars",
+    "player_in_id": "73878",
+    "player_out": "Diogo Gonçalves",
+    "player_out_id": "21379"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "Mostafa Mohamed",
+    "player_in_id": "22315",
+    "player_out": "Enis Destan",
+    "player_out_id": "22020"
+   },
+   {
+    "minute": 87,
+    "side": "home",
+    "player_in": "E. Destan",
+    "player_in_id": "22020",
+    "player_out": "Mostafa Mohamed",
+    "player_out_id": "22315"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 38,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "22020",
+    "name": "E. Destan",
+    "full_name": "Enis Destan",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 41,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "20845",
+    "name": "Melih Ibrahimoglu",
+    "full_name": "Melih Ibrahimoğlu",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "73878",
+    "name": "E. Bars",
+    "full_name": "Emir Bars",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "11286",
+    "name": "Y. Andzouana",
+    "full_name": "Yhoan Andzouana",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 19,
+     "Ths": 20,
+     "Ofs": 2,
+     "Crs": 1,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 5,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 56,
+     "Cos": 4,
+     "Shon": 3
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 9,
+     "Ths": 19,
+     "Ofs": 2,
+     "Crs": 2,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 44,
+     "Cos": 1,
+     "Shon": 2
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 7,
+     "Ths": 10,
+     "Ofs": 0,
+     "Crs": 1,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 5,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 68,
+     "Cos": 2,
+     "Shon": 2
+    },
+    "second": {
+     "Fls": 12,
+     "Ths": 10,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 44,
+     "Cos": 2,
+     "Shon": 1
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 5,
+     "Ths": 9,
+     "Ofs": 2,
+     "Crs": 2,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 0,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 32,
+     "Cos": 0,
+     "Shon": 1
+    },
+    "second": {
+     "Fls": 4,
+     "Ths": 10,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 1,
+     "Pss": 56,
+     "Cos": 1,
+     "Shon": 1
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Konya Buyuksehir Stadyumu",
   "city": "Konya",
