@@ -1,8 +1,81 @@
 {
  "id": "1873740",
- "fetched_at": "2026-12-13T17:56:13.507Z",
+ "fetched_at": "2026-12-21T01:13:33.749Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 44,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "7mof0rfgxzcyyajm1ju4loetw",
+    "name": "B. Yacoub",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 88,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "cndvid4qdyrak8t0p8hr8r8",
+    "name": "A. Mejri",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 5,
+   "side": "home",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "cndvid4qdyrak8t0p8hr8r8",
+    "name": "A. Mejri",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

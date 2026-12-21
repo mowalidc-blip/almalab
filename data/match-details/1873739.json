@@ -1,8 +1,81 @@
 {
  "id": "1873739",
- "fetched_at": "2026-12-13T17:56:11.182Z",
+ "fetched_at": "2026-12-21T01:13:31.586Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 29,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "lgku7tvwpy99t3rozdjq3rx0",
+    "name": "N. El Beji",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 11,
+   "side": "home",
+   "sort": 1,
+   "type": "penalty_goal",
+   "player": {
+    "id": "acn45tmxw4s4d0tipvyzeu5pm",
+    "name": "O. Belhaj",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 88,
+   "extra": null,
+   "side": "home",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "6126zoviqnp43chdnqezr3xbe",
+    "name": "B. Touati",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

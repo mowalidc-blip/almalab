@@ -1,6 +1,6 @@
 {
  "id": "1790303",
- "fetched_at": "2026-12-20T10:25:16.419Z",
+ "fetched_at": "2026-12-21T01:13:25.687Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -301,14 +301,13 @@
       "rate": null
      },
      {
-      "id": "46548",
-      "name": "Cameron Peupion",
-      "full_name": "Cameron Peupion",
-      "shirt": 21,
+      "id": "96599",
+      "name": "Illaijh de Ruijter",
+      "full_name": "Illaijh de Ruijter",
+      "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "كاميرون بيوبيون"
+      "rate": null
      },
      {
       "id": "20507",
@@ -321,13 +320,14 @@
       "name_ar": "إيفان روتير"
      },
      {
-      "id": "96599",
-      "name": "Illaijh de Ruijter",
-      "full_name": "Illaijh de Ruijter",
-      "shirt": 10,
+      "id": "46548",
+      "name": "Cameron Peupion",
+      "full_name": "Cameron Peupion",
+      "shirt": 21,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null
+      "rate": null,
+      "name_ar": "كاميرون بيوبيون"
      },
      {
       "id": "81733",
@@ -470,15 +470,468 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "J. Bal",
+    "player_in_id": "67497",
+    "player_out": "Yannick Eduardo",
+    "player_out_id": "81733"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Y. Eduardo",
+    "player_in_id": "81733",
+    "player_out": "Jesse Bal",
+    "player_out_id": "67497"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "S. Sylla",
+    "player_in_id": "20626",
+    "player_out": "Illaijh de Ruijter",
+    "player_out_id": "96599"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "I. de Ruijter",
+    "player_in_id": "96599",
+    "player_out": "Sekou Sylla",
+    "player_out_id": "20626"
+   },
+   {
+    "minute": 55,
+    "side": "home",
+    "player_in": "K. Sierhuis",
+    "player_in_id": "20830",
+    "player_out": "Adam Tahaui",
+    "player_out_id": "92775"
+   },
+   {
+    "minute": 55,
+    "side": "home",
+    "player_in": "A. Tahaui",
+    "player_in_id": "92775",
+    "player_out": "Kaj Sierhuis",
+    "player_out_id": "20830"
+   },
+   {
+    "minute": 55,
+    "side": "home",
+    "player_in": "K. Kers",
+    "player_in_id": null,
+    "player_out": "Noe Lebreton",
+    "player_out_id": "2804"
+   },
+   {
+    "minute": 55,
+    "side": "home",
+    "player_in": "N. Lebreton",
+    "player_in_id": "2804",
+    "player_out": "Kevin Kers",
+    "player_out_id": "1vszjcob0ipvdbvfloq3x7or8"
+   },
+   {
+    "minute": 74,
+    "side": "away",
+    "player_in": "N. Thomas",
+    "player_in_id": "32118",
+    "player_out": "Cameron Peupion",
+    "player_out_id": "46548"
+   },
+   {
+    "minute": 74,
+    "side": "away",
+    "player_in": "C. Peupion",
+    "player_in_id": "46548",
+    "player_out": "Nigel Thomas",
+    "player_out_id": "32118"
+   },
+   {
+    "minute": 79,
+    "side": "away",
+    "player_in": "J. Žambůrek",
+    "player_in_id": "1129",
+    "player_out": "Mylian Jimenez",
+    "player_out_id": "9110"
+   },
+   {
+    "minute": 79,
+    "side": "away",
+    "player_in": "M. Jiménez",
+    "player_in_id": "9110",
+    "player_out": "Jan Zamburek",
+    "player_out_id": "1129"
+   },
+   {
+    "minute": 80,
+    "side": "home",
+    "player_in": "B. Enoh",
+    "player_in_id": null,
+    "player_out": "Clement Bischoff",
+    "player_out_id": "76989"
+   },
+   {
+    "minute": 80,
+    "side": "home",
+    "player_in": "C. Bischoff",
+    "player_in_id": "76989",
+    "player_out": "Bashan Enoh",
+    "player_out_id": "szsu4rfui3sbbkurfuajrswk"
+   },
+   {
+    "minute": 80,
+    "side": "home",
+    "player_in": "A. Kabar",
+    "player_in_id": "76191",
+    "player_out": "Deveron Fonville",
+    "player_out_id": "36489"
+   },
+   {
+    "minute": 80,
+    "side": "home",
+    "player_in": "D. Fonville",
+    "player_in_id": "36489",
+    "player_out": "Almugera Kabar",
+    "player_out_id": "76191"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "Y. Moslih",
+    "player_in_id": "109972",
+    "player_out": "Bryan Linssen",
+    "player_out_id": "20255"
+   },
+   {
+    "minute": 88,
+    "side": "home",
+    "player_in": "B. Linssen",
+    "player_in_id": "20255",
+    "player_out": "Yassin Moslih",
+    "player_out_id": "109972"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "L. Wilhelm",
+    "player_in_id": "79620",
+    "player_out": "Pascal Mulder",
+    "player_out_id": "92789"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "P. Mulder",
+    "player_in_id": "92789",
+    "player_out": "Lasse Wilhelm",
+    "player_out_id": "79620"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 18,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "20075",
+    "name": "D. Tadić",
+    "full_name": "Dušan Tadić",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "2804",
+    "name": "N. Lebreton",
+    "full_name": "Noe Lebreton",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 21,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "93106",
+    "name": "M. Hokke",
+    "full_name": "Milan Hokke",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 32,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "15602",
+    "name": "M. Bakker",
+    "full_name": "Mitchel Bakker",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 36,
+   "extra": null,
+   "side": "away",
+   "sort": 1002,
+   "type": "red",
+   "player": {
+    "id": "52126",
+    "name": "J. Kilo",
+    "full_name": "Juho Kilo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 73,
+   "extra": null,
+   "side": "home",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "7657",
+    "name": "Jamiro Monteiro",
+    "full_name": "Jamiro Monteiro",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 76,
+   "extra": null,
+   "side": "home",
+   "sort": 3,
+   "type": "goal",
+   "player": {
+    "id": "20255",
+    "name": "B. Linssen",
+    "full_name": "Bryan Linssen",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 3,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 84,
+   "extra": null,
+   "side": "away",
+   "sort": 102,
+   "type": "shot_missed",
+   "player": {
+    "id": "67497",
+    "name": "J. Bal",
+    "full_name": "Jesse Bal",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": "no_goal",
+   "score": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 15,
+     "Ths": 22,
+     "Ofs": 0,
+     "Crs": 13,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 10,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 6,
+     "Pss": 69,
+     "Cos": 11,
+     "Shon": 7
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 12,
+     "Ths": 14,
+     "Ofs": 2,
+     "Crs": 1,
+     "Ycs": 1,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 14,
+     "Pss": 31,
+     "Cos": 1,
+     "Shon": 0
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 8,
+     "Ths": 11,
+     "Ofs": 0,
+     "Crs": 6,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 5,
+     "Pss": 59,
+     "Cos": 5,
+     "Shon": 3
+    },
+    "second": {
+     "Fls": 7,
+     "Ths": 11,
+     "Ofs": 0,
+     "Crs": 7,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 1,
+     "Pss": 78,
+     "Cos": 6,
+     "Shon": 4
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 7,
+     "Ths": 4,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 8,
+     "Pss": 41,
+     "Cos": 1,
+     "Shon": 0
+    },
+    "second": {
+     "Fls": 5,
+     "Ths": 10,
+     "Ofs": 0,
+     "Crs": 1,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 6,
+     "Pss": 22,
+     "Cos": 0,
+     "Shon": 0
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Stadion De Goffert",
   "city": "Nijmegen",
-  "spectators": null,
+  "spectators": 12150,
   "neutral": false,
   "referee": "Stan Teuben",
   "referee_country": "Netherlands"

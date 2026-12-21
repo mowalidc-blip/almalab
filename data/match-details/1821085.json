@@ -1,12 +1,12 @@
 {
  "id": "1821085",
- "fetched_at": "2026-12-20T10:25:14.603Z",
+ "fetched_at": "2026-12-21T01:13:24.159Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": "4-2-3-1",
+    "formation": "4-4-2",
     "starters": [
      {
       "id": "22117",
@@ -29,15 +29,6 @@
       "name_ar": "ثاليسون كيلفن"
      },
      {
-      "id": "bbn835vl5uygsd8zt1k42lpg4",
-      "name": "Arda Celik",
-      "full_name": "Arda Celik",
-      "shirt": 15,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null
-     },
-     {
       "id": "52929",
       "name": "Metehan Baltacı",
       "full_name": "Metehan Baltacı",
@@ -46,6 +37,15 @@
       "pos_name": "Defender",
       "rate": null,
       "name_ar": "ميتهان بالتاتشي"
+     },
+     {
+      "id": "bbn835vl5uygsd8zt1k42lpg4",
+      "name": "Arda Celik",
+      "full_name": "Arda Celik",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
      },
      {
       "id": "17000",
@@ -58,13 +58,14 @@
       "name_ar": "بيدرو بيريرا"
      },
      {
-      "id": "5aj96k6qtm9x7jbsl5b4sarkk",
-      "name": "Ousmane Diabate",
-      "full_name": "Ousmane Diabate",
-      "shirt": 42,
+      "id": "21388",
+      "name": "Tiago Gouveia",
+      "full_name": "Tiago Gouveia",
+      "shirt": 7,
       "pos": "MF",
       "pos_name": "Midfielder",
-      "rate": null
+      "rate": null,
+      "name_ar": "تياجو جوفيا"
      },
      {
       "id": "22601",
@@ -77,6 +78,15 @@
       "name_ar": "ساليه أوكان"
      },
      {
+      "id": "5aj96k6qtm9x7jbsl5b4sarkk",
+      "name": "Ousmane Diabate",
+      "full_name": "Ousmane Diabate",
+      "shirt": 42,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
       "id": "33962",
       "name": "Adama Traoré",
       "full_name": "Adama Traoré",
@@ -87,26 +97,6 @@
       "name_ar": "أداما تراوري"
      },
      {
-      "id": "2034",
-      "name": "Franco Tongya",
-      "full_name": "Franco Tongya",
-      "shirt": 10,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "فرانكو تونجيا"
-     },
-     {
-      "id": "21388",
-      "name": "Tiago Gouveia",
-      "full_name": "Tiago Gouveia",
-      "shirt": 7,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "تياجو جوفيا"
-     },
-     {
       "id": "6471",
       "name": "Sekou Koita",
       "full_name": "Sekou Koita",
@@ -115,6 +105,16 @@
       "pos_name": "Forward",
       "rate": null,
       "name_ar": "سيكو كويتا"
+     },
+     {
+      "id": "2034",
+      "name": "Franco Tongya",
+      "full_name": "Franco Tongya",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "فرانكو تونجيا"
      }
     ],
     "bench": [
@@ -448,11 +448,536 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "E. Mahmić",
+    "player_in_id": "74168",
+    "player_out": "Markus Seehusen Karlsbakk",
+    "player_out_id": "40210"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "M. Karlsbakk",
+    "player_in_id": "40210",
+    "player_out": "Ermin Mahmic",
+    "player_out_id": "74168"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "A. Şengül",
+    "player_in_id": "39594",
+    "player_out": "Sebastian Andrei Borza",
+    "player_out_id": "26047"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "A. Borza",
+    "player_in_id": "26047",
+    "player_out": "Arda Hilmi Sengul",
+    "player_out_id": "39594"
+   },
+   {
+    "minute": 58,
+    "side": "away",
+    "player_in": "M. Thiam",
+    "player_in_id": "22504",
+    "player_out": "Youssoufa Moukoko",
+    "player_out_id": "14004"
+   },
+   {
+    "minute": 58,
+    "side": "away",
+    "player_in": "Y. Moukoko",
+    "player_in_id": "14004",
+    "player_out": "Mame Thiam",
+    "player_out_id": "22504"
+   },
+   {
+    "minute": 72,
+    "side": "away",
+    "player_in": "Fredy",
+    "player_in_id": null,
+    "player_out": "Mohammed Diomande",
+    "player_out_id": "1252"
+   },
+   {
+    "minute": 72,
+    "side": "away",
+    "player_in": "M. Diomandé",
+    "player_in_id": "1252",
+    "player_out": "Alfredo Kulembe Gomes Ribeiro",
+    "player_out_id": "2h55ly0oov4e8qycacahxapjp"
+   },
+   {
+    "minute": 74,
+    "side": "home",
+    "player_in": "V. Orakpo",
+    "player_in_id": "93695",
+    "player_out": "Salih Uçan",
+    "player_out_id": "22601"
+   },
+   {
+    "minute": 74,
+    "side": "home",
+    "player_in": "S. Uçan",
+    "player_in_id": "22601",
+    "player_out": "Victor Orakpo",
+    "player_out_id": "93695"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "Rafael Luís",
+    "player_in_id": "74032",
+    "player_out": "Tiago Gouveia",
+    "player_out_id": "21388"
+   },
+   {
+    "minute": 75,
+    "side": "home",
+    "player_in": "Tiago Gouveia",
+    "player_in_id": "21388",
+    "player_out": "Rafael Luis",
+    "player_out_id": "74032"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "H. Bulut",
+    "player_in_id": "111362",
+    "player_out": "Gökhan Sazdağı",
+    "player_out_id": "22513"
+   },
+   {
+    "minute": 80,
+    "side": "away",
+    "player_in": "G. Sazdağı",
+    "player_in_id": "22513",
+    "player_out": "Huseyin Bulut",
+    "player_out_id": "111362"
+   },
+   {
+    "minute": 84,
+    "side": "home",
+    "player_in": "Pedro Mendes",
+    "player_in_id": "21841",
+    "player_out": "Sekou Koita",
+    "player_out_id": "6471"
+   },
+   {
+    "minute": 84,
+    "side": "home",
+    "player_in": "S. Koïta",
+    "player_in_id": "6471",
+    "player_out": "Pedro Mendes",
+    "player_out_id": "21841"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "F. Üzüm",
+    "player_in_id": "22440",
+    "player_out": "Adama Traoré",
+    "player_out_id": "33962"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "A. Traoré",
+    "player_in_id": "33962",
+    "player_out": "Firatcan Uzum",
+    "player_out_id": "22440"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 15,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "5901",
+    "name": "Thalisson",
+    "full_name": "Thalisson Da Silva",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 19,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "6471",
+    "name": "S. Koïta",
+    "full_name": "Sekou Koita",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "33962",
+    "name": "A. Traoré",
+    "full_name": "Adama Traoré",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 22,
+   "extra": null,
+   "side": "away",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "41211",
+    "name": "A. Kyziridis",
+    "full_name": "Alexandros Kyziridis",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 27,
+   "extra": null,
+   "side": "away",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "22513",
+    "name": "G. Sazdağı",
+    "full_name": "Gökhan Sazdağı",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 31,
+   "extra": null,
+   "side": "away",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "1252",
+    "name": "M. Diomandé",
+    "full_name": "Mohammed Diomande",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 36,
+   "extra": null,
+   "side": "home",
+   "sort": 1003,
+   "type": "yellow",
+   "player": {
+    "id": "33962",
+    "name": "A. Traoré",
+    "full_name": "Adama Traoré",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 48,
+   "extra": null,
+   "side": "home",
+   "sort": 1004,
+   "type": "yellow",
+   "player": {
+    "id": "2034",
+    "name": "F. Tongya",
+    "full_name": "Franco Tongya",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 54,
+   "extra": null,
+   "side": "home",
+   "sort": 3,
+   "type": "goal",
+   "player": {
+    "id": "22601",
+    "name": "S. Uçan",
+    "full_name": "Salih Uçan",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "5901",
+    "name": "Thalisson",
+    "full_name": "Thalisson Da Silva",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 68,
+   "extra": null,
+   "side": "away",
+   "sort": 1005,
+   "type": "yellow",
+   "player": {
+    "id": "15424",
+    "name": "G. Gürpüz",
+    "full_name": "Goktan Gurpuz",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 73,
+   "extra": null,
+   "side": "home",
+   "sort": 1006,
+   "type": "yellow",
+   "player": {
+    "id": "6471",
+    "name": "S. Koïta",
+    "full_name": "Sekou Koita",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 1,
+   "side": "away",
+   "sort": 1007,
+   "type": "yellow",
+   "player": {
+    "id": "111362",
+    "name": "H. Bulut",
+    "full_name": "Huseyin Bulut",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 11,
+     "Ths": 17,
+     "Ofs": 3,
+     "Crs": 8,
+     "Ycs": 4,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 9,
+     "Shwd": 0,
+     "Shbl": 7,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 3,
+     "Pss": 49,
+     "Cos": 5,
+     "Shon": 7
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 15,
+     "Ths": 17,
+     "Ofs": 1,
+     "Crs": 3,
+     "Ycs": 4,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 7,
+     "Pss": 51,
+     "Cos": 5,
+     "Shon": 4
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 6,
+     "Ths": 9,
+     "Ofs": 2,
+     "Crs": 3,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 1,
+     "Pss": 50,
+     "Cos": 0,
+     "Shon": 4
+    },
+    "second": {
+     "Fls": 5,
+     "Ths": 8,
+     "Ofs": 1,
+     "Crs": 5,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 2,
+     "Pss": 49,
+     "Cos": 5,
+     "Shon": 3
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 9,
+     "Ths": 11,
+     "Ofs": 0,
+     "Crs": 2,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 50,
+     "Cos": 3,
+     "Shon": 2
+    },
+    "second": {
+     "Fls": 6,
+     "Ths": 6,
+     "Ofs": 1,
+     "Crs": 1,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 51,
+     "Cos": 2,
+     "Shon": 2
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Eryaman Stadyumu",
   "city": "Ankara",

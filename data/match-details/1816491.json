@@ -1,18 +1,227 @@
 {
  "id": "1816491",
- "fetched_at": "2026-12-13T17:57:03.214Z",
+ "fetched_at": "2026-12-21T01:14:13.353Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "5683",
+      "name": "Leo Linck",
+      "full_name": "Leo Linck",
+      "shirt": 24,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ليو لينك"
+     },
+     {
+      "id": "73479",
+      "name": "Lucas Mincarelli",
+      "full_name": "Lucas Mincarelli",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لوكاس مينكاريلي دافين"
+     },
+     {
+      "id": "64599",
+      "name": "Bernardo Schappo",
+      "full_name": "Bernardo Schappo",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "47261",
+      "name": "Stefan Lekovic",
+      "full_name": "Stefan Lekovic",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ستيفان ليكوفيتش"
+     },
+     {
+      "id": "5774",
+      "name": "Luan Patrick",
+      "full_name": "Luan Patrick",
+      "shirt": 30,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "لوان باتريك"
+     },
+     {
+      "id": "34e59kt77fthmmbc8sp9mya96",
+      "name": "Kevin Höög Jansson",
+      "full_name": "Kevin Höög Jansson",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "18879",
+      "name": "Joan Jordán",
+      "full_name": "Joan Jordán",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "خوان جوردان"
+     },
+     {
+      "id": "26136",
+      "name": "Ianis Stoica",
+      "full_name": "Ianis Stoica",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6457",
+      "name": "Lovro Zvonarek",
+      "full_name": "Lovro Zvonarek",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "زفوناريك لفرو"
+     },
+     {
+      "id": "111351",
+      "name": "Alisson Souza",
+      "full_name": "Alisson Souza",
+      "shirt": 80,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "12272",
+      "name": "Leandro Antonetti",
+      "full_name": "Leandro Antonetti",
+      "shirt": 37,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "لياندرو انتونيتي"
+     }
+    ],
+    "bench": [
+     {
+      "id": "74059",
+      "name": "David Grilo",
+      "full_name": "David Grilo",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "36015",
+      "name": "Atanas Chernev",
+      "full_name": "Atanas Chernev",
+      "shirt": 79,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "c7ssypokoa0z3mts1d6bpwu8k",
+      "name": "Eddy Doué",
+      "full_name": "Eddy Doué",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "265g4zot3np9fi9lg29xudmok",
+      "name": "Santiago Ferreira e Serra",
+      "full_name": "Santiago Ferreira e Serra",
+      "shirt": 78,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "440x44utqxoe1yslxbpsi0aac",
+      "name": "Henrique Gabriel Kremer Poniewas",
+      "full_name": "Henrique Gabriel Kremer Poniewas",
+      "shirt": 72,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "92541",
+      "name": "Beni Souza",
+      "full_name": "Beni Souza",
+      "shirt": 93,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "103573",
+      "name": "Rene Mitongo Muteba",
+      "full_name": "Rene Mitongo Muteba",
+      "shirt": 49,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "b229okcdelkic4y5py3pyoufo",
+      "name": "Tom Moustier",
+      "full_name": "Tom Moustier",
+      "shirt": 28,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "c8l9zcsoc4j4qpmcgw4br6bdg",
+      "name": "Emerson Pedro Vanga",
+      "full_name": "Emerson Pedro Vanga",
+      "shirt": 71,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "21440",
+      "name": "Rafa Soares",
+      "full_name": "Rafa Soares",
+      "shirt": 55,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "رافا"
+     },
+     {
+      "id": "66160",
+      "name": "Diogo Pinto",
+      "full_name": "Diogo Pinto",
+      "shirt": 51,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ديوغو بينتو"
+     }
+    ],
     "coach": {
-     "id": "764269",
-     "name": "Pepa",
-     "full_name": "Pepa",
+     "id": "enjmk92elr8jz6f3bpl84q95h",
+     "name": "Pedro Miguel Marques da Costa Filipe",
+     "full_name": "Pedro Miguel Marques da Costa Filipe",
      "shirt": null,
      "pos": null,
      "pos_name": "COACH",
@@ -22,9 +231,223 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "42050",
+      "name": "Jose Goncalo Macedo Tabuaco",
+      "full_name": "Jose Goncalo Macedo Tabuaco",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "21509",
+      "name": "Paulo Henrique",
+      "full_name": "Paulo Henrique",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "باولو هنريكي"
+     },
+     {
+      "id": "9556",
+      "name": "Romain Correia",
+      "full_name": "Romain Correia",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "رومان كوريا"
+     },
+     {
+      "id": "53851",
+      "name": "Rafael Fernandes",
+      "full_name": "Rafael Fernandes",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "رافائيل فرنانديز"
+     },
+     {
+      "id": "13293",
+      "name": "Tomas Tavares",
+      "full_name": "Tomas Tavares",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "توماس تافاريس"
+     },
+     {
+      "id": "21581",
+      "name": "Vladan Danilovic",
+      "full_name": "Vladan Danilovic",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "فلادان دانيلوفيتش"
+     },
+     {
+      "id": "8irlvxz7zpz7d0lur2w671m1h",
+      "name": "Maxime Dominguez",
+      "full_name": "Maxime Dominguez",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "64432",
+      "name": "Samuel Bamba",
+      "full_name": "Samuel Bamba",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "صموئيل بامبا"
+     },
+     {
+      "id": "73420",
+      "name": "Martin Tejon",
+      "full_name": "Martin Tejon",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "مارتن تيجون فولي"
+     },
+     {
+      "id": "89741",
+      "name": "Mohamed Bouzaidi Diouri",
+      "full_name": "Mohamed Bouzaidi Diouri",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "21281",
+      "name": "Adrian Butzke",
+      "full_name": "Adrian Butzke",
+      "shirt": 17,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "أدريان بوتزكي"
+     }
+    ],
+    "bench": [
+     {
+      "id": "93752",
+      "name": "Israel Isaac Ayuma",
+      "full_name": "Israel Isaac Ayuma",
+      "shirt": 66,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "12262",
+      "name": "Fran Vieites",
+      "full_name": "Fran Vieites",
+      "shirt": 30,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "فران فييتس"
+     },
+     {
+      "id": "53066",
+      "name": "Mons Bassouamina",
+      "full_name": "Mons Bassouamina",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "مونس بسوامينا"
+     },
+     {
+      "id": "5vopoo47l7azjo42l6i6nqgpg",
+      "name": "Maurice Osei Boakye",
+      "full_name": "Maurice Osei Boakye",
+      "shirt": 90,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "20130",
+      "name": "Bryan Limbombe",
+      "full_name": "Bryan Limbombe",
+      "shirt": 35,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "بريان ليمبومبي"
+     },
+     {
+      "id": "41722",
+      "name": "Nathanael Ogbeta",
+      "full_name": "Nathanael Ogbeta",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "18886",
+      "name": "Alfonso Pastor",
+      "full_name": "Alfonso Pastor",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ألفونسو باستور"
+     },
+     {
+      "id": "205m6qtjexxqn644ddeo6lrtg",
+      "name": "Nélio Francisco Santos Batista",
+      "full_name": "Nélio Francisco Santos Batista",
+      "shirt": 68,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "49509",
+      "name": "Gabor Szalai",
+      "full_name": "Gabor Szalai",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "غابور صالاي"
+     },
+     {
+      "id": "85nq1g7zogccdqs55ie8er2ay",
+      "name": "Nilton Varela Lopes",
+      "full_name": "Nilton Varela Lopes",
+      "shirt": 5,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "35401",
+      "name": "Igor Juliao",
+      "full_name": "Igor Juliao",
+      "shirt": 2,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إيغور فورميغا"
+     }
+    ],
     "coach": {
      "id": "90792",
      "name": "Joao Pereira",
@@ -37,16 +460,422 @@
     "unavailable": []
    }
   ],
-  "subs": []
+  "subs": [
+   {
+    "minute": 46,
+    "side": "home",
+    "player_in": "Rafa Soares",
+    "player_in_id": "21440",
+    "player_out": "Lucas Mincarelli",
+    "player_out_id": "73479"
+   },
+   {
+    "minute": 46,
+    "side": "home",
+    "player_in": "L. Mincarelli",
+    "player_in_id": "73479",
+    "player_out": "Rafa Soares",
+    "player_out_id": "21440"
+   },
+   {
+    "minute": 46,
+    "side": "home",
+    "player_in": "B. Souza",
+    "player_in_id": "92541",
+    "player_out": "Alisson Souza",
+    "player_out_id": "111351"
+   },
+   {
+    "minute": 46,
+    "side": "home",
+    "player_in": "Alisson Souza",
+    "player_in_id": "111351",
+    "player_out": "Beni Souza",
+    "player_out_id": "92541"
+   },
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "E. Doué",
+    "player_in_id": null,
+    "player_out": "Lovro Zvonarek",
+    "player_out_id": "6457"
+   },
+   {
+    "minute": 60,
+    "side": "home",
+    "player_in": "L. Zvonarek",
+    "player_in_id": "6457",
+    "player_out": "Eddy Doué",
+    "player_out_id": "c7ssypokoa0z3mts1d6bpwu8k"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "Nilton Varela",
+    "player_in_id": null,
+    "player_out": "Paulo Henrique",
+    "player_out_id": "21509"
+   },
+   {
+    "minute": 64,
+    "side": "away",
+    "player_in": "Paulo Henrique",
+    "player_in_id": "21509",
+    "player_out": "Nilton Varela Lopes",
+    "player_out_id": "85nq1g7zogccdqs55ie8er2ay"
+   },
+   {
+    "minute": 76,
+    "side": "away",
+    "player_in": "Igor Julião",
+    "player_in_id": "35401",
+    "player_out": "Tomas Tavares",
+    "player_out_id": "13293"
+   },
+   {
+    "minute": 76,
+    "side": "away",
+    "player_in": "Tomás Tavares",
+    "player_in_id": "13293",
+    "player_out": "Igor Juliao",
+    "player_out_id": "35401"
+   },
+   {
+    "minute": 76,
+    "side": "away",
+    "player_in": "M. Bassouamina",
+    "player_in_id": "53066",
+    "player_out": "Samuel Bamba",
+    "player_out_id": "64432"
+   },
+   {
+    "minute": 76,
+    "side": "away",
+    "player_in": "S. Bamba",
+    "player_in_id": "64432",
+    "player_out": "Mons Bassouamina",
+    "player_out_id": "53066"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "Santiago Serra",
+    "player_in_id": null,
+    "player_out": "Joan Jordán",
+    "player_out_id": "18879"
+   },
+   {
+    "minute": 78,
+    "side": "home",
+    "player_in": "Joan Jordán",
+    "player_in_id": "18879",
+    "player_out": "Santiago Ferreira e Serra",
+    "player_out_id": "265g4zot3np9fi9lg29xudmok"
+   },
+   {
+    "minute": 85,
+    "side": "home",
+    "player_in": "T. Moustier",
+    "player_in_id": null,
+    "player_out": "Bernardo Schappo",
+    "player_out_id": "64599"
+   },
+   {
+    "minute": 85,
+    "side": "home",
+    "player_in": "Bernardo Schappo",
+    "player_in_id": "64599",
+    "player_out": "Tom Moustier",
+    "player_out_id": "b229okcdelkic4y5py3pyoufo"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "I. Ayuma",
+    "player_in_id": "93752",
+    "player_out": "Mohamed Bouzaidi Diouri",
+    "player_out_id": "89741"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "Simo Bouzaidi",
+    "player_in_id": "89741",
+    "player_out": "Israel Isaac Ayuma",
+    "player_out_id": "93752"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "B. Limbombe",
+    "player_in_id": "20130",
+    "player_out": "Martin Tejon",
+    "player_out_id": "73420"
+   },
+   {
+    "minute": 90,
+    "side": "away",
+    "player_in": "Martín Tejón",
+    "player_in_id": "73420",
+    "player_out": "Bryan Limbombe",
+    "player_out_id": "20130"
+   }
+  ],
+  "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 17,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "73420",
+    "name": "Martín Tejón",
+    "full_name": "Martin Tejon",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 29,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "89741",
+    "name": "Simo Bouzaidi",
+    "full_name": "Mohamed Bouzaidi Diouri",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "21581",
+    "name": "V. Danilović",
+    "full_name": "Vladan Danilovic",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 47,
+   "extra": null,
+   "side": "home",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "12272",
+    "name": "L. Antonetti",
+    "full_name": "Leandro Antonetti",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 73,
+   "extra": null,
+   "side": "home",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "c7ssypokoa0z3mts1d6bpwu8k",
+    "name": "E. Doué",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 86,
+   "extra": null,
+   "side": "away",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "89741",
+    "name": "Simo Bouzaidi",
+    "full_name": "Mohamed Bouzaidi Diouri",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 17,
+     "Ths": 32,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 6,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 4,
+     "Goa": 7,
+     "Pss": 44,
+     "Cos": 6,
+     "Shon": 5
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 10,
+     "Ths": 20,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 4,
+     "Goa": 6,
+     "Pss": 56,
+     "Cos": 1,
+     "Shon": 5
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 8,
+     "Ths": 22,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 4,
+     "Pss": 42,
+     "Cos": 2,
+     "Shon": 3
+    },
+    "second": {
+     "Fls": 9,
+     "Ths": 10,
+     "Ofs": 2,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 3,
+     "Pss": 47,
+     "Cos": 4,
+     "Shon": 2
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 3,
+     "Ths": 6,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 3,
+     "Pss": 58,
+     "Cos": 1,
+     "Shon": 3
+    },
+    "second": {
+     "Fls": 7,
+     "Ths": 14,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 3,
+     "Pss": 53,
+     "Cos": 0,
+     "Shon": 2
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Estadio Jose Gomes",
   "city": "Amadora",
   "spectators": null,
   "neutral": false,
-  "referee": null,
+  "referee": "Vitor Jorge Fernandes Ferreira",
   "referee_country": null
  },
  "previous_lineups": {
