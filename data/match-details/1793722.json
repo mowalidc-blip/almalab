@@ -1,14 +1,216 @@
 {
  "id": "1793722",
- "fetched_at": "2026-12-13T17:57:25.471Z",
+ "fetched_at": "2026-12-22T03:18:37.291Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "30496",
+      "name": "Emiliano Martínez",
+      "full_name": "Emiliano Martínez",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "اميليانو مارتينيز"
+     },
+     {
+      "id": "18390",
+      "name": "Pep Chavarría",
+      "full_name": "Pep Chavarría",
+      "shirt": 29,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "بيب شافاريا"
+     },
+     {
+      "id": "37568",
+      "name": "Levi Colwill",
+      "full_name": "Levi Colwill",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ليفي كولويل"
+     },
+     {
+      "id": "93646",
+      "name": "Joshua Acheampong",
+      "full_name": "Joshua Acheampong",
+      "shirt": 34,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جوش أتشيمبونج"
+     },
+     {
+      "id": "2314",
+      "name": "Malo Gusto",
+      "full_name": "Malo Gusto",
+      "shirt": 27,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "مالو جوستو"
+     },
+     {
+      "id": "3265",
+      "name": "Roméo Lavia",
+      "full_name": "Roméo Lavia",
+      "shirt": 45,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "روميو لافيا"
+     },
+     {
+      "id": "21192",
+      "name": "Moisés Caicedo",
+      "full_name": "Moisés Caicedo",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "مويسيس كايسيدو"
+     },
+     {
+      "id": "21153",
+      "name": "Pedro Neto",
+      "full_name": "Pedro Neto",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "بيدرو نيتو"
+     },
+     {
+      "id": "38111",
+      "name": "Morgan Rogers",
+      "full_name": "Morgan Rogers",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "مورجان روجرز"
+     },
+     {
+      "id": "78292",
+      "name": "Estêvão",
+      "full_name": "Estêvão",
+      "shirt": 41,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إستيفاو"
+     },
+     {
+      "id": "21169",
+      "name": "Danny Welbeck",
+      "full_name": "Danny Welbeck",
+      "shirt": 18,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "داني ويلبك"
+     }
+    ],
+    "bench": [
+     {
+      "id": "24330",
+      "name": "Valentín Barco",
+      "full_name": "Valentín Barco",
+      "shirt": 4,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "فالنتين باركو"
+     },
+     {
+      "id": "22678",
+      "name": "Wesley Fofana",
+      "full_name": "Wesley Fofana",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ويسلى فوفانا"
+     },
+     {
+      "id": "31476",
+      "name": "Jordan Henderson",
+      "full_name": "Jordan Henderson",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جوردان هندرسون"
+     },
+     {
+      "id": "11612",
+      "name": "João Pedro",
+      "full_name": "João Pedro",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جواو بيدرو"
+     },
+     {
+      "id": "13776",
+      "name": "Maxence Lacroix",
+      "full_name": "Maxence Lacroix",
+      "shirt": 5,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماكسينس لاكروا"
+     },
+     {
+      "id": "66786",
+      "name": "Marco Palestra",
+      "full_name": "Marco Palestra",
+      "shirt": 2,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماركو باليسترا"
+     },
+     {
+      "id": "3257",
+      "name": "Cole Palmer",
+      "full_name": "Cole Palmer",
+      "shirt": 10,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "كول بالمر"
+     },
+     {
+      "id": "19438",
+      "name": "Mike Penders",
+      "full_name": "Mike Penders",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "مايك بيندرز"
+     },
+     {
+      "id": "78793",
+      "name": "Geovany Quenda",
+      "full_name": "Geovany Quenda",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جيوفاني كويندا"
+     }
+    ],
     "coach": {
      "id": "12276",
      "name": "Xabi Alonso",
@@ -33,6 +235,18 @@
       "name_ar": "ارون أنسيلمينو"
      },
      {
+      "id": "19385",
+      "name": "Emanuel Emegha",
+      "full_name": "Emanuel Emegha",
+      "shirt": 22,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "إيمانويل إميجا"
+     },
+     {
       "id": "58493",
       "name": "Jorrel Hato",
       "full_name": "Jorrel Hato",
@@ -43,18 +257,6 @@
       "reason": "Back injury",
       "return_label": null,
       "name_ar": "جوريل هاتو"
-     },
-     {
-      "id": "11612",
-      "name": "João Pedro",
-      "full_name": "João Pedro",
-      "shirt": 9,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "reason": "Thigh injury",
-      "return_label": null,
-      "name_ar": "جواو بيدرو"
      },
      {
       "id": "29942",
@@ -72,9 +274,210 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "23608",
+      "name": "Zion Suzuki",
+      "full_name": "Zion Suzuki",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "صهيون سوزوكي"
+     },
+     {
+      "id": "158",
+      "name": "Ian Maatsen",
+      "full_name": "Ian Maatsen",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إيان ماتسن"
+     },
+     {
+      "id": "18520",
+      "name": "Pau Torres",
+      "full_name": "Pau Torres",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "باو توريس"
+     },
+     {
+      "id": "19527",
+      "name": "Taylor Harwood-Bellis",
+      "full_name": "Taylor Harwood-Bellis",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "تايلور هاروود بليس"
+     },
+     {
+      "id": "30508",
+      "name": "Matty Cash",
+      "full_name": "Matty Cash",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماتي كاش"
+     },
+     {
+      "id": "37761",
+      "name": "João Gomes",
+      "full_name": "João Gomes",
+      "shirt": 35,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جواو جوميز"
+     },
+     {
+      "id": "2025",
+      "name": "Boubacar Kamara",
+      "full_name": "Boubacar Kamara",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "بوباكار كامارا"
+     },
+     {
+      "id": "71029",
+      "name": "Johan Manzambi",
+      "full_name": "Johan Manzambi",
+      "shirt": 44,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "يوهان مانزامبي"
+     },
+     {
+      "id": "30500",
+      "name": "John McGinn",
+      "full_name": "John McGinn",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جون ماكجين"
+     },
+     {
+      "id": "90353",
+      "name": "Alysson",
+      "full_name": "Alysson",
+      "shirt": 47,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أليسون ادوارد"
+     },
+     {
+      "id": "18530",
+      "name": "Nicolas Jackson",
+      "full_name": "Nicolas Jackson",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "نيكولاس جاكسون"
+     }
+    ],
+    "bench": [
+     {
+      "id": "29921",
+      "name": "Ross Barkley",
+      "full_name": "Ross Barkley",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "روس باركلي"
+     },
+     {
+      "id": "3360",
+      "name": "Marco Bizot",
+      "full_name": "Marco Bizot",
+      "shirt": 40,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ماركو بيزوت"
+     },
+     {
+      "id": "30505",
+      "name": "Emiliano Buendía",
+      "full_name": "Emiliano Buendía",
+      "shirt": 10,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "اميليانو بوينديا"
+     },
+     {
+      "id": "95198",
+      "name": "Modou Keba Cisse",
+      "full_name": "Modou Keba Cisse",
+      "shirt": 48,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "101815",
+      "name": "Brian Madjo",
+      "full_name": "Brian Madjo",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "بريان مادجو"
+     },
+     {
+      "id": "93341",
+      "name": "Ibrahim Mbaye",
+      "full_name": "Ibrahim Mbaye",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ابراهيم مباي"
+     },
+     {
+      "id": "30502",
+      "name": "Tyrone Mings",
+      "full_name": "Tyrone Mings",
+      "shirt": 5,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "تايرون مينجز"
+     },
+     {
+      "id": "9500",
+      "name": "Matteo Ruggeri",
+      "full_name": "Matteo Ruggeri",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماتيو روجيري"
+     },
+     {
+      "id": "27780",
+      "name": "Aaron Wan-Bissaka",
+      "full_name": "Aaron Wan-Bissaka",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "آرون وان بيساكا"
+     }
+    ],
     "coach": {
      "id": "18497",
      "name": "Unai Emery",
@@ -97,22 +500,564 @@
       "reason": "Knee injury",
       "return_label": null,
       "name_ar": "أمادو مفوم أونانا"
+     },
+     {
+      "id": "15377",
+      "name": "Leon Goretzka",
+      "full_name": "Leon Goretzka",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "ليون جوريتسكا"
+     },
+     {
+      "id": "27767",
+      "name": "Victor Lindelöf",
+      "full_name": "Victor Lindelöf",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "فيكتور ليندلوف"
      }
     ]
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 62,
+    "side": "home",
+    "player_in": "C. Palmer",
+    "player_in_id": "3257",
+    "player_out": "Malo Gusto",
+    "player_out_id": "2314"
+   },
+   {
+    "minute": 62,
+    "side": "home",
+    "player_in": "M. Gusto",
+    "player_in_id": "2314",
+    "player_out": "Cole Palmer",
+    "player_out_id": "3257"
+   },
+   {
+    "minute": 62,
+    "side": "home",
+    "player_in": "João Pedro",
+    "player_in_id": "11612",
+    "player_out": "Roméo Lavia",
+    "player_out_id": "3265"
+   },
+   {
+    "minute": 62,
+    "side": "home",
+    "player_in": "R. Lavia",
+    "player_in_id": "3265",
+    "player_out": "João Pedro",
+    "player_out_id": "11612"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "I. Mbaye",
+    "player_in_id": "93341",
+    "player_out": "Alysson",
+    "player_out_id": "90353"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "Alysson",
+    "player_in_id": "90353",
+    "player_out": "Ibrahim Mbaye",
+    "player_out_id": "93341"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "T. Mings",
+    "player_in_id": "30502",
+    "player_out": "Matty Cash",
+    "player_out_id": "30508"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "M. Cash",
+    "player_in_id": "30508",
+    "player_out": "Tyrone Mings",
+    "player_out_id": "30502"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "E. Buendía",
+    "player_in_id": "30505",
+    "player_out": "Johan Manzambi",
+    "player_out_id": "71029"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "J. Manzambi",
+    "player_in_id": "71029",
+    "player_out": "Emiliano Buendía",
+    "player_out_id": "30505"
+   },
+   {
+    "minute": 80,
+    "side": "home",
+    "player_in": "V. Barco",
+    "player_in_id": "24330",
+    "player_out": "Pep Chavarría",
+    "player_out_id": "18390"
+   },
+   {
+    "minute": 80,
+    "side": "home",
+    "player_in": "Pep Chavarría",
+    "player_in_id": "18390",
+    "player_out": "Valentín Barco",
+    "player_out_id": "24330"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "R. Barkley",
+    "player_in_id": "29921",
+    "player_out": "John McGinn",
+    "player_out_id": "30500"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "J. McGinn",
+    "player_in_id": "30500",
+    "player_out": "Ross Barkley",
+    "player_out_id": "29921"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "A. Wan-Bissaka",
+    "player_in_id": "27780",
+    "player_out": "Nicolas Jackson",
+    "player_out_id": "18530"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "N. Jackson",
+    "player_in_id": "18530",
+    "player_out": "Aaron Wan-Bissaka",
+    "player_out_id": "27780"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 9,
+   "extra": null,
+   "side": "away",
+   "sort": 3011934023,
+   "type": "goal",
+   "player": {
+    "id": "90353",
+    "name": "Alysson",
+    "full_name": "Alysson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "71029",
+    "name": "J. Manzambi",
+    "full_name": "Johan Manzambi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 21,
+   "extra": null,
+   "side": "away",
+   "sort": 3011938211,
+   "type": "yellow",
+   "player": {
+    "id": "30500",
+    "name": "J. McGinn",
+    "full_name": "John McGinn",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 36,
+   "extra": null,
+   "side": "home",
+   "sort": 3011942447,
+   "type": "yellow",
+   "player": {
+    "id": "37568",
+    "name": "L. Colwill",
+    "full_name": "Levi Colwill",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 36,
+   "extra": null,
+   "side": "away",
+   "sort": 3011942591,
+   "type": "yellow",
+   "player": {
+    "id": "23608",
+    "name": "Z. Suzuki",
+    "full_name": "Zion Suzuki",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 1,
+   "minute": 37,
+   "extra": null,
+   "side": "away",
+   "sort": 3011942707,
+   "type": "goal",
+   "player": {
+    "id": "90353",
+    "name": "Alysson",
+    "full_name": "Alysson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "71029",
+    "name": "J. Manzambi",
+    "full_name": "Johan Manzambi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  {
+   "period": 1,
+   "minute": 42,
+   "extra": null,
+   "side": "away",
+   "sort": 3011944419,
+   "type": "yellow",
+   "player": {
+    "id": "37761",
+    "name": "João Gomes",
+    "full_name": "João Gomes",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 48,
+   "extra": null,
+   "side": "home",
+   "sort": 3011950509000,
+   "type": "shot_missed",
+   "player": {
+    "id": "21169",
+    "name": "D. Welbeck",
+    "full_name": "Danny Welbeck",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "no_goal",
+   "score": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 55,
+   "extra": null,
+   "side": "away",
+   "sort": 3011951359,
+   "type": "second_yellow",
+   "player": {
+    "id": "37761",
+    "name": "João Gomes",
+    "full_name": "João Gomes",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 68,
+   "extra": null,
+   "side": "away",
+   "sort": 3011953861,
+   "type": "yellow",
+   "player": {
+    "id": "90353",
+    "name": "Alysson",
+    "full_name": "Alysson",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": "VAR:changed_to_yellow",
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 74,
+   "extra": null,
+   "side": "home",
+   "sort": 3011955209000,
+   "type": "shot_missed",
+   "player": {
+    "id": "11612",
+    "name": "João Pedro",
+    "full_name": "João Pedro",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": "no_goal",
+   "score": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 7,
+   "side": "home",
+   "sort": 3011958799,
+   "type": "yellow",
+   "player": {
+    "id": "24330",
+    "name": "V. Barco",
+    "full_name": "Valentín Barco",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": true,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 12,
+     "Ths": 22,
+     "Ofs": 5,
+     "Crs": 6,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 7,
+     "Shwd": 0,
+     "Shbl": 7,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 5,
+     "Pss": 68,
+     "Cos": 8,
+     "Shon": 5,
+     "Xg": 1.12
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 24,
+     "Ths": 12,
+     "Ofs": 0,
+     "Crs": 1,
+     "Ycs": 3,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 14,
+     "Pss": 32,
+     "Cos": 0,
+     "Shon": 3,
+     "Xg": 1.56
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 5,
+     "Ths": 8,
+     "Ofs": 1,
+     "Crs": 2,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 3,
+     "Pss": 65,
+     "Cos": 5,
+     "Shon": 2,
+     "Xg": 0.31
+    },
+    "second": {
+     "Fls": 7,
+     "Ths": 14,
+     "Ofs": 4,
+     "Crs": 4,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 5,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 2,
+     "Pss": 72,
+     "Cos": 3,
+     "Shon": 3,
+     "Xg": 0.81
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 12,
+     "Ths": 5,
+     "Ofs": 0,
+     "Crs": 1,
+     "Ycs": 3,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 3,
+     "Pss": 35,
+     "Cos": 0,
+     "Shon": 2,
+     "Xg": 1.18
+    },
+    "second": {
+     "Fls": 12,
+     "Ths": 7,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 1,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 11,
+     "Pss": 28,
+     "Cos": 0,
+     "Shon": 1,
+     "Xg": 0.39
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Stamford Bridge",
   "city": "London",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "John Brooks",
+  "referee_country": "England"
  },
  "previous_lineups": {
   "sides": [
