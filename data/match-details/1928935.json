@@ -1,8 +1,57 @@
 {
  "id": "1928935",
- "fetched_at": "2026-12-22T03:18:42.263Z",
+ "fetched_at": "2026-12-24T02:31:08.772Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 31,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "1810815",
+    "name": "Fahd El Kaaba",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 9,
+   "side": "home",
+   "sort": 1,
+   "type": "penalty_goal",
+   "player": {
+    "id": "109145",
+    "name": "Oussama Lamlioui",
+    "full_name": "Oussama Lamlaoui",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": "Berkane Municipal Stadium",

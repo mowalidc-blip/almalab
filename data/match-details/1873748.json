@@ -1,8 +1,33 @@
 {
  "id": "1873748",
- "fetched_at": "2026-12-23T11:51:12.025Z",
+ "fetched_at": "2026-12-24T02:30:58.578Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 53,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "lvp6pm5fdtmyhmk3epxfl9g4",
+    "name": "M. Diatta",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,
