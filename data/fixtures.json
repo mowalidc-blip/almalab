@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T02:30:41.935Z",
- "generated_at_cairo": "2026-12-24T04:30:41+02:00",
+ "generated_at": "2026-12-24T11:57:06.090Z",
+ "generated_at_cairo": "2026-12-24T13:57:06+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -12612,41 +12612,6 @@
    "broadcaster_en": "beIN Sports"
   },
   {
-   "id": "1871324",
-   "comp": "iraq-stars-league",
-   "stage_name": "Iraq Stars League",
-   "round": "18",
-   "date": "2026-12-26",
-   "kickoff_utc": "2026-12-26T13:00:00.000Z",
-   "kickoff_cairo": "2026-12-26T15:00:00+02:00",
-   "time_cairo": "15:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
-   "home": {
-    "id": "6471",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/191814.png",
-    "abbr": "ZAK",
-    "name": "زاخو",
-    "name_en": "Zakho",
-    "translated": true
-   },
-   "away": {
-    "id": "234402",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101650.png",
-    "abbr": "DUH",
-    "name": "دهوك",
-    "name_en": "Duhok",
-    "translated": true
-   },
-   "score": null,
-   "ht": null,
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
    "id": "1873798",
    "comp": "tunisia-ligue-1",
    "stage_name": "Ligue I",
@@ -12987,6 +12952,41 @@
     "abbr": "REN",
     "name": "نهضة الزمامرة",
     "name_en": "Renaissance Club Zemamra",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1871324",
+   "comp": "iraq-stars-league",
+   "stage_name": "Iraq Stars League",
+   "round": "18",
+   "date": "2026-12-26",
+   "kickoff_utc": "2026-12-26T16:30:00.000Z",
+   "kickoff_cairo": "2026-12-26T18:30:00+02:00",
+   "time_cairo": "18:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "6471",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/191814.png",
+    "abbr": "ZAK",
+    "name": "زاخو",
+    "name_en": "Zakho",
+    "translated": true
+   },
+   "away": {
+    "id": "234402",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101650.png",
+    "abbr": "DUH",
+    "name": "دهوك",
+    "name_en": "Duhok",
     "translated": true
    },
    "score": null,
@@ -19889,7 +19889,7 @@
   "teams_with_crest": 999,
   "teams_without_crest": 15,
   "coverage_reduced": 15,
-  "details_fetched": 13,
+  "details_fetched": 12,
   "details_failed": 0,
   "details_stored": 326,
   "untranslated_team_names": []
