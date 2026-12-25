@@ -1,8 +1,75 @@
 {
  "id": "1871320",
- "fetched_at": "2026-12-13T17:58:45.142Z",
+ "fetched_at": "2026-12-25T02:30:16.301Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 2,
+   "side": "home",
+   "sort": 0,
+   "type": "second_yellow",
+   "player": {
+    "id": "90894",
+    "name": "Montader Abdel Amir",
+    "full_name": "Muntadher Abdel Amir",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 5,
+   "side": "away",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "1371191",
+    "name": "Christopher John",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 6,
+   "side": "away",
+   "sort": 2,
+   "type": "second_yellow",
+   "player": {
+    "id": "1371191",
+    "name": "Christopher John",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

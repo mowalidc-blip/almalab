@@ -1,8 +1,153 @@
 {
  "id": "1928927",
- "fetched_at": "2026-12-23T02:14:58.089Z",
+ "fetched_at": "2026-12-25T02:30:24.180Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 8,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "93344",
+    "name": "Ayoub El Amloud",
+    "full_name": "Ayoub El Amloud",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 14,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "19716",
+    "name": "Silvere Ganvoula",
+    "full_name": "Silvere Ganvoula",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 23,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "penalty_goal",
+   "player": {
+    "id": "898053",
+    "name": "Aymane El Hassouni",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  {
+   "period": 1,
+   "minute": 42,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "1714020",
+    "name": "Youness Dahmani",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 86,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "penalty_missed",
+   "player": {
+    "id": "33424",
+    "name": "Yahya Jabrane",
+    "full_name": "Yahya Jabrane",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 1,
+   "side": "home",
+   "sort": 0,
+   "type": "penalty_goal",
+   "player": {
+    "id": "93344",
+    "name": "Ayoub El Amloud",
+    "full_name": "Ayoub El Amloud",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 3,
+    "away": 2
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": "Stade Mohamed V",

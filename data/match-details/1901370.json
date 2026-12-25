@@ -1,12 +1,12 @@
 {
  "id": "1901370",
- "fetched_at": "2026-12-24T11:57:23.004Z",
+ "fetched_at": "2026-12-25T02:30:05.147Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": "4-2-3-1",
+    "formation": "4-4-2",
     "starters": [
      {
       "id": "2n4g7y2c53fqlgr2qtjizb45x",
@@ -54,6 +54,16 @@
       "rate": null
      },
      {
+      "id": "29295",
+      "name": "Mehdi Ghayedi",
+      "full_name": "Mehdi Ghayedi",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "مهدي غيدي"
+     },
+     {
       "id": "17227",
       "name": "Marius Marin",
       "full_name": "Marius Marin",
@@ -73,16 +83,6 @@
       "rate": null
      },
      {
-      "id": "29295",
-      "name": "Mehdi Ghayedi",
-      "full_name": "Mehdi Ghayedi",
-      "shirt": 10,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null,
-      "name_ar": "مهدي غيدي"
-     },
-     {
       "id": "15442",
       "name": "Ajdin Hrustic",
       "full_name": "Ajdin Hrustic",
@@ -93,15 +93,6 @@
       "name_ar": "أيدين هروستيتش"
      },
      {
-      "id": "dwe6jwf7g7iocf81zut0f5jhl",
-      "name": "Ramón Miérez",
-      "full_name": "Ramón Miérez",
-      "shirt": 13,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null
-     },
-     {
       "id": "12524",
       "name": "Chris Bedia",
       "full_name": "Chris Bedia",
@@ -110,6 +101,15 @@
       "pos_name": "Forward",
       "rate": null,
       "name_ar": "كريس بيديا"
+     },
+     {
+      "id": "dwe6jwf7g7iocf81zut0f5jhl",
+      "name": "Ramón Miérez",
+      "full_name": "Ramón Miérez",
+      "shirt": 13,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
      }
     ],
     "bench": [
@@ -236,7 +236,7 @@
    },
    {
     "side": "away",
-    "formation": "4-2-3-1",
+    "formation": "4-1-4-1",
     "starters": [
      {
       "id": "9gngbbrghzxgho6tk8b10g8ut",
@@ -294,6 +294,15 @@
       "rate": null
      },
      {
+      "id": "2bwaxsjeijwbe682bdnic2jca",
+      "name": "Pedro Pavlov",
+      "full_name": "Pedro Pavlov",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
       "id": "19577",
       "name": "Selim Amallah",
       "full_name": "Selim Amallah",
@@ -302,15 +311,6 @@
       "pos_name": "Midfielder",
       "rate": null,
       "name_ar": "سليم أملاح"
-     },
-     {
-      "id": "2bwaxsjeijwbe682bdnic2jca",
-      "name": "Pedro Pavlov",
-      "full_name": "Pedro Pavlov",
-      "shirt": 16,
-      "pos": "MF",
-      "pos_name": "Midfielder",
-      "rate": null
      },
      {
       "id": "3221",
@@ -465,11 +465,471 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 43,
+    "side": "away",
+    "player_in": "R. Sarki",
+    "player_in_id": "66848",
+    "player_out": "Rafael António Pereira",
+    "player_out_id": "76724de0n65itgxtn10uqcaju"
+   },
+   {
+    "minute": 43,
+    "side": "away",
+    "player_in": "Rafael Pereira",
+    "player_in_id": null,
+    "player_out": "Haliru Sarki",
+    "player_out_id": "66848"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "Issam Faiz",
+    "player_in_id": null,
+    "player_out": "Marius Marin",
+    "player_out_id": "17227"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "M. Marin",
+    "player_in_id": "17227",
+    "player_out": "Issam Faiz",
+    "player_out_id": "9dvvxx0na36cofsmn7wdxkpd6"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "N. Chadli",
+    "player_in_id": "2383",
+    "player_out": "Mehdi Ghayedi",
+    "player_out_id": "29295"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "M. Ghayedi",
+    "player_in_id": "29295",
+    "player_out": "Nassim Chadli",
+    "player_out_id": "2383"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "A. Toure",
+    "player_in_id": null,
+    "player_out": "Chris Bedia",
+    "player_out_id": "12524"
+   },
+   {
+    "minute": 59,
+    "side": "home",
+    "player_in": "C. Bedia",
+    "player_in_id": "12524",
+    "player_out": "Abdoulaye Touré",
+    "player_out_id": "6cmj4eof26kvrlxsqra25fevo"
+   },
+   {
+    "minute": 69,
+    "side": "away",
+    "player_in": "J. N'Guessan",
+    "player_in_id": null,
+    "player_out": "Aylton Filipe Boa Morte",
+    "player_out_id": "7qzdlky2ypit16ylrf8wpra39"
+   },
+   {
+    "minute": 69,
+    "side": "away",
+    "player_in": "Aylton Boa Morte",
+    "player_in_id": null,
+    "player_out": "Jean N'Guessan",
+    "player_out_id": "52pjfusbbl3psyqr8mr4su2vo"
+   },
+   {
+    "minute": 69,
+    "side": "away",
+    "player_in": "Abdalla Al Naqbi",
+    "player_in_id": null,
+    "player_out": "Ahmadou Camara",
+    "player_out_id": "2rn1fyq29jzw19xfyyqlif9xw"
+   },
+   {
+    "minute": 69,
+    "side": "away",
+    "player_in": "A. Camara",
+    "player_in_id": null,
+    "player_out": "Abdalla Ali Hassan Mohamed Rashid Al Naqbi",
+    "player_out_id": "6xdittegewporxj83ujh55uxh"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "A. Nakach",
+    "player_in_id": null,
+    "player_out": "Pedro Pavlov",
+    "player_out_id": "2bwaxsjeijwbe682bdnic2jca"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "P. Pavlov",
+    "player_in_id": null,
+    "player_out": "Akram Al Nakach",
+    "player_out_id": "6twjhm7kkmqy3j2kjad3syqga"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "Ahmed Barman",
+    "player_in_id": null,
+    "player_out": "Selim Amallah",
+    "player_out_id": "19577"
+   },
+   {
+    "minute": 78,
+    "side": "away",
+    "player_in": "S. Amallah",
+    "player_in_id": "19577",
+    "player_out": "Ahmed Barman Ali Barman Shamroukh Al Hamoudi",
+    "player_out_id": "7w0nr9un8u1up3962rfillq6t"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "Wesley Delgado",
+    "player_in_id": "111004",
+    "player_out": "Ramón Miérez",
+    "player_out_id": "dwe6jwf7g7iocf81zut0f5jhl"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "R. Miérez",
+    "player_in_id": null,
+    "player_out": "Wesley Delgado",
+    "player_out_id": "111004"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "Hussain Mahdi",
+    "player_in_id": null,
+    "player_out": "Mohammad Abdulbasit Mohammad Amin Abbas Al Abdulla",
+    "player_out_id": "3pi4au3ox543rymu4sdm98vyt"
+   },
+   {
+    "minute": 90,
+    "side": "home",
+    "player_in": "Mohammad Abdulbasit",
+    "player_in_id": null,
+    "player_out": "Hussain Mahdi Mohammad Mahdi Sadeq",
+    "player_out_id": "700ogpygnrsrvxuswk5xxvey2"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 9,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "euixcfuyahdaqsw4mhopjjhm",
+    "name": "D. Petrović",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 33,
+   "extra": null,
+   "side": "away",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "19616",
+    "name": "T. Tissoudali",
+    "full_name": "Tarik Tissoudali",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "7o5eqmm7rkn73wzndd7sokv3e",
+    "name": "Ahmed Jashkak",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 50,
+   "extra": null,
+   "side": "home",
+   "sort": 3,
+   "type": "goal",
+   "player": {
+    "id": "15442",
+    "name": "A. Hrustić",
+    "full_name": "Ajdin Hrustic",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "29295",
+    "name": "M. Ghayedi",
+    "full_name": "Mehdi Ghayedi",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 66,
+   "extra": null,
+   "side": "home",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "euixcfuyahdaqsw4mhopjjhm",
+    "name": "D. Petrović",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 74,
+   "extra": null,
+   "side": "home",
+   "sort": 5,
+   "type": "penalty_goal",
+   "player": {
+    "id": "dwe6jwf7g7iocf81zut0f5jhl",
+    "name": "R. Miérez",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 3,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 84,
+   "extra": null,
+   "side": "away",
+   "sort": 1001,
+   "type": "yellow",
+   "player": {
+    "id": "6twjhm7kkmqy3j2kjad3syqga",
+    "name": "A. Nakach",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": null,
+   "side": "home",
+   "sort": 1002,
+   "type": "yellow",
+   "player": {
+    "id": "9dvvxx0na36cofsmn7wdxkpd6",
+    "name": "Issam Faiz",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 13,
+     "Ths": 25,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 6,
+     "Shwd": 0,
+     "Shbl": 4,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 5,
+     "Pss": 45,
+     "Cos": 4,
+     "Shon": 9
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 8,
+     "Ths": 15,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 15,
+     "Pss": 55,
+     "Cos": 3,
+     "Shon": 3
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 6,
+     "Ths": 14,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 1,
+     "Pss": 40,
+     "Cos": 2,
+     "Shon": 2
+    },
+    "second": {
+     "Fls": 7,
+     "Ths": 11,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 2,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 4,
+     "Pss": 51,
+     "Cos": 2,
+     "Shon": 7
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 4,
+     "Ths": 11,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 4,
+     "Pss": 60,
+     "Cos": 3,
+     "Shon": 3
+    },
+    "second": {
+     "Fls": 4,
+     "Ths": 4,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 2,
+     "Att": 0,
+     "Gks": 5,
+     "Goa": 11,
+     "Pss": 49,
+     "Cos": 0,
+     "Shon": 0
+    }
+   }
+  ]
+ },
  "info": {
   "venue": null,
   "city": null,

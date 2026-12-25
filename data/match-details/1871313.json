@@ -1,8 +1,54 @@
 {
  "id": "1871313",
- "fetched_at": "2026-12-24T11:57:24.771Z",
+ "fetched_at": "2026-12-25T02:30:06.930Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 75,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "2222624",
+    "name": "Hussein Najm",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 89,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "red",
+   "player": {
+    "id": "2520621",
+    "name": "Mahdi Hashem",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,
