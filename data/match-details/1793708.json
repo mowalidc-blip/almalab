@@ -1,14 +1,215 @@
 {
  "id": "1793708",
- "fetched_at": "2026-12-13T17:58:54.204Z",
+ "fetched_at": "2026-12-26T11:16:30.837Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
     "formation": null,
-    "starters": [],
-    "bench": [],
+    "starters": [
+     {
+      "id": "23608",
+      "name": "Zion Suzuki",
+      "full_name": "Zion Suzuki",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "صهيون سوزوكي"
+     },
+     {
+      "id": "30508",
+      "name": "Matty Cash",
+      "full_name": "Matty Cash",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ماتي كاش"
+     },
+     {
+      "id": "19527",
+      "name": "Taylor Harwood-Bellis",
+      "full_name": "Taylor Harwood-Bellis",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "تايلور هاروود بليس"
+     },
+     {
+      "id": "30502",
+      "name": "Tyrone Mings",
+      "full_name": "Tyrone Mings",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "تايرون مينجز"
+     },
+     {
+      "id": "29921",
+      "name": "Ross Barkley",
+      "full_name": "Ross Barkley",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "روس باركلي"
+     },
+     {
+      "id": "30500",
+      "name": "John McGinn",
+      "full_name": "John McGinn",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جون ماكجين"
+     },
+     {
+      "id": "2025",
+      "name": "Boubacar Kamara",
+      "full_name": "Boubacar Kamara",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "بوباكار كامارا"
+     },
+     {
+      "id": "30505",
+      "name": "Emiliano Buendía",
+      "full_name": "Emiliano Buendía",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "اميليانو بوينديا"
+     },
+     {
+      "id": "18530",
+      "name": "Nicolas Jackson",
+      "full_name": "Nicolas Jackson",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "نيكولاس جاكسون"
+     },
+     {
+      "id": "158",
+      "name": "Ian Maatsen",
+      "full_name": "Ian Maatsen",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إيان ماتسن"
+     },
+     {
+      "id": "71029",
+      "name": "Johan Manzambi",
+      "full_name": "Johan Manzambi",
+      "shirt": 44,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "يوهان مانزامبي"
+     }
+    ],
+    "bench": [
+     {
+      "id": "3360",
+      "name": "Marco Bizot",
+      "full_name": "Marco Bizot",
+      "shirt": 40,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "ماركو بيزوت"
+     },
+     {
+      "id": "9500",
+      "name": "Matteo Ruggeri",
+      "full_name": "Matteo Ruggeri",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "ماتيو روجيري"
+     },
+     {
+      "id": "18520",
+      "name": "Pau Torres",
+      "full_name": "Pau Torres",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "باو توريس"
+     },
+     {
+      "id": "93341",
+      "name": "Ibrahim Mbaye",
+      "full_name": "Ibrahim Mbaye",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "ابراهيم مباي"
+     },
+     {
+      "id": "30514",
+      "name": "Lamare Bogarde",
+      "full_name": "Lamare Bogarde",
+      "shirt": 26,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "لاماري بوجاردي"
+     },
+     {
+      "id": "27780",
+      "name": "Aaron Wan-Bissaka",
+      "full_name": "Aaron Wan-Bissaka",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "آرون وان بيساكا"
+     },
+     {
+      "id": "101815",
+      "name": "Brian Madjo",
+      "full_name": "Brian Madjo",
+      "shirt": 39,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "بريان مادجو"
+     },
+     {
+      "id": "95198",
+      "name": "Modou Keba Cisse",
+      "full_name": "Modou Keba Cisse",
+      "shirt": 48,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null
+     },
+     {
+      "id": "109022",
+      "name": "George Hemmings",
+      "full_name": "George Hemmings",
+      "shirt": 53,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "جورج لورانس هيمينجز"
+     }
+    ],
     "coach": {
      "id": "18497",
      "name": "Unai Emery",
@@ -31,14 +232,250 @@
       "reason": "Knee injury",
       "return_label": null,
       "name_ar": "أمادو مفوم أونانا"
+     },
+     {
+      "id": "15377",
+      "name": "Leon Goretzka",
+      "full_name": "Leon Goretzka",
+      "shirt": 27,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "ليون جوريتسكا"
+     },
+     {
+      "id": "27767",
+      "name": "Victor Lindelöf",
+      "full_name": "Victor Lindelöf",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "فيكتور ليندلوف"
+     },
+     {
+      "id": "37761",
+      "name": "João Gomes",
+      "full_name": "João Gomes",
+      "shirt": 35,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Red card suspension",
+      "return_label": null,
+      "name_ar": "جواو جوميز"
      }
     ]
    },
    {
     "side": "away",
     "formation": null,
-    "starters": [],
-    "bench": [],
+    "starters": [
+     {
+      "id": "4387",
+      "name": "James Trafford",
+      "full_name": "James Trafford",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "جيمس ترافورد"
+     },
+     {
+      "id": "1700",
+      "name": "Jayden Bogle",
+      "full_name": "Jayden Bogle",
+      "shirt": 2,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جايدن بوجل"
+     },
+     {
+      "id": "22674",
+      "name": "James Justin",
+      "full_name": "James Justin",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جيمس مايكل جوستين"
+     },
+     {
+      "id": "55131",
+      "name": "Tarik Muharemović",
+      "full_name": "Tarik Muharemović",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "طارق محرموفيتش"
+     },
+     {
+      "id": "2671",
+      "name": "Melvin Bard",
+      "full_name": "Melvin Bard",
+      "shirt": 26,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ملفين بارد"
+     },
+     {
+      "id": "13828",
+      "name": "Nico Elvedi",
+      "full_name": "Nico Elvedi",
+      "shirt": 30,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إلفيدي نيكو"
+     },
+     {
+      "id": "13969",
+      "name": "Ilia Gruev",
+      "full_name": "Ilia Gruev",
+      "shirt": 44,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ايليا جرويف"
+     },
+     {
+      "id": "30278",
+      "name": "Sean Longstaff",
+      "full_name": "Sean Longstaff",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "شون لونجستاف"
+     },
+     {
+      "id": "15038",
+      "name": "Ao Tanaka",
+      "full_name": "Ao Tanaka",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "آو تاناكا"
+     },
+     {
+      "id": "31189",
+      "name": "Harry Wilson",
+      "full_name": "Harry Wilson",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "هاري ويلسون"
+     },
+     {
+      "id": "33650",
+      "name": "Dominic Calvert-Lewin",
+      "full_name": "Dominic Calvert-Lewin",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "دومينيك كالفرت-وين"
+     }
+    ],
+    "bench": [
+     {
+      "id": "13957",
+      "name": "Michael Zetterer",
+      "full_name": "Michael Zetterer",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "مايكل زيتر"
+     },
+     {
+      "id": "26062",
+      "name": "Joe Rodon",
+      "full_name": "Joe Rodon",
+      "shirt": 6,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "جو رودون"
+     },
+     {
+      "id": "9997",
+      "name": "Jaka Bijol",
+      "full_name": "Jaka Bijol",
+      "shirt": 15,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "جاكا بيجول"
+     },
+     {
+      "id": "3143-Alfie Cresswell",
+      "name": "Alfie Cresswell",
+      "full_name": "Alfie Cresswell",
+      "shirt": 50,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null
+     },
+     {
+      "id": "6474",
+      "name": "Noah Okafor",
+      "full_name": "Noah Okafor",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "نوح اوكافور"
+     },
+     {
+      "id": "27024",
+      "name": "Daniel James",
+      "full_name": "Daniel James",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "دانيال جيمس"
+     },
+     {
+      "id": "53820",
+      "name": "Jean Matteo Bahoya",
+      "full_name": "Jean Matteo Bahoya",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "جان ماتيو باهويا"
+     },
+     {
+      "id": "3143-Mills",
+      "name": "Mills",
+      "full_name": "Mills",
+      "shirt": null,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null
+     },
+     {
+      "id": "13772",
+      "name": "Lukas Nmecha",
+      "full_name": "Lukas Nmecha",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Substitute player",
+      "rate": null,
+      "name_ar": "لوكاس نميشا"
+     }
+    ],
     "coach": {
      "id": "49560",
      "name": "Daniel Farke",
@@ -51,28 +488,64 @@
     },
     "unavailable": [
      {
-      "id": "27024",
-      "name": "Daniel James",
-      "full_name": "Daniel James",
-      "shirt": 7,
-      "pos": "FW",
-      "pos_name": "Forward",
+      "id": "14508",
+      "name": "Anton Stach",
+      "full_name": "Anton Stach",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
       "rate": null,
-      "reason": "Hamstring strain",
+      "reason": "Rib injury",
       "return_label": null,
-      "name_ar": "دانيال جيمس"
+      "name_ar": "انطون ستاخ"
      },
      {
-      "id": "6474",
-      "name": "Noah Okafor",
-      "full_name": "Noah Okafor",
-      "shirt": 19,
+      "id": "6480",
+      "name": "Brenden Aaronson",
+      "full_name": "Brenden Aaronson",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Broken foot",
+      "return_label": null,
+      "name_ar": "برندن آرونسون"
+     },
+     {
+      "id": "2100",
+      "name": "Gabriel Gudmundsson",
+      "full_name": "Gabriel Gudmundsson",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": null,
+      "name_ar": "غابرييل جودموندسون"
+     },
+     {
+      "id": "53820",
+      "name": "Jean Matteo Bahoya",
+      "full_name": "Jean Matteo Bahoya",
+      "shirt": 23,
       "pos": "FW",
       "pos_name": "Forward",
       "rate": null,
-      "reason": "Calf injury",
+      "reason": "Groin injury",
       "return_label": null,
-      "name_ar": "نوح اوكافور"
+      "name_ar": "جان ماتيو باهويا"
+     },
+     {
+      "id": "15744",
+      "name": "Ethan Ampadu",
+      "full_name": "Ethan Ampadu",
+      "shirt": 4,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Yellow card accumulation suspension",
+      "return_label": null,
+      "name_ar": "إيثان أمبادو"
      }
     ]
    }
@@ -87,8 +560,8 @@
   "city": "Birmingham",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "Robert Jones",
+  "referee_country": "England"
  },
  "previous_lineups": {
   "sides": [

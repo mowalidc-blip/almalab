@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-26T02:17:09.244Z",
- "generated_at_cairo": "2026-12-26T04:17:09+02:00",
+ "generated_at": "2026-12-26T11:16:18.119Z",
+ "generated_at_cairo": "2026-12-26T13:16:18+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -18234,76 +18234,6 @@
    "broadcaster_en": "beIN Sports"
   },
   {
-   "id": "1912770",
-   "comp": "caf-champions-league",
-   "stage_name": "CAF Champions League: Group D",
-   "round": "4",
-   "date": "2027-01-09",
-   "kickoff_utc": "2027-01-09T16:00:00.000Z",
-   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
-   "time_cairo": "18:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
-   "home": {
-    "id": "3525",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102769.png",
-    "abbr": "ALH",
-    "name": "الهلال السوداني",
-    "name_en": "Al Hilal Omdurman",
-    "translated": true
-   },
-   "away": {
-    "id": "4192",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/517894.png",
-    "abbr": "PYR",
-    "name": "بيراميدز",
-    "name_en": "Pyramids FC",
-    "translated": true
-   },
-   "score": null,
-   "ht": null,
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
-   "id": "1912771",
-   "comp": "caf-champions-league",
-   "stage_name": "CAF Champions League: Group D",
-   "round": "4",
-   "date": "2027-01-09",
-   "kickoff_utc": "2027-01-09T16:00:00.000Z",
-   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
-   "time_cairo": "18:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
-   "home": {
-    "id": "4304",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/164919.png",
-    "abbr": "HOR",
-    "name": "هورويا",
-    "name_en": "Horoya AC",
-    "translated": true
-   },
-   "away": {
-    "id": "4544",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102043.png",
-    "abbr": "MAS",
-    "name": "المغرب الفاسي",
-    "name_en": "MAS Fes",
-    "translated": true
-   },
-   "score": null,
-   "ht": null,
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
    "id": "1912782",
    "comp": "caf-confederation-cup",
    "stage_name": "Confederation Cup: Group A",
@@ -19148,7 +19078,7 @@
   "requests": 30,
   "utc_days_requested": 30,
   "raw_events_scanned": 571,
-  "matches_kept": 494,
+  "matches_kept": 492,
   "per_competition": {
    "super-lig": 14,
    "eredivisie": 19,
@@ -19168,15 +19098,15 @@
    "egyptian-premier-league": 40,
    "saudi-pro-league": 29,
    "conference-league": 18,
-   "caf-champions-league": 14,
+   "caf-champions-league": 12,
    "caf-confederation-cup": 16,
    "afc-champions-league-elite": 1,
    "qatar-stars-league": 6
   },
-  "teams_with_crest": 971,
+  "teams_with_crest": 967,
   "teams_without_crest": 17,
   "coverage_reduced": 11,
-  "details_fetched": 16,
+  "details_fetched": 10,
   "details_failed": 0,
   "details_stored": 269,
   "untranslated_team_names": []
