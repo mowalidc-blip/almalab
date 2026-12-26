@@ -1,8 +1,33 @@
 {
  "id": "1871315",
- "fetched_at": "2026-12-13T17:58:33.821Z",
+ "fetched_at": "2026-12-26T02:17:40.003Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 2,
+   "side": "home",
+   "sort": 0,
+   "type": "penalty_goal",
+   "player": {
+    "id": "93350",
+    "name": "Mohammed Dawood Yaseen",
+    "full_name": "Mohammed Dawood",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

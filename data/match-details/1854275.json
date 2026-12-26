@@ -1,8 +1,57 @@
 {
  "id": "1854275",
- "fetched_at": "2026-12-13T17:58:52.424Z",
+ "fetched_at": "2026-12-26T02:17:46.805Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 25,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "3mutnrdw1bkfuch17b2zeepgq",
+    "name": "A. Khaldi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 57,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "bzupilj2z7w0nepi1ywy5hihh",
+    "name": "F. Boulaya",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,
@@ -19,19 +68,28 @@
     "formation": "4-2-3-1",
     "starters": [
      {
-      "id": "e7mqd9oov6khilkbfsdvu49d6",
-      "name": "Mohamed Hadid",
-      "full_name": "Mohamed Hadid",
-      "shirt": 16,
+      "id": "80717",
+      "name": "Oussama Benbot",
+      "full_name": "Oussama Benbot",
+      "shirt": 30,
       "pos": "GK",
       "pos_name": "Goalkeeper",
       "rate": null
      },
      {
-      "id": "70oepezfl4ev4tvrmrk06p016",
-      "name": "Haithem Loucif",
-      "full_name": "Haithem Loucif",
-      "shirt": 12,
+      "id": "2lkkfeyqi9a4calx010kv0avo",
+      "name": "Rayane Mahrouz",
+      "full_name": "Rayane Mahrouz",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "3x9z9v3fgu8rcvipcqyo9xm2",
+      "name": "Imadeddine Azzi",
+      "full_name": "Imadeddine Azzi",
+      "shirt": 5,
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null
@@ -41,15 +99,6 @@
       "name": "Achref Abada",
       "full_name": "Achref Abada",
       "shirt": 28,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null
-     },
-     {
-      "id": "115243",
-      "name": "Che Malone",
-      "full_name": "Che Malone",
-      "shirt": 4,
       "pos": "DF",
       "pos_name": "Defender",
       "rate": null
@@ -91,10 +140,10 @@
       "rate": null
      },
      {
-      "id": "ew7gy69i2chi7flonx19ny1as",
-      "name": "Aimé Tendeng",
-      "full_name": "Aimé Tendeng",
-      "shirt": 17,
+      "id": "109042",
+      "name": "Zakaria Draoui",
+      "full_name": "Zakaria Draoui",
+      "shirt": 6,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -121,14 +170,14 @@
     "coach": null,
     "unavailable": [],
     "from": {
-     "match_id": "1912807",
-     "kickoff_utc": "2026-12-06T13:00:00.000Z",
-     "opponent": "Black Bulls Maputo"
+     "match_id": "1912808",
+     "kickoff_utc": "2026-12-20T19:00:00.000Z",
+     "opponent": "CS Sfaxien"
     }
    },
    {
     "side": "away",
-    "formation": "4-3-3",
+    "formation": "4-4-2",
     "starters": [
      {
       "id": "3wbmmecklmj0jxoksk0wvdqfo",
@@ -176,6 +225,15 @@
       "rate": null
      },
      {
+      "id": "16c8fdsbm8ni2owrtkfg18d90",
+      "name": "Oussama Benhaoua",
+      "full_name": "Oussama Benhaoua",
+      "shirt": 28,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
       "id": "101976",
       "name": "Zougrana Mohamed",
       "full_name": "Zougrana Mohamed",
@@ -194,10 +252,10 @@
       "rate": null
      },
      {
-      "id": "16c8fdsbm8ni2owrtkfg18d90",
-      "name": "Oussama Benhaoua",
-      "full_name": "Oussama Benhaoua",
-      "shirt": 28,
+      "id": "2724",
+      "name": "Zinedine Ferhat",
+      "full_name": "Zinedine Ferhat",
+      "shirt": 8,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -219,23 +277,14 @@
       "pos": "FW",
       "pos_name": "Forward",
       "rate": null
-     },
-     {
-      "id": "63580",
-      "name": "Ali Ahmad Azaizeh",
-      "full_name": "Ali Ahmad Azaizeh",
-      "shirt": 10,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null
      }
     ],
     "coach": null,
     "unavailable": [],
     "from": {
-     "match_id": "1912745",
-     "kickoff_utc": "2026-12-04T19:00:00.000Z",
-     "opponent": "El Zamalek"
+     "match_id": "1912741",
+     "kickoff_utc": "2026-12-19T16:15:00.000Z",
+     "opponent": "Club Africain"
     }
    }
   ]

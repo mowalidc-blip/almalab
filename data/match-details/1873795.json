@@ -1,8 +1,33 @@
 {
  "id": "1873795",
- "fetched_at": "2026-12-25T11:48:29.582Z",
+ "fetched_at": "2026-12-26T02:17:32.434Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 2,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "5vt3qimk9l8w1xsnkct0vahhw",
+    "name": "M. Thioune",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

@@ -1,8 +1,33 @@
 {
  "id": "1871319",
- "fetched_at": "2026-12-25T11:48:21.390Z",
+ "fetched_at": "2026-12-26T02:17:23.727Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 67,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "33212",
+    "name": "Murad Mohammad",
+    "full_name": "Murad Mohammed",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

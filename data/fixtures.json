@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T11:48:07.626Z",
- "generated_at_cairo": "2026-12-25T13:48:07+02:00",
+ "generated_at": "2026-12-26T02:17:09.244Z",
+ "generated_at_cairo": "2026-12-26T04:17:09+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -9,9 +9,9 @@
   "notes_ar": "واجهة عامة غير موثّقة رسميًا، بدون مفتاح أو حساب. لا تنشر حدودًا معلنة للاستخدام، لذلك نحدّ الطلبات عندنا: يوم واحد لكل طلب، تأخير 300 مللي بين الطلبات، وطلب واحد لكل يوم في كل تحديث."
  },
  "window": {
-  "from": "2026-12-12",
-  "to": "2027-01-08",
-  "today": "2026-12-25",
+  "from": "2026-12-13",
+  "to": "2027-01-09",
+  "today": "2026-12-26",
   "days_back": 13,
   "days_ahead": 14
  },
@@ -432,11 +432,11 @@
   "primeira-liga": {
    "badge": "https://storage.lsmedia1.com/images/competition/medium/2023-primeira-liga.png"
   },
-  "saudi-pro-league": {
-   "badge": "https://storage.lsmedia1.com/images/competition/medium/2023-saudi-arabia-pro-league.png"
-  },
   "iraq-stars-league": {
    "badge": "https://storage.lsmedia1.com/images/competition/medium/2023-iraq-stars-league.png"
+  },
+  "saudi-pro-league": {
+   "badge": "https://storage.lsmedia1.com/images/competition/medium/2023-saudi-arabia-pro-league.png"
   },
   "conference-league": {
    "badge": "https://storage.lsmedia1.com/images/competition/medium/2023-europa-league-1.png"
@@ -449,1974 +449,6 @@
   }
  },
  "matches": [
-  {
-   "id": "1821093",
-   "comp": "super-lig",
-   "stage_name": "Süper Lig",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T10:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T12:30:00+02:00",
-   "time_cairo": "12:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3578",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/erzurumspor.png",
-    "abbr": "ERZ",
-    "name": "إرزوروم سبور",
-    "name_en": "Erzurumspor FK",
-    "translated": true
-   },
-   "away": {
-    "id": "4457",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/4685.png",
-    "abbr": "KSK",
-    "name": "قاسم باشا",
-    "name_en": "Kasımpaşa",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1871311",
-   "comp": "iraq-stars-league",
-   "stage_name": "Iraq Stars League",
-   "round": "17",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T14:00:00+02:00",
-   "time_cairo": "14:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "340619",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/165214.png",
-    "abbr": "DIY",
-    "name": "ديالى",
-    "name_en": "Diyala",
-    "translated": true
-   },
-   "away": {
-    "id": "6418",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101655.png",
-    "abbr": "ALS",
-    "name": "الشرطة",
-    "name_en": "Al Shorta",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1845715",
-   "comp": "saudi-pro-league",
-   "stage_name": "Saudi Professional League",
-   "round": "15",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:40:00.000Z",
-   "kickoff_cairo": "2026-12-12T14:40:00+02:00",
-   "time_cairo": "14:40",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "331851",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/neom-sc-2026.png",
-    "abbr": "NEO",
-    "name": "نيوم",
-    "name_en": "NEOM SC",
-    "translated": true
-   },
-   "away": {
-    "id": "7",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/205686.png",
-    "abbr": "TAA",
-    "name": "التعاون",
-    "name_en": "Al Taawoun",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 0
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "ثمانية",
-   "broadcaster_en": "Thmanyah"
-  },
-  {
-   "id": "1901384",
-   "comp": "uae-pro-league",
-   "stage_name": "Pro League",
-   "round": "11",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:45:00.000Z",
-   "kickoff_cairo": "2026-12-12T14:45:00+02:00",
-   "time_cairo": "14:45",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4670",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102117.png",
-    "abbr": "ALA",
-    "name": "العين",
-    "name_en": "Al-Ain",
-    "translated": true
-   },
-   "away": {
-    "id": "4705",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102113.png",
-    "abbr": "HAT",
-    "name": "حتا",
-    "name_en": "Hatta",
-    "translated": true
-   },
-   "score": {
-    "home": 4,
-    "away": 0
-   },
-   "ht": {
-    "home": 3,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1901386",
-   "comp": "uae-pro-league",
-   "stage_name": "Pro League",
-   "round": "11",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T12:45:00.000Z",
-   "kickoff_cairo": "2026-12-12T14:45:00+02:00",
-   "time_cairo": "14:45",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4683",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/182933.png",
-    "abbr": "BAN",
-    "name": "بني ياس",
-    "name_en": "Baniyas",
-    "translated": true
-   },
-   "away": {
-    "id": "4671",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102119.png",
-    "abbr": "SHA",
-    "name": "شباب الأهلي دبي",
-    "name_en": "Shabab Al-Ahli Dubai FC",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 3
-   },
-   "ht": {
-    "home": 0,
-    "away": 2
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1810778",
-   "comp": "laliga",
-   "stage_name": "LaLiga",
-   "round": "16",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T13:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T15:00:00+02:00",
-   "time_cairo": "15:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4164",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8581.png",
-    "abbr": "LEV",
-    "name": "ليفانتي",
-    "name_en": "Levante",
-    "translated": true
-   },
-   "away": {
-    "id": "4482",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9866.png",
-    "abbr": "ALV",
-    "name": "ديبورتيفو ألافيس",
-    "name_en": "Deportivo Alaves",
-    "translated": true
-   },
-   "score": {
-    "home": 3,
-    "away": 3
-   },
-   "ht": {
-    "home": 2,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
-   "id": "1821089",
-   "comp": "super-lig",
-   "stage_name": "Süper Lig",
-   "round": "15",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T13:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T15:00:00+02:00",
-   "time_cairo": "15:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "247",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/4678.png",
-    "abbr": "ANY",
-    "name": "ألانيا سبور",
-    "name_en": "Alanyaspor",
-    "translated": true
-   },
-   "away": {
-    "id": "3710",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9750.png",
-    "abbr": "SKD",
-    "name": "صامسون سبور",
-    "name_en": "Samsunspor",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 2
-   },
-   "ht": {
-    "home": 0,
-    "away": 2
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1873761",
-   "comp": "tunisia-ligue-1",
-   "stage_name": "Ligue I",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T13:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T15:00:00+02:00",
-   "time_cairo": "15:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4556",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102102.png",
-    "abbr": "CLU",
-    "name": "النادي الإفريقي",
-    "name_en": "Club Africain",
-    "translated": true
-   },
-   "away": {
-    "id": "238515",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/omrane-2024.png",
-    "abbr": "JSO",
-    "name": "شبيبة عمران",
-    "name_en": "Js Omrane",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   },
-   "ht": {
-    "home": 1,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1919970",
-   "comp": "jordan-pro-league",
-   "stage_name": "Pro League",
-   "round": "11",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T13:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T15:00:00+02:00",
-   "time_cairo": "15:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "101804",
-    "crest": null,
-    "abbr": "ALA",
-    "name": "الأهلي الأردني",
-    "name_en": "Al-Arabi",
-    "translated": true
-   },
-   "away": {
-    "id": "12097",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/185402.png",
-    "abbr": "RAM",
-    "name": "الرمثا",
-    "name_en": "Ramtha SC",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 2
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 2,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1785443",
-   "comp": "serie-a",
-   "stage_name": "Serie A",
-   "round": "15",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T16:00:00+02:00",
-   "time_cairo": "16:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "2987",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8529.png",
-    "abbr": "CAG",
-    "name": "كالياري",
-    "name_en": "Cagliari",
-    "translated": true
-   },
-   "away": {
-    "id": "4652",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/venezia.png",
-    "abbr": "VEN",
-    "name": "فينيسيا",
-    "name_en": "Venezia",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 0
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "STARZPLAY",
-   "broadcaster_en": "STARZPLAY"
-  },
-  {
-   "id": "1871295",
-   "comp": "iraq-stars-league",
-   "stage_name": "Iraq Stars League",
-   "round": "17",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:15:00.000Z",
-   "kickoff_cairo": "2026-12-12T16:15:00+02:00",
-   "time_cairo": "16:15",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "376949",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1811195.png",
-    "abbr": "AL-",
-    "name": "الغراف",
-    "name_en": "Al-Gharraf",
-    "translated": true
-   },
-   "away": {
-    "id": "6471",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/191814.png",
-    "abbr": "ZAK",
-    "name": "زاخو",
-    "name_en": "Zakho",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 1
-   },
-   "ht": {
-    "home": 1,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1866886",
-   "comp": "kuwait-premier-league",
-   "stage_name": "Premier League",
-   "round": "11",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:20:00.000Z",
-   "kickoff_cairo": "2026-12-12T16:20:00+02:00",
-   "time_cairo": "16:20",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "2777",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/150412.png",
-    "abbr": "ALS",
-    "name": "الشباب الكويتي",
-    "name_en": "Al-Shabab SC",
-    "translated": true
-   },
-   "away": {
-    "id": "3827",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101711.png",
-    "abbr": "ALA",
-    "name": "العربي الكويتي",
-    "name_en": "Al-Arabi",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 4
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1845708",
-   "comp": "saudi-pro-league",
-   "stage_name": "Saudi Professional League",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:25:00.000Z",
-   "kickoff_cairo": "2026-12-12T16:25:00+02:00",
-   "time_cairo": "16:25",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "2754",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101915.png",
-    "abbr": "ETT",
-    "name": "الاتفاق",
-    "name_en": "Al Ettifaq",
-    "translated": true
-   },
-   "away": {
-    "id": "444",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/al-hazm-2024.png",
-    "abbr": "HAZ",
-    "name": "الحزم",
-    "name_en": "Al Hazm",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "ثمانية",
-   "broadcaster_en": "Thmanyah"
-  },
-  {
-   "id": "1812770",
-   "comp": "bundesliga",
-   "stage_name": "Bundesliga",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T16:30:00+02:00",
-   "time_cairo": "16:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "285",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8722.png",
-    "abbr": "CGN",
-    "name": "كولن",
-    "name_en": "FC Cologne",
-    "translated": true
-   },
-   "away": {
-    "id": "4707",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/rb-leipzig-2024.png",
-    "abbr": "RBL",
-    "name": "لايبزيغ",
-    "name_en": "RB Leipzig",
-    "translated": true
-   },
-   "score": {
-    "home": 4,
-    "away": 1
-   },
-   "ht": {
-    "home": 3,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1812777",
-   "comp": "bundesliga",
-   "stage_name": "Bundesliga",
-   "round": "13",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T16:30:00+02:00",
-   "time_cairo": "16:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "448",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9789.png",
-    "abbr": "DOR",
-    "name": "بوروسيا دورتموند",
-    "name_en": "Borussia Dortmund",
-    "translated": true
-   },
-   "away": {
-    "id": "318",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8406.png",
-    "abbr": "AUG",
-    "name": "أوغسبورغ",
-    "name_en": "Augsburg",
-    "translated": true
-   },
-   "score": {
-    "home": 4,
-    "away": 2
-   },
-   "ht": {
-    "home": 4,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1812786",
-   "comp": "bundesliga",
-   "stage_name": "Bundesliga",
-   "round": "13",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T16:30:00+02:00",
-   "time_cairo": "16:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "2851",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8460.png",
-    "abbr": "SCP",
-    "name": "بادربورن",
-    "name_en": "Paderborn",
-    "translated": true
-   },
-   "away": {
-    "id": "7281",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8232.png",
-    "abbr": "ELV",
-    "name": "إلفرسبيرغ",
-    "name_en": "Elversberg",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 4
-   },
-   "ht": {
-    "home": 0,
-    "away": 2
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1812795",
-   "comp": "bundesliga",
-   "stage_name": "Bundesliga",
-   "round": "13",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T14:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T16:30:00+02:00",
-   "time_cairo": "16:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4378",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10269.png",
-    "abbr": "STU",
-    "name": "شتوتغارت",
-    "name_en": "VfB Stuttgart",
-    "translated": true
-   },
-   "away": {
-    "id": "2828",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8149.png",
-    "abbr": "UNB",
-    "name": "يونيون برلين",
-    "name_en": "Union Berlin",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 1
-   },
-   "ht": {
-    "home": 1,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1793644",
-   "comp": "premier-league",
-   "stage_name": "Premier League",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T17:00:00+02:00",
-   "time_cairo": "17:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "2872",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9879.png",
-    "abbr": "FUL",
-    "name": "فولهام",
-    "name_en": "Fulham",
-    "translated": true
-   },
-   "away": {
-    "id": "2865",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9937.png",
-    "abbr": "BRE",
-    "name": "برينتفورد",
-    "name_en": "Brentford",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 2
-   },
-   "ht": {
-    "home": 0,
-    "away": 2
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
-   "id": "1793648",
-   "comp": "premier-league",
-   "stage_name": "Premier League",
-   "round": "15",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T17:00:00+02:00",
-   "time_cairo": "17:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "2786",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9902.png",
-    "abbr": "IPS",
-    "name": "إبسويتش تاون",
-    "name_en": "Ipswich Town",
-    "translated": true
-   },
-   "away": {
-    "id": "2986",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/newcastle-united-2026.png",
-    "abbr": "NEW",
-    "name": "نيوكاسل يونايتد",
-    "name_en": "Newcastle United",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 3
-   },
-   "ht": {
-    "home": 0,
-    "away": 3
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
-   "id": "1793653",
-   "comp": "premier-league",
-   "stage_name": "Premier League",
-   "round": "15",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T17:00:00+02:00",
-   "time_cairo": "17:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3340",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/liverpool-2024.png",
-    "abbr": "LIV",
-    "name": "ليفربول",
-    "name_en": "Liverpool",
-    "translated": true
-   },
-   "away": {
-    "id": "3143",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8463.png",
-    "abbr": "LEE",
-    "name": "ليدز يونايتد",
-    "name_en": "Leeds United",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 0
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
-   "id": "1810775",
-   "comp": "laliga",
-   "stage_name": "LaLiga",
-   "round": "16",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:15:00.000Z",
-   "kickoff_cairo": "2026-12-12T17:15:00+02:00",
-   "time_cairo": "17:15",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3608",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10205.png",
-    "abbr": "VIL",
-    "name": "فياريال",
-    "name_en": "Villarreal",
-    "translated": true
-   },
-   "away": {
-    "id": "4253",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8370.png",
-    "abbr": "RAY",
-    "name": "رايو فاييكانو",
-    "name_en": "Rayo Vallecano",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   },
-   "ht": {
-    "home": 1,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
-   "id": "1790274",
-   "comp": "eredivisie",
-   "stage_name": "Eredivisie",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T17:30:00+02:00",
-   "time_cairo": "17:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "330",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9908.png",
-    "abbr": "UTR",
-    "name": "أوتريخت",
-    "name_en": "FC Utrecht",
-    "translated": true
-   },
-   "away": {
-    "id": "2850",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6422.png",
-    "abbr": "FST",
-    "name": "فورتونا سيتارد",
-    "name_en": "Fortuna Sittard",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   },
-   "ht": {
-    "home": 1,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1816505",
-   "comp": "primeira-liga",
-   "stage_name": "Primeira Liga",
-   "round": "14",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T17:30:00+02:00",
-   "time_cairo": "17:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3080",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/7842.png",
-    "abbr": "ETR",
-    "name": "إستوريل",
-    "name_en": "Estoril",
-    "translated": true
-   },
-   "away": {
-    "id": "201",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1567.png",
-    "abbr": "SCL",
-    "name": "سانتا كلارا",
-    "name_en": "Santa Clara",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   },
-   "ht": {
-    "home": 1,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1901385",
-   "comp": "uae-pro-league",
-   "stage_name": "Pro League",
-   "round": "11",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T15:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T17:30:00+02:00",
-   "time_cairo": "17:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4682",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102111.png",
-    "abbr": "ALW",
-    "name": "الوصل",
-    "name_en": "Al-Wasl",
-    "translated": true
-   },
-   "away": {
-    "id": "4774",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102124.png",
-    "abbr": "SHA",
-    "name": "الشارقة",
-    "name_en": "Sharjah Cultural Club",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 1
-   },
-   "ht": {
-    "home": 1,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1821084",
-   "comp": "super-lig",
-   "stage_name": "Süper Lig",
-   "round": "15",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T16:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T18:00:00+02:00",
-   "time_cairo": "18:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "418",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/4681.png",
-    "abbr": "EYU",
-    "name": "أيوب سبور",
-    "name_en": "Eyupspor",
-    "translated": true
-   },
-   "away": {
-    "id": "189",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/galatasaray.png",
-    "abbr": "GAL",
-    "name": "غلطة سراي",
-    "name_en": "Galatasaray",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 4
-   },
-   "ht": {
-    "home": 0,
-    "away": 3
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1845732",
-   "comp": "saudi-pro-league",
-   "stage_name": "Saudi Professional League",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T16:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T18:00:00+02:00",
-   "time_cairo": "18:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "346",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101918.png",
-    "abbr": "NAS",
-    "name": "النصر",
-    "name_en": "Al Nassr",
-    "translated": true
-   },
-   "away": {
-    "id": "445",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101916.png",
-    "abbr": "SHA",
-    "name": "الشباب",
-    "name_en": "Al Shabab",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "ثمانية",
-   "broadcaster_en": "Thmanyah"
-  },
-  {
-   "id": "1919984",
-   "comp": "jordan-pro-league",
-   "stage_name": "Pro League",
-   "round": "11",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T16:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T18:00:00+02:00",
-   "time_cairo": "18:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "12099",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101681.png",
-    "abbr": "SHA",
-    "name": "شباب الأردن",
-    "name_en": "Shabab Al-Ordon",
-    "translated": true
-   },
-   "away": {
-    "id": "7153",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101686.png",
-    "abbr": "ALJ",
-    "name": "الجزيرة الأردني",
-    "name_en": "Al-Jazeera",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 2
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 2,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1922399",
-   "comp": "botola-pro",
-   "stage_name": "Botola Pro",
-   "round": "10",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T16:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T18:00:00+02:00",
-   "time_cairo": "18:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "408394",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1899432.png",
-    "abbr": "USA",
-    "name": "أمل تيزنيت",
-    "name_en": "US Amal Tiznit",
-    "translated": true
-   },
-   "away": {
-    "id": "4461",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/950070.png",
-    "abbr": "REN",
-    "name": "نهضة الزمامرة",
-    "name_en": "Renaissance Club Zemamra",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1794765",
-   "comp": "ligue-1",
-   "stage_name": "Ligue 1",
-   "round": "14",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T16:15:00.000Z",
-   "kickoff_cairo": "2026-12-12T18:15:00+02:00",
-   "time_cairo": "18:15",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3910",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9847.png",
-    "abbr": "PSG",
-    "name": "باريس سان جيرمان",
-    "name_en": "Paris Saint-Germain",
-    "translated": true
-   },
-   "away": {
-    "id": "317",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6379.png",
-    "abbr": "PAR",
-    "name": "باريس إف سي",
-    "name_en": "Paris FC",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   },
-   "ht": {
-    "home": 2,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1871310",
-   "comp": "iraq-stars-league",
-   "stage_name": "Iraq Stars League",
-   "round": "17",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T16:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T18:30:00+02:00",
-   "time_cairo": "18:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "6465",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101656.png",
-    "abbr": "ALQ",
-    "name": "القوة الجوية",
-    "name_en": "Al Quwa Al Jawiya",
-    "translated": true
-   },
-   "away": {
-    "id": "6412",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101662.png",
-    "abbr": "ALK",
-    "name": "الكهرباء",
-    "name_en": "Al Kahrabaa",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1866887",
-   "comp": "kuwait-premier-league",
-   "stage_name": "Premier League",
-   "round": "11",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T16:35:00.000Z",
-   "kickoff_cairo": "2026-12-12T18:35:00+02:00",
-   "time_cairo": "18:35",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3272",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101716.png",
-    "abbr": "ALS",
-    "name": "السالمية",
-    "name_en": "Al-Salmiyah",
-    "translated": true
-   },
-   "away": {
-    "id": "338",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101714.png",
-    "abbr": "ALQ",
-    "name": "القادسية الكويتي",
-    "name_en": "Al-Qadsia",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1785448",
-   "comp": "serie-a",
-   "stage_name": "Serie A",
-   "round": "15",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T17:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T19:00:00+02:00",
-   "time_cairo": "19:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4411",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9888.png",
-    "abbr": "LEC",
-    "name": "ليتشي",
-    "name_en": "Lecce",
-    "translated": true
-   },
-   "away": {
-    "id": "3862",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/7943.png",
-    "abbr": "SAS",
-    "name": "ساسولو",
-    "name_en": "Sassuolo",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "STARZPLAY",
-   "broadcaster_en": "STARZPLAY"
-  },
-  {
-   "id": "1793657",
-   "comp": "premier-league",
-   "stage_name": "Premier League",
-   "round": "15",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T17:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T19:30:00+02:00",
-   "time_cairo": "19:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "12633",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8456.png",
-    "abbr": "MCI",
-    "name": "مانشستر سيتي",
-    "name_en": "Manchester City",
-    "translated": true
-   },
-   "away": {
-    "id": "2881",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/chelsea.png",
-    "abbr": "CHE",
-    "name": "تشيلسي",
-    "name_en": "Chelsea",
-    "translated": true
-   },
-   "score": {
-    "home": 3,
-    "away": 3
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
-   "id": "1810771",
-   "comp": "laliga",
-   "stage_name": "LaLiga",
-   "round": "16",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T17:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T19:30:00+02:00",
-   "time_cairo": "19:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4442",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9864.png",
-    "abbr": "MAL",
-    "name": "مالقا",
-    "name_en": "Malaga",
-    "translated": true
-   },
-   "away": {
-    "id": "2911",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8634.png",
-    "abbr": "FCB",
-    "name": "برشلونة",
-    "name_en": "Barcelona",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 6
-   },
-   "ht": {
-    "home": 0,
-    "away": 3
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
-   "id": "1812793",
-   "comp": "bundesliga",
-   "stage_name": "Bundesliga",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T17:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T19:30:00+02:00",
-   "time_cairo": "19:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "364",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9788.png",
-    "abbr": "BMG",
-    "name": "بوروسيا مونشنغلادباخ",
-    "name_en": "Borussia M'gladbach",
-    "translated": true
-   },
-   "away": {
-    "id": "3632",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9810.png",
-    "abbr": "ETF",
-    "name": "آينتراخت فرانكفورت",
-    "name_en": "Eintracht Frankfurt",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 2
-   },
-   "ht": {
-    "home": 1,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1790288",
-   "comp": "eredivisie",
-   "stage_name": "Eredivisie",
-   "round": "16",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T17:45:00.000Z",
-   "kickoff_cairo": "2026-12-12T19:45:00+02:00",
-   "time_cairo": "19:45",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "360",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10228.png",
-    "abbr": "HEE",
-    "name": "هيرينفين",
-    "name_en": "SC Heerenveen",
-    "translated": true
-   },
-   "away": {
-    "id": "3750",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6433.png",
-    "abbr": "GAE",
-    "name": "غو أهيد إيغلز",
-    "name_en": "Go Ahead Eagles",
-    "translated": true
-   },
-   "score": {
-    "home": 3,
-    "away": 0
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1816508",
-   "comp": "primeira-liga",
-   "stage_name": "Primeira Liga",
-   "round": "14",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T18:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T20:00:00+02:00",
-   "time_cairo": "20:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4274",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10212.png",
-    "abbr": "MTI",
-    "name": "ماريتيمو",
-    "name_en": "Maritimo",
-    "translated": true
-   },
-   "away": {
-    "id": "202",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/7841.png",
-    "abbr": "RIO",
-    "name": "ريو أفي",
-    "name_en": "Rio Ave",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 2
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1922396",
-   "comp": "botola-pro",
-   "stage_name": "Botola Pro",
-   "round": "10",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T18:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T20:00:00+02:00",
-   "time_cairo": "20:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4363",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102033.png",
-    "abbr": "DIF",
-    "name": "الدفاع الجديدي",
-    "name_en": "Difaa El Jadida",
-    "translated": true
-   },
-   "away": {
-    "id": "4047",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102037.png",
-    "abbr": "HAS",
-    "name": "حسنية أكادير",
-    "name_en": "Hassania Agadir",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1924478",
-   "comp": "caf-confederation-cup",
-   "stage_name": "Confederation Cup: Group C",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T19:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T21:00:00+02:00",
-   "time_cairo": "21:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "6089",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101633.png",
-    "abbr": "CRB",
-    "name": "شباب بلوزداد",
-    "name_en": "CR Belouizdad",
-    "translated": true
-   },
-   "away": {
-    "id": "4487",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102134.png",
-    "abbr": "RED",
-    "name": "ريد أروز",
-    "name_en": "Red Arrows",
-    "translated": true
-   },
-   "score": {
-    "home": 4,
-    "away": 0
-   },
-   "ht": {
-    "home": 2,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1785444",
-   "comp": "serie-a",
-   "stage_name": "Serie A",
-   "round": "15",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T19:45:00.000Z",
-   "kickoff_cairo": "2026-12-12T21:45:00+02:00",
-   "time_cairo": "21:45",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "4227",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10171.png",
-    "abbr": "COM",
-    "name": "كومو",
-    "name_en": "Como 1907",
-    "translated": true
-   },
-   "away": {
-    "id": "3903",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9857.png",
-    "abbr": "BGN",
-    "name": "بولونيا",
-    "name_en": "Bologna",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "STARZPLAY",
-   "broadcaster_en": "STARZPLAY"
-  },
-  {
-   "id": "1794753",
-   "comp": "ligue-1",
-   "stage_name": "Ligue 1",
-   "round": "14",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T19:45:00.000Z",
-   "kickoff_cairo": "2026-12-12T21:45:00+02:00",
-   "time_cairo": "21:45",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "264",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9746.png",
-    "abbr": "LEH",
-    "name": "لوهافر",
-    "name_en": "Le Havre",
-    "translated": true
-   },
-   "away": {
-    "id": "195",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8682.png",
-    "abbr": "LEM",
-    "name": "لومان",
-    "name_en": "Le Mans",
-    "translated": true
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   },
-   "ht": {
-    "home": 1,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1794761",
-   "comp": "ligue-1",
-   "stage_name": "Ligue 1",
-   "round": "14",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T19:45:00.000Z",
-   "kickoff_cairo": "2026-12-12T21:45:00+02:00",
-   "time_cairo": "21:45",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3531",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8121.png",
-    "abbr": "ANG",
-    "name": "أنجيه",
-    "name_en": "Angers",
-    "translated": true
-   },
-   "away": {
-    "id": "3410",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9848.png",
-    "abbr": "STR",
-    "name": "ستراسبورغ",
-    "name_en": "Strasbourg",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 0
-   },
-   "ht": {
-    "home": 1,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1794762",
-   "comp": "ligue-1",
-   "stage_name": "Ligue 1",
-   "round": "14",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T19:45:00.000Z",
-   "kickoff_cairo": "2026-12-12T21:45:00+02:00",
-   "time_cairo": "21:45",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3498",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8521.png",
-    "abbr": "BRE",
-    "name": "بريست",
-    "name_en": "Brest",
-    "translated": true
-   },
-   "away": {
-    "id": "204",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10242.png",
-    "abbr": "TRO",
-    "name": "تروا",
-    "name_en": "Troyes",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1794764",
-   "comp": "ligue-1",
-   "stage_name": "Ligue 1",
-   "round": "14",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T19:45:00.000Z",
-   "kickoff_cairo": "2026-12-12T21:45:00+02:00",
-   "time_cairo": "21:45",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3532",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9831.png",
-    "abbr": "NCE",
-    "name": "نيس",
-    "name_en": "Nice",
-    "translated": true
-   },
-   "away": {
-    "id": "4715",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8588.png",
-    "abbr": "LEN",
-    "name": "لانس",
-    "name_en": "Lens",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 2
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1790279",
-   "comp": "eredivisie",
-   "stage_name": "Eredivisie",
-   "round": "16",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T20:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T22:00:00+02:00",
-   "time_cairo": "22:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "9",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6413.png",
-    "abbr": "PEC",
-    "name": "بي إي سي زفوله",
-    "name_en": "PEC Zwolle",
-    "translated": true
-   },
-   "away": {
-    "id": "274",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10218.png",
-    "abbr": "EXC",
-    "name": "إكسلسيور",
-    "name_en": "Excelsior",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 2
-   },
-   "ht": {
-    "home": 0,
-    "away": 2
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1810772",
-   "comp": "laliga",
-   "stage_name": "LaLiga",
-   "round": null,
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T20:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T22:00:00+02:00",
-   "time_cairo": "22:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3352",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8603.png",
-    "abbr": "BET",
-    "name": "ريال بيتيس",
-    "name_en": "Real Betis",
-    "translated": true
-   },
-   "away": {
-    "id": "4508",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8696.png",
-    "abbr": "RAC",
-    "name": "راسينج سانتاندرو",
-    "name_en": "Racing Santander",
-    "translated": true
-   },
-   "score": {
-    "home": 1,
-    "away": 1
-   },
-   "ht": {
-    "home": 0,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": "beIN Sports",
-   "broadcaster_en": "beIN Sports"
-  },
-  {
-   "id": "1922397",
-   "comp": "botola-pro",
-   "stage_name": "Botola Pro",
-   "round": "10",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T20:00:00.000Z",
-   "kickoff_cairo": "2026-12-12T22:00:00+02:00",
-   "time_cairo": "22:00",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "268683",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102032.png",
-    "abbr": "COD",
-    "name": "الكود المكناسي",
-    "name_en": "COD Meknes",
-    "translated": true
-   },
-   "away": {
-    "id": "12",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102049.png",
-    "abbr": "RAJ",
-    "name": "الرجاء",
-    "name_en": "Raja Casablanca",
-    "translated": true
-   },
-   "score": {
-    "home": 3,
-    "away": 2
-   },
-   "ht": {
-    "home": 1,
-    "away": 1
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1816504",
-   "comp": "primeira-liga",
-   "stage_name": "Primeira Liga",
-   "round": "14",
-   "date": "2026-12-12",
-   "kickoff_utc": "2026-12-12T20:30:00.000Z",
-   "kickoff_cairo": "2026-12-12T22:30:00+02:00",
-   "time_cairo": "22:30",
-   "state": "finished",
-   "status_raw": "FT",
-   "minute": null,
-   "home": {
-    "id": "3975",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9764.png",
-    "abbr": "GVI",
-    "name": "جيل فيسنتي",
-    "name_en": "Gil Vicente",
-    "translated": true
-   },
-   "away": {
-    "id": "3442",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9768.png",
-    "abbr": "SCP",
-    "name": "سبورتنغ لشبونة",
-    "name_en": "Sporting CP",
-    "translated": true
-   },
-   "score": {
-    "home": 0,
-    "away": 4
-   },
-   "ht": {
-    "home": 0,
-    "away": 0
-   },
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
   {
    "id": "1821100",
    "comp": "super-lig",
@@ -11569,8 +9601,8 @@
    "kickoff_utc": "2026-12-25T11:00:00.000Z",
    "kickoff_cairo": "2026-12-25T13:00:00+02:00",
    "time_cairo": "13:00",
-   "state": "live",
-   "status_raw": "HT",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "6418",
@@ -11590,7 +9622,7 @@
    },
    "score": {
     "home": 0,
-    "away": 0
+    "away": 1
    },
    "ht": {
     "home": 0,
@@ -11610,8 +9642,8 @@
    "kickoff_utc": "2026-12-25T12:30:00.000Z",
    "kickoff_cairo": "2026-12-25T14:30:00+02:00",
    "time_cairo": "14:30",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "411873",
@@ -11629,8 +9661,14 @@
     "name_en": "Al Naft",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "ht": {
+    "home": 0,
+    "away": 1
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -11645,8 +9683,8 @@
    "kickoff_utc": "2026-12-25T12:50:00.000Z",
    "kickoff_cairo": "2026-12-25T14:50:00+02:00",
    "time_cairo": "14:50",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "4776",
@@ -11664,8 +9702,14 @@
     "name_en": "Al-Dhafra",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 2,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -11680,8 +9724,8 @@
    "kickoff_utc": "2026-12-25T13:00:00.000Z",
    "kickoff_cairo": "2026-12-25T15:00:00+02:00",
    "time_cairo": "15:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "5027",
@@ -11699,8 +9743,14 @@
     "name_en": "PS Sakiet Eddaier",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -11715,8 +9765,8 @@
    "kickoff_utc": "2026-12-25T13:00:00.000Z",
    "kickoff_cairo": "2026-12-25T15:00:00+02:00",
    "time_cairo": "15:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "5035",
@@ -11734,8 +9784,14 @@
     "name_en": "Js Omrane",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -11750,8 +9806,8 @@
    "kickoff_utc": "2026-12-25T13:30:00.000Z",
    "kickoff_cairo": "2026-12-25T15:30:00+02:00",
    "time_cairo": "15:30",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "4895",
@@ -11769,8 +9825,14 @@
     "name_en": "Al-Karma",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -11785,8 +9847,8 @@
    "kickoff_utc": "2026-12-25T14:00:00.000Z",
    "kickoff_cairo": "2026-12-25T16:00:00+02:00",
    "time_cairo": "16:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "12097",
@@ -11804,8 +9866,14 @@
     "name_en": "Al-Wehdat",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 2,
    "broadcaster_ar": null,
@@ -11820,8 +9888,8 @@
    "kickoff_utc": "2026-12-25T15:00:00.000Z",
    "kickoff_cairo": "2026-12-25T17:00:00+02:00",
    "time_cairo": "17:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "6387",
@@ -11839,8 +9907,14 @@
     "name_en": "Al-Jolan SC",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -11850,13 +9924,13 @@
    "id": "1901373",
    "comp": "uae-pro-league",
    "stage_name": "Pro League",
-   "round": "12",
+   "round": null,
    "date": "2026-12-25",
    "kickoff_utc": "2026-12-25T15:35:00.000Z",
    "kickoff_cairo": "2026-12-25T17:35:00+02:00",
    "time_cairo": "17:35",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "4671",
@@ -11874,43 +9948,14 @@
     "name_en": "Al-Wahda",
     "translated": true
    },
-   "score": null,
-   "ht": null,
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1854275",
-   "comp": "algeria-ligue-1",
-   "stage_name": "Ligue 1",
-   "round": "11",
-   "date": "2026-12-25",
-   "kickoff_utc": "2026-12-25T17:00:00.000Z",
-   "kickoff_cairo": "2026-12-25T19:00:00+02:00",
-   "time_cairo": "19:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
-   "home": {
-    "id": "2972",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/usm-alger-2026.png",
-    "abbr": "USM",
-    "name": "اتحاد الجزائر",
-    "name_en": "USM Alger",
-    "translated": true
+   "score": {
+    "home": 1,
+    "away": 2
    },
-   "away": {
-    "id": "3274",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6353.png",
-    "abbr": "MCA",
-    "name": "مولودية الجزائر",
-    "name_en": "MC Alger",
-    "translated": true
+   "ht": {
+    "home": 0,
+    "away": 0
    },
-   "score": null,
-   "ht": null,
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -11922,11 +9967,11 @@
    "stage_name": "Botola Pro",
    "round": "12",
    "date": "2026-12-25",
-   "kickoff_utc": "2026-12-25T20:00:00.000Z",
-   "kickoff_cairo": "2026-12-25T22:00:00+02:00",
-   "time_cairo": "22:00",
-   "state": "upcoming",
-   "status_raw": "NS",
+   "kickoff_utc": "2026-12-25T16:00:00.000Z",
+   "kickoff_cairo": "2026-12-25T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "finished",
+   "status_raw": "FT",
    "minute": null,
    "home": {
     "id": "4564",
@@ -11944,8 +9989,55 @@
     "name_en": "FUS Rabat",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1854275",
+   "comp": "algeria-ligue-1",
+   "stage_name": "Ligue 1",
+   "round": "11",
+   "date": "2026-12-25",
+   "kickoff_utc": "2026-12-25T17:00:00.000Z",
+   "kickoff_cairo": "2026-12-25T19:00:00+02:00",
+   "time_cairo": "19:00",
+   "state": "finished",
+   "status_raw": "FT",
+   "minute": null,
+   "home": {
+    "id": "2972",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/usm-alger-2026.png",
+    "abbr": "USM",
+    "name": "اتحاد الجزائر",
+    "name_en": "USM Alger",
+    "translated": true
+   },
+   "away": {
+    "id": "3274",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6353.png",
+    "abbr": "MCA",
+    "name": "مولودية الجزائر",
+    "name_en": "MC Alger",
+    "translated": true
+   },
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "ht": {
+    "home": 1,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -19510,43 +17602,1583 @@
    "coverage": 0,
    "broadcaster_ar": "beIN Sports",
    "broadcaster_en": "beIN Sports"
+  },
+  {
+   "id": "1854302",
+   "comp": "algeria-ligue-1",
+   "stage_name": "Ligue 1",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T12:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T14:00:00+02:00",
+   "time_cairo": "14:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "241963",
+    "crest": null,
+    "abbr": "JSE",
+    "name": "شبيبة الأبيار",
+    "name_en": "Js El Biar",
+    "translated": true
+   },
+   "away": {
+    "id": "371853",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1792386.png",
+    "abbr": "MBR",
+    "name": "مولودية الرويسات",
+    "name_en": "MB Rouissat",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1854306",
+   "comp": "algeria-ligue-1",
+   "stage_name": "Ligue 1",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T12:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T14:00:00+02:00",
+   "time_cairo": "14:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "241959",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1660716.png",
+    "abbr": "OLY",
+    "name": "أولمبي أقبو",
+    "name_en": "Olympique Akbou",
+    "translated": true
+   },
+   "away": {
+    "id": "83294",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1387869.png",
+    "abbr": "USM",
+    "name": "اتحاد خنشلة",
+    "name_en": "USM Khenchela",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1845741",
+   "comp": "saudi-pro-league",
+   "stage_name": "Saudi Professional League",
+   "round": "18",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T12:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T14:30:00+02:00",
+   "time_cairo": "14:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "444",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/al-hazm-2024.png",
+    "abbr": "HAZ",
+    "name": "الحزم",
+    "name_en": "Al Hazm",
+    "translated": true
+   },
+   "away": {
+    "id": "4380",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/150414.png",
+    "abbr": "ABH",
+    "name": "أبها",
+    "name_en": "Abha",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "ثمانية",
+   "broadcaster_en": "Thmanyah"
+  },
+  {
+   "id": "1810819",
+   "comp": "laliga",
+   "stage_name": "LaLiga",
+   "round": "19",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T13:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T15:00:00+02:00",
+   "time_cairo": "15:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "2912",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/atletico-madrid-2024.png",
+    "abbr": "ATM",
+    "name": "أتلتيكو مدريد",
+    "name_en": "Atletico Madrid",
+    "translated": true
+   },
+   "away": {
+    "id": "4508",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8696.png",
+    "abbr": "RAC",
+    "name": "راسينج سانتاندرو",
+    "name_en": "Racing Santander",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports"
+  },
+  {
+   "id": "1912749",
+   "comp": "caf-champions-league",
+   "stage_name": "CAF Champions League: Group B",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T13:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T15:00:00+02:00",
+   "time_cairo": "15:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4546",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/165084.png",
+    "abbr": "YOU",
+    "name": "يانغ أفريكانز",
+    "name_en": "Young Africans",
+    "translated": true
+   },
+   "away": {
+    "id": "456",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/80591.png",
+    "abbr": "ELZ",
+    "name": "الزمالك",
+    "name_en": "El Zamalek",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports"
+  },
+  {
+   "id": "1912796",
+   "comp": "caf-confederation-cup",
+   "stage_name": "Confederation Cup: Group B",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T13:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T15:00:00+02:00",
+   "time_cairo": "15:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4818",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/165091.png",
+    "abbr": "AZA",
+    "name": "أزام",
+    "name_en": "Azam FC",
+    "translated": true
+   },
+   "away": {
+    "id": "4291",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102035.png",
+    "abbr": "FAR",
+    "name": "الجيش الملكي",
+    "name_en": "FAR Rabat",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1785499",
+   "comp": "serie-a",
+   "stage_name": "Serie A",
+   "round": "19",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T14:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T16:00:00+02:00",
+   "time_cairo": "16:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4224",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6504.png",
+    "abbr": "MNZ",
+    "name": "مونزا",
+    "name_en": "Monza",
+    "translated": true
+   },
+   "away": {
+    "id": "4617",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9891.png",
+    "abbr": "FRO",
+    "name": "فروزينوني",
+    "name_en": "Frosinone",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "STARZPLAY",
+   "broadcaster_en": "STARZPLAY"
+  },
+  {
+   "id": "1812798",
+   "comp": "bundesliga",
+   "stage_name": "Bundesliga",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T14:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T16:30:00+02:00",
+   "time_cairo": "16:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "2851",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8460.png",
+    "abbr": "SCP",
+    "name": "بادربورن",
+    "name_en": "Paderborn",
+    "translated": true
+   },
+   "away": {
+    "id": "4707",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/rb-leipzig-2024.png",
+    "abbr": "RBL",
+    "name": "لايبزيغ",
+    "name_en": "RB Leipzig",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1812804",
+   "comp": "bundesliga",
+   "stage_name": "Bundesliga",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T14:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T16:30:00+02:00",
+   "time_cairo": "16:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "285",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8722.png",
+    "abbr": "CGN",
+    "name": "كولن",
+    "name_en": "FC Cologne",
+    "translated": true
+   },
+   "away": {
+    "id": "365",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8358.png",
+    "abbr": "SCF",
+    "name": "فرايبورغ",
+    "name_en": "Freiburg",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1812811",
+   "comp": "bundesliga",
+   "stage_name": "Bundesliga",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T14:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T16:30:00+02:00",
+   "time_cairo": "16:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4378",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10269.png",
+    "abbr": "STU",
+    "name": "شتوتغارت",
+    "name_en": "VfB Stuttgart",
+    "translated": true
+   },
+   "away": {
+    "id": "318",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8406.png",
+    "abbr": "AUG",
+    "name": "أوغسبورغ",
+    "name_en": "Augsburg",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1812812",
+   "comp": "bundesliga",
+   "stage_name": "Bundesliga",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T14:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T16:30:00+02:00",
+   "time_cairo": "16:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3333",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8226.png",
+    "abbr": "TSG",
+    "name": "هوفنهايم",
+    "name_en": "Hoffenheim",
+    "translated": true
+   },
+   "away": {
+    "id": "7281",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8232.png",
+    "abbr": "ELV",
+    "name": "إلفرسبيرغ",
+    "name_en": "Elversberg",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1812813",
+   "comp": "bundesliga",
+   "stage_name": "Bundesliga",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T14:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T16:30:00+02:00",
+   "time_cairo": "16:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3632",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9810.png",
+    "abbr": "ETF",
+    "name": "آينتراخت فرانكفورت",
+    "name_en": "Eintracht Frankfurt",
+    "translated": true
+   },
+   "away": {
+    "id": "266",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10189.png",
+    "abbr": "S04",
+    "name": "شالكه",
+    "name_en": "Schalke 04",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1919085",
+   "comp": "qatar-stars-league",
+   "stage_name": "Qatar Stars League",
+   "round": "13",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T14:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T16:30:00+02:00",
+   "time_cairo": "16:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4450",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101895.png",
+    "abbr": "ALS",
+    "name": "السد",
+    "name_en": "Al-Sadd",
+    "translated": true
+   },
+   "away": {
+    "id": "4525",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101900.png",
+    "abbr": "QAT",
+    "name": "قطر",
+    "name_en": "Qatar SC",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1845740",
+   "comp": "saudi-pro-league",
+   "stage_name": "Saudi Professional League",
+   "round": "18",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T15:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T17:00:00+02:00",
+   "time_cairo": "17:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "229696",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/582739.png",
+    "abbr": "RIY",
+    "name": "الرياض",
+    "name_en": "Al Riyadh",
+    "translated": true
+   },
+   "away": {
+    "id": "2754",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101915.png",
+    "abbr": "ETT",
+    "name": "الاتفاق",
+    "name_en": "Al Ettifaq",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "ثمانية",
+   "broadcaster_en": "Thmanyah"
+  },
+  {
+   "id": "1810820",
+   "comp": "laliga",
+   "stage_name": "LaLiga",
+   "round": "19",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T15:15:00.000Z",
+   "kickoff_cairo": "2027-01-09T17:15:00+02:00",
+   "time_cairo": "17:15",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "12636",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9783.png",
+    "abbr": "DEP",
+    "name": "ديبورتيفو لاكورونيا",
+    "name_en": "Deportivo A Coruna",
+    "translated": true
+   },
+   "away": {
+    "id": "4253",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8370.png",
+    "abbr": "RAY",
+    "name": "رايو فاييكانو",
+    "name_en": "Rayo Vallecano",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports"
+  },
+  {
+   "id": "1790305",
+   "comp": "eredivisie",
+   "stage_name": "Eredivisie",
+   "round": "18",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T15:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T17:30:00+02:00",
+   "time_cairo": "17:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "19",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8614.png",
+    "abbr": "SPR",
+    "name": "سبارتا روتردام",
+    "name_en": "Sparta Rotterdam",
+    "translated": true
+   },
+   "away": {
+    "id": "274",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10218.png",
+    "abbr": "EXC",
+    "name": "إكسلسيور",
+    "name_en": "Excelsior",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1912734",
+   "comp": "caf-champions-league",
+   "stage_name": "CAF Champions League: Group A",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3291",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101668.png",
+    "abbr": "PET",
+    "name": "بترو أتلتيكو",
+    "name_en": "Petro Atletico",
+    "translated": true
+   },
+   "away": {
+    "id": "3285",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8153.png",
+    "abbr": "ESP",
+    "name": "الترجي",
+    "name_en": "Esperance",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports"
+  },
+  {
+   "id": "1912758",
+   "comp": "caf-champions-league",
+   "stage_name": "CAF Champions League: Group C",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4375",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/7866.png",
+    "abbr": "ORL",
+    "name": "أورلاندو بيراتس",
+    "name_en": "Orlando Pirates",
+    "translated": true
+   },
+   "away": {
+    "id": "3768",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/822400.png",
+    "abbr": "COL",
+    "name": "كولومب",
+    "name_en": "Colombe",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports"
+  },
+  {
+   "id": "1912770",
+   "comp": "caf-champions-league",
+   "stage_name": "CAF Champions League: Group D",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3525",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102769.png",
+    "abbr": "ALH",
+    "name": "الهلال السوداني",
+    "name_en": "Al Hilal Omdurman",
+    "translated": true
+   },
+   "away": {
+    "id": "4192",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/517894.png",
+    "abbr": "PYR",
+    "name": "بيراميدز",
+    "name_en": "Pyramids FC",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports"
+  },
+  {
+   "id": "1912771",
+   "comp": "caf-champions-league",
+   "stage_name": "CAF Champions League: Group D",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4304",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/164919.png",
+    "abbr": "HOR",
+    "name": "هورويا",
+    "name_en": "Horoya AC",
+    "translated": true
+   },
+   "away": {
+    "id": "4544",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102043.png",
+    "abbr": "MAS",
+    "name": "المغرب الفاسي",
+    "name_en": "MAS Fes",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports"
+  },
+  {
+   "id": "1912782",
+   "comp": "caf-confederation-cup",
+   "stage_name": "Confederation Cup: Group A",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "102092",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/165110.png",
+    "abbr": "ASK",
+    "name": "أسكو",
+    "name_en": "ASKO",
+    "translated": true
+   },
+   "away": {
+    "id": "2894",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101667.png",
+    "abbr": "PRI",
+    "name": "بريميرو دي أغوستو",
+    "name_en": "Primeiro de Agosto",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1912794",
+   "comp": "caf-confederation-cup",
+   "stage_name": "Confederation Cup: Group B",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "102143",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102199.png",
+    "abbr": "ALH",
+    "name": "الأهلي طرابلس",
+    "name_en": "Al-Ahli Tripoli",
+    "translated": true
+   },
+   "away": {
+    "id": "3383",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/durban-city-fc.png",
+    "abbr": "DUR",
+    "name": "ديربان سيتي",
+    "name_en": "Durban City F.C",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1912803",
+   "comp": "caf-confederation-cup",
+   "stage_name": "Confederation Cup: Group C",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "100278",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1171766.png",
+    "abbr": "SIN",
+    "name": "سينغيدا بلاك ستارز",
+    "name_en": "Singida Black Stars",
+    "translated": true
+   },
+   "away": {
+    "id": "4487",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102134.png",
+    "abbr": "RED",
+    "name": "ريد أروز",
+    "name_en": "Red Arrows",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1912812",
+   "comp": "caf-confederation-cup",
+   "stage_name": "Confederation Cup: Group D",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "225147",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1379116.png",
+    "abbr": "BLA",
+    "name": "بلاك بولز مابوتو",
+    "name_en": "Black Bulls Maputo",
+    "translated": true
+   },
+   "away": {
+    "id": "230666",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1426272.png",
+    "abbr": "ASR",
+    "name": "ريال باماكو",
+    "name_en": "AS Real Bamako",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1912813",
+   "comp": "caf-confederation-cup",
+   "stage_name": "Confederation Cup: Group D",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4964",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102106.png",
+    "abbr": "CSS",
+    "name": "الصفاقسي",
+    "name_en": "CS Sfaxien",
+    "translated": true
+   },
+   "away": {
+    "id": "2972",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/usm-alger-2026.png",
+    "abbr": "USM",
+    "name": "اتحاد الجزائر",
+    "name_en": "USM Alger",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1924482",
+   "comp": "caf-confederation-cup",
+   "stage_name": "Confederation Cup: Group C",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:00:00+02:00",
+   "time_cairo": "18:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3082",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/164856.png",
+    "abbr": "MAN",
+    "name": "مانييما يونيون",
+    "name_en": "Maniema Union",
+    "translated": true
+   },
+   "away": {
+    "id": "6089",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101633.png",
+    "abbr": "CRB",
+    "name": "شباب بلوزداد",
+    "name_en": "CR Belouizdad",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1845739",
+   "comp": "saudi-pro-league",
+   "stage_name": "Saudi Professional League",
+   "round": "18",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:30:00+02:00",
+   "time_cairo": "18:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "12006",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/al-qadsiah-2024.png",
+    "abbr": "QAD",
+    "name": "القادسية",
+    "name_en": "Al Qadsiah",
+    "translated": true
+   },
+   "away": {
+    "id": "445",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101916.png",
+    "abbr": "SHA",
+    "name": "الشباب",
+    "name_en": "Al Shabab",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "ثمانية",
+   "broadcaster_en": "Thmanyah"
+  },
+  {
+   "id": "1873786",
+   "comp": "tunisia-ligue-1",
+   "stage_name": "Ligue I",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:30:00+02:00",
+   "time_cairo": "18:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "6096",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102105.png",
+    "abbr": "AVE",
+    "name": "مستقبل المرسى",
+    "name_en": "Avenir de La Marsa",
+    "translated": true
+   },
+   "away": {
+    "id": "5029",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/316413.png",
+    "abbr": "BEN",
+    "name": "اتحاد بن قردان",
+    "name_en": "Ben Guerdane",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1873787",
+   "comp": "tunisia-ligue-1",
+   "stage_name": "Ligue I",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:30:00+02:00",
+   "time_cairo": "18:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "5036",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102108.png",
+    "abbr": "CSH",
+    "name": "حمام الأنف",
+    "name_en": "CS Hammam-Lif",
+    "translated": true
+   },
+   "away": {
+    "id": "5298",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102112.png",
+    "abbr": "ZAR",
+    "name": "زرزيس",
+    "name_en": "Zarzis",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1873789",
+   "comp": "tunisia-ligue-1",
+   "stage_name": "Ligue I",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:30:00+02:00",
+   "time_cairo": "18:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "5291",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102104.png",
+    "abbr": "OLY",
+    "name": "أولمبيك باجة",
+    "name_en": "Olympique de Beja",
+    "translated": true
+   },
+   "away": {
+    "id": "5035",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102116.png",
+    "abbr": "STA",
+    "name": "الملعب التونسي",
+    "name_en": "Stade Tunisien",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1873790",
+   "comp": "tunisia-ligue-1",
+   "stage_name": "Ligue I",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:30:00+02:00",
+   "time_cairo": "18:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3526",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6366.png",
+    "abbr": "ETO",
+    "name": "النجم الساحلي",
+    "name_en": "Etoile du Sahel",
+    "translated": true
+   },
+   "away": {
+    "id": "412433",
+    "crest": null,
+    "abbr": "PSS",
+    "name": "ساقية الدائر",
+    "name_en": "PS Sakiet Eddaier",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1873793",
+   "comp": "tunisia-ligue-1",
+   "stage_name": "Ligue I",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:30:00+02:00",
+   "time_cairo": "18:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "238515",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/omrane-2024.png",
+    "abbr": "JSO",
+    "name": "شبيبة عمران",
+    "name_en": "Js Omrane",
+    "translated": true
+   },
+   "away": {
+    "id": "5027",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102107.png",
+    "abbr": "CAB",
+    "name": "النادي البنزرتي",
+    "name_en": "CA Bizertin",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1919084",
+   "comp": "qatar-stars-league",
+   "stage_name": "Qatar Stars League",
+   "round": "13",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T16:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T18:30:00+02:00",
+   "time_cairo": "18:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4600",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101898.png",
+    "abbr": "ALR",
+    "name": "الريان",
+    "name_en": "Al-Rayyan",
+    "translated": true
+   },
+   "away": {
+    "id": "4691",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101901.png",
+    "abbr": "ALW",
+    "name": "الوكرة",
+    "name_en": "Al-Wakra",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1785493",
+   "comp": "serie-a",
+   "stage_name": "Serie A",
+   "round": "19",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T17:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T19:00:00+02:00",
+   "time_cairo": "19:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4237",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8686.png",
+    "abbr": "ROM",
+    "name": "روما",
+    "name_en": "AS Roma",
+    "translated": true
+   },
+   "away": {
+    "id": "2988",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8564.png",
+    "abbr": "MIL",
+    "name": "ميلان",
+    "name_en": "AC Milan",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "STARZPLAY",
+   "broadcaster_en": "STARZPLAY"
+  },
+  {
+   "id": "1812808",
+   "comp": "bundesliga",
+   "stage_name": "Bundesliga",
+   "round": "15",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T17:30:00.000Z",
+   "kickoff_cairo": "2027-01-09T19:30:00+02:00",
+   "time_cairo": "19:30",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "364",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9788.png",
+    "abbr": "BMG",
+    "name": "بوروسيا مونشنغلادباخ",
+    "name_en": "Borussia M'gladbach",
+    "translated": true
+   },
+   "away": {
+    "id": "2940",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9823.png",
+    "abbr": "BAY",
+    "name": "بايرن ميونخ",
+    "name_en": "Bayern Munich",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1790306",
+   "comp": "eredivisie",
+   "stage_name": "Eredivisie",
+   "round": "18",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T17:45:00.000Z",
+   "kickoff_cairo": "2027-01-09T19:45:00+02:00",
+   "time_cairo": "19:45",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "9",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6413.png",
+    "abbr": "PEC",
+    "name": "بي إي سي زفوله",
+    "name_en": "PEC Zwolle",
+    "translated": true
+   },
+   "away": {
+    "id": "330",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9908.png",
+    "abbr": "UTR",
+    "name": "أوتريخت",
+    "name_en": "FC Utrecht",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1866901",
+   "comp": "kuwait-premier-league",
+   "stage_name": "Premier League",
+   "round": "13",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T18:45:00.000Z",
+   "kickoff_cairo": "2027-01-09T20:45:00+02:00",
+   "time_cairo": "20:45",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "12085",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/479160.png",
+    "abbr": "ALF",
+    "name": "الفحيحيل",
+    "name_en": "Al Fahaheel",
+    "translated": true
+   },
+   "away": {
+    "id": "337",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101710.png",
+    "abbr": "ALN",
+    "name": "النصر الكويتي",
+    "name_en": "Al Nasr",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1866902",
+   "comp": "kuwait-premier-league",
+   "stage_name": "Premier League",
+   "round": "13",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T18:45:00.000Z",
+   "kickoff_cairo": "2027-01-09T20:45:00+02:00",
+   "time_cairo": "20:45",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3272",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101716.png",
+    "abbr": "ALS",
+    "name": "السالمية",
+    "name_en": "Al-Salmiyah",
+    "translated": true
+   },
+   "away": {
+    "id": "3826",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101717.png",
+    "abbr": "ALT",
+    "name": "التضامن",
+    "name_en": "Al-Tadhamon",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1790308",
+   "comp": "eredivisie",
+   "stage_name": "Eredivisie",
+   "round": "18",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T19:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T21:00:00+02:00",
+   "time_cairo": "21:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "406",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8525.png",
+    "abbr": "WIL",
+    "name": "فيليم الثاني",
+    "name_en": "Willem II",
+    "translated": true
+   },
+   "away": {
+    "id": "3476",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/teambadge/ajax-2026.png",
+    "abbr": "AJA",
+    "name": "أياكس",
+    "name_en": "Ajax",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1912746",
+   "comp": "caf-champions-league",
+   "stage_name": "CAF Champions League: Group B",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T19:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T21:00:00+02:00",
+   "time_cairo": "21:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3274",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/6353.png",
+    "abbr": "MCA",
+    "name": "مولودية الجزائر",
+    "name_en": "MC Alger",
+    "translated": true
+   },
+   "away": {
+    "id": "4556",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102102.png",
+    "abbr": "CLU",
+    "name": "النادي الإفريقي",
+    "name_en": "Club Africain",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports"
+  },
+  {
+   "id": "1912783",
+   "comp": "caf-confederation-cup",
+   "stage_name": "Confederation Cup: Group A",
+   "round": "4",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T19:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T21:00:00+02:00",
+   "time_cairo": "21:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "12",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102049.png",
+    "abbr": "RAJ",
+    "name": "الرجاء",
+    "name_en": "Raja Casablanca",
+    "translated": true
+   },
+   "away": {
+    "id": "2860",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/101745.png",
+    "abbr": "AHL",
+    "name": "الأهلي",
+    "name_en": "Al Ahly",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1785498",
+   "comp": "serie-a",
+   "stage_name": "Serie A",
+   "round": "19",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T19:45:00.000Z",
+   "kickoff_cairo": "2027-01-09T21:45:00+02:00",
+   "time_cairo": "21:45",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "3903",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/9857.png",
+    "abbr": "BGN",
+    "name": "بولونيا",
+    "name_en": "Bologna",
+    "translated": true
+   },
+   "away": {
+    "id": "3179",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10233.png",
+    "abbr": "GEN",
+    "name": "جنوى",
+    "name_en": "Genoa",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "STARZPLAY",
+   "broadcaster_en": "STARZPLAY"
+  },
+  {
+   "id": "1790307",
+   "comp": "eredivisie",
+   "stage_name": "Eredivisie",
+   "round": "18",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T20:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T22:00:00+02:00",
+   "time_cairo": "22:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "236",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10229.png",
+    "abbr": "AZA",
+    "name": "ألكمار",
+    "name_en": "AZ Alkmaar",
+    "translated": true
+   },
+   "away": {
+    "id": "360",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/10228.png",
+    "abbr": "HEE",
+    "name": "هيرينفين",
+    "name_en": "SC Heerenveen",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": null,
+   "broadcaster_en": null
+  },
+  {
+   "id": "1810823",
+   "comp": "laliga",
+   "stage_name": "LaLiga",
+   "round": "19",
+   "date": "2027-01-09",
+   "kickoff_utc": "2027-01-09T20:00:00.000Z",
+   "kickoff_cairo": "2027-01-09T22:00:00+02:00",
+   "time_cairo": "22:00",
+   "state": "upcoming",
+   "status_raw": "NS",
+   "minute": null,
+   "home": {
+    "id": "4009",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8633.png",
+    "abbr": "MAD",
+    "name": "ريال مدريد",
+    "name_en": "Real Madrid",
+    "translated": true
+   },
+   "away": {
+    "id": "4164",
+    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8581.png",
+    "abbr": "LEV",
+    "name": "ليفانتي",
+    "name_en": "Levante",
+    "translated": true
+   },
+   "score": null,
+   "ht": null,
+   "pen": null,
+   "coverage": 0,
+   "broadcaster_ar": "beIN Sports",
+   "broadcaster_en": "beIN Sports"
   }
  ],
  "stats": {
   "requests": 30,
   "utc_days_requested": 30,
-  "raw_events_scanned": 559,
-  "matches_kept": 498,
+  "raw_events_scanned": 571,
+  "matches_kept": 494,
   "per_competition": {
-   "super-lig": 17,
-   "iraq-stars-league": 25,
-   "saudi-pro-league": 29,
-   "uae-pro-league": 27,
-   "laliga": 30,
-   "tunisia-ligue-1": 35,
-   "jordan-pro-league": 13,
+   "super-lig": 14,
+   "eredivisie": 19,
    "serie-a": 39,
+   "uae-pro-league": 24,
+   "laliga": 29,
+   "tunisia-ligue-1": 39,
+   "iraq-stars-league": 22,
+   "premier-league": 56,
+   "ligue-1": 12,
    "kuwait-premier-league": 15,
-   "bundesliga": 18,
-   "premier-league": 60,
-   "eredivisie": 18,
-   "primeira-liga": 28,
-   "botola-pro": 26,
-   "ligue-1": 17,
-   "caf-confederation-cup": 9,
-   "algeria-ligue-1": 21,
+   "bundesliga": 19,
+   "jordan-pro-league": 11,
+   "primeira-liga": 25,
+   "botola-pro": 23,
+   "algeria-ligue-1": 23,
    "egyptian-premier-league": 40,
+   "saudi-pro-league": 29,
    "conference-league": 18,
-   "caf-champions-league": 8,
+   "caf-champions-league": 14,
+   "caf-confederation-cup": 16,
    "afc-champions-league-elite": 1,
-   "qatar-stars-league": 4
+   "qatar-stars-league": 6
   },
-  "teams_with_crest": 980,
-  "teams_without_crest": 16,
-  "coverage_reduced": 13,
-  "details_fetched": 12,
+  "teams_with_crest": 971,
+  "teams_without_crest": 17,
+  "coverage_reduced": 11,
+  "details_fetched": 16,
   "details_failed": 0,
-  "details_stored": 312,
+  "details_stored": 269,
   "untranslated_team_names": []
  }
 }
