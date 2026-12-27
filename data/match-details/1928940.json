@@ -1,8 +1,57 @@
 {
  "id": "1928940",
- "fetched_at": "2026-12-25T02:30:29.227Z",
+ "fetched_at": "2026-12-27T01:27:35.196Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 7,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "109135",
+    "name": "Anas Bach",
+    "full_name": "Anas Bach",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 57,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "109135",
+    "name": "Anas Bach",
+    "full_name": "Anas Bach",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 2
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": "Saniat Rmel Stadium",

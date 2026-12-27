@@ -1,8 +1,81 @@
 {
  "id": "1854222",
- "fetched_at": "2026-12-13T17:59:13.962Z",
+ "fetched_at": "2026-12-27T01:27:31.195Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 69,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "11oia1z676l1t46mjsl3e6nf8",
+    "name": "A. Kelaleche",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 71,
+   "extra": null,
+   "side": "away",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "9ins538kp311mor85zq72cbth",
+    "name": "N. Zaâlani",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 4,
+   "side": "home",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "ep93tjma22kaffznc872t2jv8",
+    "name": "H. Elkouacheur",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

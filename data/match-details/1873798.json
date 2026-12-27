@@ -1,8 +1,33 @@
 {
  "id": "1873798",
- "fetched_at": "2026-12-13T17:58:58.558Z",
+ "fetched_at": "2026-12-27T01:27:08.130Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 85,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "71565",
+    "name": "Lucas Ribeiro Costa",
+    "full_name": "Lucas Ribeiro",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,
