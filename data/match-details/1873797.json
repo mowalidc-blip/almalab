@@ -1,8 +1,57 @@
 {
  "id": "1873797",
- "fetched_at": "2026-12-13T17:58:56.208Z",
+ "fetched_at": "2026-12-28T02:05:39.251Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 40,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "bnmsro7mkw5ns3jmpbwq9nco9",
+    "name": "H. Dagdoug",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 79,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "dmen9a5gziv0xg764bcecgil0",
+    "name": "D. Jouini",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

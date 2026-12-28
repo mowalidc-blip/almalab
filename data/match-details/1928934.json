@@ -1,12 +1,61 @@
 {
  "id": "1928934",
- "fetched_at": "2026-12-26T02:17:55.409Z",
+ "fetched_at": "2026-12-28T02:06:03.118Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 59,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "2303309",
+    "name": "Akram Khouidssi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 75,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "2288512",
+    "name": "Ibrahima Dieng",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": "Stade Yacoub El Mansour",
-  "city": "Temara",
+  "city": "Rabat",
   "spectators": null,
   "neutral": false,
   "referee": null,

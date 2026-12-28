@@ -1,8 +1,126 @@
 {
  "id": "1928930",
- "fetched_at": "2026-12-26T02:17:52.904Z",
+ "fetched_at": "2026-12-28T02:06:00.516Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 30,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "own_goal",
+   "player": {
+    "id": "33425",
+    "name": "Yahia Attiyat Allah",
+    "full_name": "Yahya Attiat-Allah",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 43,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "1305770",
+    "name": "Mustapha Sahd",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 49,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "penalty_goal",
+   "player": {
+    "id": "19716",
+    "name": "Silvere Ganvoula",
+    "full_name": "Silvere Ganvoula",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 65,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "104315",
+    "name": "Oussama Zemraoui",
+    "full_name": "Oussama Zemraoui",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 84,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "second_yellow",
+   "player": {
+    "id": "1901667",
+    "name": "Salaheddine Cofi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": "Stade Mohamed V",

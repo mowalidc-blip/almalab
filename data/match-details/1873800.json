@@ -1,8 +1,81 @@
 {
  "id": "1873800",
- "fetched_at": "2026-12-13T17:59:22.954Z",
+ "fetched_at": "2026-12-28T02:05:41.834Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 47,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "3r1pbsynrtuconkxw2utuxn9w",
+    "name": "R. Jerbi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 70,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "penalty_goal",
+   "player": {
+    "id": "9r5us2pjbzoin8ny664wtslw",
+    "name": "A. Bouassida",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 84,
+   "extra": null,
+   "side": "away",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "3xrd6oycuq8pf1p7tz3mvpqs",
+    "name": "Y. Azib",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,
