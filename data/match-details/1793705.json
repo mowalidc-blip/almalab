@@ -1,0 +1,464 @@
+{
+ "id": "1793705",
+ "fetched_at": "2026-12-29T04:13:23.922Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "24230",
+     "name": "Sone Aluko",
+     "full_name": "Sone Aluko",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "سون الوكو"
+    },
+    "unavailable": [
+     {
+      "id": "44120",
+      "name": "Darnell Furlong",
+      "full_name": "Darnell Furlong",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "دارنيل فورلونغ"
+     },
+     {
+      "id": "15600",
+      "name": "Exequiel Palacios",
+      "full_name": "Exequiel Palacios",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "إكسيكويل بالاسيوس"
+     },
+     {
+      "id": "47551",
+      "name": "Emersonn Da Silva",
+      "full_name": "Emersonn Da Silva",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "إيمرسون دا سيلفا"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "12276",
+     "name": "Xabi Alonso",
+     "full_name": "Xabi Alonso",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "زابي الونسو"
+    },
+    "unavailable": [
+     {
+      "id": "68959",
+      "name": "Aaron Anselmino",
+      "full_name": "Aaron Anselmino",
+      "shirt": 30,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": null,
+      "name_ar": "ارون أنسيلمينو"
+     },
+     {
+      "id": "19385",
+      "name": "Emanuel Emegha",
+      "full_name": "Emanuel Emegha",
+      "shirt": 22,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "إيمانويل إميجا"
+     },
+     {
+      "id": "58493",
+      "name": "Jorrel Hato",
+      "full_name": "Jorrel Hato",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Back injury",
+      "return_label": null,
+      "name_ar": "جوريل هاتو"
+     },
+     {
+      "id": "29942",
+      "name": "Reece James",
+      "full_name": "Reece James",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "ريس جيمس"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Portman Road",
+  "city": "Ipswich, Suffolk",
+  "spectators": null,
+  "neutral": false,
+  "referee": "D. England",
+  "referee_country": "England"
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "24235",
+      "name": "Christian Walton",
+      "full_name": "Christian Walton",
+      "shirt": 28,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "38112",
+      "name": "Leif Davis",
+      "full_name": "Leif Davis",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "32236",
+      "name": "Dara O'Shea",
+      "full_name": "Dara O'Shea",
+      "shirt": 26,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "29265",
+      "name": "Issa Diop",
+      "full_name": "Issa Diop",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2619",
+      "name": "Abdoul Ouattara",
+      "full_name": "Abdoul Ouattara",
+      "shirt": 42,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15980",
+      "name": "Saša Lukić",
+      "full_name": "Saša Lukić",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3045",
+      "name": "Azor Matusiwa",
+      "full_name": "Azor Matusiwa",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "30817",
+      "name": "Jack Clarke",
+      "full_name": "Jack Clarke",
+      "shirt": 47,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "19234",
+      "name": "Florentino Luis",
+      "full_name": "Florentino Luis",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "33126",
+      "name": "Abdul Fatawu",
+      "full_name": "Abdul Fatawu",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "20209",
+      "name": "Zian Flemming",
+      "full_name": "Zian Flemming",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "24230",
+     "name": "Sone Aluko",
+     "full_name": "Sone Aluko",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "44120",
+      "name": "Darnell Furlong",
+      "full_name": "Darnell Furlong",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "15600",
+      "name": "Exequiel Palacios",
+      "full_name": "Exequiel Palacios",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "47551",
+      "name": "Emersonn Da Silva",
+      "full_name": "Emersonn Da Silva",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793715",
+     "kickoff_utc": "2026-12-26T15:00:00.000Z",
+     "opponent": "Brentford"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "30496",
+      "name": "Emiliano Martínez",
+      "full_name": "Emiliano Martínez",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "18390",
+      "name": "Pep Chavarría",
+      "full_name": "Pep Chavarría",
+      "shirt": 29,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "13776",
+      "name": "Maxence Lacroix",
+      "full_name": "Maxence Lacroix",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "93646",
+      "name": "Joshua Acheampong",
+      "full_name": "Joshua Acheampong",
+      "shirt": 34,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2314",
+      "name": "Malo Gusto",
+      "full_name": "Malo Gusto",
+      "shirt": 27,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "21192",
+      "name": "Moisés Caicedo",
+      "full_name": "Moisés Caicedo",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "31476",
+      "name": "Jordan Henderson",
+      "full_name": "Jordan Henderson",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "21153",
+      "name": "Pedro Neto",
+      "full_name": "Pedro Neto",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "38111",
+      "name": "Morgan Rogers",
+      "full_name": "Morgan Rogers",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3257",
+      "name": "Cole Palmer",
+      "full_name": "Cole Palmer",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "11612",
+      "name": "João Pedro",
+      "full_name": "João Pedro",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "12276",
+     "name": "Xabi Alonso",
+     "full_name": "Xabi Alonso",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "68959",
+      "name": "Aaron Anselmino",
+      "full_name": "Aaron Anselmino",
+      "shirt": 30,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": null
+     },
+     {
+      "id": "19385",
+      "name": "Emanuel Emegha",
+      "full_name": "Emanuel Emegha",
+      "shirt": 22,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "58493",
+      "name": "Jorrel Hato",
+      "full_name": "Jorrel Hato",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Back injury",
+      "return_label": null
+     },
+     {
+      "id": "29942",
+      "name": "Reece James",
+      "full_name": "Reece James",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793703",
+     "kickoff_utc": "2026-12-27T14:00:00.000Z",
+     "opponent": "Coventry City"
+    }
+   }
+  ]
+ }
+}

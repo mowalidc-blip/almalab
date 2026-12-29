@@ -1,15 +1,802 @@
 {
  "id": "1857598",
- "fetched_at": "2026-12-27T01:27:43.558Z",
- "lineups": null,
- "incidents": null,
- "statistics": null,
+ "fetched_at": "2026-12-29T04:12:37.064Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "88818",
+      "name": "Mostafa Shobeir",
+      "full_name": "Mostafa Shobeir",
+      "shirt": 31,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "3b9l0wgngmknd3lpi0navhgr8",
+      "name": "Tawfik Mohamed",
+      "full_name": "Tawfik Mohamed",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "pwrf2kxqer272aj29nos8acq",
+      "name": "Hady Reyad Reyad Ibrahim El Moursi",
+      "full_name": "Hady Reyad Reyad Ibrahim El Moursi",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "53546",
+      "name": "Achraf Dari",
+      "full_name": "Achraf Dari",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "أشرف داري"
+     },
+     {
+      "id": "1qsih3xe02bqsh6bpdcwf53ze",
+      "name": "Ahmed Eid Mohamed Gad El Haq",
+      "full_name": "Ahmed Eid Mohamed Gad El Haq",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "79405",
+      "name": "Marwan Attia",
+      "full_name": "Marwan Attia",
+      "shirt": 13,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "مروان عطية"
+     },
+     {
+      "id": "57ojr3fmmop6q5ink3ja0y162",
+      "name": "Akram Tawfik Mohamed Hassan El Hagrasi",
+      "full_name": "Akram Tawfik Mohamed Hassan El Hagrasi",
+      "shirt": 12,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1i0m1vull51mmql8kwygqny1g",
+      "name": "Mahmoud Salah",
+      "full_name": "Mahmoud Salah",
+      "shirt": 39,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "33059",
+      "name": "Emam Ashour",
+      "full_name": "Emam Ashour",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "إيمان عاشور"
+     },
+     {
+      "id": "33047",
+      "name": "Zizo",
+      "full_name": "Zizo",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "احمد سيد"
+     },
+     {
+      "id": "54075",
+      "name": "Achraf Bencharki",
+      "full_name": "Achraf Bencharki",
+      "shirt": 17,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "أشرف بنشاركي"
+     }
+    ],
+    "bench": [
+     {
+      "id": "amt3n0isrhi3jcp4ecp25f5ec",
+      "name": "Aqtay Abdallah",
+      "full_name": "Aqtay Abdallah",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "81106",
+      "name": "Ahmed Nabil Koka",
+      "full_name": "Ahmed Nabil Koka",
+      "shirt": 36,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "أحمد نبيل كوكا"
+     },
+     {
+      "id": "8o6a1vilvsy6vew5qpv7qavx0",
+      "name": "Soufiane Benjdida",
+      "full_name": "Soufiane Benjdida",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "97676",
+      "name": "Hussein Ali El Shahat Ali Hassan",
+      "full_name": "Hussein Ali El Shahat Ali Hassan",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "حسين الشحات"
+     },
+     {
+      "id": "33053",
+      "name": "Mohamed El Shenawy",
+      "full_name": "Mohamed El Shenawy",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "محمد الشناوي"
+     },
+     {
+      "id": "91390",
+      "name": "Karim El Debes",
+      "full_name": "Karim El Debes",
+      "shirt": 11,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كريم الدبس"
+     },
+     {
+      "id": "58732",
+      "name": "Taher Mohamed",
+      "full_name": "Taher Mohamed",
+      "shirt": 7,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "طاهر محمد"
+     },
+     {
+      "id": "3wmnlxfac9zvy4yshljpq4650",
+      "name": "Yassin Elsayed Mohamed Mostafa",
+      "full_name": "Yassin Elsayed Mohamed Mostafa",
+      "shirt": 2,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "33050",
+      "name": "Mohamed Magdy Morsy",
+      "full_name": "Mohamed Magdy Morsy",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "محمد مجدى افشة"
+     }
+    ],
+    "coach": {
+     "id": "6uwx5313bt1ua2mx2mkwb9a1g",
+     "name": "Samy Komsan Saeid Elsoudany",
+     "full_name": "Samy Komsan Saeid Elsoudany",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": []
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "d717q27fpkbf47ervpo6tp79w",
+      "name": "Sobhy Soliman",
+      "full_name": "Sobhy Soliman",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "7bcrqiwyfvfroixy0bstbysyc",
+      "name": "Mazen Osama",
+      "full_name": "Mazen Osama",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2u0cnd07sqs0bcr7evrc9nv2s",
+      "name": "Mostafa Ibrahim",
+      "full_name": "Mostafa Ibrahim",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "6vdocp8rqua258rq9kjfcpvys",
+      "name": "Islam Ismail Abdellah",
+      "full_name": "Islam Ismail Abdellah",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "37r4nxaw0ipza8t75bt5tno4",
+      "name": "Momen Awad",
+      "full_name": "Momen Awad",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "7xqdoxhsoc68ovomz6mgktbai",
+      "name": "Mohamed Fakhry Mahmoud Mahmoud Ramadan",
+      "full_name": "Mohamed Fakhry Mahmoud Mahmoud Ramadan",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "b5h8wziz0p64r83dpk4cgg962",
+      "name": "Mahmoud Emad",
+      "full_name": "Mahmoud Emad",
+      "shirt": 25,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "vab18lq46pwus0rknwjd0y6s",
+      "name": "Nour Alaa",
+      "full_name": "Nour Alaa",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2raopv20mxb6znw5uwu3pic16",
+      "name": "Mohamed Toni",
+      "full_name": "Mohamed Toni",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "awlei00a9ao811lj38dvlchsk",
+      "name": "Youssry Wahid",
+      "full_name": "Youssry Wahid",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "eothh8hoxnmlqntoy12uo9u5l",
+      "name": "John Ebuka",
+      "full_name": "John Ebuka",
+      "shirt": 18,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "bench": [
+     {
+      "id": "bnrupiemw6k2wrcv93r0q1dsk",
+      "name": "Joseph Arumala",
+      "full_name": "Joseph Arumala",
+      "shirt": 80,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "5b2e6ip1gcfdgokjvwo8vlvc9",
+      "name": "Ahmed El Arabi",
+      "full_name": "Ahmed El Arabi",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "69w59auiaf5inl21u1c90w7ah",
+      "name": "Ahmed Hamdi Hussein Hafez",
+      "full_name": "Ahmed Hamdi Hussein Hafez",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "yai81gn8pvrelf88344ljo5w",
+      "name": "Mostafa Mahmoud Moawad Ahmed",
+      "full_name": "Mostafa Mahmoud Moawad Ahmed",
+      "shirt": 47,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "7pstipu1y5wj2pzxj1qwjzqxg",
+      "name": "Khaled Mosaad",
+      "full_name": "Khaled Mosaad",
+      "shirt": 30,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "6txogptpcdhdl1u8efeo7brbo",
+      "name": "Ahmed Eid Nagy",
+      "full_name": "Ahmed Eid Nagy",
+      "shirt": 77,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "bjtf2lwtm312sc6paocrtpyxg",
+      "name": "Isaac Saviour",
+      "full_name": "Isaac Saviour",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "99934",
+      "name": "Kenneth Semakula",
+      "full_name": "Kenneth Semakula",
+      "shirt": 44,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كينيت سيماكولا"
+     },
+     {
+      "id": "qq02evr6x6m4yphyhgiige8k",
+      "name": "Anas Wael",
+      "full_name": "Anas Wael",
+      "shirt": 70,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "3ox90502d9ujt3jkfhjjl0id",
+     "name": "Hamza El Gamal",
+     "full_name": "Hamza El Gamal",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": []
+   }
+  ],
+  "subs": [
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "I. Saviour",
+    "player_in_id": null,
+    "player_out": "Mohamed Fakhry Mahmoud Mahmoud Ramadan",
+    "player_out_id": "7xqdoxhsoc68ovomz6mgktbai"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Mohamed Fakhry",
+    "player_in_id": null,
+    "player_out": "Isaac Saviour",
+    "player_out_id": "bjtf2lwtm312sc6paocrtpyxg"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "AnasWael",
+    "player_in_id": null,
+    "player_out": "Youssry Wahid",
+    "player_out_id": "awlei00a9ao811lj38dvlchsk"
+   },
+   {
+    "minute": 46,
+    "side": "away",
+    "player_in": "Youssry Wahid",
+    "player_in_id": null,
+    "player_out": "Anas Wael",
+    "player_out_id": "qq02evr6x6m4yphyhgiige8k"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "Ahmed Nagy",
+    "player_in_id": null,
+    "player_out": "Mohamed Toni",
+    "player_out_id": "2raopv20mxb6znw5uwu3pic16"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "Mohamed Toni",
+    "player_in_id": null,
+    "player_out": "Ahmed Eid Nagy",
+    "player_out_id": "6txogptpcdhdl1u8efeo7brbo"
+   },
+   {
+    "minute": 67,
+    "side": "home",
+    "player_in": "Taher Mohamed",
+    "player_in_id": "58732",
+    "player_out": "Mahmoud Salah",
+    "player_out_id": "1i0m1vull51mmql8kwygqny1g"
+   },
+   {
+    "minute": 67,
+    "side": "home",
+    "player_in": "Mahmoud Salah",
+    "player_in_id": null,
+    "player_out": "Taher Mohamed",
+    "player_out_id": "58732"
+   },
+   {
+    "minute": 67,
+    "side": "home",
+    "player_in": "Mohamed Magdi Kafsha",
+    "player_in_id": "33050",
+    "player_out": "Emam Ashour",
+    "player_out_id": "33059"
+   },
+   {
+    "minute": 67,
+    "side": "home",
+    "player_in": "Emam Ashour",
+    "player_in_id": "33059",
+    "player_out": "Mohamed Magdy Morsy",
+    "player_out_id": "33050"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "J. Arumala",
+    "player_in_id": null,
+    "player_out": "Mahmoud Emad",
+    "player_out_id": "b5h8wziz0p64r83dpk4cgg962"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "Mahmoud Emad",
+    "player_in_id": null,
+    "player_out": "Joseph Arumala",
+    "player_out_id": "bnrupiemw6k2wrcv93r0q1dsk"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "K. Semakula",
+    "player_in_id": "99934",
+    "player_out": "John Ebuka",
+    "player_out_id": "eothh8hoxnmlqntoy12uo9u5l"
+   },
+   {
+    "minute": 73,
+    "side": "away",
+    "player_in": "J. Ebuka",
+    "player_in_id": null,
+    "player_out": "Kenneth Semakula",
+    "player_out_id": "99934"
+   },
+   {
+    "minute": 74,
+    "side": "home",
+    "player_in": "Ahmed Koka",
+    "player_in_id": "81106",
+    "player_out": "Akram Tawfik Mohamed Hassan El Hagrasi",
+    "player_out_id": "57ojr3fmmop6q5ink3ja0y162"
+   },
+   {
+    "minute": 74,
+    "side": "home",
+    "player_in": "Akram Tawfik",
+    "player_in_id": null,
+    "player_out": "Ahmed Nabil Koka",
+    "player_out_id": "81106"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "Hussein El Shahat",
+    "player_in_id": "97676",
+    "player_out": "Zizo",
+    "player_out_id": "33047"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "Zizo",
+    "player_in_id": "33047",
+    "player_out": "Hussein Ali El Shahat Ali Hassan",
+    "player_out_id": "97676"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "S. Benjdida",
+    "player_in_id": null,
+    "player_out": "Achraf Bencharki",
+    "player_out_id": "54075"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "A. Bencharki",
+    "player_in_id": "54075",
+    "player_out": "Soufiane Benjdida",
+    "player_out_id": "8o6a1vilvsy6vew5qpv7qavx0"
+   }
+  ],
+  "names_locale": "ar"
+ },
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 45,
+   "extra": 2,
+   "side": "home",
+   "sort": 0,
+   "type": "penalty_goal",
+   "player": {
+    "id": "33047",
+    "name": "Zizo",
+    "full_name": "Zizo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 55,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "33047",
+    "name": "Zizo",
+    "full_name": "Zizo",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "54075",
+    "name": "A. Bencharki",
+    "full_name": "Achraf Bencharki",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 87,
+   "extra": null,
+   "side": "home",
+   "sort": 3,
+   "type": "goal",
+   "player": {
+    "id": "pwrf2kxqer272aj29nos8acq",
+    "name": "Hady Reyad",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "3b9l0wgngmknd3lpi0navhgr8",
+    "name": "Tawfik Mohamed",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 3,
+    "away": 0
+   }
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 9,
+     "Ths": 21,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 6,
+     "Shwd": 0,
+     "Shbl": 7,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 6,
+     "Pss": 68,
+     "Cos": 8,
+     "Shon": 6
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 4,
+     "Ths": 20,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 12,
+     "Pss": 32,
+     "Cos": 5,
+     "Shon": 3
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 6,
+     "Ths": 13,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 4,
+     "Shwd": 0,
+     "Shbl": 1,
+     "Att": 0,
+     "Gks": 0,
+     "Goa": 3,
+     "Pss": 66,
+     "Cos": 4,
+     "Shon": 2
+    },
+    "second": {
+     "Fls": 3,
+     "Ths": 8,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 6,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 3,
+     "Pss": 70,
+     "Cos": 4,
+     "Shon": 4
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 3,
+     "Ths": 13,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 7,
+     "Pss": 34,
+     "Cos": 2,
+     "Shon": 0
+    },
+    "second": {
+     "Fls": 1,
+     "Ths": 7,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 5,
+     "Pss": 30,
+     "Cos": 3,
+     "Shon": 3
+    }
+   }
+  ]
+ },
  "info": {
   "venue": "Cairo Int'l Stadium",
   "city": "al-Qāhirah (Cairo)",
   "spectators": null,
   "neutral": false,
-  "referee": null,
+  "referee": "Mohamed Marouf",
   "referee_country": null
  },
  "previous_lineups": {
