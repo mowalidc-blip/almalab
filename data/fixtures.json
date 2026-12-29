@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T04:12:16.868Z",
- "generated_at_cairo": "2026-12-29T06:12:16+02:00",
+ "generated_at": "2026-12-29T13:05:00.183Z",
+ "generated_at_cairo": "2026-12-29T15:05:00+02:00",
  "provider": {
   "id": "livescore",
   "label": "Livescore public JSON feed",
@@ -8986,9 +8986,9 @@
    "kickoff_utc": "2026-12-29T12:55:00.000Z",
    "kickoff_cairo": "2026-12-29T14:55:00+02:00",
    "time_cairo": "14:55",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "9'",
+   "minute": 9,
    "home": {
     "id": "272547",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/1552577.png",
@@ -9005,8 +9005,14 @@
     "name_en": "Khorfakkan",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -9021,9 +9027,9 @@
    "kickoff_utc": "2026-12-29T12:55:00.000Z",
    "kickoff_cairo": "2026-12-29T14:55:00+02:00",
    "time_cairo": "14:55",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
+   "state": "live",
+   "status_raw": "10'",
+   "minute": 10,
    "home": {
     "id": "4774",
     "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102124.png",
@@ -9040,8 +9046,14 @@
     "name_en": "Al-Nasr SC",
     "translated": true
    },
-   "score": null,
-   "ht": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "ht": {
+    "home": 0,
+    "away": 0
+   },
    "pen": null,
    "coverage": 0,
    "broadcaster_ar": null,
@@ -15033,41 +15045,6 @@
    "broadcaster_en": null
   },
   {
-   "id": "1873775",
-   "comp": "tunisia-ligue-1",
-   "stage_name": "Ligue I",
-   "round": "14",
-   "date": "2027-01-09",
-   "kickoff_utc": "2027-01-09T00:00:00.000Z",
-   "kickoff_cairo": "2027-01-09T02:00:00+02:00",
-   "time_cairo": "02:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
-   "home": {
-    "id": "4556",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102102.png",
-    "abbr": "CLU",
-    "name": "النادي الإفريقي",
-    "name_en": "Club Africain",
-    "translated": true
-   },
-   "away": {
-    "id": "4964",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/102106.png",
-    "abbr": "CSS",
-    "name": "الصفاقسي",
-    "name_en": "CS Sfaxien",
-    "translated": true
-   },
-   "score": null,
-   "ht": null,
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
    "id": "1873776",
    "comp": "tunisia-ligue-1",
    "stage_name": "Ligue I",
@@ -15093,41 +15070,6 @@
     "abbr": "CSH",
     "name": "حمام الأنف",
     "name_en": "CS Hammam-Lif",
-    "translated": true
-   },
-   "score": null,
-   "ht": null,
-   "pen": null,
-   "coverage": 0,
-   "broadcaster_ar": null,
-   "broadcaster_en": null
-  },
-  {
-   "id": "1873777",
-   "comp": "tunisia-ligue-1",
-   "stage_name": "Ligue I",
-   "round": "14",
-   "date": "2027-01-09",
-   "kickoff_utc": "2027-01-09T00:00:00.000Z",
-   "kickoff_cairo": "2027-01-09T02:00:00+02:00",
-   "time_cairo": "02:00",
-   "state": "upcoming",
-   "status_raw": "NS",
-   "minute": null,
-   "home": {
-    "id": "412433",
-    "crest": null,
-    "abbr": "PSS",
-    "name": "ساقية الدائر",
-    "name_en": "PS Sakiet Eddaier",
-    "translated": true
-   },
-   "away": {
-    "id": "3285",
-    "crest": "https://storage.lsmedia1.com/images/team/medium/enet/8153.png",
-    "abbr": "ESP",
-    "name": "الترجي",
-    "name_en": "Esperance",
     "translated": true
    },
    "score": null,
@@ -18081,8 +18023,8 @@
  "stats": {
   "requests": 30,
   "utc_days_requested": 30,
-  "raw_events_scanned": 478,
-  "matches_kept": 468,
+  "raw_events_scanned": 476,
+  "matches_kept": 466,
   "per_competition": {
    "saudi-pro-league": 27,
    "egyptian-premier-league": 33,
@@ -18098,7 +18040,7 @@
    "botola-pro": 20,
    "premier-league": 50,
    "laliga": 30,
-   "tunisia-ligue-1": 32,
+   "tunisia-ligue-1": 30,
    "primeira-liga": 28,
    "uae-pro-league": 20,
    "jordan-pro-league": 10,
@@ -18107,10 +18049,10 @@
    "ligue-1": 9,
    "qatar-stars-league": 6
   },
-  "teams_with_crest": 921,
-  "teams_without_crest": 15,
+  "teams_with_crest": 918,
+  "teams_without_crest": 14,
   "coverage_reduced": 10,
-  "details_fetched": 29,
+  "details_fetched": 4,
   "details_failed": 0,
   "details_stored": 247,
   "untranslated_team_names": []
