@@ -1,8 +1,57 @@
 {
  "id": "1854288",
- "fetched_at": "2026-12-28T02:06:26.892Z",
+ "fetched_at": "2026-12-30T02:39:56.989Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 2,
+   "minute": 58,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "2kjtzf3ecggwmexpzxym29wd0",
+    "name": "S. Aissaoui",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "goal",
+   "player": {
+    "id": "3cmyidu851uaq1e74w8btthck",
+    "name": "A. Meddah",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

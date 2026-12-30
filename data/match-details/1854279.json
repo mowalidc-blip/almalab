@@ -1,8 +1,153 @@
 {
  "id": "1854279",
- "fetched_at": "2026-12-28T02:06:33.505Z",
+ "fetched_at": "2026-12-30T02:40:03.760Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 42,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "b1klp1w8t2xyogbifb5v5pzsa",
+    "name": "N. Fettouhi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 61,
+   "extra": null,
+   "side": "home",
+   "sort": 1,
+   "type": "penalty_goal",
+   "player": {
+    "id": "1yj1p799xbvcucs3rplpb03u2",
+    "name": "A. Ghezala",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 67,
+   "extra": null,
+   "side": "home",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "83dpz4wqxiqgrilks76ukxi50",
+    "name": "B. Kohili",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 74,
+   "extra": null,
+   "side": "away",
+   "sort": 3,
+   "type": "penalty_goal",
+   "player": {
+    "id": "3so0m8yaj7w6h9t1n202z5las",
+    "name": "O. Bentaleb",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 84,
+   "extra": null,
+   "side": "away",
+   "sort": 4,
+   "type": "goal",
+   "player": {
+    "id": "66a2cgrw1mnt42z2ardwmntg",
+    "name": "M. Belghanami",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 3
+   }
+  },
+  {
+   "period": 2,
+   "minute": 89,
+   "extra": null,
+   "side": "home",
+   "sort": 5,
+   "type": "goal",
+   "player": {
+    "id": "b8ejszuas0wi4snel0tq46q6s",
+    "name": "S. Konaté",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 3,
+    "away": 3
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,
