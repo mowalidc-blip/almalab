@@ -1,7 +1,478 @@
 {
  "id": "1901296",
- "fetched_at": "2026-12-29T04:12:41.891Z",
- "lineups": null,
+ "fetched_at": "2026-12-30T12:18:05.187Z",
+ "lineups": {
+  "status": "confirmed",
+  "teams": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "5398",
+      "name": "Matheus Donelli",
+      "full_name": "Matheus Donelli",
+      "shirt": 33,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ماتيوس دونيلي"
+     },
+     {
+      "id": "c7ktanw027g69x00oqjpd2ntg",
+      "name": "Mateus Henrique Alves Silva",
+      "full_name": "Mateus Henrique Alves Silva",
+      "shirt": 75,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "3041",
+      "name": "Wout Faes",
+      "full_name": "Wout Faes",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "ووت فايس"
+     },
+     {
+      "id": "21444",
+      "name": "Jorge Fernandes",
+      "full_name": "Jorge Fernandes",
+      "shirt": 44,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "فرنانديز خورخي"
+     },
+     {
+      "id": "77111",
+      "name": "Kauan Santos Silva",
+      "full_name": "Kauan Santos Silva",
+      "shirt": 31,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19222",
+      "name": "Nemanja Maksimović",
+      "full_name": "Nemanja Maksimović",
+      "shirt": 88,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نيمانيا ماكسيموفيتش"
+     },
+     {
+      "id": "49225",
+      "name": "Elian Irala",
+      "full_name": "Elian Irala",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ايليان ايرالا"
+     },
+     {
+      "id": "88801",
+      "name": "Mohammed Juma Abdulla Darwish Al Mansouri",
+      "full_name": "Mohammed Juma Abdulla Darwish Al Mansouri",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "100322",
+      "name": "Reza Ghandipour",
+      "full_name": "Reza Ghandipour",
+      "shirt": 9,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "50664",
+      "name": "Jahnoah Markelo",
+      "full_name": "Jahnoah Markelo",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جهنوه ماركيلو"
+     },
+     {
+      "id": "15593",
+      "name": "Sardar Azmoun",
+      "full_name": "Sardar Azmoun",
+      "shirt": 20,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "ساردار آزمون"
+     }
+    ],
+    "bench": [
+     {
+      "id": "b67xh68epwgf7lemdkh4p67tg",
+      "name": "Sultan Adil Mohamed Abdalla Al Ameeri",
+      "full_name": "Sultan Adil Mohamed Abdalla Al Ameeri",
+      "shirt": 21,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "86824",
+      "name": "Hamad Abdullah Almeqbaali",
+      "full_name": "Hamad Abdullah Almeqbaali",
+      "shirt": 22,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "aweuuzraylik23qbs035n57xm",
+      "name": "Eid Khamis Eid Khamis Al Nuaimi",
+      "full_name": "Eid Khamis Eid Khamis Al Nuaimi",
+      "shirt": 26,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "63242",
+      "name": "Breno Cascardo Lemos",
+      "full_name": "Breno Cascardo Lemos",
+      "shirt": 80,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "13kua4ip28eo0aedvyqa4owes",
+      "name": "Mateus Dias Lima",
+      "full_name": "Mateus Dias Lima",
+      "shirt": 19,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "63807",
+      "name": "Sergio Damian Garcia Grana",
+      "full_name": "Sergio Damian Garcia Grana",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "داميان غارسيا"
+     },
+     {
+      "id": "54133",
+      "name": "Igor Gomes",
+      "full_name": "Igor Gomes",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "bjqp39oaw6jvi2gznwi7hzs44",
+      "name": "Rikelme Hernandes Amorim Rocha",
+      "full_name": "Rikelme Hernandes Amorim Rocha",
+      "shirt": 16,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "99pwkmyxbif8pzysmc1qwcjkk",
+      "name": "Oumar Keita",
+      "full_name": "Oumar Keita",
+      "shirt": 30,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "63288",
+      "name": "Mersad Seifi",
+      "full_name": "Mersad Seifi",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "مرساد سيفي"
+     },
+     {
+      "id": "112194",
+      "name": "Thiago Scarpino",
+      "full_name": "Thiago Scarpino",
+      "shirt": 70,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "bjefbadz7499zvi6nd1t4zckq",
+      "name": "Renan Victor da Silva",
+      "full_name": "Renan Victor da Silva",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "dreozq77r39wxlp9ssnfq3i6t",
+     "name": "José Miguel González Martín del Campo",
+     "full_name": "José Miguel González Martín del Campo",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": []
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "52nor96oa4ujs978yz5metej9",
+      "name": "Sultan Abdulla Saeed Al Mantheri",
+      "full_name": "Sultan Abdulla Saeed Al Mantheri",
+      "shirt": 33,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "103311",
+      "name": "Alex Vergaz",
+      "full_name": "Alex Vergaz",
+      "shirt": 19,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "16158",
+      "name": "Koray Gunter",
+      "full_name": "Koray Gunter",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "كوراي جونتر"
+     },
+     {
+      "id": "7aoh8b63dv4xc7tu4ll2y7yl1",
+      "name": "Abdul Sallam Mohameed Suliman Al Dabdoub",
+      "full_name": "Abdul Sallam Mohameed Suliman Al Dabdoub",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "37agkrn1ppmyucuh75ijw2yac",
+      "name": "Rejan Alivoda",
+      "full_name": "Rejan Alivoda",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "8hqxymhljjqy46qzhcizchizu",
+      "name": "Saile Samuel da Silva Souza",
+      "full_name": "Saile Samuel da Silva Souza",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "b7r0wloqg0cqf6j8vthyz69uy",
+      "name": "Antônio Fialho de Carvalho Neto",
+      "full_name": "Antônio Fialho de Carvalho Neto",
+      "shirt": 41,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "5777",
+      "name": "Carlos Alberto",
+      "full_name": "Carlos Alberto",
+      "shirt": 99,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "33173",
+      "name": "Saman Ghoddos",
+      "full_name": "Saman Ghoddos",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "سمعان قدوس"
+     },
+     {
+      "id": "60t9xkd3dqfz05dpjdwoed4ic",
+      "name": "Guilherme Sucigan Mafra Cunha",
+      "full_name": "Guilherme Sucigan Mafra Cunha",
+      "shirt": 9,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "13089",
+      "name": "Benjamin Tetteh",
+      "full_name": "Benjamin Tetteh",
+      "shirt": 30,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "بنيامين تيتي"
+     }
+    ],
+    "bench": [
+     {
+      "id": "8d8esa3oqwcg39xzvln622yfp",
+      "name": "Hamad Abdulla Nasser Abdulla Al Mansoori",
+      "full_name": "Hamad Abdulla Nasser Abdulla Al Mansoori",
+      "shirt": 55,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "5az9an7xypbg5a4m34vi2h39x",
+      "name": "Ali Hassan Ali Salmin Al Balushi",
+      "full_name": "Ali Hassan Ali Salmin Al Balushi",
+      "shirt": 5,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3d9brwd2rpec3u76r566p8yne",
+      "name": "Marwan Fahad Hamza Hassan Al Watani",
+      "full_name": "Marwan Fahad Hamza Hassan Al Watani",
+      "shirt": 96,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "b0cgvi8ixpw4tq4wpqxiibqqc",
+      "name": "Waleed Rashid Sultan Ali Al Mahrezi",
+      "full_name": "Waleed Rashid Sultan Ali Al Mahrezi",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "a6znad6tnp2fu1l27cjq6tfmy",
+      "name": "Antonio Valmor Assis da Silva Junior",
+      "full_name": "Antonio Valmor Assis da Silva Junior",
+      "shirt": 94,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2782",
+      "name": "Ibrahim Cisse",
+      "full_name": "Ibrahim Cisse",
+      "shirt": 26,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "إبراهيم سيسي"
+     },
+     {
+      "id": "5ynxuzex2zk8y0n4nsvkcefl6",
+      "name": "Yaser Hassan Mohamed Hassan Al Blooshi",
+      "full_name": "Yaser Hassan Mohamed Hassan Al Blooshi",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "46868",
+      "name": "Yousif Ali Almheiri",
+      "full_name": "Yousif Ali Almheiri",
+      "shirt": 34,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "يوسف علي المهيري"
+     },
+     {
+      "id": "b298ojxwnbln6x6cqjblm02dw",
+      "name": "Mamadou Ndoye",
+      "full_name": "Mamadou Ndoye",
+      "shirt": 18,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "espnq22skiverbh2p5h26kel1",
+      "name": "Ahmad Noorollahi",
+      "full_name": "Ahmad Noorollahi",
+      "shirt": 10,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "bcqbdsfa08qasxqv4fzwrslck",
+      "name": "Amirhossein Samdaliri",
+      "full_name": "Amirhossein Samdaliri",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "6bkjx2hq71xbo2j90q05hvlqt",
+      "name": "Khalid Ali Khamis Obaid bin Mahmoud Al Darmaki",
+      "full_name": "Khalid Ali Khamis Obaid bin Mahmoud Al Darmaki",
+      "shirt": 24,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "68303",
+     "name": "Victor Sanchez",
+     "full_name": "Victor Sanchez",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "فيكتور سانشيز"
+    },
+    "unavailable": []
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
  "incidents": null,
  "statistics": null,
  "info": {
@@ -9,7 +480,7 @@
   "city": null,
   "spectators": null,
   "neutral": false,
-  "referee": null,
+  "referee": "Sultan Mohamed Saleh",
   "referee_country": null
  },
  "previous_lineups": {
