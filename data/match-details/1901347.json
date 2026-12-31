@@ -1,6 +1,6 @@
 {
  "id": "1901347",
- "fetched_at": "2026-12-30T12:18:07.050Z",
+ "fetched_at": "2026-12-31T02:35:07.858Z",
  "lineups": {
   "status": "confirmed",
   "teams": [
@@ -28,15 +28,6 @@
       "rate": null
      },
      {
-      "id": "101821",
-      "name": "Lucas Pimenta",
-      "full_name": "Lucas Pimenta",
-      "shirt": 3,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null
-     },
-     {
       "id": "46551",
       "name": "Mohammad Ghorbani",
       "full_name": "Mohammad Ghorbani",
@@ -45,6 +36,15 @@
       "pos_name": "Defender",
       "rate": null,
       "name_ar": "محمد قرباني"
+     },
+     {
+      "id": "101821",
+      "name": "Lucas Pimenta",
+      "full_name": "Lucas Pimenta",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
      },
      {
       "id": "5uwvx6ia6kwj1s21evhxwhjsa",
@@ -65,10 +65,10 @@
       "rate": null
      },
      {
-      "id": "109517",
-      "name": "Arnau Pradas Algaba",
-      "full_name": "Arnau Pradas Algaba",
-      "shirt": 38,
+      "id": "24972",
+      "name": "Facundo Kruspzky",
+      "full_name": "Facundo Kruspzky",
+      "shirt": 11,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -93,10 +93,10 @@
       "rate": null
      },
      {
-      "id": "24972",
-      "name": "Facundo Kruspzky",
-      "full_name": "Facundo Kruspzky",
-      "shirt": 11,
+      "id": "109517",
+      "name": "Arnau Pradas Algaba",
+      "full_name": "Arnau Pradas Algaba",
+      "shirt": 38,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -240,7 +240,7 @@
    },
    {
     "side": "away",
-    "formation": "3-4-3",
+    "formation": "3-4-2-1",
     "starters": [
      {
       "id": "6awi5jq1s03bpy1rf9ebclbdh",
@@ -261,15 +261,6 @@
       "rate": null
      },
      {
-      "id": "74u7pts57dtbqoiopi0vo1kkq",
-      "name": "Saeed Sulaiman Salem Mobarak",
-      "full_name": "Saeed Sulaiman Salem Mobarak",
-      "shirt": 3,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null
-     },
-     {
       "id": "6fn92zuq3pn6vdypdgwpedzbo",
       "name": "Atiq Walid Atiq Malalla Walid",
       "full_name": "Atiq Walid Atiq Malalla Walid",
@@ -279,10 +270,19 @@
       "rate": null
      },
      {
-      "id": "7ztee2tkb0gqpbuabscq745xw",
-      "name": "Anass Taouil",
-      "full_name": "Anass Taouil",
-      "shirt": 27,
+      "id": "74u7pts57dtbqoiopi0vo1kkq",
+      "name": "Saeed Sulaiman Salem Mobarak",
+      "full_name": "Saeed Sulaiman Salem Mobarak",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "7zgrtmfl862u9wgjfrkhnvhn8",
+      "name": "Ayman Rchoq",
+      "full_name": "Ayman Rchoq",
+      "shirt": 10,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -306,10 +306,10 @@
       "rate": null
      },
      {
-      "id": "7zgrtmfl862u9wgjfrkhnvhn8",
-      "name": "Ayman Rchoq",
-      "full_name": "Ayman Rchoq",
-      "shirt": 10,
+      "id": "7ztee2tkb0gqpbuabscq745xw",
+      "name": "Anass Taouil",
+      "full_name": "Anass Taouil",
+      "shirt": 27,
       "pos": "MF",
       "pos_name": "Midfielder",
       "rate": null
@@ -319,8 +319,8 @@
       "name": "Tahnoon Al Zaabi",
       "full_name": "Tahnoon Al Zaabi",
       "shirt": 8,
-      "pos": "FW",
-      "pos_name": "Forward",
+      "pos": "MF",
+      "pos_name": "Midfielder",
       "rate": null,
       "name_ar": "طحنون الزعابي"
      },
@@ -329,8 +329,8 @@
       "name": "Mohamed Ben Larbi",
       "full_name": "Mohamed Ben Larbi",
       "shirt": 11,
-      "pos": "FW",
-      "pos_name": "Forward",
+      "pos": "MF",
+      "pos_name": "Midfielder",
       "rate": null,
       "name_ar": "فراس بالعربي"
      },
@@ -466,11 +466,365 @@
     "unavailable": []
    }
   ],
-  "subs": [],
+  "subs": [
+   {
+    "minute": 58,
+    "side": "away",
+    "player_in": "S. Jaziri",
+    "player_in_id": null,
+    "player_out": "Tahnoon Al Zaabi",
+    "player_out_id": "32501"
+   },
+   {
+    "minute": 58,
+    "side": "away",
+    "player_in": "Tahnoon Al Zaabi",
+    "player_in_id": "32501",
+    "player_out": "Seifeddine Jaziri",
+    "player_out_id": "33xjf00m78424419ld3ws63th"
+   },
+   {
+    "minute": 58,
+    "side": "away",
+    "player_in": "Bruno Leonardo",
+    "player_in_id": "65337",
+    "player_out": "Saeed Sulaiman Salem Mobarak",
+    "player_out_id": "74u7pts57dtbqoiopi0vo1kkq"
+   },
+   {
+    "minute": 58,
+    "side": "away",
+    "player_in": "Saeed Sulaiman",
+    "player_in_id": null,
+    "player_out": "Bruno Leonardo Bruno Leonardo",
+    "player_out_id": "65337"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "Hamdan Humaid",
+    "player_in_id": null,
+    "player_out": "Bernard Faye",
+    "player_out_id": "4hp2etc4u6m4fsiw2j8zhn1uc"
+   },
+   {
+    "minute": 63,
+    "side": "away",
+    "player_in": "B. Faye",
+    "player_in_id": null,
+    "player_out": "Hamdan Humaid Hasan Ahmed Al Beshr",
+    "player_out_id": "g8m4ajdz0q6yp4sf4dncwz8q"
+   },
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "Omar Khrbin",
+    "player_in_id": "32589",
+    "player_out": "Christian Benteke",
+    "player_out_id": "32370"
+   },
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "C. Benteke",
+    "player_in_id": "32370",
+    "player_out": "Omar Khribin",
+    "player_out_id": "32589"
+   },
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "Brahima Diarra",
+    "player_in_id": "1892",
+    "player_out": "Arnau Pradas Algaba",
+    "player_out_id": "109517"
+   },
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "Arnau Pradas",
+    "player_in_id": "109517",
+    "player_out": "Brahima Diarra",
+    "player_out_id": "1892"
+   },
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "Caio Canedo",
+    "player_in_id": "32487",
+    "player_out": "Facundo Kruspzky",
+    "player_out_id": "24972"
+   },
+   {
+    "minute": 64,
+    "side": "home",
+    "player_in": "F. Kruspzky",
+    "player_in_id": "24972",
+    "player_out": "Caio Canedo",
+    "player_out_id": "32487"
+   },
+   {
+    "minute": 74,
+    "side": "home",
+    "player_in": "Mansour Saleh",
+    "player_in_id": null,
+    "player_out": "Ala Eddine Ben Ajmi Zouhir",
+    "player_out_id": "5uwvx6ia6kwj1s21evhxwhjsa"
+   },
+   {
+    "minute": 74,
+    "side": "home",
+    "player_in": "Ala Zouhir",
+    "player_in_id": null,
+    "player_out": "Mansour Saleh Barghash Jaralla Al Menhali",
+    "player_out_id": "1ayxtypliwvhia64gxrlz651w"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "L. Montenegro",
+    "player_in_id": null,
+    "player_out": "Renne Rivas",
+    "player_out_id": "39267"
+   },
+   {
+    "minute": 83,
+    "side": "home",
+    "player_in": "R. Rivas",
+    "player_in_id": "39267",
+    "player_out": "Lautaro Montenegro",
+    "player_out_id": "bh15vklugb74oonyrthcx5n9w"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "Pedrinho",
+    "player_in_id": null,
+    "player_out": "Mohamed Ben Larbi",
+    "player_out_id": "32549"
+   },
+   {
+    "minute": 88,
+    "side": "away",
+    "player_in": "F. Ben Arbi",
+    "player_in_id": "32549",
+    "player_out": "Pedro Henrique Fonseca de Araújo Martins",
+    "player_out_id": "6ggqe5gi2w2jjclmbjev6dd78"
+   }
+  ],
   "names_locale": "ar"
  },
- "incidents": null,
- "statistics": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 30,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "32370",
+    "name": "C. Benteke",
+    "full_name": "Christian Benteke",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "109517",
+    "name": "Arnau Pradas",
+    "full_name": "Arnau Pradas Algaba",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 49,
+   "extra": null,
+   "side": "home",
+   "sort": 2,
+   "type": "goal",
+   "player": {
+    "id": "32370",
+    "name": "C. Benteke",
+    "full_name": "Christian Benteke",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": {
+    "id": "5uwvx6ia6kwj1s21evhxwhjsa",
+    "name": "Ala Zouhir",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "sub": false,
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 77,
+   "extra": null,
+   "side": "away",
+   "sort": 1000,
+   "type": "yellow",
+   "player": {
+    "id": "39019",
+    "name": "J. Pedroza",
+    "full_name": "Juan Pedroza",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
+ "statistics": {
+  "teams": [
+   {
+    "side": "home",
+    "stats": {
+     "Fls": 11,
+     "Ths": 12,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 2,
+     "Goa": 10,
+     "Pss": 54,
+     "Cos": 4,
+     "Shon": 6
+    }
+   },
+   {
+    "side": "away",
+    "stats": {
+     "Fls": 11,
+     "Ths": 23,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 6,
+     "Shwd": 0,
+     "Shbl": 7,
+     "Att": 0,
+     "Gks": 4,
+     "Goa": 8,
+     "Pss": 46,
+     "Cos": 7,
+     "Shon": 2
+    }
+   }
+  ],
+  "halves": [
+   {
+    "side": "home",
+    "first": {
+     "Fls": 6,
+     "Ths": 7,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 2,
+     "Shwd": 0,
+     "Shbl": 3,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 4,
+     "Pss": 59,
+     "Cos": 3,
+     "Shon": 2
+    },
+    "second": {
+     "Fls": 5,
+     "Ths": 5,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 3,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 6,
+     "Pss": 50,
+     "Cos": 1,
+     "Shon": 4
+    }
+   },
+   {
+    "side": "away",
+    "first": {
+     "Fls": 5,
+     "Ths": 14,
+     "Ofs": 1,
+     "Crs": 0,
+     "Ycs": 0,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 1,
+     "Shwd": 0,
+     "Shbl": 0,
+     "Att": 0,
+     "Gks": 1,
+     "Goa": 5,
+     "Pss": 41,
+     "Cos": 3,
+     "Shon": 1
+    },
+    "second": {
+     "Fls": 6,
+     "Ths": 9,
+     "Ofs": 0,
+     "Crs": 0,
+     "Ycs": 1,
+     "Rcs": 0,
+     "YRcs": 0,
+     "Shof": 5,
+     "Shwd": 0,
+     "Shbl": 7,
+     "Att": 0,
+     "Gks": 3,
+     "Goa": 3,
+     "Pss": 50,
+     "Cos": 4,
+     "Shon": 1
+    }
+   }
+  ]
+ },
  "info": {
   "venue": null,
   "city": null,

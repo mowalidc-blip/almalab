@@ -1,8 +1,54 @@
 {
  "id": "1928939",
- "fetched_at": "2026-12-29T04:13:17.334Z",
+ "fetched_at": "2026-12-31T02:35:40.505Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 39,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "109145",
+    "name": "Oussama Lamlioui",
+    "full_name": "Oussama Lamlaoui",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 2,
+   "minute": 82,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "second_yellow",
+   "player": {
+    "id": "2042160",
+    "name": "Hamza Bouhaddi",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": "Berkane Municipal Stadium",

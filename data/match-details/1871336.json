@@ -1,8 +1,102 @@
 {
  "id": "1871336",
- "fetched_at": "2026-12-30T12:18:13.482Z",
+ "fetched_at": "2026-12-31T02:35:14.204Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 31,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "1896946",
+    "name": "Youssef Aziz",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 35,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "1687624",
+    "name": "Christ Kouvouama",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 54,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "second_yellow",
+   "player": {
+    "id": "467038",
+    "name": "Masies Artien",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 1,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "74071",
+    "name": "Mohamed Sherif",
+    "full_name": "Mohamed Sherif",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 2
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

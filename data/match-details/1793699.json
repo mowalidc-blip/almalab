@@ -1,0 +1,372 @@
+{
+ "id": "1793699",
+ "fetched_at": "2026-12-31T02:35:59.196Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "49560",
+     "name": "Daniel Farke",
+     "full_name": "Daniel Farke",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "دانيال فريك"
+    },
+    "unavailable": [
+     {
+      "id": "6480",
+      "name": "Brenden Aaronson",
+      "full_name": "Brenden Aaronson",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Broken foot",
+      "return_label": null,
+      "name_ar": "برندن آرونسون"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "29246",
+     "name": "David Moyes",
+     "full_name": "David Moyes",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ديفيد مويس"
+    },
+    "unavailable": [
+     {
+      "id": "31700",
+      "name": "Christian Nørgaard",
+      "full_name": "Christian Nørgaard",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": null,
+      "name_ar": "كريستيان نورجارد"
+     },
+     {
+      "id": "30519",
+      "name": "Tim Iroegbunam",
+      "full_name": "Tim Iroegbunam",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "تيم إيروجبونام"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Elland Road",
+  "city": "Leeds, West Yorkshire",
+  "spectators": null,
+  "neutral": false,
+  "referee": "Farai Hallam",
+  "referee_country": "England"
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "id": "4387",
+      "name": "James Trafford",
+      "full_name": "James Trafford",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "55131",
+      "name": "Tarik Muharemović",
+      "full_name": "Tarik Muharemović",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "13828",
+      "name": "Nico Elvedi",
+      "full_name": "Nico Elvedi",
+      "shirt": 30,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "26062",
+      "name": "Joe Rodon",
+      "full_name": "Joe Rodon",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "22674",
+      "name": "James Justin",
+      "full_name": "James Justin",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15038",
+      "name": "Ao Tanaka",
+      "full_name": "Ao Tanaka",
+      "shirt": 22,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15744",
+      "name": "Ethan Ampadu",
+      "full_name": "Ethan Ampadu",
+      "shirt": 4,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1700",
+      "name": "Jayden Bogle",
+      "full_name": "Jayden Bogle",
+      "shirt": 2,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6474",
+      "name": "Noah Okafor",
+      "full_name": "Noah Okafor",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "30278",
+      "name": "Sean Longstaff",
+      "full_name": "Sean Longstaff",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "33650",
+      "name": "Dominic Calvert-Lewin",
+      "full_name": "Dominic Calvert-Lewin",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "49560",
+     "name": "Daniel Farke",
+     "full_name": "Daniel Farke",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "6480",
+      "name": "Brenden Aaronson",
+      "full_name": "Brenden Aaronson",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Broken foot",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793700",
+     "kickoff_utc": "2026-12-29T19:30:00.000Z",
+     "opponent": "Hull City"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "32353",
+      "name": "Jordan Pickford",
+      "full_name": "Jordan Pickford",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "32290",
+      "name": "Vitaliy Mykolenko",
+      "full_name": "Vitaliy Mykolenko",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "33656",
+      "name": "Jarrad Branthwaite",
+      "full_name": "Jarrad Branthwaite",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "38079",
+      "name": "James Tarkowski",
+      "full_name": "James Tarkowski",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "36424",
+      "name": "Jake O'Brien",
+      "full_name": "Jake O'Brien",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "1615",
+      "name": "James Garner",
+      "full_name": "James Garner",
+      "shirt": 37,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "93879",
+      "name": "Harrison Armstrong",
+      "full_name": "Harrison Armstrong",
+      "shirt": 45,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "86765",
+      "name": "Tyrique George",
+      "full_name": "Tyrique George",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "22676",
+      "name": "Kiernan Dewsbury-Hall",
+      "full_name": "Kiernan Dewsbury-Hall",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "24785",
+      "name": "Carlos Alcaraz",
+      "full_name": "Carlos Alcaraz",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1620",
+      "name": "Brennan Johnson",
+      "full_name": "Brennan Johnson",
+      "shirt": 22,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "29246",
+     "name": "David Moyes",
+     "full_name": "David Moyes",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "31700",
+      "name": "Christian Nørgaard",
+      "full_name": "Christian Nørgaard",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Achilles tendon injury",
+      "return_label": null
+     },
+     {
+      "id": "30519",
+      "name": "Tim Iroegbunam",
+      "full_name": "Tim Iroegbunam",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1793696",
+     "kickoff_utc": "2026-12-29T20:15:00.000Z",
+     "opponent": "Manchester City"
+    }
+   }
+  ]
+ }
+}
