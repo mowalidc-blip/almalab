@@ -1,8 +1,57 @@
 {
  "id": "1871329",
- "fetched_at": "2026-12-30T02:40:12.055Z",
+ "fetched_at": "2026-12-31T12:44:01.203Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 10,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "penalty_goal",
+   "player": {
+    "id": "43082",
+    "name": "Sipho Mbule",
+    "full_name": "Sipho Mbule",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  {
+   "period": 1,
+   "minute": 26,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "penalty_goal",
+   "player": {
+    "id": "0",
+    "name": "Hussein Fahim",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,

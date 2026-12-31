@@ -1,14 +1,210 @@
 {
  "id": "1845722",
- "fetched_at": "2026-12-30T02:40:18.679Z",
+ "fetched_at": "2026-12-31T12:44:07.784Z",
  "lineups": {
-  "status": "pending",
+  "status": "confirmed",
   "teams": [
    {
     "side": "home",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "id": "31190",
+      "name": "Marek Rodák",
+      "full_name": "Marek Rodák",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "ماريك روداك"
+     },
+     {
+      "id": "100519",
+      "name": "Turki Al-Madani",
+      "full_name": "Turki Al-Madani",
+      "shirt": 39,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19334",
+      "name": "Jack Hendry",
+      "full_name": "Jack Hendry",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "جاك هندري"
+     },
+     {
+      "id": "5654",
+      "name": "Pedro Henrique",
+      "full_name": "Pedro Henrique",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "بيدرو هينريك"
+     },
+     {
+      "id": "34500",
+      "name": "Abdullah Khateeb",
+      "full_name": "Abdullah Khateeb",
+      "shirt": 70,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "عبد الله احمد خطيب"
+     },
+     {
+      "id": "cqt6dq2jethameb0td7rlc1zo",
+      "name": "Abdoulaye Kanté",
+      "full_name": "Abdoulaye Kanté",
+      "shirt": 42,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "3851",
+      "name": "Jordan Larsson",
+      "full_name": "Jordan Larsson",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "جوردن لارسون"
+     },
+     {
+      "id": "34000",
+      "name": "Khalid Al-Ghannam",
+      "full_name": "Khalid Al-Ghannam",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "خالد الغنام"
+     },
+     {
+      "id": "37217",
+      "name": "Alvaro Medran",
+      "full_name": "Alvaro Medran",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "الفارو ميدران"
+     },
+     {
+      "id": "2m2r7yfv53jlvv3mdujui972s",
+      "name": "Sultan Ali Isa Harun",
+      "full_name": "Sultan Ali Isa Harun",
+      "shirt": 99,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "1820",
+      "name": "Bersant Celina",
+      "full_name": "Bersant Celina",
+      "shirt": 43,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "سيلينا بيرسانت"
+     }
+    ],
+    "bench": [
+     {
+      "id": "74955",
+      "name": "Meshal Alaeli",
+      "full_name": "Meshal Alaeli",
+      "shirt": 13,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "مشعل يوسف العلائلي"
+     },
+     {
+      "id": "73975",
+      "name": "Ahmad Al Harbi",
+      "full_name": "Ahmad Al Harbi",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "أحمد الحربي"
+     },
+     {
+      "id": "2292",
+      "name": "Moussa Dembele",
+      "full_name": "Moussa Dembele",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "موسى ديمبيلي"
+     },
+     {
+      "id": "6pajnyh1h1q1tf8p5j827yw44",
+      "name": "Abdulelah bin Mohamed bin Saeed Hawsawi",
+      "full_name": "Abdulelah bin Mohamed bin Saeed Hawsawi",
+      "shirt": 77,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "46844",
+      "name": "Meshal Al-Sebyani",
+      "full_name": "Meshal Al-Sebyani",
+      "shirt": 87,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "33990",
+      "name": "Abdullah Madu",
+      "full_name": "Abdullah Madu",
+      "shirt": 3,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "عبدالله مادو"
+     },
+     {
+      "id": "113686",
+      "name": "Yasir Shammari",
+      "full_name": "Yasir Shammari",
+      "shirt": 58,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "56388",
+      "name": "Riyadh Sharahili",
+      "full_name": "Riyadh Sharahili",
+      "shirt": 26,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "رياض محمد شراحيلي"
+     },
+     {
+      "id": "76551",
+      "name": "Radhi Al Otaibi",
+      "full_name": "Radhi Al Otaibi",
+      "shirt": 61,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "راضي العتيبي"
+     }
+    ],
     "coach": {
      "id": "19767",
      "name": "Arthur Papastamatis",
@@ -22,9 +218,200 @@
    },
    {
     "side": "away",
-    "formation": null,
-    "starters": [],
-    "bench": [],
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "id": "35731",
+      "name": "Orlando Mosquera",
+      "full_name": "Orlando Mosquera",
+      "shirt": 52,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "name_ar": "اورلاندو موسكيرا"
+     },
+     {
+      "id": "f0xb7yzni1uq198m7zjacrxg4",
+      "name": "Rayan bin Enad Hamoud Al Mutairi",
+      "full_name": "Rayan bin Enad Hamoud Al Mutairi",
+      "shirt": 77,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "f5eje4do4lvjul2ban3ycraax",
+      "name": "Ziyad bin Abdulwahed bin Abdulhafeez Al Muwallad Al Sahafi",
+      "full_name": "Ziyad bin Abdulwahed bin Abdulhafeez Al Muwallad Al Sahafi",
+      "shirt": 21,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "16477",
+      "name": "Omar Colley",
+      "full_name": "Omar Colley",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "عمر كولاي"
+     },
+     {
+      "id": "73581",
+      "name": "Mohammed Al Baqawi",
+      "full_name": "Mohammed Al Baqawi",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "محمد كريم البقعاوي"
+     },
+     {
+      "id": "93954",
+      "name": "Ali Al Hussain",
+      "full_name": "Ali Al Hussain",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "علي الحسين بولحرش"
+     },
+     {
+      "id": "21446",
+      "name": "Alfa Semedo",
+      "full_name": "Alfa Semedo",
+      "shirt": 30,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "ألفا سيميدو"
+     },
+     {
+      "id": "73586",
+      "name": "Nawwaf Al Harthi",
+      "full_name": "Nawwaf Al Harthi",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "نواف الحارثي"
+     },
+     {
+      "id": "79805",
+      "name": "Yago Souza de Santana",
+      "full_name": "Yago Souza de Santana",
+      "shirt": 40,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "10671",
+      "name": "Fashion Sakala",
+      "full_name": "Fashion Sakala",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "name_ar": "فاشيون ساكالا"
+     },
+     {
+      "id": "ec4coej1l0a7he2896hjbz04q",
+      "name": "Lázaro Vinícius Marques",
+      "full_name": "Lázaro Vinícius Marques",
+      "shirt": 17,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "bench": [
+     {
+      "id": "e002yhrou49zglsk4sydbem1g",
+      "name": "Al Baraa Mamdouh Adawi",
+      "full_name": "Al Baraa Mamdouh Adawi",
+      "shirt": 29,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "xno71pju2e3av9s7066ergiy",
+      "name": "Malek bin Saad bin Ahmed Al Abadalmanam",
+      "full_name": "Malek bin Saad bin Ahmed Al Abadalmanam",
+      "shirt": 9,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "93953",
+      "name": "Mansor Al Beshe",
+      "full_name": "Mansor Al Beshe",
+      "shirt": 14,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null,
+      "name_ar": "منصور البيشي"
+     },
+     {
+      "id": "80423",
+      "name": "Mohammed Al Dowaish",
+      "full_name": "Mohammed Al Dowaish",
+      "shirt": 47,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null,
+      "name_ar": "محمد علي الدويش"
+     },
+     {
+      "id": "76327",
+      "name": "Abdulraouf Al-Duqayl",
+      "full_name": "Abdulraouf Al-Duqayl",
+      "shirt": 1,
+      "pos": null,
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "5ssw5bxn0h1pwilhte8rg1pbe",
+      "name": "Sultan bin Saleh bin Awadh Al Jabri Al Omari Al Harbi",
+      "full_name": "Sultan bin Saleh bin Awadh Al Jabri Al Omari Al Harbi",
+      "shirt": 27,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "b3l4me3v2316664uqewje7fv8",
+      "name": "Fahad Majed Mohammed Alhubayshi",
+      "full_name": "Fahad Majed Mohammed Alhubayshi",
+      "shirt": 43,
+      "pos": null,
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "bnye47o0oc74drzut86hv77it",
+      "name": "David Remeseiro Salgueiro",
+      "full_name": "David Remeseiro Salgueiro",
+      "shirt": 23,
+      "pos": null,
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "92f3nodbynjtjuze948g4kdn8",
+      "name": "Turki bin Mohammed bin Yousef Al Jaadi",
+      "full_name": "Turki bin Mohammed bin Yousef Al Jaadi",
+      "shirt": 12,
+      "pos": null,
+      "pos_name": "Defender",
+      "rate": null
+     }
+    ],
     "coach": {
      "id": "82185",
      "name": "Fabio Carille",
@@ -48,7 +435,7 @@
   "city": "Dammam",
   "spectators": null,
   "neutral": false,
-  "referee": null,
+  "referee": "Ibrahim Ahmed Al Jurays",
   "referee_country": null
  },
  "previous_lineups": {
