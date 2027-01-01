@@ -1,0 +1,577 @@
+{
+ "id": "1794787",
+ "fetched_at": "2027-01-01T02:43:02.055Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "63937",
+     "name": "Alexandre Dujeux",
+     "full_name": "Alexandre Dujeux",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "أليكساندر دوجيو"
+    },
+    "unavailable": [
+     {
+      "id": "1216475962",
+      "name": "Mohamed Bamba",
+      "full_name": "Mohamed Bamba",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Late January"
+     },
+     {
+      "id": "53583",
+      "name": "Nathaniel Adjei",
+      "full_name": "Nathaniel Adjei",
+      "shirt": 32,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late January",
+      "name_ar": "ناثانيال أدجي"
+     },
+     {
+      "id": "25394",
+      "name": "Bandiougou Fadiga",
+      "full_name": "Bandiougou Fadiga",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Unknown",
+      "name_ar": "بانديوغو فاديغا"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "19566",
+     "name": "Will Still",
+     "full_name": "Will Still",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "ويليام ومع ذلك"
+    },
+    "unavailable": [
+     {
+      "id": "43491",
+      "name": "Bryan Okoh",
+      "full_name": "Bryan Okoh",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late January",
+      "name_ar": "بريان أوكوه"
+     },
+     {
+      "id": "2948",
+      "name": "Assane Diousse",
+      "full_name": "Assane Diousse",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January",
+      "name_ar": "اساني ديوس الحجي"
+     },
+     {
+      "id": "1216521033",
+      "name": "Sékou Fofana",
+      "full_name": "Sékou Fofana",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "2803",
+      "name": "Lamine Sy",
+      "full_name": "Lamine Sy",
+      "shirt": 27,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Meniscus injury",
+      "return_label": "Late March",
+      "name_ar": "لامين سي"
+     },
+     {
+      "id": "2220",
+      "name": "Kevin Danois",
+      "full_name": "Kevin Danois",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Mid-January",
+      "name_ar": "كيفن دانويس"
+     },
+     {
+      "id": "2306",
+      "name": "Romain Faivre",
+      "full_name": "Romain Faivre",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January",
+      "name_ar": "رومان فيفر"
+     },
+     {
+      "id": "112416",
+      "name": "Yvan Zaddy",
+      "full_name": "Yvan Zaddy",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown",
+      "name_ar": "إيفان زادي"
+     },
+     {
+      "id": "6923",
+      "name": "Cameron Archer",
+      "full_name": "Cameron Archer",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January",
+      "name_ar": "كاميرون أرشر"
+     },
+     {
+      "id": "21248",
+      "name": "Danny Namaso",
+      "full_name": "Danny Namaso",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late February",
+      "name_ar": "داني ناماسو لودر"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Stade du Moustoir",
+  "city": "Lorient",
+  "spectators": null,
+  "neutral": false,
+  "referee": "G. Paradis",
+  "referee_country": "France"
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "19475",
+      "name": "Bingourou Kamara",
+      "full_name": "Bingourou Kamara",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "87603",
+      "name": "Arsene Kouassi",
+      "full_name": "Arsene Kouassi",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "72755",
+      "name": "Nosa Edward Obaretin",
+      "full_name": "Nosa Edward Obaretin",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2698",
+      "name": "Isaak Touré",
+      "full_name": "Isaak Touré",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "51586",
+      "name": "Srdan Kuzmic",
+      "full_name": "Srdan Kuzmic",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19348",
+      "name": "Noah Mbamba",
+      "full_name": "Noah Mbamba",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2204",
+      "name": "Alec Georgen",
+      "full_name": "Alec Georgen",
+      "shirt": 2,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "105938",
+      "name": "Gabin Bernardeau",
+      "full_name": "Gabin Bernardeau",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1311",
+      "name": "Isak Jensen",
+      "full_name": "Isak Jensen",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "115520",
+      "name": "Mamadou Kone",
+      "full_name": "Mamadou Kone",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "2527",
+      "name": "Theo Le Bris",
+      "full_name": "Theo Le Bris",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "63937",
+     "name": "Alexandre Dujeux",
+     "full_name": "Alexandre Dujeux",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "1216475962",
+      "name": "Mohamed Bamba",
+      "full_name": "Mohamed Bamba",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Late January"
+     },
+     {
+      "id": "53583",
+      "name": "Nathaniel Adjei",
+      "full_name": "Nathaniel Adjei",
+      "shirt": 32,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "25394",
+      "name": "Bandiougou Fadiga",
+      "full_name": "Bandiougou Fadiga",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Unknown"
+     }
+    ],
+    "from": {
+     "match_id": "1924272",
+     "kickoff_utc": "2026-12-18T19:45:00.000Z",
+     "opponent": "Stade Bordelais"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "2504",
+      "name": "Paul Nardi",
+      "full_name": "Paul Nardi",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "81291",
+      "name": "Rayan Mandengue",
+      "full_name": "Rayan Mandengue",
+      "shirt": 32,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "103252",
+      "name": "Telli Siwe",
+      "full_name": "Telli Siwe",
+      "shirt": 13,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2312",
+      "name": "Sinaly Diomande",
+      "full_name": "Sinaly Diomande",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2554",
+      "name": "Marvin Senaya",
+      "full_name": "Marvin Senaya",
+      "shirt": 29,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "29280",
+      "name": "Pierre Ekwah",
+      "full_name": "Pierre Ekwah",
+      "shirt": 17,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "9069",
+      "name": "Naouirou Ahamada",
+      "full_name": "Naouirou Ahamada",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "55388",
+      "name": "Remy Labeau Lascary",
+      "full_name": "Remy Labeau Lascary",
+      "shirt": 3,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "63065",
+      "name": "Arthur Piedfort",
+      "full_name": "Arthur Piedfort",
+      "shirt": 46,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "115046",
+      "name": "Mamoudou Cissokho",
+      "full_name": "Mamoudou Cissokho",
+      "shirt": 44,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6923",
+      "name": "Cameron Archer",
+      "full_name": "Cameron Archer",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "19566",
+     "name": "Will Still",
+     "full_name": "Will Still",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "43491",
+      "name": "Bryan Okoh",
+      "full_name": "Bryan Okoh",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "2948",
+      "name": "Assane Diousse",
+      "full_name": "Assane Diousse",
+      "shirt": 18,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "1216521033",
+      "name": "Sékou Fofana",
+      "full_name": "Sékou Fofana",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "2803",
+      "name": "Lamine Sy",
+      "full_name": "Lamine Sy",
+      "shirt": 27,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Meniscus injury",
+      "return_label": "Late March"
+     },
+     {
+      "id": "2220",
+      "name": "Kevin Danois",
+      "full_name": "Kevin Danois",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hip injury",
+      "return_label": "Mid-January"
+     },
+     {
+      "id": "2306",
+      "name": "Romain Faivre",
+      "full_name": "Romain Faivre",
+      "shirt": 21,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "112416",
+      "name": "Yvan Zaddy",
+      "full_name": "Yvan Zaddy",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "6923",
+      "name": "Cameron Archer",
+      "full_name": "Cameron Archer",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "21248",
+      "name": "Danny Namaso",
+      "full_name": "Danny Namaso",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late February"
+     }
+    ],
+    "from": {
+     "match_id": "1794751",
+     "kickoff_utc": "2026-12-11T19:45:00.000Z",
+     "opponent": "Toulouse"
+    }
+   }
+  ]
+ }
+}

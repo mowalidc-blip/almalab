@@ -1,8 +1,126 @@
 {
  "id": "1871335",
- "fetched_at": "2026-12-30T02:40:24.625Z",
+ "fetched_at": "2027-01-01T02:41:54.068Z",
  "lineups": null,
- "incidents": null,
+ "incidents": [
+  {
+   "period": 1,
+   "minute": 30,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "76649",
+    "name": "Daouda Dieme",
+    "full_name": "Daouda Dieme",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  {
+   "period": 1,
+   "minute": 33,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "714609",
+    "name": "Austin Amutu",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 61,
+   "extra": null,
+   "side": "home",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "1706409",
+    "name": "Mohammad Salam",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  {
+   "period": 2,
+   "minute": 83,
+   "extra": null,
+   "side": "away",
+   "sort": 0,
+   "type": "goal",
+   "player": {
+    "id": "1779327",
+    "name": "Mueen Ahmed",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  {
+   "period": 2,
+   "minute": 90,
+   "extra": 2,
+   "side": "away",
+   "sort": 0,
+   "type": "red",
+   "player": {
+    "id": "1797272",
+    "name": "Ali Khaled",
+    "full_name": "",
+    "shirt": null,
+    "pos": null,
+    "pos_name": null,
+    "rate": null
+   },
+   "assist": null,
+   "sub": false,
+   "reason": null,
+   "score": null
+  }
+ ],
  "statistics": null,
  "info": {
   "venue": null,
