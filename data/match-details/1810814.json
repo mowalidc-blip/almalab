@@ -1,6 +1,6 @@
 {
  "id": "1810814",
- "fetched_at": "2027-01-01T02:42:05.310Z",
+ "fetched_at": "2027-01-02T11:46:14.255Z",
  "lineups": {
   "status": "pending",
   "teams": [
@@ -20,6 +20,18 @@
      "name_ar": "بينات سان خوزيه"
     },
     "unavailable": [
+     {
+      "id": "54610",
+      "name": "Fran Pérez",
+      "full_name": "Fran Pérez",
+      "shirt": 21,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Unknown",
+      "name_ar": "فران بيريز"
+     },
      {
       "id": "24269",
       "name": "Augusto Batalla",
@@ -75,30 +87,6 @@
     },
     "unavailable": [
      {
-      "id": "8531",
-      "name": "Dávid Hancko",
-      "full_name": "Dávid Hancko",
-      "shirt": 17,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": null,
-      "reason": "Knock",
-      "return_label": "Back in training",
-      "name_ar": "ديفيد هانكو"
-     },
-     {
-      "id": "15666",
-      "name": "Juan Musso",
-      "full_name": "Juan Musso",
-      "shirt": 1,
-      "pos": "GK",
-      "pos_name": "Goalkeeper",
-      "rate": null,
-      "reason": "Unknown",
-      "return_label": "Unknown",
-      "name_ar": "خوان موسو"
-     },
-     {
       "id": "22673",
       "name": "Ademola Lookman",
       "full_name": "Ademola Lookman",
@@ -119,7 +107,7 @@
       "pos_name": "Forward",
       "rate": null,
       "reason": "Muscle injury",
-      "return_label": "Mid-January",
+      "return_label": "Back in training",
       "name_ar": "ألكسندر سورلوث"
      },
      {
@@ -145,18 +133,6 @@
       "reason": "Thigh injury",
       "return_label": "Late January",
       "name_ar": "اليكس باينا"
-     },
-     {
-      "id": "24702",
-      "name": "Julián Álvarez",
-      "full_name": "Julián Álvarez",
-      "shirt": 19,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "reason": "Foot injury",
-      "return_label": "Back in training",
-      "name_ar": "جوليان الفاريز"
      }
     ]
    }
@@ -171,8 +147,8 @@
   "city": "Madrid",
   "spectators": null,
   "neutral": false,
-  "referee": null,
-  "referee_country": null
+  "referee": "Muñiz Muñoz",
+  "referee_country": "Spain"
  },
  "previous_lineups": {
   "sides": [
@@ -290,6 +266,17 @@
      "rate": null
     },
     "unavailable": [
+     {
+      "id": "54610",
+      "name": "Fran Pérez",
+      "full_name": "Fran Pérez",
+      "shirt": 21,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Unknown"
+     },
      {
       "id": "24269",
       "name": "Augusto Batalla",
@@ -445,28 +432,6 @@
     },
     "unavailable": [
      {
-      "id": "8531",
-      "name": "Dávid Hancko",
-      "full_name": "Dávid Hancko",
-      "shirt": 17,
-      "pos": "DF",
-      "pos_name": "Defender",
-      "rate": 7.1,
-      "reason": "Knock",
-      "return_label": "Back in training"
-     },
-     {
-      "id": "15666",
-      "name": "Juan Musso",
-      "full_name": "Juan Musso",
-      "shirt": 1,
-      "pos": "GK",
-      "pos_name": "Goalkeeper",
-      "rate": null,
-      "reason": "Unknown",
-      "return_label": "Unknown"
-     },
-     {
       "id": "22673",
       "name": "Ademola Lookman",
       "full_name": "Ademola Lookman",
@@ -486,7 +451,7 @@
       "pos_name": "Forward",
       "rate": null,
       "reason": "Muscle injury",
-      "return_label": "Mid-January"
+      "return_label": "Back in training"
      },
      {
       "id": "15780",
@@ -509,17 +474,6 @@
       "rate": null,
       "reason": "Thigh injury",
       "return_label": "Late January"
-     },
-     {
-      "id": "24702",
-      "name": "Julián Álvarez",
-      "full_name": "Julián Álvarez",
-      "shirt": 19,
-      "pos": "FW",
-      "pos_name": "Forward",
-      "rate": null,
-      "reason": "Foot injury",
-      "return_label": "Back in training"
      }
     ],
     "from": {
