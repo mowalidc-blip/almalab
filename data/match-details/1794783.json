@@ -1,0 +1,621 @@
+{
+ "id": "1794783",
+ "fetched_at": "2027-01-02T02:40:44.010Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "105923",
+     "name": "Patrick Videira",
+     "full_name": "Patrick Videira",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "26765",
+      "name": "Raúl Torrente",
+      "full_name": "Raúl Torrente",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Unknown",
+      "name_ar": "راؤول تورينتي"
+     },
+     {
+      "id": "105926",
+      "name": "Harold Voyer",
+      "full_name": "Harold Voyer",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late January",
+      "name_ar": "هارولد فوير"
+     },
+     {
+      "id": "1218879492",
+      "name": "Adil Bourabaa",
+      "full_name": "Adil Bourabaa",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "2403",
+      "name": "Djibril Sidibe",
+      "full_name": "Djibril Sidibe",
+      "shirt": 19,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late January",
+      "name_ar": "جبريل سيديبي"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "49994",
+     "name": "Carlos Vicens",
+     "full_name": "Carlos Vicens",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "1263",
+      "name": "Ernest Nuamah",
+      "full_name": "Ernest Nuamah",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown",
+      "name_ar": "ايرنيست نواماه"
+     },
+     {
+      "id": "20235",
+      "name": "Loïs Openda",
+      "full_name": "Loïs Openda",
+      "shirt": 17,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Leg injury",
+      "return_label": "Late January",
+      "name_ar": "لويس أوبندا"
+     },
+     {
+      "id": "31969",
+      "name": "Pavel Šulc",
+      "full_name": "Pavel Šulc",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January",
+      "name_ar": "بافل سولك"
+     },
+     {
+      "id": "1216095805",
+      "name": "Mohamed Ouédraogo",
+      "full_name": "Mohamed Ouédraogo",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late April"
+     },
+     {
+      "id": "19326",
+      "name": "Clinton Mata",
+      "full_name": "Clinton Mata",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January",
+      "name_ar": "كلينتون ماتا"
+     },
+     {
+      "id": "31504",
+      "name": "Tyler Morton",
+      "full_name": "Tyler Morton",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": "Late January",
+      "name_ar": "تيلير مورتون"
+     },
+     {
+      "id": "45485",
+      "name": "Julien Duranville",
+      "full_name": "Julien Duranville",
+      "shirt": 24,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Back in training",
+      "name_ar": "جوليان دورانفيل"
+     },
+     {
+      "id": "78516",
+      "name": "Alejandro Gomes Rodriguez",
+      "full_name": "Alejandro Gomes Rodriguez",
+      "shirt": 32,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late January",
+      "name_ar": "أليخاندرو جوميز رودريجيز"
+     },
+     {
+      "id": "1237",
+      "name": "Mads Bidstrup",
+      "full_name": "Mads Bidstrup",
+      "shirt": 2,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late January",
+      "name_ar": "مادس بيدستروب"
+     },
+     {
+      "id": "2234",
+      "name": "Remy Descamps",
+      "full_name": "Remy Descamps",
+      "shirt": 40,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown",
+      "name_ar": "ريمي ديسكامبس"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "MMArena",
+  "city": "Le Mans",
+  "spectators": null,
+  "neutral": false,
+  "referee": "Ruddy Buquet",
+  "referee_country": "France"
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-1-4-1",
+    "starters": [
+     {
+      "id": "105930",
+      "name": "Ewan Hatfout",
+      "full_name": "Ewan Hatfout",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "41m2oscidcq78o64cffo82cyc",
+      "name": "Mathis Gaudin",
+      "full_name": "Mathis Gaudin",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "40755",
+      "name": "Samuel Yohou",
+      "full_name": "Samuel Yohou",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "105942",
+      "name": "Noa Boisse",
+      "full_name": "Noa Boisse",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "40791",
+      "name": "Lucas Buades",
+      "full_name": "Lucas Buades",
+      "shirt": 7,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "105929",
+      "name": "Alexandre Lauray",
+      "full_name": "Alexandre Lauray",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2380",
+      "name": "Yasser Larouci",
+      "full_name": "Yasser Larouci",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "5aqoa6ghj2m3rz0ofu9wesnx0",
+      "name": "Adnane Kharroubi",
+      "full_name": "Adnane Kharroubi",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "107648",
+      "name": "William Harhouz",
+      "full_name": "William Harhouz",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "70455",
+      "name": "Antoine Rabillard",
+      "full_name": "Antoine Rabillard",
+      "shirt": 9,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2604",
+      "name": "Habib Diallo",
+      "full_name": "Habib Diallo",
+      "shirt": 8,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "105923",
+     "name": "Patrick Videira",
+     "full_name": "Patrick Videira",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "26765",
+      "name": "Raúl Torrente",
+      "full_name": "Raúl Torrente",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "105926",
+      "name": "Harold Voyer",
+      "full_name": "Harold Voyer",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "1218879492",
+      "name": "Adil Bourabaa",
+      "full_name": "Adil Bourabaa",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Ankle injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "2403",
+      "name": "Djibril Sidibe",
+      "full_name": "Djibril Sidibe",
+      "shirt": 19,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late January"
+     }
+    ],
+    "from": {
+     "match_id": "1924282",
+     "kickoff_utc": "2026-12-19T17:00:00.000Z",
+     "opponent": "Lannion"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "18699",
+      "name": "Dominik Greif",
+      "full_name": "Dominik Greif",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "5668",
+      "name": "Abner Vinícius",
+      "full_name": "Abner Vinícius",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19935",
+      "name": "Ruben Kluivert",
+      "full_name": "Ruben Kluivert",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "36875",
+      "name": "Felix Bacher",
+      "full_name": "Felix Bacher",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "58198",
+      "name": "Zachary Athekame",
+      "full_name": "Zachary Athekame",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15382",
+      "name": "Corentin Tolisso",
+      "full_name": "Corentin Tolisso",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15755",
+      "name": "Tanner Tessmann",
+      "full_name": "Tanner Tessmann",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "101508",
+      "name": "Khalis Merah",
+      "full_name": "Khalis Merah",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6664",
+      "name": "Keito Nakamura",
+      "full_name": "Keito Nakamura",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "2xp7fbcl6a4nua9jpm7b4k1sk",
+      "name": "Noah Nartey",
+      "full_name": "Noah Nartey",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "89wbevcfzkyq9qepocguaef4k",
+      "name": "Kaïl Boudache",
+      "full_name": "Kaïl Boudache",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "49994",
+     "name": "Carlos Vicens",
+     "full_name": "Carlos Vicens",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "1263",
+      "name": "Ernest Nuamah",
+      "full_name": "Ernest Nuamah",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "20235",
+      "name": "Loïs Openda",
+      "full_name": "Loïs Openda",
+      "shirt": 17,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Leg injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "31969",
+      "name": "Pavel Šulc",
+      "full_name": "Pavel Šulc",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "1216095805",
+      "name": "Mohamed Ouédraogo",
+      "full_name": "Mohamed Ouédraogo",
+      "shirt": null,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late April"
+     },
+     {
+      "id": "19326",
+      "name": "Clinton Mata",
+      "full_name": "Clinton Mata",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "31504",
+      "name": "Tyler Morton",
+      "full_name": "Tyler Morton",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Groin injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "45485",
+      "name": "Julien Duranville",
+      "full_name": "Julien Duranville",
+      "shirt": 24,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Back in training"
+     },
+     {
+      "id": "78516",
+      "name": "Alejandro Gomes Rodriguez",
+      "full_name": "Alejandro Gomes Rodriguez",
+      "shirt": 32,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "1237",
+      "name": "Mads Bidstrup",
+      "full_name": "Mads Bidstrup",
+      "shirt": 2,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Foot injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "2234",
+      "name": "Remy Descamps",
+      "full_name": "Remy Descamps",
+      "shirt": 40,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Knock",
+      "return_label": "Unknown"
+     }
+    ],
+    "from": {
+     "match_id": "1924278",
+     "kickoff_utc": "2026-12-20T13:45:00.000Z",
+     "opponent": "Nancy"
+    }
+   }
+  ]
+ }
+}

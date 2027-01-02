@@ -1,0 +1,483 @@
+{
+ "id": "1794775",
+ "fetched_at": "2027-01-02T02:41:17.949Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "60706",
+     "name": "Didier Digard",
+     "full_name": "Didier Digard",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "30365",
+      "name": "Jhoanner Chavez",
+      "full_name": "Jhoanner Chavez",
+      "shirt": 13,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Personal reasons",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "37575",
+      "name": "Odsonne Edouard",
+      "full_name": "Odsonne Edouard",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Unknown",
+      "name_ar": "أودسون إدوارد"
+     },
+     {
+      "id": "22772",
+      "name": "Maik Nawrocki",
+      "full_name": "Maik Nawrocki",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late March",
+      "name_ar": "مايك نوروكي"
+     },
+     {
+      "id": "1219176592",
+      "name": "Mezian Mesloub Soares",
+      "full_name": "Mezian Mesloub Soares",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Unknown"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "32246",
+     "name": "Luis Enrique",
+     "full_name": "Luis Enrique",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "لويس إنريكي"
+    },
+    "unavailable": [
+     {
+      "id": "33117",
+      "name": "Khvicha Kvaratskhelia",
+      "full_name": "Khvicha Kvaratskhelia",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "After season",
+      "name_ar": "خفيتشا كفاراتسخيليا"
+     },
+     {
+      "id": "2590",
+      "name": "Désiré Doué",
+      "full_name": "Désiré Doué",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season",
+      "name_ar": "ديزاير دو"
+     },
+     {
+      "id": "1096660781",
+      "name": "Alessandro Longoni",
+      "full_name": "Alessandro Longoni",
+      "shirt": null,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "81222",
+      "name": "Senny Mayulu",
+      "full_name": "Senny Mayulu",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Straight red card",
+      "return_label": null,
+      "name_ar": "سيني مايولو"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Stade Bollaert-Delelis",
+  "city": "Lens",
+  "spectators": null,
+  "neutral": false,
+  "referee": "M. Vernice",
+  "referee_country": "France"
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "id": "54114",
+      "name": "Robin Risser",
+      "full_name": "Robin Risser",
+      "shirt": 40,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "2673",
+      "name": "Jean-Clair Todibo",
+      "full_name": "Jean-Clair Todibo",
+      "shirt": 20,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "43511",
+      "name": "Samson Baidoo",
+      "full_name": "Samson Baidoo",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "56304",
+      "name": "Ismaelo Ganiou",
+      "full_name": "Ismaelo Ganiou",
+      "shirt": 25,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2336",
+      "name": "Matthieu Udol",
+      "full_name": "Matthieu Udol",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "104831",
+      "name": "Andrija Bulatovic",
+      "full_name": "Andrija Bulatovic",
+      "shirt": 5,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "91149",
+      "name": "Yassine Titraoui",
+      "full_name": "Yassine Titraoui",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "7706",
+      "name": "Saud Abdulhamid",
+      "full_name": "Saud Abdulhamid",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "70755",
+      "name": "Franjo Ivanović",
+      "full_name": "Franjo Ivanović",
+      "shirt": 29,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "5079",
+      "name": "Florian Thauvin",
+      "full_name": "Florian Thauvin",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2268",
+      "name": "Florian Sotoca",
+      "full_name": "Florian Sotoca",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "60706",
+     "name": "Didier Digard",
+     "full_name": "Didier Digard",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "30365",
+      "name": "Jhoanner Chavez",
+      "full_name": "Jhoanner Chavez",
+      "shirt": 13,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Personal reasons",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "37575",
+      "name": "Odsonne Edouard",
+      "full_name": "Odsonne Edouard",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "22772",
+      "name": "Maik Nawrocki",
+      "full_name": "Maik Nawrocki",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "Late March"
+     },
+     {
+      "id": "1219176592",
+      "name": "Mezian Mesloub Soares",
+      "full_name": "Mezian Mesloub Soares",
+      "shirt": null,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Unknown"
+     }
+    ],
+    "from": {
+     "match_id": "1794764",
+     "kickoff_utc": "2026-12-12T19:45:00.000Z",
+     "opponent": "Nice"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-3-3",
+    "starters": [
+     {
+      "id": "35132",
+      "name": "Lucas Chevalier",
+      "full_name": "Lucas Chevalier",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "30493",
+      "name": "Lucas Digne",
+      "full_name": "Lucas Digne",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "15383",
+      "name": "Lucas Hernández",
+      "full_name": "Lucas Hernández",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "26205",
+      "name": "Illia Zabarnyi",
+      "full_name": "Illia Zabarnyi",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "104081",
+      "name": "David Boly",
+      "full_name": "David Boly",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "112126",
+      "name": "Pedro Fernandez",
+      "full_name": "Pedro Fernandez",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "5954",
+      "name": "Lucas Beraldo",
+      "full_name": "Lucas Beraldo",
+      "shirt": 4,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "9082",
+      "name": "Warren Zaïre-Emery",
+      "full_name": "Warren Zaïre-Emery",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "56888",
+      "name": "Mika Godts",
+      "full_name": "Mika Godts",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "88168",
+      "name": "Quentin Ndjantou",
+      "full_name": "Quentin Ndjantou",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     },
+     {
+      "id": "2430",
+      "name": "Maghnes Akliouche",
+      "full_name": "Maghnes Akliouche",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "32246",
+     "name": "Luis Enrique",
+     "full_name": "Luis Enrique",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "33117",
+      "name": "Khvicha Kvaratskhelia",
+      "full_name": "Khvicha Kvaratskhelia",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "After season"
+     },
+     {
+      "id": "2590",
+      "name": "Désiré Doué",
+      "full_name": "Désiré Doué",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season"
+     },
+     {
+      "id": "1096660781",
+      "name": "Alessandro Longoni",
+      "full_name": "Alessandro Longoni",
+      "shirt": null,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null,
+      "reason": "Thigh injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "81222",
+      "name": "Senny Mayulu",
+      "full_name": "Senny Mayulu",
+      "shirt": 14,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Straight red card",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1924275",
+     "kickoff_utc": "2026-12-19T20:00:00.000Z",
+     "opponent": "Saint Pierre Milizac"
+    }
+   }
+  ]
+ }
+}

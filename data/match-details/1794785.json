@@ -1,0 +1,486 @@
+{
+ "id": "1794785",
+ "fetched_at": "2027-01-02T02:41:00.983Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "106852",
+     "name": "Davide Ancelotti",
+     "full_name": "Davide Ancelotti",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "دافيد انشيلوتي"
+    },
+    "unavailable": [
+     {
+      "id": "90144",
+      "name": "Hamza Igamane",
+      "full_name": "Hamza Igamane",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "لاعب"
+     },
+     {
+      "id": "15392",
+      "name": "Tanguy Nianzou",
+      "full_name": "Tanguy Nianzou",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null,
+      "name_ar": "نيانزو تانجوي كواسي"
+     },
+     {
+      "id": "53589",
+      "name": "Tiago Santos",
+      "full_name": "Tiago Santos",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null,
+      "name_ar": "تياجو سانتوس"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "105999",
+     "name": "Vitor Matos",
+     "full_name": "Vitor Matos",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "21222",
+      "name": "Dario Essugo",
+      "full_name": "Dario Essugo",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": null,
+      "name_ar": "داريو إيسوجو"
+     },
+     {
+      "id": "92460",
+      "name": "Fabio Balde",
+      "full_name": "Fabio Balde",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null,
+      "name_ar": "فابيو بالدي"
+     },
+     {
+      "id": "101652",
+      "name": "Genesis Antwi",
+      "full_name": "Genesis Antwi",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null,
+      "name_ar": "سفر التكوين أنتوي"
+     },
+     {
+      "id": "2611",
+      "name": "Ismael Doukoure",
+      "full_name": "Ismael Doukoure",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": null,
+      "name_ar": "إسماعيل دكوري"
+     },
+     {
+      "id": "86635",
+      "name": "Milos Lukovic",
+      "full_name": "Milos Lukovic",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": null,
+      "name_ar": "ميلوس لوكوفيتش"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Decathlon Arena-Stade Pierre-Mauroy",
+  "city": "Villeneuve d'Ascq",
+  "spectators": null,
+  "neutral": false,
+  "referee": "Ben El Hadj",
+  "referee_country": "France"
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "81208",
+      "name": "Orlando Gill",
+      "full_name": "Orlando Gill",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "31869",
+      "name": "Romain Perraud",
+      "full_name": "Romain Perraud",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "95779",
+      "name": "Isaac Cossier",
+      "full_name": "Isaac Cossier",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "19592",
+      "name": "Nathan Ngoy",
+      "full_name": "Nathan Ngoy",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "109555",
+      "name": "Maxima Adeagan Goffi",
+      "full_name": "Maxima Adeagan Goffi",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "2092",
+      "name": "Benjamin Andre",
+      "full_name": "Benjamin Andre",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "6487",
+      "name": "Maurits Kjærgaard",
+      "full_name": "Maurits Kjærgaard",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "2207",
+      "name": "Gaetan Perrin",
+      "full_name": "Gaetan Perrin",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "1039",
+      "name": "Hakon Arnar Haraldsson",
+      "full_name": "Hakon Arnar Haraldsson",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "72638",
+      "name": "Ethan Mbappé",
+      "full_name": "Ethan Mbappé",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "15866",
+      "name": "Olivier Giroud",
+      "full_name": "Olivier Giroud",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "106852",
+     "name": "Davide Ancelotti",
+     "full_name": "Davide Ancelotti",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "90144",
+      "name": "Hamza Igamane",
+      "full_name": "Hamza Igamane",
+      "shirt": 29,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     },
+     {
+      "id": "15392",
+      "name": "Tanguy Nianzou",
+      "full_name": "Tanguy Nianzou",
+      "shirt": 23,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null
+     },
+     {
+      "id": "53589",
+      "name": "Tiago Santos",
+      "full_name": "Tiago Santos",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1924295",
+     "kickoff_utc": "2026-12-20T13:45:00.000Z",
+     "opponent": "Valenciennes"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "18525",
+      "name": "Filip Jörgensen",
+      "full_name": "Filip Jörgensen",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": null
+     },
+     {
+      "id": "79953",
+      "name": "Oso",
+      "full_name": "Oso",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "101289",
+      "name": "Karim Coulibaly",
+      "full_name": "Karim Coulibaly",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "88530",
+      "name": "Jeyland Mitchell",
+      "full_name": "Jeyland Mitchell",
+      "shirt": 4,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "62442",
+      "name": "Lucas Hogsberg",
+      "full_name": "Lucas Hogsberg",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null
+     },
+     {
+      "id": "d9otg45whw325kvhvrdfv05ck",
+      "name": "Tyrese Noubissie",
+      "full_name": "Tyrese Noubissie",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "80420",
+      "name": "Samir El Mourabet",
+      "full_name": "Samir El Mourabet",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "55122",
+      "name": "Martial Godo",
+      "full_name": "Martial Godo",
+      "shirt": 7,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "4491",
+      "name": "Sebastian Nanasi",
+      "full_name": "Sebastian Nanasi",
+      "shirt": 11,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "81235",
+      "name": "Gessime Yassine",
+      "full_name": "Gessime Yassine",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "ezzowlbde1lnuydv9zapzy8es",
+      "name": "Jacobo Ortega",
+      "full_name": "Jacobo Ortega",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null
+     }
+    ],
+    "coach": {
+     "id": "105999",
+     "name": "Vitor Matos",
+     "full_name": "Vitor Matos",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "21222",
+      "name": "Dario Essugo",
+      "full_name": "Dario Essugo",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": null
+     },
+     {
+      "id": "92460",
+      "name": "Fabio Balde",
+      "full_name": "Fabio Balde",
+      "shirt": 19,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": null
+     },
+     {
+      "id": "101652",
+      "name": "Genesis Antwi",
+      "full_name": "Genesis Antwi",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": null
+     },
+     {
+      "id": "2611",
+      "name": "Ismael Doukoure",
+      "full_name": "Ismael Doukoure",
+      "shirt": 6,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": null
+     },
+     {
+      "id": "86635",
+      "name": "Milos Lukovic",
+      "full_name": "Milos Lukovic",
+      "shirt": null,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Unknown",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1924294",
+     "kickoff_utc": "2026-12-18T19:45:00.000Z",
+     "opponent": "US Oberlauterbach/Eberbach"
+    }
+   }
+  ]
+ }
+}

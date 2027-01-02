@@ -1,0 +1,623 @@
+{
+ "id": "1810811",
+ "fetched_at": "2027-01-02T02:41:10.024Z",
+ "lineups": {
+  "status": "pending",
+  "teams": [
+   {
+    "side": "home",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "59374",
+     "name": "Jose Alberto Lopez",
+     "full_name": "Jose Alberto Lopez",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "49178",
+      "name": "Alvaro Mantilla Perez",
+      "full_name": "Alvaro Mantilla Perez",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "After season"
+     },
+     {
+      "id": "99372",
+      "name": "Pablo Garcia",
+      "full_name": "Pablo Garcia",
+      "shirt": 15,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late January",
+      "name_ar": "بابلو غارسيا"
+     },
+     {
+      "id": "18616",
+      "name": "Andres Martin",
+      "full_name": "Andres Martin",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January",
+      "name_ar": "أندريس مارتن"
+     },
+     {
+      "id": "69573",
+      "name": "Maguette Gueye",
+      "full_name": "Maguette Gueye",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late January",
+      "name_ar": "ماجيت جاي"
+     },
+     {
+      "id": "9419",
+      "name": "Pablo Ramon Parra",
+      "full_name": "Pablo Ramon Parra",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January",
+      "name_ar": "بابلو رامون"
+     },
+     {
+      "id": "27810",
+      "name": "Inigo Vicente",
+      "full_name": "Inigo Vicente",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Disciplinary points",
+      "return_label": null,
+      "name_ar": "انيجو فيسنتي"
+     }
+    ]
+   },
+   {
+    "side": "away",
+    "formation": null,
+    "starters": [],
+    "bench": [],
+    "coach": {
+     "id": "45470",
+     "name": "Edin Terzić",
+     "full_name": "Edin Terzić",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null,
+     "name_ar": "إدين ترزيتش"
+    },
+    "unavailable": [
+     {
+      "id": "52421",
+      "name": "Beñat Prados",
+      "full_name": "Beñat Prados",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season",
+      "name_ar": "بينات برادوس دياز"
+     },
+     {
+      "id": "101602",
+      "name": "Benat Gerenabarrena",
+      "full_name": "Benat Gerenabarrena",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Late January",
+      "name_ar": "بينات جيرينابارينا زيندويا"
+     },
+     {
+      "id": "36892",
+      "name": "Gorka Guruzeta",
+      "full_name": "Gorka Guruzeta",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season",
+      "name_ar": "جوركا غوروزيت"
+     },
+     {
+      "id": "3244",
+      "name": "Aymeric Laporte",
+      "full_name": "Aymeric Laporte",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "Unknown",
+      "name_ar": "آيميريك لايبورتي"
+     },
+     {
+      "id": "18670",
+      "name": "Yeray Álvarez",
+      "full_name": "Yeray Álvarez",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late January",
+      "name_ar": "إيراي ألفاريز"
+     },
+     {
+      "id": "18688",
+      "name": "Iñigo Ruiz de Galarreta",
+      "full_name": "Iñigo Ruiz de Galarreta",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late January",
+      "name_ar": "انيجو رويز ديجالاريتا"
+     },
+     {
+      "id": "18664",
+      "name": "Álex Berenguer",
+      "full_name": "Álex Berenguer",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late January",
+      "name_ar": "اليكس بيرينغوير"
+     },
+     {
+      "id": "18666",
+      "name": "Iñaki Williams",
+      "full_name": "Iñaki Williams",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Straight red card",
+      "return_label": null,
+      "name_ar": "ايناكي وليامز"
+     }
+    ]
+   }
+  ],
+  "subs": [],
+  "names_locale": "ar"
+ },
+ "incidents": null,
+ "statistics": null,
+ "info": {
+  "venue": "Estadio El Sardinero",
+  "city": "Santander",
+  "spectators": null,
+  "neutral": false,
+  "referee": null,
+  "referee_country": null
+ },
+ "previous_lineups": {
+  "sides": [
+   {
+    "side": "home",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "18679",
+      "name": "Julen Agirrezabala",
+      "full_name": "Julen Agirrezabala",
+      "shirt": 13,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 5.6
+     },
+     {
+      "id": "2589",
+      "name": "Jeanuel Belocian",
+      "full_name": "Jeanuel Belocian",
+      "shirt": 24,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 4.6
+     },
+     {
+      "id": "67286",
+      "name": "Facundo Gonzalez",
+      "full_name": "Facundo Gonzalez",
+      "shirt": 16,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 5.3
+     },
+     {
+      "id": "112519",
+      "name": "Pedro Pedro Felipe",
+      "full_name": "Pedro Pedro Felipe",
+      "shirt": 22,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 4.7
+     },
+     {
+      "id": "93777",
+      "name": "Jorge Salinas",
+      "full_name": "Jorge Salinas",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 4.3
+     },
+     {
+      "id": "21453",
+      "name": "André Almeida",
+      "full_name": "André Almeida",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.8
+     },
+     {
+      "id": "12108",
+      "name": "Iván Martín",
+      "full_name": "Iván Martín",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.4
+     },
+     {
+      "id": "27810",
+      "name": "Inigo Vicente",
+      "full_name": "Inigo Vicente",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.6
+     },
+     {
+      "id": "18399",
+      "name": "Sergio Canales",
+      "full_name": "Sergio Canales",
+      "shirt": 20,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7
+     },
+     {
+      "id": "a9olh86vdqnby3hz8ibwfq784",
+      "name": "Iker Luque",
+      "full_name": "Iker Luque",
+      "shirt": 19,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null
+     },
+     {
+      "id": "94349",
+      "name": "Yassir Zabiri",
+      "full_name": "Yassir Zabiri",
+      "shirt": 21,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 6.6
+     }
+    ],
+    "coach": {
+     "id": "59374",
+     "name": "Jose Alberto Lopez",
+     "full_name": "Jose Alberto Lopez",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "49178",
+      "name": "Alvaro Mantilla Perez",
+      "full_name": "Alvaro Mantilla Perez",
+      "shirt": 2,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Knee injury",
+      "return_label": "After season"
+     },
+     {
+      "id": "99372",
+      "name": "Pablo Garcia",
+      "full_name": "Pablo Garcia",
+      "shirt": 15,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late January"
+     },
+     {
+      "id": "18616",
+      "name": "Andres Martin",
+      "full_name": "Andres Martin",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "69573",
+      "name": "Maguette Gueye",
+      "full_name": "Maguette Gueye",
+      "shirt": 14,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": null,
+      "reason": "Hamstring strain",
+      "return_label": "Late January"
+     },
+     {
+      "id": "9419",
+      "name": "Pablo Ramon Parra",
+      "full_name": "Pablo Ramon Parra",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Muscle injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "27810",
+      "name": "Inigo Vicente",
+      "full_name": "Inigo Vicente",
+      "shirt": 10,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.6,
+      "reason": "Disciplinary points",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1810804",
+     "kickoff_utc": "2026-12-19T13:00:00.000Z",
+     "opponent": "Sevilla"
+    }
+   },
+   {
+    "side": "away",
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "id": "18668",
+      "name": "Unai Simón",
+      "full_name": "Unai Simón",
+      "shirt": 1,
+      "pos": "GK",
+      "pos_name": "Goalkeeper",
+      "rate": 7.1
+     },
+     {
+      "id": "18656",
+      "name": "Yuri Berchiche",
+      "full_name": "Yuri Berchiche",
+      "shirt": 17,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.5
+     },
+     {
+      "id": "3244",
+      "name": "Aymeric Laporte",
+      "full_name": "Aymeric Laporte",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.4
+     },
+     {
+      "id": "18671",
+      "name": "Dani Vivian",
+      "full_name": "Dani Vivian",
+      "shirt": 3,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.4
+     },
+     {
+      "id": "78786",
+      "name": "Hugo Rincon",
+      "full_name": "Hugo Rincon",
+      "shirt": 15,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.5
+     },
+     {
+      "id": "101602",
+      "name": "Benat Gerenabarrena",
+      "full_name": "Benat Gerenabarrena",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.2
+     },
+     {
+      "id": "18688",
+      "name": "Iñigo Ruiz de Galarreta",
+      "full_name": "Iñigo Ruiz de Galarreta",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.4
+     },
+     {
+      "id": "18677",
+      "name": "Nico Williams",
+      "full_name": "Nico Williams",
+      "shirt": 10,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 9.1
+     },
+     {
+      "id": "18673",
+      "name": "Oihan Sancet",
+      "full_name": "Oihan Sancet",
+      "shirt": 8,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8.2
+     },
+     {
+      "id": "12282",
+      "name": "Robert Navarro",
+      "full_name": "Robert Navarro",
+      "shirt": 23,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 8.8
+     },
+     {
+      "id": "18666",
+      "name": "Iñaki Williams",
+      "full_name": "Iñaki Williams",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.5
+     }
+    ],
+    "coach": {
+     "id": "45470",
+     "name": "Edin Terzić",
+     "full_name": "Edin Terzić",
+     "shirt": null,
+     "pos": null,
+     "pos_name": "COACH",
+     "rate": null
+    },
+    "unavailable": [
+     {
+      "id": "52421",
+      "name": "Beñat Prados",
+      "full_name": "Beñat Prados",
+      "shirt": 6,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 6.1,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season"
+     },
+     {
+      "id": "101602",
+      "name": "Benat Gerenabarrena",
+      "full_name": "Benat Gerenabarrena",
+      "shirt": 24,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 7.2,
+      "reason": "Knee injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "36892",
+      "name": "Gorka Guruzeta",
+      "full_name": "Gorka Guruzeta",
+      "shirt": 11,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Cruciate ligament injury",
+      "return_label": "After season"
+     },
+     {
+      "id": "3244",
+      "name": "Aymeric Laporte",
+      "full_name": "Aymeric Laporte",
+      "shirt": 14,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": 7.4,
+      "reason": "Knee injury",
+      "return_label": "Unknown"
+     },
+     {
+      "id": "18670",
+      "name": "Yeray Álvarez",
+      "full_name": "Yeray Álvarez",
+      "shirt": 5,
+      "pos": "DF",
+      "pos_name": "Defender",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "18688",
+      "name": "Iñigo Ruiz de Galarreta",
+      "full_name": "Iñigo Ruiz de Galarreta",
+      "shirt": 16,
+      "pos": "MF",
+      "pos_name": "Midfielder",
+      "rate": 5.4,
+      "reason": "Hamstring strain",
+      "return_label": "Late January"
+     },
+     {
+      "id": "18664",
+      "name": "Álex Berenguer",
+      "full_name": "Álex Berenguer",
+      "shirt": 7,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": null,
+      "reason": "Calf injury",
+      "return_label": "Late January"
+     },
+     {
+      "id": "18666",
+      "name": "Iñaki Williams",
+      "full_name": "Iñaki Williams",
+      "shirt": 9,
+      "pos": "FW",
+      "pos_name": "Forward",
+      "rate": 5.5,
+      "reason": "Straight red card",
+      "return_label": null
+     }
+    ],
+    "from": {
+     "match_id": "1810805",
+     "kickoff_utc": "2026-12-21T20:00:00.000Z",
+     "opponent": "Real Betis"
+    }
+   }
+  ]
+ }
+}
